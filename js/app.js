@@ -1025,7 +1025,7 @@
         let n = nextPairNumber();
         const records = groups.map((names) => ({ id: uid(), n: n++, names, topic: nextTopic() }));
         if (state.excludePairs) pool.forEach((s) => { if (!c.pairExcl.includes(s.id)) c.pairExcl.push(s.id); });
-        c.pairs = [...records, ...c.pairs].slice(0, 300);
+        c.pairs = [...records.slice().reverse(), ...c.pairs].slice(0, 300);   // newest on top, like single draws
 
         if (records[0].names.length >= 2) {
             $("slotReel1Main").classList.add("text-emerald-400"); $("slotReel2Main").classList.add("text-emerald-400");
@@ -1793,7 +1793,10 @@
         $("splitAllClassBtn").addEventListener("click", splitClass);
         $("copyPairsBtn").addEventListener("click", copyPairs);
         $("clearPairsHistoryBtn").addEventListener("click", () => {
-            cls().pairs = []; save(); renderPairs(); toast(t("toast.listCleared"));
+            if (isSlotSpinning) return;
+            cls().pairs = []; save(); renderPairs();
+            $("slotTopicBox").classList.add("hidden"); resetSlotText();
+            toast(t("toast.listCleared"));
         });
 
         $("classSelect").addEventListener("change", (e) => {
@@ -1923,7 +1926,7 @@
     // INIT
     // ==========================================
     function init() {
-        $("buildInfo").textContent = "v16 · " + (REDUCED_MOTION ? "reduced motion (OS) → short spin ~1 s" : "spin 5 s");
+        $("buildInfo").textContent = "v17 · " + (REDUCED_MOTION ? "reduced motion (OS) → short spin ~1 s" : "spin 5 s");
         loadState();
         applyI18n();
         bind();
