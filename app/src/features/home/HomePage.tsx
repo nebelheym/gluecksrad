@@ -18,11 +18,13 @@ export function HomePage() {
           <h2 className="text-2xl font-bold">{t('mode.wheel')}</h2>
           <p className="text-muted">{t('home.wheelDesc')}</p>
         </Link>
-        <div className="rounded-card bg-surface p-5 opacity-60 shadow-card" aria-disabled="true">
+        <Link
+          to="/sprechen"
+          className="rounded-card bg-surface p-5 shadow-card hover:outline-2 hover:outline-accent"
+        >
           <h2 className="text-2xl font-bold">{t('home.training')}</h2>
           <p className="text-muted">{t('home.trainingDesc')}</p>
-          <p className="mt-2 font-bold text-good">{t('home.soon')}</p>
-        </div>
+        </Link>
       </div>
     </main>
   );

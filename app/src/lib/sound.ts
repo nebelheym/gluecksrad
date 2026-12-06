@@ -11,7 +11,7 @@ export function initAudio() {
   if (ctx?.state === 'suspended') void ctx.resume();
 }
 
-function blip(type: OscillatorType, f0: number, f1: number, dur: number, vol: number) {
+export function blip(type: OscillatorType, f0: number, f1: number, dur: number, vol: number) {
   try {
     initAudio();
     if (!ctx) return;
@@ -58,3 +58,12 @@ export function playFanfare() {
     // ignore
   }
 }
+
+/** Timer cues (SPK-05): a soft beep for the warning zone, a fanfare for the goal, three beeps at the end. */
+export function playZoneCue(zone: 'yellow' | 'green' | 'over') {
+  if (zone === 'yellow') blip('sine', 600, 900, 0.18, 0.15);
+  else if (zone === 'green') playFanfare();
+  else for (const d of [0, 220, 440]) setTimeout(() => blip('triangle', 880, 700, 0.16, 0.18), d);
+}
+
+export const playStart = () => blip('sine', 500, 800, 0.12, 0.14);

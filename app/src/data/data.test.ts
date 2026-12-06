@@ -69,7 +69,7 @@ describe('legacy import (gluecksrad_v5)', () => {
     expect(state.activeClassId).toBe('id_c2');
     expect(state.classes[0]?.students[0]?.id).toBe('id_s1');
     expect(state.classes[1]?.wheelExcl).toEqual([]); // dangling id dropped
-    expect(state.settings).toEqual({ excludeWheel: false, sound: false });
+    expect(state.settings).toMatchObject({ excludeWheel: false, sound: false });
     expect(st.writes.filter((w) => w.includes('gluecksrad_'))).toEqual([]);
     expect(st.getItem('gluecksrad_v5')).toBe(before);
     expect(st.writes).toEqual([`set:${STATE_KEY}`]);

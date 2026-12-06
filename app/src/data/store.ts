@@ -1,5 +1,6 @@
 import i18next from 'i18next';
 import { create } from 'zustand';
+import type { Part, TimerConfig } from '../lib/timer';
 import { newId } from './ids';
 import { loadState, makeClass, reimportLegacy, saveState } from './storage';
 import type { ClassRecord, StartklarState } from './types';
@@ -26,6 +27,10 @@ interface Actions {
   clearHistory: () => void;
   setExcludeWheel: (v: boolean) => void;
   setSound: (v: boolean) => void;
+  markSpoken: (ids: string[]) => void;
+  resetSpoken: () => void;
+  setNoRepeat: (v: boolean) => void;
+  setTimer: (part: Part, cfg: TimerConfig) => void;
   reimport: () => boolean;
 }
 
@@ -83,6 +88,7 @@ export const useStore = create<Store>((set, get) => {
         ...c,
         students: c.students.filter((x) => x.id !== id),
         wheelExcl: c.wheelExcl.filter((x) => x !== id),
+        spoken: c.spoken.filter((x) => x !== id),
       })),
     setPresent: (id, present) =>
       patchClass((c) => ({
@@ -115,6 +121,11 @@ export const useStore = create<Store>((set, get) => {
     clearHistory: () => patchClass((c) => ({ ...c, history: [] })),
     setExcludeWheel: (v) => set((s) => ({ settings: { ...s.settings, excludeWheel: v } })),
     setSound: (v) => set((s) => ({ settings: { ...s.settings, sound: v } })),
+    markSpoken: (ids) => patchClass((c) => ({ ...c, spoken: [...new Set([...c.spoken, ...ids])] })),
+    resetSpoken: () => patchClass((c) => ({ ...c, spoken: [] })),
+    setNoRepeat: (v) => set((s) => ({ settings: { ...s.settings, noRepeat: v } })),
+    setTimer: (part, cfg) =>
+      set((s) => ({ settings: { ...s.settings, timers: { ...s.settings.timers, [part]: cfg } } })),
     reimport: () => {
       const next = reimportLegacy(localStorage, get(), t('class.defaultName'));
       if (!next) return false;

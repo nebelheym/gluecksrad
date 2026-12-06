@@ -1,3 +1,5 @@
+import type { Part, TimerConfig } from '../lib/timer';
+
 /** Record types of the device storage (docs/ARCHITECTURE.md §6.2). Every record has id/createdAt/deviceId. */
 
 export interface RecordBase {
@@ -22,11 +24,17 @@ export interface ClassRecord extends RecordBase {
   history: string[];
   /** ids of students taken out of the wheel in this round */
   wheelExcl: string[];
+  /** ids of students who already spoke in the current Sprechen round (SPK-01) */
+  spoken: string[];
 }
 
 export interface Settings {
   excludeWheel: boolean;
   sound: boolean;
+  /** Sprechen: timer settings per part (SPK-05); missing = defaults */
+  timers: Partial<Record<Part, TimerConfig>>;
+  /** Sprechen: do not draw anyone twice before everybody has spoken (SPK-01) */
+  noRepeat: boolean;
 }
 
 /** Content of localStorage `startklar_v1`. */
