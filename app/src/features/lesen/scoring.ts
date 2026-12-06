@@ -20,7 +20,7 @@ export const asSetLike = (set: LesenSet) => ({
 });
 
 /** An empty or missing answer is wrong. For Zuordnung "X" is an answer like any other. */
-export const isCorrect = (item: LesenItem, answer: string | undefined): boolean =>
+export const isCorrect = (item: { correct: string }, answer: string | undefined): boolean =>
   !!answer && answer === item.correct;
 
 export interface PartScore {
@@ -38,7 +38,7 @@ export interface Score {
 
 /** Points per part and in total; one point per item. `teile` limits the parts that were taken. */
 export function scoreSet(
-  set: LesenSet,
+  set: { teile: { teil: number; items: { id: string; correct: string }[] }[] },
   answers: Record<string, string>,
   teile: number[] = set.teile.map((t) => t.teil),
   /** only these item ids count (a "repeat mistakes" round) */

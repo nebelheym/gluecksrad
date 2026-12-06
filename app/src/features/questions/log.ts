@@ -126,4 +126,6 @@ export async function wipeAllData(
   await db.delete();
   const keys = Array.from({ length: storage.length }, (_, i) => storage.key(i) ?? '');
   for (const k of keys) if (k.startsWith('startklar_')) storage.removeItem(k);
+  // downloaded Hören audio goes with the data (LH-05 / SEC-08)
+  if (typeof caches !== 'undefined') await caches.delete('startklar-audio-v1');
 }

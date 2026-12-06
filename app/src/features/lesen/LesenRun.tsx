@@ -135,6 +135,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
         <p className="mb-3 text-2xl font-bold" data-testid="score">
           {t('lesen.total')}: {t('lesen.points', { c: score.correct, n: score.total })}
         </p>
+        <p className="mb-3 text-sm text-muted">{t('dtz.disclaimer')}</p>
         <ul className="mb-4 grid gap-1">
           {score.parts.map((p) => (
             <li key={p.teil} className="flex justify-between rounded-button bg-surface px-3 py-2">
