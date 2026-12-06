@@ -1,5 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useStore } from '../../data/store';
+import { confetti, motionReduced } from '../../lib/confetti';
 import { type Theme, WheelEngine } from './engine/WheelEngine';
 
 function readTheme(): Theme {
@@ -78,9 +80,11 @@ export const WheelStage = forwardRef<WheelStageHandle, Props>(function WheelStag
     if (!engine || engine.isSpinning || labels.length === 0) return;
     setSpinning(true);
     cb.current.onSpinningChange?.(true);
-    const idx = await engine.spin({ sound, reducedMotion: false });
+    const fullMotion = useStore.getState().settings.fullMotion;
+    const idx = await engine.spin({ sound, reducedMotion: motionReduced(fullMotion) });
     setSpinning(false);
     cb.current.onSpinningChange?.(false);
+    confetti(fullMotion);
     cb.current.onResult(idx);
   };
   const spinRef = useRef(spin);
