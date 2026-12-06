@@ -1,0 +1,65 @@
+import { expect, test } from '@playwright/test';
+
+const OLD = JSON.stringify({
+  v: 5,
+  sound: false,
+  excludeWheel: true,
+  activeId: 'id_c1',
+  classes: [
+    {
+      id: 'id_c1',
+      name: 'Kurs A2',
+      students: ['Mia', 'Lena', 'Omar', 'Yusuf'].map((name, i) => ({
+        id: `id_s${i}`,
+        name,
+        present: true,
+      })),
+      history: [],
+      wheelExcl: [],
+    },
+  ],
+});
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript((old) => {
+    if (!localStorage.getItem('gluecksrad_v5')) localStorage.setItem('gluecksrad_v5', old);
+    if (!localStorage.getItem('startklar_lang')) localStorage.setItem('startklar_lang', 'de');
+  }, OLD);
+});
+
+test('old data is imported, the wheel spins, old keys stay untouched', async ({ page }) => {
+  await page.goto('./#/wheel');
+  await expect(page.getByRole('combobox', { name: 'Klasse / Kurs' })).toHaveValue('id_c1');
+  await expect(page.getByRole('listitem').filter({ hasText: 'Omar' })).toBeVisible();
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('An die Tafel kommt')).toBeVisible({ timeout: 15000 });
+
+  const { oldRaw, state } = await page.evaluate(() => ({
+    oldRaw: localStorage.getItem('gluecksrad_v5'),
+    state: JSON.parse(localStorage.getItem('startklar_v1') ?? 'null'),
+  }));
+  expect(JSON.parse(oldRaw ?? '').classes[0].history).toEqual([]); // not written by the new app
+  expect(state.deviceId).toBeTruthy();
+  expect(state.classes[0].history).toHaveLength(1);
+  expect(state.classes[0].wheelExcl).toHaveLength(1);
+
+  await page.reload();
+  const again = await page.evaluate(
+    () => JSON.parse(localStorage.getItem('startklar_v1') ?? '').deviceId,
+  );
+  expect(again).toBe(state.deviceId);
+});
+
+test('wheel page in Arabic: mirrored layout, no horizontal overflow', async ({
+  page,
+}, testInfo) => {
+  await page.addInitScript(() => localStorage.setItem('startklar_lang', 'ar'));
+  await page.goto('./#/wheel');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(page.locator('canvas')).toBeVisible();
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(0);
+  await page.screenshot({ path: testInfo.outputPath('wheel-ar.png'), fullPage: true });
+});

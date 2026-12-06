@@ -191,5 +191,9 @@
   "home.soon": "Coming soon",
   "nav.home": "Home",
   "nav.language": "Language",
-  "nav.projector": "Projector mode"
+  "nav.projector": "Projector mode",
+  "data.reimport": "Import again from Glücksrad",
+  "dlg.reimportHint": "Replaces the classes here with the data of the old site (Glücksrad). The old site stays unchanged.",
+  "toast.reimported": "Data imported from Glücksrad.",
+  "toast.reimportNone": "No data found on the old site."
 }

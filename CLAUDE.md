@@ -34,7 +34,15 @@ IMPORTANT: требования в статусе «черновик» не ре
 - Секреты (ключи ИИ, service_role Supabase) не попадают в репозиторий и в чат. `anon`-ключ Supabase не секрет, но работает только вместе с RLS (SEC-03).
 
 ## Команды
-До переключения (`decisions.md`, U2) в репозитории два сайта: **старый** в корне (публикуется без изменений на `/gluecksrad/`) и **новый** в `app/` (Vite + React + TS, публикуется на `/gluecksrad/next/`). Структура и правила — `docs/ARCHITECTURE.md`. Команды нового приложения появятся здесь, когда будет создан каркас (E0, п. 3).
+До переключения (`decisions.md`, U2) в репозитории два сайта: **старый** в корне (публикуется без изменений на `/gluecksrad/`) и **новый** в `app/` (Vite + React + TS, публикуется на `/gluecksrad/next/`). Структура и правила — `docs/ARCHITECTURE.md`.
+
+Новое приложение (`app/`, Node 22; все команды — из папки `app/`):
+- `npm ci` — установка
+- `npm run dev` — локальный сервер (http://localhost:5173/gluecksrad/next/)
+- `npm run typecheck` / `npm run lint` / `npm test` — проверки (то же самое выполняет CI; `npm run format` — автоформат Biome)
+- `npm run build` — сборка в `app/dist` (`BASE` по умолчанию `/gluecksrad/next/`)
+- `npm run e2e` — Playwright (смоук, языки/RTL/офлайн, колесо); сам собирает и запускает preview. В облачной среде с предустановленным Chromium: `PW_CHROMIUM=/opt/pw-browsers/chromium npm run e2e`
+- Деплой — `.github/workflows/deploy.yml`: push в `main` → проверки `app/` → Pages (старый сайт в корне, `app/` в `next/`). Красные проверки блокируют только `next/`.
 
 IMPORTANT: старый сайт (`index.html`, `js/`, `css/`, `sw.js`) до переключения меняется только ради исправления багов. До переключения новый код только читает `localStorage`-ключи старого сайта (`gluecksrad_*`) и никогда их не записывает; свои данные — под ключами `startklar_*`.
 

@@ -15,6 +15,7 @@
   --radius-md: var(--radius-md);
   --radius-lg: var(--radius-lg);
   --shadow-card: var(--shadow-card);
+  --color-wheel-hub: var(--color-wheel-hub);
   --font-sans: var(--font-sans);
 }
 
@@ -37,4 +38,27 @@ body {
 [lang="de"][dir="ltr"].content,
 .content {
   direction: ltr;
+}
+
+.wheel-stage {
+  inline-size: min(86vw, 35rem);
+  block-size: min(86vw, 35rem);
+}
+@media (min-width: 64rem) {
+  .wheel-stage {
+    inline-size: min(68vh, 35rem);
+    block-size: min(68vh, 35rem);
+  }
+}
+@keyframes tension {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.018);
+  }
+}
+.wheel-tension {
+  animation: tension 0.45s ease-in-out infinite;
 }
