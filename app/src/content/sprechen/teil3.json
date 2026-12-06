@@ -17,13 +17,7 @@
       "id": "t3-02",
       "title": "Geburtstag einer Kollegin",
       "aufgabe": "Eine Kollegin hat nächste Woche Geburtstag. Sie möchten ihr zusammen eine Überraschung machen.",
-      "leitpunkte": [
-        "Geschenk?",
-        "Wie viel Geld?",
-        "Wann und wo?",
-        "Wer kauft ein?",
-        "Karte?"
-      ],
+      "leitpunkte": ["Geschenk?", "Wie viel Geld?", "Wann und wo?", "Wer kauft ein?", "Karte?"],
       "reviewed": false
     },
     {
@@ -108,13 +102,7 @@
       "id": "t3-09",
       "title": "Abschied eines Nachbarn",
       "aufgabe": "Ein Nachbar zieht in eine andere Stadt. Sie möchten sich zusammen verabschieden.",
-      "leitpunkte": [
-        "Was machen?",
-        "Geschenk?",
-        "Wann?",
-        "Wer kommt mit?",
-        "Wer organisiert was?"
-      ],
+      "leitpunkte": ["Was machen?", "Geschenk?", "Wann?", "Wer kommt mit?", "Wer organisiert was?"],
       "reviewed": false
     },
     {
@@ -160,13 +148,7 @@
       "id": "t3-13",
       "title": "Wohnung renovieren",
       "aufgabe": "Eine Freundin möchte ihre Küche neu streichen. Sie helfen ihr.",
-      "leitpunkte": [
-        "Wann?",
-        "Was kaufen?",
-        "Werkzeug?",
-        "Wer macht was?",
-        "Essen und Pause?"
-      ],
+      "leitpunkte": ["Wann?", "Was kaufen?", "Werkzeug?", "Wer macht was?", "Essen und Pause?"],
       "reviewed": false
     },
     {

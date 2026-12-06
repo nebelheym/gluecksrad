@@ -6,12 +6,7 @@
     "Wir könnten …",
     "Was hältst du von …?"
   ],
-  "zustimmen": [
-    "Gute Idee!",
-    "Einverstanden.",
-    "Ja, das finde ich auch.",
-    "Das passt mir gut."
-  ],
+  "zustimmen": ["Gute Idee!", "Einverstanden.", "Ja, das finde ich auch.", "Das passt mir gut."],
   "ablehnen": [
     "Das finde ich nicht so gut, weil …",
     "Ich habe eine andere Idee: …",
@@ -24,8 +19,5 @@
     "Und wer macht das?",
     "Wann passt es dir?"
   ],
-  "zusammenfassen": [
-    "Also, wir machen das so: …",
-    "Gut, dann machst du … und ich …"
-  ]
+  "zusammenfassen": ["Also, wir machen das so: …", "Gut, dann machst du … und ich …"]
 }

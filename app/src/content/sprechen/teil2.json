@@ -19,10 +19,7 @@
       "id": "t2-t03",
       "photoSet": "t03",
       "title": "Lernen, Schule und Bildung",
-      "fragen": [
-        "Wie war Ihre Schulzeit?",
-        "Wie lernen Sie am besten Deutsch?"
-      ],
+      "fragen": ["Wie war Ihre Schulzeit?", "Wie lernen Sie am besten Deutsch?"],
       "reviewed": false
     },
     {
@@ -109,10 +106,7 @@
       "id": "t2-t33",
       "photoSet": "t33",
       "title": "Am Flughafen und auf Reisen",
-      "fragen": [
-        "Wohin sind Sie zuletzt gereist?",
-        "Was nehmen Sie auf eine Reise immer mit?"
-      ],
+      "fragen": ["Wohin sind Sie zuletzt gereist?", "Was nehmen Sie auf eine Reise immer mit?"],
       "reviewed": false
     },
     {
@@ -129,10 +123,7 @@
       "id": "t2-t35",
       "photoSet": "t35",
       "title": "Hausarbeit und Putzen",
-      "fragen": [
-        "Wer macht bei Ihnen die Hausarbeit?",
-        "Welche Hausarbeit machen Sie nicht gern?"
-      ],
+      "fragen": ["Wer macht bei Ihnen die Hausarbeit?", "Welche Hausarbeit machen Sie nicht gern?"],
       "reviewed": false
     },
     {
@@ -159,10 +150,7 @@
       "id": "t2-t39",
       "photoSet": "t39",
       "title": "Urlaub am Strand",
-      "fragen": [
-        "Wo machen Sie gern Urlaub?",
-        "Was haben Sie in Ihrem letzten Urlaub gemacht?"
-      ],
+      "fragen": ["Wo machen Sie gern Urlaub?", "Was haben Sie in Ihrem letzten Urlaub gemacht?"],
       "reviewed": false
     },
     {
@@ -179,10 +167,7 @@
       "id": "t2-t42",
       "photoSet": "t42",
       "title": "Verkehr und Fahrrad",
-      "fragen": [
-        "Wie kommen Sie zum Deutschkurs?",
-        "Fahren Sie gern Fahrrad? Warum (nicht)?"
-      ],
+      "fragen": ["Wie kommen Sie zum Deutschkurs?", "Fahren Sie gern Fahrrad? Warum (nicht)?"],
       "reviewed": false
     }
   ]
