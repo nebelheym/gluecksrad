@@ -290,5 +290,7 @@
   "desc.tip.yellow": "Ahora: ¿Qué está pasando? ¿Por qué? Di tus suposiciones: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Ahora: tu opinión y tus propias experiencias – y una breve conclusión.",
   "desc.tip.over": "Por favor, termina: „Zusammenfassend kann man sagen, dass …“",
-  "sprechen.t2.textMode": "Solo temas de texto (sin foto)"
+  "sprechen.t2.textMode": "Solo temas de texto (sin foto)",
+  "sprechen.t2.ownTopic": "Imágenes propias",
+  "desc.imagesSaved": "Las imágenes se quedan solo en este dispositivo; no se sube nada. «Quitar imágenes» las borra. Usa solo imágenes que tengas permiso para usar."
 }

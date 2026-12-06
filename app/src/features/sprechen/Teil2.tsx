@@ -7,6 +7,8 @@ import { sprechen } from '../../content/sprechen';
 import { useStore } from '../../data/store';
 import { cryptoInt } from '../../lib/random';
 import { drawFromBag, pickPhotos } from './selection';
+import { addUserPhotos, clearUserPhotos } from './userPhotos';
+import { useUserPhotos } from './useUserPhotos';
 
 export interface LogEntry {
   names: string[];
@@ -22,8 +24,9 @@ interface Props {
   onClearLog: () => void;
 }
 
-const themen = sprechen.teil2.themen;
-const photoUrl = (set: string, file: string) => `${import.meta.env.BASE_URL}images/${set}/${file}`;
+const builtinThemen = sprechen.teil2.themen;
+const photoUrl = (set: string, file: string) =>
+  set.startsWith('user:') ? file : `${import.meta.env.BASE_URL}images/${set}/${file}`;
 
 /** Teil 2: one photo per person, two different photos of one theme for a pair (SPK-03). */
 export function Teil2({ names, log, onLog, onClearLog }: Props) {
@@ -48,12 +51,19 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
     setTopic(r.item);
   };
 
+  const own = useUserPhotos();
+  const themen = [...builtinThemen, ...own.themes];
+  const filesOf = (photoSet: string) =>
+    photoSet.startsWith('user:')
+      ? (own.urls[photoSet] ?? [])
+      : (photos.manifest[photoSet]?.files ?? []);
+
   const theme = themen.find((x) => x.id === themeId) ?? null;
-  const set = theme ? photos.manifest[theme.photoSet] : undefined;
+  const set = theme ? (filesOf(theme.photoSet).length ? true : undefined) : undefined;
   const count = Math.max(1, names.length);
 
   const showPhotos = (themeToUse: typeof theme, already: string[]) => {
-    const list = themeToUse ? (photos.manifest[themeToUse.photoSet]?.files ?? []) : [];
+    const list = themeToUse ? filesOf(themeToUse.photoSet) : [];
     const pick = pickPhotos(list, count, already, cryptoInt);
     setFiles(pick);
     setShown([...already, ...pick]);
@@ -65,6 +75,30 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
     setShown([]);
     showPhotos(th, []);
   };
+  const [ownMsg, setOwnMsg] = useState('');
+  const loadOwn = async (list: FileList | null) => {
+    const files = Array.from(list ?? []);
+    if (!files.length) return;
+    const r = await addUserPhotos(files, t('sprechen.t2.ownTopic'));
+    setOwnMsg(
+      r.added ? t('toast.folderLoaded', { n: r.added, k: r.topics }) : t('toast.imagesSkipped'),
+    );
+    own.reload();
+  };
+  const removeOwn = async () => {
+    await clearUserPhotos();
+    setOwnMsg('');
+    own.reload();
+  };
+  // the own pictures were reloaded: their object URLs changed, so show fresh ones
+  // biome-ignore lint/correctness/useExhaustiveDependencies: runs when the own pictures change
+  useEffect(() => {
+    if (!themeId?.startsWith('user:')) return;
+    const th = themen.find((x) => x.id === themeId);
+    if (th) showPhotos(th, []);
+    else drawTheme();
+  }, [own.urls]);
+
   const drawTheme = () => {
     if (textMode) return drawTopic();
     const r = drawFromBag(
@@ -85,7 +119,8 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
   }, [names.join('\u0000'), textMode]);
 
   const who = names[speaker % count];
-  const credit = (file: string) => photos.credits[`${theme?.photoSet}/${file}`];
+  const credit = (file: string) =>
+    theme?.photoSet.startsWith('user:') ? undefined : photos.credits[`${theme?.photoSet}/${file}`];
 
   const copy = () => {
     const text = log
@@ -163,6 +198,60 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
           {t('sprechen.t2.textMode')}
         </label>
       </div>
+
+      {!textMode && (
+        <details className="rounded-card bg-surface p-3 shadow-card">
+          <summary className="cursor-pointer font-bold">🖼️ {t('desc.loadImages')}</summary>
+          <div className="mt-2 flex flex-col gap-2">
+            <div className="flex flex-wrap gap-2">
+              <label className="cursor-pointer rounded-button border border-field-border bg-bg px-3 py-1.5 font-bold">
+                {t('desc.loadImages')}
+                <input
+                  type="file"
+                  accept="image/*"
+                  multiple
+                  hidden
+                  data-testid="own-files"
+                  onChange={(e) => {
+                    void loadOwn(e.target.files);
+                    e.target.value = '';
+                  }}
+                />
+              </label>
+              <label className="cursor-pointer rounded-button border border-field-border bg-bg px-3 py-1.5 font-bold">
+                {t('desc.loadFolder')}
+                <input
+                  type="file"
+                  accept="image/*"
+                  multiple
+                  hidden
+                  webkitdirectory=""
+                  data-testid="own-folder"
+                  onChange={(e) => {
+                    void loadOwn(e.target.files);
+                    e.target.value = '';
+                  }}
+                />
+              </label>
+              {own.count > 0 && (
+                <button
+                  type="button"
+                  onClick={() => void removeOwn()}
+                  className="rounded-button border border-field-border bg-bg px-3 py-1.5 font-bold text-again"
+                >
+                  {t('desc.clearImages', { n: own.count })}
+                </button>
+              )}
+            </div>
+            <p className="text-sm text-muted">{t('desc.imagesSaved')}</p>
+            {ownMsg && (
+              <p role="status" className="text-sm font-bold">
+                {ownMsg}
+              </p>
+            )}
+          </div>
+        </details>
+      )}
 
       {!textMode && files.length === 0 && theme && (
         <p className="text-muted">{t('sprechen.t2.noPhotos')}</p>

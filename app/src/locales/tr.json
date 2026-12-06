@@ -290,5 +290,7 @@
   "desc.tip.yellow": "Şimdi: Ne oluyor? Neden? Tahminlerini söyle: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Şimdi: Görüşün ve kendi deneyimlerin – ve kısa bir sonuç.",
   "desc.tip.over": "Lütfen bitir: „Zusammenfassend kann man sagen, dass …“",
-  "sprechen.t2.textMode": "Yalnızca metin konuları (fotoğrafsız)"
+  "sprechen.t2.textMode": "Yalnızca metin konuları (fotoğrafsız)",
+  "sprechen.t2.ownTopic": "Kendi resimlerim",
+  "desc.imagesSaved": "Resimler yalnızca bu cihazda saklanır, hiçbir şey yüklenmez. “Resimleri kaldır” onları siler. Lütfen yalnızca kullanma hakkın olan resimleri kullan."
 }
