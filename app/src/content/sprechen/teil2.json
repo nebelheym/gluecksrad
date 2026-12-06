@@ -1,0 +1,189 @@
+{
+  "einleitung": [
+    "Was sehen Sie auf dem Foto?",
+    "Was für eine Situation zeigt das Bild?",
+    "Erzählen Sie: Welche Erfahrungen haben Sie damit?"
+  ],
+  "themen": [
+    {
+      "id": "t2-t02",
+      "photoSet": "t02",
+      "title": "Haustiere",
+      "fragen": [
+        "Haben Sie ein Haustier oder hatten Sie früher eins?",
+        "Welche Haustiere sind in Ihrem Heimatland beliebt?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t03",
+      "photoSet": "t03",
+      "title": "Lernen, Schule und Bildung",
+      "fragen": [
+        "Wie war Ihre Schulzeit?",
+        "Wie lernen Sie am besten Deutsch?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t05",
+      "photoSet": "t05",
+      "title": "Familie, Kinder und Freizeit",
+      "fragen": [
+        "Was machen Sie in Ihrer Freizeit gern mit der Familie?",
+        "Wie verbringen Familien in Ihrem Heimatland den Sonntag?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t07",
+      "photoSet": "t07",
+      "title": "Arbeit im Büro und am Computer",
+      "fragen": [
+        "Arbeiten Sie viel am Computer?",
+        "Welche Arbeit macht Ihnen Spaß und welche nicht?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t09",
+      "photoSet": "t09",
+      "title": "Müdigkeit und Schlaf",
+      "fragen": [
+        "Wie viele Stunden schlafen Sie normalerweise?",
+        "Was machen Sie, wenn Sie müde sind?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t19",
+      "photoSet": "t19",
+      "title": "Großeltern und Generationen",
+      "fragen": [
+        "Welche Rolle spielen die Großeltern in Ihrer Familie?",
+        "Wohnen in Ihrem Heimatland oft mehrere Generationen zusammen?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t21",
+      "photoSet": "t21",
+      "title": "Musik auf der Straße",
+      "fragen": [
+        "Welche Musik hören Sie gern?",
+        "Gibt es in Ihrem Heimatland oft Musik auf der Straße?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t30",
+      "photoSet": "t30",
+      "title": "Im Supermarkt und Einkaufen",
+      "fragen": [
+        "Wo und wann kaufen Sie meistens ein?",
+        "Was ist beim Einkaufen in Deutschland anders als in Ihrem Heimatland?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t31",
+      "photoSet": "t31",
+      "title": "Beim Arzt",
+      "fragen": [
+        "Wie finden Sie in Deutschland einen Arzt?",
+        "Was machen Sie, wenn Sie krank sind?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t32",
+      "photoSet": "t32",
+      "title": "Im Restaurant und Café",
+      "fragen": [
+        "Gehen Sie gern ins Restaurant oder ins Café?",
+        "Was bestellen Sie dort am liebsten?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t33",
+      "photoSet": "t33",
+      "title": "Am Flughafen und auf Reisen",
+      "fragen": [
+        "Wohin sind Sie zuletzt gereist?",
+        "Was nehmen Sie auf eine Reise immer mit?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t34",
+      "photoSet": "t34",
+      "title": "Kochen und Essen zu Hause",
+      "fragen": [
+        "Wer kocht bei Ihnen zu Hause?",
+        "Was ist ein typisches Essen aus Ihrem Heimatland?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t35",
+      "photoSet": "t35",
+      "title": "Hausarbeit und Putzen",
+      "fragen": [
+        "Wer macht bei Ihnen die Hausarbeit?",
+        "Welche Hausarbeit machen Sie nicht gern?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t36",
+      "photoSet": "t36",
+      "title": "Umzug und neue Wohnung",
+      "fragen": [
+        "Wie haben Sie Ihre Wohnung gefunden?",
+        "Was war bei Ihrem letzten Umzug schwierig?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t37",
+      "photoSet": "t37",
+      "title": "Sport und Joggen",
+      "fragen": [
+        "Treiben Sie Sport? Welchen?",
+        "Welche Sportarten sind in Ihrem Heimatland beliebt?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t39",
+      "photoSet": "t39",
+      "title": "Urlaub am Strand",
+      "fragen": [
+        "Wo machen Sie gern Urlaub?",
+        "Was haben Sie in Ihrem letzten Urlaub gemacht?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t40",
+      "photoSet": "t40",
+      "title": "Berufe: Floristin",
+      "fragen": [
+        "Schenken Sie gern Blumen? Zu welchem Anlass?",
+        "Welchen Beruf hatten Sie in Ihrem Heimatland?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t2-t42",
+      "photoSet": "t42",
+      "title": "Verkehr und Fahrrad",
+      "fragen": [
+        "Wie kommen Sie zum Deutschkurs?",
+        "Fahren Sie gern Fahrrad? Warum (nicht)?"
+      ],
+      "reviewed": false
+    }
+  ]
+}
