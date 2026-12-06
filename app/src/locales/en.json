@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "Follow-up question",
   "sprechen.t1.extraNone": "No follow-up question",
   "sprechen.t1.speaker": "Speaking: {name}",
-  "sprechen.spinFirst": "Spin the wheel to start"
+  "sprechen.spinFirst": "Spin the wheel to start",
+  "sprechen.t2.theme": "Theme",
+  "sprechen.t2.draw": "Draw a theme",
+  "sprechen.t2.pick": "Choose a theme",
+  "sprechen.t2.newPhoto": "New photos",
+  "sprechen.t2.photoOf": "Photo for {name}",
+  "sprechen.t2.credit": "Photo: {author} / {source}",
+  "sprechen.t2.license": "License",
+  "sprechen.t2.offline": "This photo has not been loaded offline yet. It appears as soon as you are online again.",
+  "sprechen.t2.prompts": "Hints and questions",
+  "sprechen.t2.experience": "Questions about own experiences",
+  "sprechen.t2.noPhotos": "No photos for this theme",
+  "sprechen.log": "Results of this session",
+  "sprechen.logEmpty": "Nothing saved yet. “Stop” notes the time with names and theme.",
+  "sprechen.logCopy": "Copy",
+  "sprechen.logClear": "Clear list"
 }

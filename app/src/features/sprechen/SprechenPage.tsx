@@ -5,11 +5,12 @@ import { ClassPanel } from '../../components/ClassPanel';
 import { WheelStage, type WheelStageHandle } from '../../components/wheel/WheelStage';
 import { useStore } from '../../data/store';
 import { Teil1 } from './Teil1';
+import { type LogEntry, Teil2 } from './Teil2';
 import { type DrawMode, useParticipants } from './useParticipants';
 
 const PARTS = ['1', '2', '3'] as const;
 type PartId = (typeof PARTS)[number];
-const READY: Record<PartId, boolean> = { '1': true, '2': false, '3': false };
+const READY: Record<PartId, boolean> = { '1': true, '2': true, '3': false };
 
 export function SprechenHub() {
   const { t } = useTranslation();
@@ -47,6 +48,7 @@ function Lesson({ part }: { part: PartId }) {
   const stage = useRef<WheelStageHandle>(null);
   const [mode, setMode] = useState<DrawMode>('pairs');
   const [spinning, setSpinning] = useState(false);
+  const [log, setLog] = useState<LogEntry[]>([]);
   const p = useParticipants(mode);
   // The wheel keeps showing the slices it was spun with until something else changes the list.
   const [frozen, setFrozen] = useState<string[][] | null>(null);
@@ -197,7 +199,15 @@ function Lesson({ part }: { part: PartId }) {
                 {t('sprechen.drawn')} {names.join(' · ')}
               </p>
               {part === '1' && <Teil1 names={names} />}
-              {part !== '1' && <p className="text-muted">{t('home.soon')}</p>}
+              {part === '2' && (
+                <Teil2
+                  names={names}
+                  log={log}
+                  onLog={(e) => setLog((l) => [e, ...l].slice(0, 200))}
+                  onClearLog={() => setLog([])}
+                />
+              )}
+              {part === '3' && <p className="text-muted">{t('home.soon')}</p>}
             </div>
           ) : (
             <p className="rounded-card bg-surface p-8 text-center text-lead text-muted shadow-card">

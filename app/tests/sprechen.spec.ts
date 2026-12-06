@@ -76,3 +76,47 @@ test('Teil 1 in Arabic: mirrored UI, German content stays left-to-right', async 
   expect(overflow).toBeLessThanOrEqual(0);
   await page.screenshot({ path: testInfo.outputPath('teil1-ar.png'), fullPage: true });
 });
+
+test('Teil 2: a pair gets two different photos of one theme; photos load; timer zones', async ({
+  page,
+}, testInfo) => {
+  await page.goto('./#/sprechen/2');
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  const imgs = page.locator('ul > li img');
+  await expect(imgs).toHaveCount(2);
+  const srcs = await imgs.evaluateAll((els) => els.map((e) => (e as HTMLImageElement).src));
+  expect(new Set(srcs).size).toBe(2);
+  const themes = new Set(srcs.map((s) => s.split('/images/')[1]?.split('/')[0]));
+  expect(themes.size).toBe(1);
+  // the photos really loaded (served from ../images in preview)
+  await expect
+    .poll(() =>
+      imgs.evaluateAll((els) => els.every((e) => (e as HTMLImageElement).naturalWidth > 0)),
+    )
+    .toBe(true);
+  await expect(page.getByText(/Foto: .* \/ Pixabay/).first()).toBeVisible();
+  await page.screenshot({ path: testInfo.outputPath('teil2.png'), fullPage: true });
+
+  await page.getByRole('button', { name: 'Neue Fotos' }).click();
+  await expect(imgs).toHaveCount(2);
+
+  // stopping the timer writes the session log
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(1200);
+  await page.getByRole('button', { name: 'Stopp' }).click();
+  await expect(
+    page
+      .getByRole('listitem')
+      .filter({ hasText: /\d:\d\d$/ })
+      .first(),
+  ).toBeVisible();
+});
+
+test('Teil 2 single mode shows one photo', async ({ page }) => {
+  await page.goto('./#/sprechen/2');
+  await page.getByText('Einzeln').click();
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  await expect(page.locator('ul > li img')).toHaveCount(1);
+});

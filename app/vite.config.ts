@@ -1,7 +1,57 @@
+import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import type { Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const OLD_IMAGES = resolve(here, '../images');
+
+/**
+ * Photo data of the old site (images/manifest.json, images/credits.json) as `virtual:photos`, so it is
+ * bundled and cached by the service worker. The long source URLs of credits.json are dropped.
+ * In dev/preview the photos themselves are served from ../images (CI copies them to /next/images).
+ */
+function photos(): Plugin {
+  const ID = 'virtual:photos';
+  const serve =
+    (mount: string) => (req: IncomingMessage, res: ServerResponse, next: () => void) => {
+      const url = decodeURIComponent((req.url ?? '').split('?')[0] ?? '');
+      if (!url.startsWith(mount)) return next();
+      const file = join(OLD_IMAGES, url.slice(mount.length));
+      if (!file.startsWith(OLD_IMAGES) || !existsSync(file) || !statSync(file).isFile())
+        return next();
+      res.setHeader(
+        'Content-Type',
+        file.endsWith('.jpg') ? 'image/jpeg' : 'application/octet-stream',
+      );
+      createReadStream(file).pipe(res);
+    };
+  return {
+    name: 'startklar-photos',
+    resolveId: (id) => (id === ID ? `\0${ID}` : null),
+    load(id) {
+      if (id !== `\0${ID}`) return null;
+      const manifest = JSON.parse(readFileSync(join(OLD_IMAGES, 'manifest.json'), 'utf8'));
+      const raw = JSON.parse(readFileSync(join(OLD_IMAGES, 'credits.json'), 'utf8'));
+      const credits: Record<string, unknown> = {};
+      for (const [k, v] of Object.entries(raw as Record<string, Record<string, string>>)) {
+        credits[k] = { author: v?.author, source: v?.source, license: v?.license, page: v?.page };
+      }
+      return `export default ${JSON.stringify({ manifest, credits })}`;
+    },
+    configureServer(server) {
+      server.middlewares.use(serve('/gluecksrad/next/images/'));
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(serve('/gluecksrad/next/images/'));
+    },
+  };
+}
 
 // BASE is set by CI: '/gluecksrad/next/' until the switchover (see docs/ARCHITECTURE.md §7).
 export default defineConfig({
@@ -9,6 +59,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    photos(),
     VitePWA({
       registerType: 'autoUpdate',
       filename: 'sw.js',
@@ -44,6 +95,19 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         // App shell, fonts and all language files are cached on first visit (works offline after).
         globPatterns: ['**/*.{js,css,html,woff2,svg,webmanifest}'],
+        // 137 photos are not cached at install (first load on a phone stays light): they are cached as they are viewed
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) =>
+              url.pathname.includes('/images/') && url.pathname.endsWith('.jpg'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'startklar-photos',
+              expiration: { maxEntries: 200 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+        ],
       },
     }),
   ],
