@@ -1,0 +1,144 @@
+/* Derived from Büffel (https://github.com/hatnerz/project-deutsch), Required Notice: Copyright (c) 2026 Vladyslav Tsvyk.
+ * Licensed under PolyForm Noncommercial 1.0.0 — https://polyformproject.org/licenses/noncommercial/1.0.0
+ * See THIRD_PARTY_NOTICES.md. */
+@import "tailwindcss";
+
+/*
+ * Design tokens — docs/design/README.md. Components use only these (UI-03: colour shows grammatical gender,
+ * plural has its own colour). Tailwind's default palette is switched off so stray colours fail visibly.
+ */
+/*
+ * UI-14: sizes are in rem (the px of the design in comments). The root is 14 px at «Обычный» — the size the
+ * layout was approved at (Tailwind spacing is in rem too) — so 1 rem = 14 px; «Размер интерфейса» changes the root
+ * (app/prefs.ts) and everything follows: text, paddings, rows, buttons, touch targets, the bottom nav.
+ */
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-white: #ffffff;
+
+  /* surfaces */
+  --color-bg: #f4f1fb;
+  --color-surface: #ffffff;
+  --color-divider: #f0edf7;
+  --color-field-border: #e2dcf7;
+
+  /* accent */
+  --color-accent: #6c5ce7;
+  --color-accent-2: #8e7cf5;
+  --color-accent-soft: #efebfa;
+
+  /* text */
+  --color-ink: #1f1b2e;
+  --color-ink-2: #4b4566;
+  --color-muted: #8a85a0;
+
+  /* grammatical gender and plural (UI-03) */
+  --color-der: #2f6fed;
+  --color-die: #d6333a;
+  --color-das: #15803d;
+  --color-pl: #b86200;
+  --color-prefix: #6c5ce7;
+  --color-highlight: #ffe8a3;
+
+  /* grades: Забыл / Трудно / Норм / Легко */
+  --color-again: #c9252c;
+  --color-again-bg: #fdecec;
+  --color-hard: #b85e0f;
+  --color-hard-bg: #fff1de;
+  --color-good: #1a7f46;
+  --color-good-bg: #e3f6ea;
+  --color-easy: #2459c7;
+  --color-easy-bg: #e6f0ff;
+
+  /* statuses: новое / учу / выучено / трудное */
+  --color-status-new: #b9b1dc;
+  --color-status-learning: #6c5ce7;
+  --color-status-learned: #15803d;
+  --color-status-difficult: #d6333a;
+
+  /* usage labels */
+  --color-label: #5b5478;
+  --color-label-bg: #efebfa;
+  --color-plural-only: #8f4c00;
+  --color-plural-only-bg: #fbebd5;
+
+  /* list row stripe for verbs, adjectives, phrases */
+  --color-stripe-neutral: #d5ceee;
+
+  --font-sans: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* type scale: body 14–15, captions 11–12, screen title 18–25 */
+  --text-overline: 0.821429rem; /* 11.5px */
+  --text-nav: 0.785714rem; /* 11px */
+  --text-caption: 0.857143rem; /* 12px */
+  --text-body: 1rem; /* 14px */
+  --text-body-lg: 1.07143rem; /* 15px */
+  --text-lead: 1.14286rem; /* 16px */
+  --text-heading: 1.35714rem; /* 19px */
+  --text-title: 1.78571rem; /* 25px */
+  /* the word and the translation on the review card, the big numbers of «Учить» (README: «на карточке ~30 px») */
+  --text-card: 2.14286rem; /* 30px */
+
+  /* shape: chips/fields 8, buttons 10, cards 12, review card 14 */
+  --radius-chip: 0.571429rem; /* 8px */
+  --radius-button: 0.714286rem; /* 10px */
+  --radius-card: 0.857143rem; /* 12px */
+  --radius-review: 1rem; /* 14px */
+  /* switches */
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 2px 12px rgba(40, 30, 90, 0.06);
+  --shadow-accent: 0 6px 16px rgba(108, 92, 231, 0.3);
+
+  /* sizes: list row ≈ 52, touch ≥ 44, bottom nav 78, ➕ 54 */
+  --spacing-touch: 3.14286rem; /* 44px */
+  --spacing-row: 3.71429rem; /* 52px */
+  --spacing-nav: 5.57143rem; /* 78px */
+  --spacing-plus: 3.85714rem; /* 54px */
+  --spacing-icon-tile: 2.57143rem; /* 36px */
+  --spacing-phone: 34.2857rem; /* 480px */
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  /* the root size of UI-14 is set by app/prefs.ts (87.5 % = 14 px at «Обычный») */
+  html {
+    /* UI-16: no pinch zoom or double-tap zoom — «Размер интерфейса» scales the app instead */
+    touch-action: pan-x pan-y;
+  }
+
+  /* UI-14: icons are drawn in px (lucide size={20}); they grow with the interface */
+  svg.lucide {
+    zoom: var(--ui-scale, 1);
+  }
+}
+
+/*
+ * The keyboard resizes the layout (interactive-widget=resizes-content in index.html), so sheets and the ä ö ü ß row
+ * stand right above it. The bottom nav would too: on a touch screen it hides while a text field has the focus.
+ */
+@media (pointer: coarse) {
+  body:has(:is(input:not([type="checkbox"], [type="radio"], [type="button"]), textarea):focus)
+    [data-bottom-nav] {
+    display: none;
+  }
+}

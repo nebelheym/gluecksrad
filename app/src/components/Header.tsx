@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
+import { Mascot } from '../styles/buffel/Mascot';
 
 // Language names are shown in their own language, never translated.
 const NAMES: Record<Language, string> = {
@@ -23,8 +24,13 @@ export function Header({ scale, onScaleChange }: Props) {
   const { t, i18n } = useTranslation();
   const projector = scale === 'projector';
   return (
-    <header className="flex flex-wrap items-center justify-between gap-3 border-b border-border bg-surface px-4 py-3">
-      <Link to="/" className="text-xl font-extrabold text-primary" aria-label={t('nav.home')}>
+    <header className="flex flex-wrap items-center justify-between gap-3 border-b border-field-border bg-surface px-4 py-3">
+      <Link
+        to="/"
+        className="flex items-center gap-2 text-xl font-extrabold text-accent"
+        aria-label={t('nav.home')}
+      >
+        <Mascot size={32} />
         Startklar
       </Link>
       <div className="flex items-center gap-3">
@@ -32,7 +38,7 @@ export function Header({ scale, onScaleChange }: Props) {
           type="button"
           aria-pressed={projector}
           onClick={() => onScaleChange(projector ? 'normal' : 'projector')}
-          className="rounded-md border border-border px-3 py-1.5 font-bold aria-pressed:bg-primary aria-pressed:text-primary-contrast"
+          className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
         >
           {t('nav.projector')}
         </button>
@@ -43,7 +49,7 @@ export function Header({ scale, onScaleChange }: Props) {
             onChange={(e) => {
               if (isLanguage(e.target.value)) void setLanguage(e.target.value);
             }}
-            className="rounded-md border border-border bg-surface px-2 py-1.5"
+            className="rounded-button border border-field-border bg-surface px-2 py-1.5"
           >
             {LANGUAGES.map((l) => (
               <option key={l} value={l}>

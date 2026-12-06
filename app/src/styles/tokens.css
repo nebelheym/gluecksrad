@@ -1,42 +1,19 @@
-/* Design tokens. Components use only theme classes, never raw colours (docs/ARCHITECTURE.md §5).
-   TODO(E0): the values below are PLACEHOLDERS in the Büffel spirit. Replace them with the real
-   Büffel values (hatnerz/project-deutsch, used with the author's permission, see CREDITS.md). */
+/* App-level tokens that are not part of the Büffel palette (colours, radii, shadows and sizes come from
+   styles/buffel/styles.css, see THIRD_PARTY_NOTICES.md). */
 :root {
-  --color-bg: #fdf6ec;
-  --color-surface: #ffffff;
-  --color-text: #2b2118;
-  --color-text-muted: #6b5b4b;
-  --color-primary: #c8641e;
-  --color-primary-contrast: #ffffff;
-  --color-accent: #2f7d6d;
-  --color-border: #e6d8c5;
-  --color-focus: #1d4ed8;
+  /* All sizes are in rem: projector mode scales everything by changing this one value.
+     Büffel's layout is approved at a 14 px root (87.5 %). */
+  --root-font-size: 87.5%;
 
-  --radius-sm: 0.5rem;
-  --radius-md: 0.875rem;
-  --radius-lg: 1.5rem;
-
-  --shadow-card: 0 0.0625rem 0.25rem rgb(43 33 24 / 0.1), 0 0.5rem 1.5rem rgb(43 33 24 / 0.08);
-
-  --font-sans: "Nunito", "Noto Sans Arabic", system-ui, sans-serif;
-
-  --duration-fast: 150ms;
-  --duration-normal: 300ms;
-
-  /* All sizes are in rem: projector mode scales everything by changing this one value. */
-  --root-font-size: 100%;
+  /* Wheel (the canvas cannot use utility classes: it reads these variables). Values are Büffel tokens. */
+  --color-wheel-rim: #1f1b2e; /* ink */
+  --color-wheel-rim-stroke: #8a85a0; /* muted */
+  --color-wheel-hub: #1f1b2e; /* ink */
+  --color-wheel-text: #ffffff;
+  --color-wheel-text-muted: #e2dcf7; /* field-border */
 }
 
 /* Projector mode: one large scale for the whole interface (teacher on the big screen). */
 :root[data-scale="projector"] {
-  --root-font-size: 150%;
-}
-
-/* Wheel (canvas cannot use utility classes: it reads these variables) */
-:root {
-  --color-wheel-rim: #2b2118;
-  --color-wheel-rim-stroke: #6b5b4b;
-  --color-wheel-hub: #1c1510;
-  --color-wheel-text: #fdf6ec;
-  --color-wheel-text-muted: #cdbfae;
+  --root-font-size: 131.25%; /* 21 px root */
 }
