@@ -1,0 +1,212 @@
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { useStore } from '../data/store';
+import { Dialog } from './Dialog';
+
+type Dlg = 'new' | 'rename' | 'delete' | 'reimport' | null;
+
+interface Props {
+  /** called after the active class was switched or replaced by a re-import */
+  onChange?: () => void;
+}
+
+/** Class picker, attendance list and class dialogs (shared by the wheel and Sprechen). */
+export function ClassPanel({ onChange }: Props) {
+  const { t } = useTranslation();
+  const s = useStore();
+  const cls = s.activeClass();
+  const [dlg, setDlg] = useState<Dlg>(null);
+  const [newName, setNewName] = useState('');
+  const [message, setMessage] = useState('');
+
+  const addName = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const input = e.currentTarget.elements.namedItem('name') as HTMLInputElement;
+    if (s.addStudent(input.value)) input.value = '';
+  };
+
+  return (
+    <>
+      <div className="flex flex-col gap-3 rounded-card bg-surface p-4 shadow-card">
+        <label className="flex flex-col gap-1">
+          <span className="text-sm font-bold">{t('class.label')}</span>
+          <select
+            value={s.activeClassId}
+            onChange={(e) => {
+              s.setActiveClass(e.target.value);
+              onChange?.();
+            }}
+            className="rounded-button border border-field-border bg-bg px-2 py-1.5"
+          >
+            {s.classes.map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <div className="flex flex-wrap gap-2 text-sm font-bold">
+          <button
+            type="button"
+            onClick={() => setDlg('new')}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('class.new')}
+          </button>
+          <button
+            type="button"
+            onClick={() => setDlg('rename')}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('class.rename')}
+          </button>
+          <button
+            type="button"
+            disabled={s.classes.length <= 1}
+            onClick={() => setDlg('delete')}
+            className="rounded-button border border-field-border px-2.5 py-1 disabled:opacity-40"
+          >
+            {t('class.delete')}
+          </button>
+        </div>
+
+        <h2 className="mt-2 text-lg font-extrabold">{t('side.title')}</h2>
+        <div className="flex gap-2 text-sm font-bold">
+          <button
+            type="button"
+            onClick={() => s.setAllPresent(true)}
+            title={t('side.allPresentTitle')}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('side.allPresent')}
+          </button>
+          <button
+            type="button"
+            onClick={() => s.setAllPresent(false)}
+            title={t('side.allAbsentTitle')}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('side.allAbsent')}
+          </button>
+        </div>
+
+        <form onSubmit={addName}>
+          <input
+            name="name"
+            maxLength={40}
+            autoComplete="off"
+            placeholder={t('side.addPlaceholder')}
+            aria-label={t('side.addPlaceholder')}
+            className="w-full rounded-button border border-field-border bg-bg px-3 py-2"
+          />
+        </form>
+
+        {cls.students.length === 0 ? (
+          <p className="text-muted">{t('side.empty')}</p>
+        ) : (
+          <ul className="flex max-h-[50vh] flex-col gap-1 overflow-y-auto">
+            {cls.students.map((st) => (
+              <li
+                key={st.id}
+                className="flex items-center gap-2 rounded-button px-1 py-1 hover:bg-bg"
+              >
+                <label className="flex flex-1 items-center gap-2">
+                  <input
+                    type="checkbox"
+                    checked={st.present}
+                    onChange={(e) => s.setPresent(st.id, e.target.checked)}
+                    className="size-5"
+                  />
+                  <span className={st.present ? '' : 'text-muted line-through'}>{st.name}</span>
+                  {cls.wheelExcl.includes(st.id) && (
+                    <span className="rounded-full bg-good px-2 text-xs font-bold text-white">
+                      {t('badge.wheel')}
+                    </span>
+                  )}
+                </label>
+                <button
+                  type="button"
+                  onClick={() => s.removeStudent(st.id)}
+                  title={t('side.remove')}
+                  aria-label={`${t('side.remove')}: ${st.name}`}
+                  className="px-2 text-muted hover:text-ink"
+                >
+                  ✕
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <button
+          type="button"
+          onClick={() => setDlg('reimport')}
+          className="rounded-button border border-field-border px-2.5 py-1 text-sm font-bold"
+        >
+          {t('data.reimport')}
+        </button>
+        <p className="text-sm text-muted">{t('data.privacy')}</p>
+        <p className="text-sm font-bold text-good" aria-live="polite">
+          {message}
+        </p>
+      </div>
+
+      {dlg === 'new' && (
+        <Dialog
+          open
+          title={t('dlg.newClass')}
+          field={{ value: newName, label: t('dlg.className') }}
+          okLabel={t('dlg.add')}
+          onClose={() => setDlg(null)}
+          onSubmit={(v) => {
+            s.addClass(v);
+            setNewName('');
+            setDlg(null);
+          }}
+        />
+      )}
+      {dlg === 'rename' && (
+        <Dialog
+          open
+          title={t('dlg.renameClass')}
+          field={{ value: cls.name, label: t('dlg.className') }}
+          okLabel={t('dlg.save')}
+          onClose={() => setDlg(null)}
+          onSubmit={(v) => {
+            s.renameClass(v);
+            setDlg(null);
+          }}
+        />
+      )}
+      {dlg === 'delete' && (
+        <Dialog
+          open
+          danger
+          title={t('dlg.deleteClassTitle')}
+          hint={t('dlg.deleteClass', { name: cls.name })}
+          okLabel={t('dlg.delete')}
+          onClose={() => setDlg(null)}
+          onSubmit={() => {
+            s.deleteActiveClass();
+            setDlg(null);
+          }}
+        />
+      )}
+      {dlg === 'reimport' && (
+        <Dialog
+          open
+          danger
+          title={t('data.reimport')}
+          hint={t('dlg.reimportHint')}
+          okLabel={t('dlg.importBtn')}
+          onClose={() => setDlg(null)}
+          onSubmit={() => {
+            setMessage(s.reimport() ? t('toast.reimported') : t('toast.reimportNone'));
+            onChange?.();
+            setDlg(null);
+          }}
+        />
+      )}
+    </>
+  );
+}

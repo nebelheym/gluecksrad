@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { HomePage } from '../features/home/HomePage';
+import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { prefs, type Scale } from '../lib/prefs';
 
@@ -20,6 +21,8 @@ export function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/wheel" element={<WheelPage />} />
+        <Route path="/sprechen" element={<SprechenHub />} />
+        <Route path="/sprechen/:part" element={<SprechenPage />} />
       </Routes>
     </HashRouter>
   );

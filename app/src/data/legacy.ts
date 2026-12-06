@@ -69,6 +69,7 @@ function toClass(raw: unknown, deviceId: string, fallbackName: string): ClassRec
     wheelExcl: Array.isArray(raw.wheelExcl)
       ? raw.wheelExcl.filter((x): x is string => typeof x === 'string' && ids.has(x))
       : [],
+    spoken: [],
   };
 }
 

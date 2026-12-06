@@ -1,4 +1,5 @@
 import { cryptoFloat, cryptoInt } from '../../../lib/random';
+import { initAudio, playFanfare, playTick } from '../../../lib/sound';
 import {
   pickColor,
   planSpin,
@@ -8,7 +9,6 @@ import {
   TAU,
 } from './geometry';
 import { type PointerState, pegContact, stepPointer } from './pointer';
-import { initAudio, playFanfare, playTick } from './sound';
 
 export interface Theme {
   rim: string;

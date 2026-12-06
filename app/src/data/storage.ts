@@ -4,7 +4,12 @@ import type { ClassRecord, Settings, StartklarState } from './types';
 
 export const STATE_KEY = 'startklar_v1';
 
-export const DEFAULT_SETTINGS: Settings = { excludeWheel: true, sound: true };
+export const DEFAULT_SETTINGS: Settings = {
+  excludeWheel: true,
+  sound: true,
+  timers: {},
+  noRepeat: true,
+};
 
 export function makeClass(deviceId: string, name: string, names: string[] = []): ClassRecord {
   return {
@@ -15,6 +20,7 @@ export function makeClass(deviceId: string, name: string, names: string[] = []):
     students: names.map((n) => ({ id: newId(), name: n, present: true })),
     history: [],
     wheelExcl: [],
+    spoken: [],
   };
 }
 
@@ -23,11 +29,20 @@ function isState(v: unknown): v is StartklarState {
   return !!s && s.v === 1 && Array.isArray(s.classes) && s.classes.length > 0;
 }
 
+/** Fills fields added after the first release, so states saved earlier keep working. */
+function normalize(s: StartklarState): StartklarState {
+  return {
+    ...s,
+    classes: s.classes.map((c) => ({ ...c, spoken: Array.isArray(c.spoken) ? c.spoken : [] })),
+    settings: { ...DEFAULT_SETTINGS, ...s.settings, timers: s.settings?.timers ?? {} },
+  };
+}
+
 function read(storage: Pick<Storage, 'getItem'>): StartklarState | null {
   try {
     const raw = storage.getItem(STATE_KEY);
     const parsed: unknown = raw ? JSON.parse(raw) : null;
-    return isState(parsed) ? parsed : null;
+    return isState(parsed) ? normalize(parsed) : null;
   } catch {
     return null;
   }
@@ -54,7 +69,7 @@ export function loadState(storage: Storage, names: Names): StartklarState {
       deviceId,
       activeClassId: legacy.activeClassId,
       classes: legacy.classes,
-      settings: { excludeWheel: legacy.excludeWheel, sound: legacy.sound },
+      settings: { ...DEFAULT_SETTINGS, excludeWheel: legacy.excludeWheel, sound: legacy.sound },
     };
   }
   const demo = makeClass(deviceId, names.demoClass, names.demoNames);
@@ -81,6 +96,6 @@ export function reimportLegacy(
     ...state,
     classes: legacy.classes,
     activeClassId: legacy.activeClassId,
-    settings: { excludeWheel: legacy.excludeWheel, sound: legacy.sound },
+    settings: { ...state.settings, excludeWheel: legacy.excludeWheel, sound: legacy.sound },
   };
 }
