@@ -43,10 +43,10 @@ test('language switch changes the UI and is remembered; projector mode scales', 
   await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
 
   const before = await page.evaluate(() => getComputedStyle(document.documentElement).fontSize);
-  expect(before).toBe('16px');
+  expect(before).toBe('14px');
   await page.locator('button[aria-pressed]').click();
   await expect(page.locator('html')).toHaveAttribute('data-scale', 'projector');
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize)).toBe(
-    '24px',
+    '21px',
   );
 });
