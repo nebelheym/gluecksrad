@@ -1,0 +1,403 @@
+{
+  "id": "a2-03",
+  "number": 3,
+  "level": "A2",
+  "version": 1,
+  "title": "Präpositionen: Wechsel, Dat/Akk, Zeit",
+  "description": "Wechselpräpositionen (wo/wohin), Präpositionen mit Dativ/Akkusativ, Zeit (seit, vor, ab, bis, für), Verben mit Präposition. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": "2026-12-04",
+  "questions": [
+    {
+      "id": "a2-03-01",
+      "text": "Ich stelle die Lampe auf ___ Tisch.",
+      "answers": ["dem", "den", "der", "das"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "stellen — wohin? → Akk.: den Tisch."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-02",
+      "text": "Ich fahre mit ___ Bus zur Arbeit.",
+      "answers": ["dem", "den", "der", "das"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "mit всегда + Dat.: dem Bus."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-03",
+      "text": "Ich wohne ___ zwei Jahren in Deutschland.",
+      "answers": ["seit", "vor", "für", "ab"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "Началось в прошлом и продолжается сейчас → seit."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-04",
+      "text": "Ich freue mich schon ___ den Urlaub nächste Woche.",
+      "answers": ["über", "für", "auf", "um"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "Отпуск впереди («nächste Woche») → sich freuen auf."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-05",
+      "text": "Die Lampe steht auf ___ Tisch.",
+      "answers": ["den", "das", "dem", "der"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "stehen — wo? → Dat.: dem Tisch."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-06",
+      "text": "Das Bild hängt an ___ Wand.",
+      "answers": ["die", "den", "dem", "der"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "hängen = «висит» (wo?) → Dat., die Wand → der."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-07",
+      "text": "Das Geschenk ist für ___ Chef.",
+      "answers": ["dem", "den", "der", "des"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "für всегда + Akk.: den Chef."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-08",
+      "text": "___ drei Monaten habe ich den Job gefunden.",
+      "answers": ["Seit", "Vor", "Ab", "Bis"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "Момент в прошлом + Perfekt → Vor."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-09",
+      "text": "Ich hänge das Bild an ___ Wand.",
+      "answers": ["die", "der", "den", "dem"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "hängen = «вешаю» (wohin?) → Akk.: die Wand."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-10",
+      "text": "Danke! Ich freue mich sehr ___ dein Geschenk.",
+      "answers": ["auf", "für", "über", "um"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "Подарок уже получен («Danke!») → sich freuen über."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-11",
+      "text": "Ich gehe morgen ___ Arzt.",
+      "answers": ["zum", "zur", "beim", "ins"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "К врачу: zu + dem = zum (beim — это wo?)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-12",
+      "text": "Der Kurs dauert ___ 12 Uhr.",
+      "answers": ["ab", "seit", "bis", "vor"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "До какого времени → bis."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-13",
+      "text": "Die Katze schläft unter ___ Bett.",
+      "answers": ["das", "den", "der", "dem"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "schlafen — wo? → Dat.: dem Bett."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-14",
+      "text": "Interessierst du dich ___ Fußball?",
+      "answers": ["auf", "über", "um", "für"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "sich interessieren für."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-15",
+      "text": "Heute Abend bin ich ___ Hause.",
+      "answers": ["nach", "zu", "bei", "in"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "zu Hause = дома, nach Hause = домой."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-16",
+      "text": "Ich lege das Handy neben ___ Laptop.",
+      "answers": ["den", "dem", "der", "das"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "legen — wohin? → Akk.: den Laptop."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-17",
+      "text": "___ nächster Woche arbeite ich Vollzeit.",
+      "answers": ["Ab", "Seit", "Vor", "Für"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "Начало в будущем → Ab; seit только для прошлого."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-18",
+      "text": "Ich bewerbe mich um ___ Stelle als Fahrer.",
+      "answers": ["einer", "eine", "einem", "einen"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "sich bewerben um + Akk.: eine Stelle."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-19",
+      "text": "Wir gehen heute Abend ___ Kino.",
+      "answers": ["im", "ins", "in", "am"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "gehen — wohin? → in + das = ins."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-20",
+      "text": "Sie fährt ohne ___ Kinder in Urlaub.",
+      "answers": ["den", "der", "die", "dem"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "ohne + Akk., мн. ч. → die."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-21",
+      "text": "Wir fahren morgen ___ zwei Wochen nach Spanien.",
+      "answers": ["seit", "vor", "ab", "für"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "На какой срок → für; «morgen» исключает vor."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-22",
+      "text": "Ich wohne ___ dritten Stock.",
+      "answers": ["am", "ins", "zum", "im"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "Где живу → in + dem = im."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-23",
+      "text": "Ich treffe mich heute mit ___ Freundin.",
+      "answers": ["meine", "meinem", "meiner", "meinen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "sich treffen mit + Dat., ж. р. → meiner."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-24",
+      "text": "Wie komme ich ___ Post?",
+      "answers": ["zur", "zum", "zu", "bei"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "zu + der Post = zur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-25",
+      "text": "Ich habe ___ einer Stunde gegessen.",
+      "answers": ["seit", "vor", "für", "ab"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "Момент в прошлом (час назад) → vor."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-26",
+      "text": "Der Sessel steht zwischen ___ Sofa und dem Regal.",
+      "answers": ["das", "den", "dem", "der"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "stehen — wo? → Dat., das Sofa → dem."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-27",
+      "text": "Wir fahren mit dem Rad durch ___ Park.",
+      "answers": ["dem", "der", "das", "den"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Präpositionen Dat/Akk",
+      "explanation": {
+        "ru": "durch + Akk., der Park → den."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-28",
+      "text": "Ich bleibe ___ Sonntag, dann fahre ich nach Hause.",
+      "answers": ["bis", "ab", "seit", "für"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Zeitpräpositionen",
+      "explanation": {
+        "ru": "Граница: остаюсь до воскресенья → bis."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-29",
+      "text": "Wir haben uns lange ___ die Arbeit unterhalten.",
+      "answers": ["mit", "auf", "um", "über"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Verben mit Präposition",
+      "explanation": {
+        "ru": "sich unterhalten über + Akk."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-03-30",
+      "text": "Die Bushaltestelle ist vor ___ Bank.",
+      "answers": ["die", "der", "dem", "den"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Wechselpräpositionen",
+      "explanation": {
+        "ru": "sein — wo? → Dat., die Bank → der."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}

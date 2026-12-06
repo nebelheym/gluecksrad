@@ -1,0 +1,403 @@
+{
+  "id": "a2-01",
+  "number": 1,
+  "level": "A2",
+  "version": 1,
+  "title": "Adjektivendungen, Possessiv Dativ, jeder/alle",
+  "description": "Adjektivendungen im Nom./Akk. (der/ein/kein/mein), Possessivartikel im Dativ, jeder/jede/jedes/alle. Einfach gut! A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": "2026-12-04",
+  "questions": [
+    {
+      "id": "a2-01-01",
+      "text": "Der ___ Pullover ist zu teuer.",
+      "answers": ["neue", "neuen", "neuer", "neues"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "der Pullover, Nom. после der → -e: neue."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-02",
+      "text": "Ich kaufe den ___ Mantel.",
+      "answers": ["blaue", "blauen", "blauer", "blaues"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "der Mantel, Akk.: den → -en: blauen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-03",
+      "text": "Das ist ein ___ Rock.",
+      "answers": ["billige", "billigen", "billiger", "billiges"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "ein в Nom. м. р. не показывает род → прилагательное берёт -er: billiger."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-04",
+      "text": "Sie trägt ein ___ Kleid.",
+      "answers": ["rote", "roten", "roter", "rotes"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "ein в Akk. ср. р. без окончания → -es: rotes."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-05",
+      "text": "Mein ___ Chef arbeitet sehr viel.",
+      "answers": ["alte", "alter", "alten", "altes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "mein устроен как ein: Nom. м. р. → -er: alter."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-06",
+      "text": "Ich habe keine ___ Jacke.",
+      "answers": ["warme", "warmen", "warmer", "warmes"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "keine Jacke, Akk. ж. р. → -e: warme."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-07",
+      "text": "Das ist kein ___ Arzt.",
+      "answers": ["gute", "guten", "gutes", "guter"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "kein как ein: Nom. м. р. → -er: guter."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-08",
+      "text": "Wir suchen eine ___ Wohnung.",
+      "answers": ["großen", "großer", "große", "großes"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "eine Wohnung, Akk. ж. р. → -e: große."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-09",
+      "text": "Hast du einen ___ Rucksack?",
+      "answers": ["kleinen", "kleine", "kleiner", "kleines"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "einen, Akk. м. р. → -en: kleinen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-10",
+      "text": "Die ___ Schuhe sind bequem.",
+      "answers": ["schwarze", "schwarzer", "schwarzen", "schwarzes"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "die + мн. ч. → всегда -en: schwarzen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-11",
+      "text": "Ich nehme das ___ Hemd.",
+      "answers": ["grünes", "grüne", "grünen", "grüner"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "das Hemd, Akk.: после das → -e: grüne."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-12",
+      "text": "Mein ___ Handy ist kaputt.",
+      "answers": ["neues", "neue", "neuen", "neuer"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "mein Handy, Nom. ср. р. → -es: neues."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-13",
+      "text": "Er hat leider keine ___ Noten.",
+      "answers": ["gute", "guter", "gutes", "guten"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "keine + мн. ч. → -en: guten."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-14",
+      "text": "Sie hat ein ___ Hobby.",
+      "answers": ["interessante", "interessanten", "interessantes", "interessanter"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "ein Hobby, Akk. ср. р. → -es: interessantes."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-15",
+      "text": "Ich mag meinen ___ Job.",
+      "answers": ["neue", "neuen", "neuer", "neues"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektivendungen Nom/Akk",
+      "explanation": {
+        "ru": "meinen, Akk. м. р. → -en: neuen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-16",
+      "text": "Ich gehe mit ___ Bruder ins Kino.",
+      "answers": ["meine", "meinen", "meiner", "meinem"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "mit + Dat., der Bruder → meinem."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-17",
+      "text": "Das Geschenk ist von ___ Freundin.",
+      "answers": ["deiner", "deinem", "deinen", "deine"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "von + Dat., die Freundin → deiner."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-18",
+      "text": "Wir fahren mit ___ Kindern in Urlaub.",
+      "answers": ["unserem", "unserer", "unsere", "unseren"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "Dat. мн. ч. → unseren, и у существительного -n: Kindern."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-19",
+      "text": "Sie spricht mit ___ Chefin.",
+      "answers": ["ihrem", "ihrer", "ihren", "ihre"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "mit + Dat., die Chefin → ihrer."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-20",
+      "text": "Er telefoniert mit ___ Mutter.",
+      "answers": ["seinem", "seinen", "seiner", "seine"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "mit + Dat., die Mutter → seiner."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-21",
+      "text": "Ich wohne noch bei ___ Eltern.",
+      "answers": ["meinen", "meinem", "meiner", "meine"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "bei + Dat., Eltern мн. ч. → meinen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-22",
+      "text": "Er geht mit ___ Kind zum Arzt.",
+      "answers": ["seinen", "seinem", "seiner", "seine"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "mit + Dat., das Kind → seinem (как м. р.)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-23",
+      "text": "Wie geht es ___ Hund?",
+      "answers": ["eurer", "euren", "eurem", "eure"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "es geht + Dat., der Hund → eurem (из euer выпадает e)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-24",
+      "text": "Er bezahlt mit ___ Kreditkarte.",
+      "answers": ["seinem", "seinen", "seine", "seiner"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Possessivartikel Dativ",
+      "explanation": {
+        "ru": "mit + Dat., die Kreditkarte → seiner."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-25",
+      "text": "Ich gehe ___ Tag ins Fitnessstudio.",
+      "answers": ["jeden", "jeder", "jedes", "jede"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "Время в Akk., der Tag → jeden Tag."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-26",
+      "text": "Wir haben ___ Woche einen Test.",
+      "answers": ["jeden", "jede", "jeder", "jedes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "die Woche → jede Woche (Nom. и Akk. совпадают)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-27",
+      "text": "___ Kinder haben heute frei.",
+      "answers": ["Jede", "Jeder", "Alle", "Jedes"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "Мн. ч. → alle; jede/jeder/jedes — только ед. ч."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-28",
+      "text": "Er arbeitet ___ Wochenende.",
+      "answers": ["jede", "jeden", "jeder", "jedes"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "das Wochenende, Akk. → jedes Wochenende."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-29",
+      "text": "___ Kunde bekommt einen Rabatt.",
+      "answers": ["Jeder", "Jeden", "Jedes", "Jede"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "der Kunde, Nom. → jeder."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-01-30",
+      "text": "Ich habe ___ Hausaufgaben gemacht.",
+      "answers": ["jede", "alle", "jeden", "jedes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "jeder/alle",
+      "explanation": {
+        "ru": "Hausaufgaben — мн. ч. → только alle."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}

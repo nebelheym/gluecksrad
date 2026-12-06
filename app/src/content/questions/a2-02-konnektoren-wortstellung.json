@@ -1,0 +1,473 @@
+{
+  "id": "a2-02",
+  "number": 2,
+  "level": "A2",
+  "version": 1,
+  "title": "Konnektoren und Wortstellung",
+  "description": "weil, denn, deshalb, trotzdem, dass, damit, wenn, ob – Bedeutung und Position des Verbs. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Battle Royale Teams",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": "2026-12-04",
+  "questions": [
+    {
+      "id": "a2-02-01",
+      "text": "Ich bin krank, ___ gehe ich zur Arbeit.",
+      "answers": ["weil", "deshalb", "trotzdem", "denn"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Bedeutung · trotzdem",
+      "explanation": {
+        "ru": "Болен, но всё равно иду: trotzdem. После пропуска инверсия, поэтому weil и denn не подходят."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-02",
+      "text": "Ich bin müde. Deshalb …",
+      "answers": [
+        "ich gehe ins Bett",
+        "gehe ich ins Bett",
+        "ich ins Bett gehe",
+        "ins Bett ich gehe"
+      ],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Wortstellung · deshalb",
+      "explanation": {
+        "ru": "deshalb на позиции 1, глагол сразу после него: gehe ich."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-03",
+      "text": "Ich gehe zum Arzt, ___ ich habe Fieber.",
+      "answers": ["denn", "weil", "deshalb", "trotzdem"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Bedeutung · denn",
+      "explanation": {
+        "ru": "После пропуска обычный порядок «ich habe» — так бывает только после denn."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-04",
+      "text": "Ich lerne viel, weil …",
+      "answers": [
+        "ich habe eine Prüfung",
+        "habe ich eine Prüfung",
+        "eine Prüfung ich habe",
+        "ich eine Prüfung habe"
+      ],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Wortstellung · weil",
+      "explanation": {
+        "ru": "После weil глагол в конце: ich eine Prüfung habe."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-05",
+      "text": "Wo steht das Verb nach „deshalb“?",
+      "answers": ["am Ende", "direkt nach deshalb", "vor deshalb", "an Position 3"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Regel · deshalb",
+      "explanation": {
+        "ru": "deshalb на позиции 1 → глагол сразу после deshalb."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-06",
+      "text": "Ich gehe zum Amt, denn …",
+      "answers": [
+        "brauche ich einen Pass",
+        "ich einen Pass brauche",
+        "ich brauche einen Pass",
+        "einen Pass ich brauche"
+      ],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Wortstellung · denn",
+      "explanation": {
+        "ru": "denn на позиции 0, дальше обычный порядок: ich brauche einen Pass."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-07",
+      "text": "Ich lerne Deutsch, ___ ich eine Ausbildung machen kann.",
+      "answers": ["denn", "ob", "deshalb", "damit"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Bedeutung · damit",
+      "explanation": {
+        "ru": "Цель + глагол в конце (kann) → damit."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-08",
+      "text": "Es ist kalt. Trotzdem …",
+      "answers": [
+        "trägt er keine Jacke",
+        "er trägt keine Jacke",
+        "er keine Jacke trägt",
+        "keine Jacke er trägt"
+      ],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Wortstellung · trotzdem",
+      "explanation": {
+        "ru": "trotzdem на позиции 1, потом глагол: trägt er."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-09",
+      "text": "Ich weiß, dass …",
+      "answers": [
+        "das Konto ist leer",
+        "ist das Konto leer",
+        "das Konto leer ist",
+        "leer das Konto ist"
+      ],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Wortstellung · dass",
+      "explanation": {
+        "ru": "После dass глагол в конце: das Konto leer ist."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-10",
+      "text": "Der Beamte fragt, ___ ich einen Pass habe.",
+      "answers": ["dass", "ob", "denn", "deshalb"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Bedeutung · ob",
+      "explanation": {
+        "ru": "fragen + косвенный вопрос «да/нет» → ob."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-11",
+      "text": "Wo steht das Verb im „dass“-Satz?",
+      "answers": ["am Ende", "direkt nach dass", "vor dass", "am Satzanfang"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Regel · dass",
+      "explanation": {
+        "ru": "В dass-предложении глагол в конце."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-12",
+      "text": "Ich spare Geld, damit …",
+      "answers": [
+        "ich kann ein Auto kaufen",
+        "kann ich ein Auto kaufen",
+        "ich ein Auto kann kaufen",
+        "ich ein Auto kaufen kann"
+      ],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Wortstellung · damit",
+      "explanation": {
+        "ru": "Модальный глагол стоит самым последним: ich ein Auto kaufen kann."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-13",
+      "text": "Ich glaube, ___ die Bank heute geschlossen ist.",
+      "answers": ["ob", "trotzdem", "denn", "dass"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Bedeutung · dass",
+      "explanation": {
+        "ru": "После glauben идёт dass; ob с glauben не используется."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-14",
+      "text": "Kannst du mir sagen, ob …",
+      "answers": [
+        "der Kurs heute stattfindet",
+        "der Kurs findet heute statt",
+        "findet der Kurs heute statt",
+        "der Kurs heute statt findet"
+      ],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Wortstellung · ob",
+      "explanation": {
+        "ru": "После ob глагол в конце, приставка пишется слитно: stattfindet."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-15",
+      "text": "Wenn ich Zeit habe, …",
+      "answers": [
+        "ich spiele Tennis",
+        "spiele ich Tennis",
+        "ich Tennis spiele",
+        "Tennis ich spiele"
+      ],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Wortstellung · wenn",
+      "explanation": {
+        "ru": "Придаточное с wenn занимает позицию 1 → дальше сразу глагол: spiele ich."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-16",
+      "text": "Auf welcher Position steht „denn“?",
+      "answers": ["Position 1", "Position 2", "Position 0", "am Satzende"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Regel · denn",
+      "explanation": {
+        "ru": "denn стоит на позиции 0."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-17",
+      "text": "___ ich krank bin, gehe ich zum Arzt.",
+      "answers": ["Wenn", "Deshalb", "Denn", "Ob"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Bedeutung · wenn",
+      "explanation": {
+        "ru": "Условие + глагол в конце (bin), потом инверсия → Wenn."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-18",
+      "text": "Ich bleibe zu Hause, weil …",
+      "answers": [
+        "ich habe Kopfschmerzen",
+        "habe ich Kopfschmerzen",
+        "ich Kopfschmerzen habe",
+        "Kopfschmerzen habe ich"
+      ],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Wortstellung · weil",
+      "explanation": {
+        "ru": "weil → глагол в конце: ich Kopfschmerzen habe."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-19",
+      "text": "Mein Chef ist nett, ___ arbeite ich gern hier.",
+      "answers": ["trotzdem", "deshalb", "denn", "weil"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Bedeutung · deshalb",
+      "explanation": {
+        "ru": "Следствие: шеф хороший, поэтому работаю с удовольствием → deshalb."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-20",
+      "text": "Der Bus hatte Verspätung. Deshalb …",
+      "answers": [
+        "ich bin zu spät gekommen",
+        "ich zu spät gekommen bin",
+        "ich bin gekommen zu spät",
+        "bin ich zu spät gekommen"
+      ],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Wortstellung · deshalb",
+      "explanation": {
+        "ru": "Инверсия, причастие уходит в конец: bin ich zu spät gekommen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-21",
+      "text": "Nach dem wenn-Satz steht zuerst …",
+      "answers": ["das Subjekt", "das Verb", "das Objekt", "die Negation"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Regel · wenn",
+      "explanation": {
+        "ru": "Придаточное с wenn — позиция 1, поэтому дальше сразу глагол."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-22",
+      "text": "Ich hoffe, dass …",
+      "answers": [
+        "ich bekomme die Stelle",
+        "bekomme ich die Stelle",
+        "die Stelle ich bekomme",
+        "ich die Stelle bekomme"
+      ],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Wortstellung · dass",
+      "explanation": {
+        "ru": "dass → глагол в конце: ich die Stelle bekomme."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-23",
+      "text": "Ich bleibe heute zu Hause, ___ ich bin erkältet.",
+      "answers": ["weil", "deshalb", "denn", "dass"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Bedeutung · denn",
+      "explanation": {
+        "ru": "Обычный порядок «ich bin» после пропуска → denn."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-24",
+      "text": "Ich frage den Lehrer, ob …",
+      "answers": [
+        "wir morgen frei haben",
+        "wir haben morgen frei",
+        "haben wir morgen frei",
+        "wir morgen haben frei"
+      ],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Wortstellung · ob",
+      "explanation": {
+        "ru": "ob → глагол в конце: wir morgen frei haben."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-25",
+      "text": "Wofür benutzt man „ob“?",
+      "answers": ["für Gründe", "für Ziele", "für Ja/Nein-Fragen", "für Gegensätze"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Regel · ob",
+      "explanation": {
+        "ru": "ob вводит косвенный вопрос «да/нет»."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-26",
+      "text": "Sie ist krank. Trotzdem …",
+      "answers": [
+        "geht sie zur Arbeit",
+        "sie geht zur Arbeit",
+        "sie zur Arbeit geht",
+        "zur Arbeit sie geht"
+      ],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Wortstellung · trotzdem",
+      "explanation": {
+        "ru": "trotzdem на позиции 1, глагол сразу после: geht sie."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-27",
+      "text": "Er kommt nicht zum Kurs, ___ er krank ist.",
+      "answers": ["denn", "trotzdem", "deshalb", "weil"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Bedeutung · weil",
+      "explanation": {
+        "ru": "Порядок «er krank ist» подходит только к weil."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-28",
+      "text": "Er nimmt den Bus, damit …",
+      "answers": [
+        "er kommt pünktlich an",
+        "er pünktlich ankommt",
+        "kommt er pünktlich an",
+        "er pünktlich kommt an"
+      ],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Wortstellung · damit",
+      "explanation": {
+        "ru": "damit → глагол в конце, приставка слитно: er pünktlich ankommt."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-29",
+      "text": "Was zeigt „damit“?",
+      "answers": ["ein Ziel", "einen Grund", "eine Folge", "einen Gegensatz"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Regel · damit",
+      "explanation": {
+        "ru": "damit — цель (Ziel); weil — причина, deshalb — следствие, trotzdem — противопоставление."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-02-30",
+      "text": "Es regnet, ___ fahren wir mit dem Rad.",
+      "answers": ["deshalb", "trotzdem", "denn", "damit"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Bedeutung · trotzdem",
+      "explanation": {
+        "ru": "Идёт дождь, а мы всё равно едем на велосипеде → trotzdem."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}
