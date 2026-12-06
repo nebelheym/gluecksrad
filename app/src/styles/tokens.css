@@ -1,0 +1,33 @@
+/* Design tokens. Components use only theme classes, never raw colours (docs/ARCHITECTURE.md §5).
+   TODO(E0): the values below are PLACEHOLDERS in the Büffel spirit. Replace them with the real
+   Büffel values (hatnerz/project-deutsch, used with the author's permission, see CREDITS.md). */
+:root {
+  --color-bg: #fdf6ec;
+  --color-surface: #ffffff;
+  --color-text: #2b2118;
+  --color-text-muted: #6b5b4b;
+  --color-primary: #c8641e;
+  --color-primary-contrast: #ffffff;
+  --color-accent: #2f7d6d;
+  --color-border: #e6d8c5;
+  --color-focus: #1d4ed8;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.5rem;
+
+  --shadow-card: 0 0.0625rem 0.25rem rgb(43 33 24 / 0.1), 0 0.5rem 1.5rem rgb(43 33 24 / 0.08);
+
+  --font-sans: "Nunito", "Noto Sans Arabic", system-ui, sans-serif;
+
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+
+  /* All sizes are in rem: projector mode scales everything by changing this one value. */
+  --root-font-size: 100%;
+}
+
+/* Projector mode: one large scale for the whole interface (teacher on the big screen). */
+:root[data-scale="projector"] {
+  --root-font-size: 150%;
+}

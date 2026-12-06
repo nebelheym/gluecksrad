@@ -4,6 +4,10 @@
 
 Visueller Stil und Maskottchen (Büffel) stammen aus dem Projekt Büffel (https://github.com/hatnerz/project-deutsch) und werden mit Erlaubnis des Autors verwendet. Visual style and mascot (buffalo) are from the Büffel project, used with the author's permission.
 
+## Schriften / Fonts
+
+Nunito und Noto Sans Arabic (SIL Open Font License 1.1), eingebunden über @fontsource. Nunito and Noto Sans Arabic (SIL OFL 1.1), bundled via @fontsource.
+
 ## Fotos / Photos
 
 Fotos von Pixabay (Pixabay Content License, https://pixabay.com/service/license-summary/). Photos from Pixabay.

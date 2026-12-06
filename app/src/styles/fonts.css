@@ -1,0 +1,10 @@
+/* Nunito (latin + latin-ext for Turkish/Spanish) and Noto Sans Arabic, bundled locally via
+   @fontsource: no requests to Google Fonts, available offline once the service worker has cached them. */
+@import "@fontsource/nunito/latin-400.css";
+@import "@fontsource/nunito/latin-700.css";
+@import "@fontsource/nunito/latin-800.css";
+@import "@fontsource/nunito/latin-ext-400.css";
+@import "@fontsource/nunito/latin-ext-700.css";
+@import "@fontsource/nunito/latin-ext-800.css";
+@import "@fontsource/noto-sans-arabic/arabic-400.css";
+@import "@fontsource/noto-sans-arabic/arabic-700.css";

@@ -14,9 +14,14 @@
     "e2e": "playwright test --trace off"
   },
   "dependencies": {
+    "@fontsource/noto-sans-arabic": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "i18next": "^27.2.11",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7"
+    "react-i18next": "^18.0.3",
+    "react-router-dom": "^7.18.7",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
@@ -29,6 +34,7 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
+    "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   }
 }
