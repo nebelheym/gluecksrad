@@ -64,7 +64,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       filename: 'sw.js',
       manifestFilename: 'manifest.webmanifest',
-      includeAssets: ['buffel/mascot.svg', 'buffel/icon-192.png', 'buffel/icon-512.png'],
+      includeAssets: ['flinki/icon-192.png', 'flinki/icon-512.png'],
       manifest: {
         name: 'Flinki',
         short_name: 'Flinki',
@@ -74,16 +74,16 @@ export default defineConfig({
         background_color: '#fbf6f0',
         theme_color: '#c2410c',
         icons: [
-          { src: 'buffel/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: 'buffel/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: 'flinki/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: 'flinki/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
           {
-            src: 'buffel/icon-maskable-192.png',
+            src: 'flinki/icon-maskable-192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'maskable',
           },
           {
-            src: 'buffel/icon-maskable-512.png',
+            src: 'flinki/icon-maskable-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',

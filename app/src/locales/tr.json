@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "İndiriliyor … {c} / {n}",
   "hoeren.dlFailed": "İndirme başarısız. Bağlantını kontrol et veya sonra tekrar dene.",
   "hoeren.dlRemove": "Sesleri cihazdan sil",
-  "dtz.disclaimer": "Bu bir alıştırma puanıdır, resmi DTZ sonucu değildir."
+  "dtz.disclaimer": "Bu bir alıştırma puanıdır, resmi DTZ sonucu değildir.",
+  "mascot.title": "Tilki Flinki",
+  "mascot.intro": "Flinki görevlerde sana eşlik eder.",
+  "mascot.greeting": "Merhaba",
+  "mascot.correct": "Doğru",
+  "mascot.error": "Hata",
+  "mascot.waiting": "Bekliyor"
 }

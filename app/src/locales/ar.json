@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "جارٍ التحميل … {c} من {n}",
   "hoeren.dlFailed": "فشل التحميل. تحقق من الاتصال أو حاول لاحقًا.",
   "hoeren.dlRemove": "حذف الصوت من هذا الجهاز",
-  "dtz.disclaimer": "هذه نتيجة للتدريب وليست نتيجة DTZ رسمية."
+  "dtz.disclaimer": "هذه نتيجة للتدريب وليست نتيجة DTZ رسمية.",
+  "mascot.title": "الثعلب Flinki",
+  "mascot.intro": "يرافقك Flinki خلال المهام.",
+  "mascot.greeting": "مرحبًا",
+  "mascot.correct": "صحيح",
+  "mascot.error": "خطأ",
+  "mascot.waiting": "انتظار"
 }

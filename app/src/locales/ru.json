@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "Скачивание … {c} из {n}",
   "hoeren.dlFailed": "Не удалось скачать. Проверьте интернет или попробуйте позже.",
   "hoeren.dlRemove": "Удалить аудио с устройства",
-  "dtz.disclaimer": "Это оценка для тренировки, а не официальный результат DTZ."
+  "dtz.disclaimer": "Это оценка для тренировки, а не официальный результат DTZ.",
+  "mascot.title": "Лиса Flinki",
+  "mascot.intro": "Flinki сопровождает вас в заданиях.",
+  "mascot.greeting": "Привет",
+  "mascot.correct": "Верно",
+  "mascot.error": "Ошибка",
+  "mascot.waiting": "Ожидание"
 }
