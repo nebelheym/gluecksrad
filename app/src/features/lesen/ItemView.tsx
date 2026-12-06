@@ -1,9 +1,16 @@
 import { useTranslation } from 'react-i18next';
 import type { LesenItem } from '../../content/lesen';
+
+/** What a task needs to be shown: Lesen and Hören items both fit. */
+export type ItemLike = Pick<
+  LesenItem,
+  'id' | 'type' | 'text' | 'options' | 'correct' | 'explanation' | 'explanationReviewed'
+> & { ref?: string; gap?: number };
+
 import { pickExplanation, splitGerman } from '../questions/explain';
 
 interface Props {
-  item: LesenItem;
+  item: ItemLike;
   number: number;
   /** Zuordnung: ids of the ads */
   adIds: string[];
@@ -13,12 +20,23 @@ interface Props {
   reveal: boolean;
   /** answers are locked */
   locked: boolean;
+  /** Zuordnung: offer "X" (no ad fits). Hören has no X. */
+  allowX?: boolean;
 }
 
 const LETTERS = ['a', 'b', 'c'];
 
 /** One task: question, answer buttons, and (Üben) the verdict with the explanation in the UI language. */
-export function ItemView({ item, number, adIds, answer, onAnswer, reveal, locked }: Props) {
+export function ItemView({
+  item,
+  number,
+  adIds,
+  answer,
+  onAnswer,
+  reveal,
+  locked,
+  allowX = true,
+}: Props) {
   const { t, i18n } = useTranslation();
   const choices: { value: string; label: string }[] =
     item.type === 'richtigFalsch'
@@ -27,7 +45,7 @@ export function ItemView({ item, number, adIds, answer, onAnswer, reveal, locked
           { value: 'falsch', label: 'Falsch' },
         ]
       : item.type === 'zuordnung'
-        ? [...adIds, 'X'].map((v) => ({ value: v, label: v }))
+        ? (allowX ? [...adIds, 'X'] : adIds).map((v) => ({ value: v, label: v }))
         : (item.options ?? []).map((o, i) => ({
             value: LETTERS[i] ?? '',
             label: `${LETTERS[i]}) ${o}`,

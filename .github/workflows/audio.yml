@@ -1,5 +1,6 @@
 # LH-04: manual audio generation (Piper). Not run on every build.
-# Run from the Actions tab; download the artifact and commit app/public/audio/hoeren/.
+# Run from the Actions tab. The result is uploaded as an artifact AND pushed to the branch `audio-output`
+# (only app/public/audio/hoeren/); take the files from there into a normal PR.
 name: audio
 on:
   workflow_dispatch:
@@ -9,7 +10,7 @@ on:
         type: boolean
         default: false
 permissions:
-  contents: read
+  contents: write
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -31,3 +32,13 @@ jobs:
         with:
           name: hoeren-audio
           path: app/public/audio/hoeren/
+      - name: Push result to branch audio-output
+        working-directory: .
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git checkout -q --orphan audio-output
+          git rm -rf -q --cached .
+          git add -f app/public/audio/hoeren
+          git commit -q -m 'audio: generated Hören tracks'
+          git push -f origin audio-output
