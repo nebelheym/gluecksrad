@@ -72,3 +72,15 @@ export function drawFromBag<T>(
   const item = pool[int(pool.length)] as T;
   return { item, used: [...usedNow, item] };
 }
+
+/** `count` different photos of one theme (a pair gets two different photos). Prefers photos not shown yet. */
+export function pickPhotos(
+  files: readonly string[],
+  count: number,
+  shown: readonly string[],
+  int: Rng,
+): string[] {
+  const fresh = files.filter((f) => !shown.includes(f));
+  const pool = fresh.length >= count ? fresh : [...files];
+  return shuffle(pool, int).slice(0, Math.min(count, pool.length));
+}

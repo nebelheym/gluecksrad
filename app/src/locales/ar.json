@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "سؤال إضافي",
   "sprechen.t1.extraNone": "لا يوجد سؤال إضافي",
   "sprechen.t1.speaker": "يتحدث: {name}",
-  "sprechen.spinFirst": "أدِر العجلة للبدء"
+  "sprechen.spinFirst": "أدِر العجلة للبدء",
+  "sprechen.t2.theme": "الموضوع",
+  "sprechen.t2.draw": "اسحب موضوعًا",
+  "sprechen.t2.pick": "اختر موضوعًا",
+  "sprechen.t2.newPhoto": "صور جديدة",
+  "sprechen.t2.photoOf": "صورة لـ {name}",
+  "sprechen.t2.credit": "الصورة: {author} / {source}",
+  "sprechen.t2.license": "الترخيص",
+  "sprechen.t2.offline": "لم تُحمَّل هذه الصورة للعمل دون اتصال بعد. ستظهر عند عودة الاتصال.",
+  "sprechen.t2.prompts": "تلميحات وأسئلة",
+  "sprechen.t2.experience": "أسئلة عن التجارب الشخصية",
+  "sprechen.t2.noPhotos": "لا توجد صور لهذا الموضوع",
+  "sprechen.log": "نتائج هذه الجلسة",
+  "sprechen.logEmpty": "لم يُحفظ شيء بعد. عند «إيقاف» تُسجَّل المدة مع الأسماء والموضوع.",
+  "sprechen.logCopy": "نسخ",
+  "sprechen.logClear": "إفراغ القائمة"
 }

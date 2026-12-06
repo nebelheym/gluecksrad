@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "Pregunta adicional",
   "sprechen.t1.extraNone": "Sin pregunta adicional",
   "sprechen.t1.speaker": "Habla: {name}",
-  "sprechen.spinFirst": "Gira la ruleta para empezar"
+  "sprechen.spinFirst": "Gira la ruleta para empezar",
+  "sprechen.t2.theme": "Tema",
+  "sprechen.t2.draw": "Sortear tema",
+  "sprechen.t2.pick": "Elegir tema",
+  "sprechen.t2.newPhoto": "Fotos nuevas",
+  "sprechen.t2.photoOf": "Foto para {name}",
+  "sprechen.t2.credit": "Foto: {author} / {source}",
+  "sprechen.t2.license": "Licencia",
+  "sprechen.t2.offline": "Esta foto aún no se ha cargado sin conexión. Aparecerá en cuanto vuelvas a estar en línea.",
+  "sprechen.t2.prompts": "Pistas y preguntas",
+  "sprechen.t2.experience": "Preguntas sobre experiencias propias",
+  "sprechen.t2.noPhotos": "No hay fotos para este tema",
+  "sprechen.log": "Resultados de esta sesión",
+  "sprechen.logEmpty": "Todavía no se ha guardado nada. «Parar» anota el tiempo con los nombres y el tema.",
+  "sprechen.logCopy": "Copiar",
+  "sprechen.logClear": "Vaciar lista"
 }

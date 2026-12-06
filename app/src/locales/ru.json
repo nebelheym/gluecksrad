@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "Доп. вопрос",
   "sprechen.t1.extraNone": "Нет доп. вопроса",
   "sprechen.t1.speaker": "Говорит: {name}",
-  "sprechen.spinFirst": "Крутите колесо, чтобы начать"
+  "sprechen.spinFirst": "Крутите колесо, чтобы начать",
+  "sprechen.t2.theme": "Тема",
+  "sprechen.t2.draw": "Выбрать тему",
+  "sprechen.t2.pick": "Выбрать тему вручную",
+  "sprechen.t2.newPhoto": "Другие фото",
+  "sprechen.t2.photoOf": "Фото для {name}",
+  "sprechen.t2.credit": "Фото: {author} / {source}",
+  "sprechen.t2.license": "Лицензия",
+  "sprechen.t2.offline": "Это фото ещё не загружено для офлайна. Оно появится, когда будет сеть.",
+  "sprechen.t2.prompts": "Подсказки и вопросы",
+  "sprechen.t2.experience": "Вопросы о собственном опыте",
+  "sprechen.t2.noPhotos": "Для этой темы нет фото",
+  "sprechen.log": "Результаты этого занятия",
+  "sprechen.logEmpty": "Пока ничего не сохранено. По кнопке «Стоп» записывается время с именами и темой.",
+  "sprechen.logCopy": "Копировать",
+  "sprechen.logClear": "Очистить список"
 }

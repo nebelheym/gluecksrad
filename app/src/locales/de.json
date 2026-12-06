@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "Zusatzfrage",
   "sprechen.t1.extraNone": "Keine Zusatzfrage",
   "sprechen.t1.speaker": "Es spricht: {name}",
-  "sprechen.spinFirst": "Dreh das Rad, um zu beginnen"
+  "sprechen.spinFirst": "Dreh das Rad, um zu beginnen",
+  "sprechen.t2.theme": "Thema",
+  "sprechen.t2.draw": "Thema ziehen",
+  "sprechen.t2.pick": "Thema wählen",
+  "sprechen.t2.newPhoto": "Neue Fotos",
+  "sprechen.t2.photoOf": "Foto für {name}",
+  "sprechen.t2.credit": "Foto: {author} / {source}",
+  "sprechen.t2.license": "Lizenz",
+  "sprechen.t2.offline": "Dieses Foto ist offline noch nicht geladen. Es erscheint, sobald du wieder online bist.",
+  "sprechen.t2.prompts": "Hinweise und Fragen",
+  "sprechen.t2.experience": "Fragen zu eigenen Erfahrungen",
+  "sprechen.t2.noPhotos": "Keine Fotos zu diesem Thema",
+  "sprechen.log": "Ergebnisse dieser Sitzung",
+  "sprechen.logEmpty": "Noch nichts gespeichert. Mit „Stopp“ wird die Zeit mit Namen und Thema notiert.",
+  "sprechen.logCopy": "Kopieren",
+  "sprechen.logClear": "Liste leeren"
 }

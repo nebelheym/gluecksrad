@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { candidates, drawFromBag, formPairs, makeGroups, remainingPairs } from './selection';
+import {
+  candidates,
+  drawFromBag,
+  formPairs,
+  makeGroups,
+  pickPhotos,
+  remainingPairs,
+} from './selection';
 
 function lcg(seed: number) {
   let s = seed;
@@ -84,4 +91,25 @@ describe('drawFromBag (no repeats, e.g. Zusatzfrage)', () => {
     expect(next?.used).toHaveLength(1); // refilled
   });
   it('empty bag gives null', () => expect(drawFromBag([], [], lcg(1))).toBeNull());
+});
+
+describe('pickPhotos (Teil 2, SPK-03)', () => {
+  const files = ['a.jpg', 'b.jpg', 'c.jpg', 'd.jpg'];
+  it('a pair gets two different photos of the theme', () => {
+    for (let seed = 1; seed < 40; seed++) {
+      const [x, y] = pickPhotos(files, 2, [], lcg(seed));
+      expect(x).toBeDefined();
+      expect(y).toBeDefined();
+      expect(x).not.toBe(y);
+    }
+  });
+  it('prefers photos that were not shown yet', () => {
+    const r = pickPhotos(files, 2, ['a.jpg', 'b.jpg'], lcg(3));
+    expect(r.sort()).toEqual(['c.jpg', 'd.jpg']);
+  });
+  it('still gives photos when almost everything was shown', () => {
+    expect(pickPhotos(files, 2, ['a.jpg', 'b.jpg', 'c.jpg'], lcg(4))).toHaveLength(2);
+  });
+  it('a theme with one photo gives one photo', () =>
+    expect(pickPhotos(['only.jpg'], 2, [], lcg(1))).toEqual(['only.jpg']));
 });

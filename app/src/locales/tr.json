@@ -230,5 +230,20 @@
   "sprechen.t1.extra": "Ek soru",
   "sprechen.t1.extraNone": "Ek soru yok",
   "sprechen.t1.speaker": "Konuşan: {name}",
-  "sprechen.spinFirst": "Başlamak için çarkı çevir"
+  "sprechen.spinFirst": "Başlamak için çarkı çevir",
+  "sprechen.t2.theme": "Konu",
+  "sprechen.t2.draw": "Konu çek",
+  "sprechen.t2.pick": "Konu seç",
+  "sprechen.t2.newPhoto": "Yeni fotoğraflar",
+  "sprechen.t2.photoOf": "{name} için fotoğraf",
+  "sprechen.t2.credit": "Fotoğraf: {author} / {source}",
+  "sprechen.t2.license": "Lisans",
+  "sprechen.t2.offline": "Bu fotoğraf henüz çevrimdışı yüklenmedi. Tekrar çevrimiçi olunca görünecek.",
+  "sprechen.t2.prompts": "İpuçları ve sorular",
+  "sprechen.t2.experience": "Kendi deneyimlerine dair sorular",
+  "sprechen.t2.noPhotos": "Bu konu için fotoğraf yok",
+  "sprechen.log": "Bu oturumun sonuçları",
+  "sprechen.logEmpty": "Henüz bir şey kaydedilmedi. „Dur“ süreyi adlar ve konuyla birlikte not eder.",
+  "sprechen.logCopy": "Kopyala",
+  "sprechen.logClear": "Listeyi boşalt"
 }
