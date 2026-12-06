@@ -9,3 +9,9 @@ They are licensed under the **PolyForm Noncommercial License 1.0.0**: https://po
 Required Notice: Copyright (c) 2026 Vladyslav Tsvyk
 
 The MIT license in `LICENSE` does not apply to these files. While they are part of this project, it may only be used for noncommercial purposes.
+
+Anyone who receives a copy of these files from us must also receive the license text or URL above and the Required Notice line (full text: `app/public/buffel/LICENSE-buffel.txt`). Commercial use needs separate permission from the author.
+
+## Fonts
+
+Nunito and Noto Sans Arabic (SIL Open Font License 1.1), bundled via `@fontsource`.
