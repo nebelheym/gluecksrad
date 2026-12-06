@@ -1,0 +1,23 @@
+{
+  "reviewed": false,
+  "vorschlagen": [
+    "Wie wäre es mit …?",
+    "Ich schlage vor, dass wir …",
+    "Wir könnten …",
+    "Was hältst du von …?"
+  ],
+  "zustimmen": ["Gute Idee!", "Einverstanden.", "Ja, das finde ich auch.", "Das passt mir gut."],
+  "ablehnen": [
+    "Das finde ich nicht so gut, weil …",
+    "Ich habe eine andere Idee: …",
+    "Das geht leider nicht, denn …",
+    "Lieber …"
+  ],
+  "nachfragen": [
+    "Was meinst du?",
+    "Wie bitte? Kannst du das noch einmal sagen?",
+    "Und wer macht das?",
+    "Wann passt es dir?"
+  ],
+  "zusammenfassen": ["Also, wir machen das so: …", "Gut, dann machst du … und ich …"]
+}

@@ -1,0 +1,120 @@
+{
+  "leitpunkte": [
+    {
+      "id": "name",
+      "text": "Name"
+    },
+    {
+      "id": "geburtsort",
+      "text": "Geburtsort"
+    },
+    {
+      "id": "wohnort",
+      "text": "Wohnort"
+    },
+    {
+      "id": "beruf",
+      "text": "Arbeit/Beruf"
+    },
+    {
+      "id": "familie",
+      "text": "Familie"
+    },
+    {
+      "id": "sprachen",
+      "text": "Sprachen"
+    }
+  ],
+  "zusatzfragen": [
+    {
+      "id": "t1-01",
+      "leitpunkt": "name",
+      "text": "Was bedeutet Ihr Name?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-02",
+      "leitpunkt": "name",
+      "text": "Wie sollen wir Sie nennen?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-03",
+      "leitpunkt": "geburtsort",
+      "text": "Wie ist das Wetter in Ihrer Heimatstadt?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-04",
+      "leitpunkt": "geburtsort",
+      "text": "Was kann man in Ihrer Heimatstadt besichtigen?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-05",
+      "leitpunkt": "wohnort",
+      "text": "Wie lange wohnen Sie schon hier?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-06",
+      "leitpunkt": "wohnort",
+      "text": "Was gefällt Ihnen an Ihrem Wohnort, was nicht?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-07",
+      "leitpunkt": "wohnort",
+      "text": "Wohnen Sie in einer Wohnung oder in einem Haus?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-08",
+      "leitpunkt": "beruf",
+      "text": "Wie lange arbeiten Sie schon in diesem Beruf?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-09",
+      "leitpunkt": "beruf",
+      "text": "Was möchten Sie in Deutschland beruflich machen?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-10",
+      "leitpunkt": "beruf",
+      "text": "Wie kommen Sie zur Arbeit?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-11",
+      "leitpunkt": "familie",
+      "text": "Was machen Sie am Wochenende mit Ihrer Familie?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-12",
+      "leitpunkt": "familie",
+      "text": "Wohnt Ihre Familie auch in Deutschland?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-13",
+      "leitpunkt": "sprachen",
+      "text": "Welche Sprache sprechen Sie zu Hause?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-14",
+      "leitpunkt": "sprachen",
+      "text": "Warum lernen Sie Deutsch?",
+      "reviewed": false
+    },
+    {
+      "id": "t1-15",
+      "leitpunkt": "sprachen",
+      "text": "Was ist für Sie schwer an der deutschen Sprache?",
+      "reviewed": false
+    }
+  ]
+}

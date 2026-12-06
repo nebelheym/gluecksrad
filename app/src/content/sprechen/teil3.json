@@ -1,0 +1,181 @@
+{
+  "situationen": [
+    {
+      "id": "t3-01",
+      "title": "Grillabend",
+      "aufgabe": "Ihr Nachbar hat einen Garten. Sie möchten dort zusammen mit Freunden einen Grillabend machen.",
+      "leitpunkte": [
+        "Wann?",
+        "Wen einladen?",
+        "Was grillen? (auch vegetarisch?)",
+        "Wer bringt was mit?",
+        "Was tun bei Regen?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-02",
+      "title": "Geburtstag einer Kollegin",
+      "aufgabe": "Eine Kollegin hat nächste Woche Geburtstag. Sie möchten ihr zusammen eine Überraschung machen.",
+      "leitpunkte": ["Geschenk?", "Wie viel Geld?", "Wann und wo?", "Wer kauft ein?", "Karte?"],
+      "reviewed": false
+    },
+    {
+      "id": "t3-03",
+      "title": "Ausflug am Wochenende",
+      "aufgabe": "Sie möchten am Samstag mit Ihren Familien einen Ausflug machen.",
+      "leitpunkte": [
+        "Wohin?",
+        "Wie fahren?",
+        "Essen mitnehmen?",
+        "Treffpunkt und Uhrzeit?",
+        "Was tun bei Regen?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-04",
+      "title": "Umzug helfen",
+      "aufgabe": "Ein Freund zieht am Wochenende um. Sie möchten ihm zusammen helfen.",
+      "leitpunkte": [
+        "Wann anfangen?",
+        "Auto oder Transporter?",
+        "Wer bringt was mit?",
+        "Essen für die Helfer?",
+        "Wer macht was?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-05",
+      "title": "Krankenbesuch",
+      "aufgabe": "Ein Kollege liegt seit einer Woche im Krankenhaus. Sie möchten ihn zusammen besuchen.",
+      "leitpunkte": [
+        "Wann?",
+        "Wie hinkommen?",
+        "Was mitbringen?",
+        "Wie lange bleiben?",
+        "Wer fragt nach den Besuchszeiten?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-06",
+      "title": "Hoffest",
+      "aufgabe": "Im Haus soll ein Fest für alle Nachbarn stattfinden. Sie planen es zusammen.",
+      "leitpunkte": [
+        "Wann?",
+        "Wo genau?",
+        "Essen und Getränke?",
+        "Wer bezahlt?",
+        "Wer informiert die Nachbarn?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-07",
+      "title": "Kinderfest in der Kita",
+      "aufgabe": "Die Kita Ihrer Kinder macht ein Sommerfest. Die Eltern sollen helfen.",
+      "leitpunkte": [
+        "Was für Spiele?",
+        "Was zu essen?",
+        "Wer hilft wann?",
+        "Was kostet es?",
+        "Was braucht man noch?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-08",
+      "title": "Deutsch lernen zusammen",
+      "aufgabe": "Sie möchten sich einmal pro Woche treffen und zusammen Deutsch üben.",
+      "leitpunkte": [
+        "Wann und wie oft?",
+        "Wo?",
+        "Was üben?",
+        "Wer bereitet was vor?",
+        "Noch jemanden einladen?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-09",
+      "title": "Abschied eines Nachbarn",
+      "aufgabe": "Ein Nachbar zieht in eine andere Stadt. Sie möchten sich zusammen verabschieden.",
+      "leitpunkte": ["Was machen?", "Geschenk?", "Wann?", "Wer kommt mit?", "Wer organisiert was?"],
+      "reviewed": false
+    },
+    {
+      "id": "t3-10",
+      "title": "Picknick im Park",
+      "aufgabe": "Sie möchten mit dem Kurs ein Picknick im Park machen.",
+      "leitpunkte": [
+        "Wann?",
+        "Welcher Park?",
+        "Essen und Getränke?",
+        "Spiele?",
+        "Wer bringt was mit?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-11",
+      "title": "Flohmarkt",
+      "aufgabe": "Sie möchten zusammen auf einem Flohmarkt Sachen verkaufen.",
+      "leitpunkte": [
+        "Welcher Flohmarkt und wann?",
+        "Was verkaufen?",
+        "Wie transportieren?",
+        "Preise?",
+        "Wer macht was?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-12",
+      "title": "Kochabend",
+      "aufgabe": "Sie möchten Freunde zu einem internationalen Kochabend einladen.",
+      "leitpunkte": [
+        "Wann und bei wem?",
+        "Welche Gerichte?",
+        "Wer kauft ein?",
+        "Wie viele Gäste?",
+        "Getränke?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-13",
+      "title": "Wohnung renovieren",
+      "aufgabe": "Eine Freundin möchte ihre Küche neu streichen. Sie helfen ihr.",
+      "leitpunkte": ["Wann?", "Was kaufen?", "Werkzeug?", "Wer macht was?", "Essen und Pause?"],
+      "reviewed": false
+    },
+    {
+      "id": "t3-14",
+      "title": "Hochzeitsgeschenk",
+      "aufgabe": "Zwei Bekannte heiraten. Sie möchten zusammen ein Geschenk kaufen.",
+      "leitpunkte": [
+        "Was schenken?",
+        "Wie viel Geld?",
+        "Wo kaufen?",
+        "Wer kauft?",
+        "Karte schreiben?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "t3-15",
+      "title": "Stadtführung für Besuch",
+      "aufgabe": "Verwandte besuchen Sie für einen Tag. Sie planen zusammen das Programm.",
+      "leitpunkte": [
+        "Was ansehen?",
+        "Wo essen?",
+        "Wie fahren?",
+        "Was kostet es?",
+        "Was tun bei schlechtem Wetter?"
+      ],
+      "reviewed": false
+    }
+  ]
+}
