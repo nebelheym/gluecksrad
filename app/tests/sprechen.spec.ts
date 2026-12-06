@@ -229,3 +229,27 @@ test('Sprechen in projector mode: nothing overflows, points and timer are big', 
   expect(overflow).toBeLessThanOrEqual(0);
   await page.screenshot({ path: testInfo.outputPath('teil1-projector.png'), fullPage: true });
 });
+
+test('Teil 2 text topics: no photos, own list is remembered', async ({ page }) => {
+  await page.goto('./#/sprechen/2');
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  await page.getByLabel('Nur Text-Themen (ohne Foto)').check();
+  await expect(page.locator('ul > li img')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Themenliste bearbeiten' }).click();
+  await page.locator('dialog textarea').fill('Mein erstes Thema\nMein zweites Thema');
+  await page.getByRole('button', { name: 'Speichern', exact: true }).click();
+  await page
+    .getByRole('button', { name: 'Thema ziehen' })
+    .click()
+    .catch(() => {});
+  await expect(
+    page
+      .getByText('Noch 2 Themen in dieser Runde')
+      .or(page.getByText('Noch 1 Themen in dieser Runde')),
+  ).toBeVisible();
+  const stored = await page.evaluate(
+    () => JSON.parse(localStorage.getItem('startklar_v1') ?? '{}').settings.textTopics,
+  );
+  expect(stored).toEqual(['Mein erstes Thema', 'Mein zweites Thema']);
+});

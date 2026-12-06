@@ -289,5 +289,6 @@
   "desc.tip.red": "Önce anlat: Burası neresi? Kimler görünüyor? Ön planda ve arka planda ne var?",
   "desc.tip.yellow": "Şimdi: Ne oluyor? Neden? Tahminlerini söyle: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Şimdi: Görüşün ve kendi deneyimlerin – ve kısa bir sonuç.",
-  "desc.tip.over": "Lütfen bitir: „Zusammenfassend kann man sagen, dass …“"
+  "desc.tip.over": "Lütfen bitir: „Zusammenfassend kann man sagen, dass …“",
+  "sprechen.t2.textMode": "Yalnızca metin konuları (fotoğrafsız)"
 }

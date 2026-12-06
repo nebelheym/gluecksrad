@@ -33,6 +33,8 @@ export interface Settings {
   sound: boolean;
   /** ignore the system "reduce motion" setting: full spin and confetti */
   fullMotion?: boolean;
+  /** Teil 2 text topics edited by the teacher; missing or empty = the built-in list */
+  textTopics?: string[];
   /** Sprechen: timer settings per part (SPK-05); missing = defaults */
   timers: Partial<Record<Part, TimerConfig>>;
   /** Sprechen: do not draw anyone twice before everybody has spoken (SPK-01) */

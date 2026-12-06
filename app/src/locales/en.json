@@ -289,5 +289,6 @@
   "desc.tip.red": "Describe first: Where is this? Who can be seen? What is in the foreground and in the background?",
   "desc.tip.yellow": "Now: What is happening? Why? Say your guesses: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Now: your opinion and your own experiences – and a short conclusion.",
-  "desc.tip.over": "Please wrap up: „Zusammenfassend kann man sagen, dass …“"
+  "desc.tip.over": "Please wrap up: „Zusammenfassend kann man sagen, dass …“",
+  "sprechen.t2.textMode": "Text topics only (no photo)"
 }

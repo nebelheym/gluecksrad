@@ -32,3 +32,13 @@ describe('class list editing', () => {
     ).toBe('Zeta');
   });
 });
+
+describe('legacy topic list', () => {
+  it('only a changed list counts as custom', async () => {
+    const { customTopics } = await import('./storage');
+    const { default: def } = await import('../content/sprechen/textthemen.json');
+    expect(customTopics(undefined)).toBeUndefined();
+    expect(customTopics([...def.themen])).toBeUndefined();
+    expect(customTopics(['Mein Thema'])).toEqual(['Mein Thema']);
+  });
+});

@@ -31,6 +31,7 @@ interface Actions {
   setExcludeWheel: (v: boolean) => void;
   setSound: (v: boolean) => void;
   setFullMotion: (v: boolean) => void;
+  setTextTopics: (list: string[]) => void;
   markSpoken: (ids: string[]) => void;
   resetSpoken: () => void;
   setNoRepeat: (v: boolean) => void;
@@ -163,6 +164,16 @@ export const useStore = create<Store>((set, get) => {
     markSpoken: (ids) => patchClass((c) => ({ ...c, spoken: [...new Set([...c.spoken, ...ids])] })),
     resetSpoken: () => patchClass((c) => ({ ...c, spoken: [] })),
     setFullMotion: (v) => set((s) => ({ settings: { ...s.settings, fullMotion: v } })),
+    setTextTopics: (list) =>
+      set((s) => ({
+        settings: {
+          ...s.settings,
+          textTopics: list
+            .map((x) => x.replace(/\s+/g, ' ').trim().slice(0, 100))
+            .filter(Boolean)
+            .slice(0, 300),
+        },
+      })),
     setNoRepeat: (v) => set((s) => ({ settings: { ...s.settings, noRepeat: v } })),
     setTimer: (part, cfg) =>
       set((s) => ({ settings: { ...s.settings, timers: { ...s.settings.timers, [part]: cfg } } })),

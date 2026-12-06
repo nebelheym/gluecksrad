@@ -1,8 +1,10 @@
 import photos from 'virtual:photos';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Dialog } from '../../components/Dialog';
 import { Timer } from '../../components/Timer';
 import { sprechen } from '../../content/sprechen';
+import { useStore } from '../../data/store';
 import { cryptoInt } from '../../lib/random';
 import { drawFromBag, pickPhotos } from './selection';
 
@@ -31,6 +33,20 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
   const [shown, setShown] = useState<string[]>([]);
   const [files, setFiles] = useState<string[]>([]);
   const [speaker, setSpeaker] = useState(0);
+  // Teil 2 without photos: a topic from a text list the teacher can edit
+  const [textMode, setTextMode] = useState(false);
+  const [topic, setTopic] = useState('');
+  const [usedTopics, setUsedTopics] = useState<string[]>([]);
+  const [editing, setEditing] = useState(false);
+  const custom = useStore((s) => s.settings.textTopics);
+  const setTextTopics = useStore((s) => s.setTextTopics);
+  const topics = custom?.length ? custom : sprechen.textThemen.themen;
+  const drawTopic = () => {
+    const r = drawFromBag(topics, usedTopics, cryptoInt);
+    if (!r) return;
+    setUsedTopics(r.used);
+    setTopic(r.item);
+  };
 
   const theme = themen.find((x) => x.id === themeId) ?? null;
   const set = theme ? photos.manifest[theme.photoSet] : undefined;
@@ -50,6 +66,7 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
     showPhotos(th, []);
   };
   const drawTheme = () => {
+    if (textMode) return drawTopic();
     const r = drawFromBag(
       themen.map((x) => x.id),
       usedThemes,
@@ -65,7 +82,7 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
   useEffect(() => {
     setSpeaker(0);
     drawTheme();
-  }, [names.join('\u0000')]);
+  }, [names.join('\u0000'), textMode]);
 
   const who = names[speaker % count];
   const credit = (file: string) => photos.credits[`${theme?.photoSet}/${file}`];
@@ -84,7 +101,7 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center gap-3">
         <h3 className="text-heading font-extrabold" lang="de" dir="ltr">
-          {theme?.title ?? ''}
+          {textMode ? topic : (theme?.title ?? '')}
         </h3>
         <button
           type="button"
@@ -93,60 +110,93 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
         >
           {t('sprechen.t2.draw')}
         </button>
-        <button
-          type="button"
-          onClick={() => theme && showPhotos(theme, shown)}
-          className="rounded-button border border-field-border bg-surface px-4 py-2 font-bold"
-        >
-          {t('sprechen.t2.newPhoto')}
-        </button>
+        {!textMode && (
+          <>
+            <button
+              type="button"
+              onClick={() => theme && showPhotos(theme, shown)}
+              className="rounded-button border border-field-border bg-surface px-4 py-2 font-bold"
+            >
+              {t('sprechen.t2.newPhoto')}
+            </button>
+            <label className="flex items-center gap-2 text-sm font-bold">
+              {t('sprechen.t2.pick')}
+              <select
+                value={themeId ?? ''}
+                onChange={(e) => chooseTheme(e.target.value)}
+                lang="de"
+                dir="ltr"
+                className="rounded-button border border-field-border bg-surface px-2 py-1.5"
+              >
+                {themen.map((x) => (
+                  <option key={x.id} value={x.id}>
+                    {x.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </>
+        )}
+        {textMode && (
+          <>
+            <button
+              type="button"
+              onClick={() => setEditing(true)}
+              className="rounded-button border border-field-border bg-surface px-4 py-2 font-bold"
+            >
+              {t('desc.editTopics')}
+            </button>
+            <span className="text-sm text-muted">
+              {t('desc.topicsLeft', {
+                n: topics.filter((x) => !usedTopics.includes(x)).length || topics.length,
+              })}
+            </span>
+          </>
+        )}
         <label className="flex items-center gap-2 text-sm font-bold">
-          {t('sprechen.t2.pick')}
-          <select
-            value={themeId ?? ''}
-            onChange={(e) => chooseTheme(e.target.value)}
-            lang="de"
-            dir="ltr"
-            className="rounded-button border border-field-border bg-surface px-2 py-1.5"
-          >
-            {themen.map((x) => (
-              <option key={x.id} value={x.id}>
-                {x.title}
-              </option>
-            ))}
-          </select>
+          <input
+            type="checkbox"
+            checked={textMode}
+            onChange={(e) => setTextMode(e.target.checked)}
+            className="size-5"
+          />
+          {t('sprechen.t2.textMode')}
         </label>
       </div>
 
-      {files.length === 0 && theme && <p className="text-muted">{t('sprechen.t2.noPhotos')}</p>}
-      <ul className={`grid gap-4 ${files.length > 1 ? 'md:grid-cols-2' : ''}`}>
-        {files.map((f, i) => {
-          const c = credit(f);
-          const person = names[i];
-          return (
-            <li
-              key={f}
-              className={`flex flex-col gap-2 rounded-card bg-surface p-3 shadow-card ${i === speaker % count ? 'outline-4 outline-accent' : ''}`}
-            >
-              {person && (
-                <p className="font-extrabold">{t('sprechen.t2.photoOf', { name: person })}</p>
-              )}
-              <Photo src={photoUrl(theme?.photoSet ?? '', f)} alt={theme?.title ?? ''} />
-              {c && (
-                <p className="text-caption text-muted">
-                  <a href={c.page} target="_blank" rel="noreferrer" className="underline">
-                    {t('sprechen.t2.credit', { author: c.author, source: c.source })}
-                  </a>
-                  {' · '}
-                  {t('sprechen.t2.license')}: {c.license.replace(/\s*\(.*\)$/, '')}
-                </p>
-              )}
-            </li>
-          );
-        })}
-      </ul>
+      {!textMode && files.length === 0 && theme && (
+        <p className="text-muted">{t('sprechen.t2.noPhotos')}</p>
+      )}
+      {!textMode && (
+        <ul className={`grid gap-4 ${files.length > 1 ? 'md:grid-cols-2' : ''}`}>
+          {files.map((f, i) => {
+            const c = credit(f);
+            const person = names[i];
+            return (
+              <li
+                key={f}
+                className={`flex flex-col gap-2 rounded-card bg-surface p-3 shadow-card ${i === speaker % count ? 'outline-4 outline-accent' : ''}`}
+              >
+                {person && (
+                  <p className="font-extrabold">{t('sprechen.t2.photoOf', { name: person })}</p>
+                )}
+                <Photo src={photoUrl(theme?.photoSet ?? '', f)} alt={theme?.title ?? ''} />
+                {c && (
+                  <p className="text-caption text-muted">
+                    <a href={c.page} target="_blank" rel="noreferrer" className="underline">
+                      {t('sprechen.t2.credit', { author: c.author, source: c.source })}
+                    </a>
+                    {' · '}
+                    {t('sprechen.t2.license')}: {c.license.replace(/\s*\(.*\)$/, '')}
+                  </p>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      )}
 
-      {theme && (
+      {(textMode || theme) && (
         <details open className="rounded-card bg-surface p-4 shadow-card">
           <summary className="cursor-pointer font-bold">{t('sprechen.t2.prompts')}</summary>
           <ul lang="de" dir="ltr" className="mt-2 list-disc ps-5 text-lead">
@@ -154,12 +204,16 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
               <li key={q}>{q}</li>
             ))}
           </ul>
-          <p className="mt-3 text-sm font-bold">{t('sprechen.t2.experience')}</p>
-          <ul lang="de" dir="ltr" className="list-disc ps-5 text-lead">
-            {theme.fragen.map((q) => (
-              <li key={q}>{q}</li>
-            ))}
-          </ul>
+          {!textMode && theme && (
+            <>
+              <p className="mt-3 text-sm font-bold">{t('sprechen.t2.experience')}</p>
+              <ul lang="de" dir="ltr" className="list-disc ps-5 text-lead">
+                {theme.fragen.map((q) => (
+                  <li key={q}>{q}</li>
+                ))}
+              </ul>
+            </>
+          )}
         </details>
       )}
 
@@ -182,7 +236,11 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
         part="teil2"
         resetKey={`${who ?? ''}:${speaker}:${names.join()}`}
         onStop={(seconds) =>
-          onLog({ names: who ? [who] : names, theme: theme?.title ?? '', seconds })
+          onLog({
+            names: who ? [who] : names,
+            theme: (textMode ? topic : theme?.title) ?? '',
+            seconds,
+          })
         }
       />
 
@@ -218,7 +276,24 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
           </ol>
         )}
       </section>
-      {set === undefined && theme && <p className="text-muted">{t('sprechen.t2.noPhotos')}</p>}
+      {editing && (
+        <Dialog
+          open
+          title={t('dlg.picTopicsTitle')}
+          hint={t('dlg.picTopicsHint')}
+          field={{ value: topics.join('\n'), label: t('dlg.picTopicsTitle'), multiline: true }}
+          okLabel={t('dlg.save')}
+          onClose={() => setEditing(false)}
+          onSubmit={(v) => {
+            setTextTopics(v.split(/\n+/));
+            setUsedTopics([]);
+            setEditing(false);
+          }}
+        />
+      )}
+      {!textMode && set === undefined && theme && (
+        <p className="text-muted">{t('sprechen.t2.noPhotos')}</p>
+      )}
     </div>
   );
 }
