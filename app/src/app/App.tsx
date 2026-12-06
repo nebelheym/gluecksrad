@@ -6,6 +6,7 @@ import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { prefs, type Scale } from '../lib/prefs';
+import { ShareImport } from './ShareImport';
 
 // Hash routes: GitHub Pages has no SPA fallback (docs/ARCHITECTURE.md §2).
 export function App() {
@@ -18,6 +19,7 @@ export function App() {
 
   return (
     <HashRouter>
+      <ShareImport />
       <Header scale={scale} onScaleChange={setScale} />
       <Routes>
         <Route path="/" element={<HomePage />} />
