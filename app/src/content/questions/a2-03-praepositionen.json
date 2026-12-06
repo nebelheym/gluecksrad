@@ -17,6 +17,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„stellen“ fragt „wohin?“. Dann steht der Akkusativ: auf den Tisch.",
         "ru": "stellen — wohin? → Akk.: den Tisch."
       },
       "explanationReviewed": [],
@@ -30,6 +31,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "Nach „mit“ steht immer der Dativ: mit dem Bus.",
         "ru": "mit всегда + Dat.: dem Bus."
       },
       "explanationReviewed": [],
@@ -43,6 +45,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "Es hat in der Vergangenheit begonnen und dauert noch an. Dafür nimmt man „seit“.",
         "ru": "Началось в прошлом и продолжается сейчас → seit."
       },
       "explanationReviewed": [],
@@ -56,6 +59,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "Der Urlaub kommt noch („nächste Woche“): sich freuen auf.",
         "ru": "Отпуск впереди («nächste Woche») → sich freuen auf."
       },
       "explanationReviewed": [],
@@ -69,6 +73,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„stehen“ fragt „wo?“. Dann steht der Dativ: auf dem Tisch.",
         "ru": "stehen — wo? → Dat.: dem Tisch."
       },
       "explanationReviewed": [],
@@ -82,6 +87,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„hängen“ (= es hängt) fragt „wo?“. Dann steht der Dativ: an der Wand.",
         "ru": "hängen = «висит» (wo?) → Dat., die Wand → der."
       },
       "explanationReviewed": [],
@@ -95,6 +101,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "Nach „für“ steht immer der Akkusativ: für den Chef.",
         "ru": "für всегда + Akk.: den Chef."
       },
       "explanationReviewed": [],
@@ -108,6 +115,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "Ein Zeitpunkt in der Vergangenheit (Perfekt): „vor drei Monaten“.",
         "ru": "Момент в прошлом + Perfekt → Vor."
       },
       "explanationReviewed": [],
@@ -121,6 +129,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„hängen“ (= ich hänge etwas auf) fragt „wohin?“. Dann steht der Akkusativ: an die Wand.",
         "ru": "hängen = «вешаю» (wohin?) → Akk.: die Wand."
       },
       "explanationReviewed": [],
@@ -134,6 +143,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "Das Geschenk ist schon da („Danke!“): sich freuen über.",
         "ru": "Подарок уже получен («Danke!») → sich freuen über."
       },
       "explanationReviewed": [],
@@ -147,6 +157,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "Zum Arzt gehen: zu + dem = zum. („beim“ antwortet auf „wo?“.)",
         "ru": "К врачу: zu + dem = zum (beim — это wo?)."
       },
       "explanationReviewed": [],
@@ -160,6 +171,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "„bis“ nennt das Ende: Der Kurs dauert bis 12 Uhr.",
         "ru": "До какого времени → bis."
       },
       "explanationReviewed": [],
@@ -173,6 +185,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„schlafen“ fragt „wo?“. Dann steht der Dativ: unter dem Bett.",
         "ru": "schlafen — wo? → Dat.: dem Bett."
       },
       "explanationReviewed": [],
@@ -186,6 +199,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "Das Verb braucht eine feste Präposition: sich interessieren für.",
         "ru": "sich interessieren für."
       },
       "explanationReviewed": [],
@@ -199,6 +213,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "„zu Hause“ heißt „wo?“ (daheim). „nach Hause“ heißt „wohin?“.",
         "ru": "zu Hause = дома, nach Hause = домой."
       },
       "explanationReviewed": [],
@@ -212,6 +227,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„legen“ fragt „wohin?“. Dann steht der Akkusativ: neben den Laptop.",
         "ru": "legen — wohin? → Akk.: den Laptop."
       },
       "explanationReviewed": [],
@@ -225,6 +241,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "„ab“ nennt einen Anfang in der Zukunft. „seit“ gibt es nur für die Vergangenheit.",
         "ru": "Начало в будущем → Ab; seit только для прошлого."
       },
       "explanationReviewed": [],
@@ -238,6 +255,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "Das Verb braucht eine feste Präposition mit Akkusativ: sich bewerben um eine Stelle.",
         "ru": "sich bewerben um + Akk.: eine Stelle."
       },
       "explanationReviewed": [],
@@ -251,6 +269,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„gehen“ fragt „wohin?“: in + das = ins.",
         "ru": "gehen — wohin? → in + das = ins."
       },
       "explanationReviewed": [],
@@ -264,6 +283,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "Nach „ohne“ steht der Akkusativ. Plural: ohne die Kinder.",
         "ru": "ohne + Akk., мн. ч. → die."
       },
       "explanationReviewed": [],
@@ -277,6 +297,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "„für“ nennt die Dauer („für zwei Wochen“). Wegen „morgen“ passt „vor“ nicht.",
         "ru": "На какой срок → für; «morgen» исключает vor."
       },
       "explanationReviewed": [],
@@ -290,6 +311,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„wo?“ + in + dem = im: im dritten Stock.",
         "ru": "Где живу → in + dem = im."
       },
       "explanationReviewed": [],
@@ -303,6 +325,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "sich treffen mit + Dativ. „die Freundin“ wird zu „meiner Freundin“.",
         "ru": "sich treffen mit + Dat., ж. р. → meiner."
       },
       "explanationReviewed": [],
@@ -316,6 +339,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "zu + der = zur: zur Post.",
         "ru": "zu + der Post = zur."
       },
       "explanationReviewed": [],
@@ -329,6 +353,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "Ein Zeitpunkt in der Vergangenheit („vor einer Stunde“).",
         "ru": "Момент в прошлом (час назад) → vor."
       },
       "explanationReviewed": [],
@@ -342,6 +367,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„stehen“ fragt „wo?“. Dann steht der Dativ: zwischen dem Sofa.",
         "ru": "stehen — wo? → Dat., das Sofa → dem."
       },
       "explanationReviewed": [],
@@ -355,6 +381,7 @@
       "timeLimit": 20,
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
+        "de": "Nach „durch“ steht der Akkusativ: durch den Park.",
         "ru": "durch + Akk., der Park → den."
       },
       "explanationReviewed": [],
@@ -368,6 +395,7 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
+        "de": "„bis“ nennt die Grenze: Ich bleibe bis Sonntag.",
         "ru": "Граница: остаюсь до воскресенья → bis."
       },
       "explanationReviewed": [],
@@ -381,6 +409,7 @@
       "timeLimit": 20,
       "topic": "Verben mit Präposition",
       "explanation": {
+        "de": "Das Verb braucht eine feste Präposition mit Akkusativ: sich unterhalten über.",
         "ru": "sich unterhalten über + Akk."
       },
       "explanationReviewed": [],
@@ -394,6 +423,7 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
+        "de": "„sein“ fragt „wo?“. Dann steht der Dativ: vor der Bank.",
         "ru": "sein — wo? → Dat., die Bank → der."
       },
       "explanationReviewed": [],
