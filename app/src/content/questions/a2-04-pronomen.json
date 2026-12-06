@@ -1,0 +1,403 @@
+{
+  "id": "a2-04",
+  "number": 4,
+  "level": "A2",
+  "version": 1,
+  "title": "Pronomen: Personal, einer/keiner, Relativ",
+  "description": "Personalpronomen im Akk./Dat., einer/keiner/welche, Relativpronomen, jemand/niemand/etwas/nichts/alles. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": "2026-12-04",
+  "questions": [
+    {
+      "id": "a2-04-01",
+      "text": "Du hast Geburtstag. Ich schenke ___ ein Buch.",
+      "answers": ["dir", "dich", "du", "dein"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "schenken: кому? → Dat., на «du» → dir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-02",
+      "text": "Hast du einen Stift? – Nein, ich habe ___.",
+      "answers": ["keiner", "keinen", "keins", "keine"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "der Stift, Akk. → keinen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-03",
+      "text": "Das ist der Mann, mit ___ ich gesprochen habe.",
+      "answers": ["den", "der", "dem", "denen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "mit + Dat., der Mann → dem."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-04",
+      "text": "Ist ___ zu Hause? – Nein, niemand.",
+      "answers": ["niemand", "etwas", "nichts", "jemand"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "jemand/niemand/etwas/nichts/alles",
+      "explanation": {
+        "ru": "Спрашиваем «кто-нибудь?» (ответ niemand) → jemand."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-05",
+      "text": "Wo ist Peter? – Ich sehe ___ nicht.",
+      "answers": ["ihm", "ihn", "er", "sein"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "sehen + Akk., Peter → ihn."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-06",
+      "text": "Das ist die Wohnung, ___ ich mieten möchte.",
+      "answers": ["die", "der", "den", "denen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "mieten + Akk., die Wohnung → die."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-07",
+      "text": "Ich brauche ein Handy. – Hier liegt ___.",
+      "answers": ["einer", "eine", "einen", "eins"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "das Handy, Nom., без существительного → eins."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-08",
+      "text": "Hilfst du ___? – Ja, ich helfe dir.",
+      "answers": ["mich", "ich", "mir", "mein"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "helfen + Dat.; ответ «ich helfe dir» → спрашивающий о себе: mir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-09",
+      "text": "Wo ist das Buch, ___ auf dem Tisch lag?",
+      "answers": ["den", "dem", "das", "der"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "Подлежащее (Nom.), das Buch → das."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-10",
+      "text": "Ich habe Hunger, aber im Kühlschrank ist ___.",
+      "answers": ["etwas", "alles", "niemand", "nichts"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "jemand/niemand/etwas/nichts/alles",
+      "explanation": {
+        "ru": "Голоден, а в холодильнике пусто → nichts (niemand — только о людях)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-11",
+      "text": "Gibt es hier eine Bank? – Ja, dort ist ___.",
+      "answers": ["eine", "einer", "eins", "einen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "die Bank, Nom. → eine."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-12",
+      "text": "Frau Klein, kann ich ___ helfen?",
+      "answers": ["Sie", "Ihnen", "ihr", "Ihr"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "helfen + Dat., вежливо к Frau Klein → Ihnen."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-13",
+      "text": "Das sind die Kollegen, mit ___ ich arbeite.",
+      "answers": ["den", "die", "dem", "denen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "Dat. мн. ч. относительного местоимения → denen, не den."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-14",
+      "text": "Maria hat Geburtstag. Wir gratulieren ___.",
+      "answers": ["sie", "ihm", "ihr", "ihn"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "gratulieren + Dat., Maria → ihr."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-15",
+      "text": "Ich brauche Briefmarken. – Ich habe ___. Hier, bitte!",
+      "answers": ["keine", "welche", "eins", "einen"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "«Какие-то» во мн. ч.; «Hier, bitte!» исключает keine → welche."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-16",
+      "text": "Der Bus, ___ jetzt kommt, fährt zum Bahnhof.",
+      "answers": ["der", "den", "dem", "die"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "der Bus, подлежащее (Nom.) → der."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-17",
+      "text": "Möchtest du ___ trinken? – Ja, einen Kaffee.",
+      "answers": ["nichts", "etwas", "jemand", "alles"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "jemand/niemand/etwas/nichts/alles",
+      "explanation": {
+        "ru": "«Что-нибудь» выпить → etwas."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-18",
+      "text": "Kinder, ich rufe ___ morgen an.",
+      "answers": ["euch", "ihr", "uns", "dich"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "anrufen + Akk., к нескольким на «ihr» → euch."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-19",
+      "text": "Kennst du den Arzt, ___ ich morgen besuche?",
+      "answers": ["der", "dem", "die", "den"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "besuchen + Akk., der Arzt; подлежащее — ich → den."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-20",
+      "text": "Ist hier ein Arzt? – Nein, hier ist ___.",
+      "answers": ["keinen", "keins", "keiner", "keine"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "der Arzt, Nom. → keiner."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-21",
+      "text": "Das ist das Auto von Herrn Braun. Es gehört ___.",
+      "answers": ["ihm", "ihn", "er", "sein"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "gehören + Dat., Herr Braun → ihm."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-22",
+      "text": "Die Frau, ___ ich geholfen habe, wohnt hier.",
+      "answers": ["die", "der", "den", "denen"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "helfen + Dat., die Frau → der."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-23",
+      "text": "Danke, jetzt ist ___ klar!",
+      "answers": ["nichts", "niemand", "alles", "jemand"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "jemand/niemand/etwas/nichts/alles",
+      "explanation": {
+        "ru": "«Теперь всё ясно» → alles."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-24",
+      "text": "Hast du ein Fahrrad? – Nein, ich habe ___.",
+      "answers": ["keine", "keinen", "keiner", "keins"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "das Fahrrad, Akk. → keins."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-25",
+      "text": "Den Schlüssel? Ich gebe ___ dir morgen.",
+      "answers": ["ihn", "ihm", "er", "es"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "der Schlüssel, Akk.; два местоимения: Akk. перед Dat. → ihn dir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-26",
+      "text": "Das ist das Formular, ___ du ausfüllen musst.",
+      "answers": ["dem", "den", "der", "das"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "ausfüllen + Akk., das Formular → das."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-27",
+      "text": "Ich suche einen Parkplatz. – Da vorne ist ___.",
+      "answers": ["einen", "einer", "eins", "eine"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "einer/keiner/welche",
+      "explanation": {
+        "ru": "der Parkplatz, Nom. (da ist …) → einer."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-28",
+      "text": "Wir haben Fragen. Können Sie ___ helfen?",
+      "answers": ["euch", "wir", "uns", "unser"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Personalpronomen",
+      "explanation": {
+        "ru": "helfen + Dat., «мы» → uns."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-29",
+      "text": "Die Kinder, ___ im Park spielen, sind laut.",
+      "answers": ["die", "denen", "den", "der"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Relativpronomen",
+      "explanation": {
+        "ru": "Подлежащее во мн. ч. (Nom.) → die."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-04-30",
+      "text": "Ich rufe an, aber ___ antwortet.",
+      "answers": ["jemand", "niemand", "nichts", "etwas"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "jemand/niemand/etwas/nichts/alles",
+      "explanation": {
+        "ru": "Звоню, а никто не отвечает → niemand."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}
