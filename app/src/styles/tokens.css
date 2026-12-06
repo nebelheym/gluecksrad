@@ -17,3 +17,12 @@
 :root[data-scale="projector"] {
   --root-font-size: 131.25%; /* 21 px root */
 }
+
+/* Wheel (canvas cannot use utility classes: it reads these variables) */
+:root {
+  --color-wheel-rim: #2b2118;
+  --color-wheel-rim-stroke: #6b5b4b;
+  --color-wheel-hub: #1c1510;
+  --color-wheel-text: #fdf6ec;
+  --color-wheel-text-muted: #cdbfae;
+}
