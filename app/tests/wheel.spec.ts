@@ -106,3 +106,35 @@ test('backup file: save and load classes again', async ({ page }) => {
   await page.getByTestId('backup-file').setInputFiles(path);
   await expect(page.getByText('1 Klasse(n) aus der Sicherung geladen.')).toBeVisible();
 });
+
+test('share a class by link and import it (plain and with password)', async ({ page, context }) => {
+  await page.goto('./#/wheel');
+  await page.getByRole('button', { name: /Klasse teilen/ }).click();
+  await page.getByRole('button', { name: 'Link erstellen' }).click();
+  const link = await page.locator('dialog textarea').inputValue();
+  expect(link).toContain('#c=');
+  await page.getByRole('button', { name: 'OK' }).click();
+
+  const other = await context.newPage();
+  await other.goto(link);
+  await expect(other.getByText(/wird als neue Klasse hinzugefügt/)).toBeVisible();
+  await other.getByRole('button', { name: 'Importieren', exact: true }).click();
+  await expect(other.getByText(/importiert\./)).toBeVisible();
+  expect(other.url()).toContain('#/wheel');
+
+  // with a password
+  await page.getByRole('button', { name: /Klasse teilen/ }).click();
+  await page.locator('dialog input').fill('geheim');
+  await page.getByRole('button', { name: 'Link erstellen' }).click();
+  const enc = await page.locator('dialog textarea').inputValue();
+  expect(enc).toContain('#e=');
+  await page.getByRole('button', { name: 'OK' }).click();
+  const third = await context.newPage();
+  await third.goto(enc);
+  await third.locator('dialog input').fill('falsch');
+  await third.getByRole('button', { name: 'OK' }).click();
+  await expect(third.getByText(/Falsches Passwort/)).toBeVisible();
+  await third.locator('dialog input').fill('geheim');
+  await third.getByRole('button', { name: 'OK' }).click();
+  await expect(third.getByText(/wird als neue Klasse hinzugefügt/)).toBeVisible();
+});

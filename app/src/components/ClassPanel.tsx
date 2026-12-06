@@ -1,10 +1,20 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { exportClasses, parseBackup } from '../data/backup';
+import { buildShareLink, shareSupported } from '../data/share';
 import { MAX_CLASSES, MAX_STUDENTS, useStore } from '../data/store';
 import { Dialog } from './Dialog';
 
-type Dlg = 'new' | 'rename' | 'delete' | 'reimport' | 'paste' | { rename: string } | null;
+type Dlg =
+  | 'new'
+  | 'rename'
+  | 'delete'
+  | 'reimport'
+  | 'paste'
+  | 'share'
+  | { link: string }
+  | { rename: string }
+  | null;
 
 interface Props {
   /** called after the active class was switched or replaced by a re-import */
@@ -193,6 +203,14 @@ export function ClassPanel({ onChange }: Props) {
           >
             {t('data.import')}
           </button>
+          <button
+            type="button"
+            onClick={() => setDlg('share')}
+            title={t('class.share')}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            🔗 {t('class.share')}
+          </button>
           <input
             ref={file}
             type="file"
@@ -263,7 +281,7 @@ export function ClassPanel({ onChange }: Props) {
           }}
         />
       )}
-      {typeof dlg === 'object' && dlg !== null && (
+      {typeof dlg === 'object' && dlg !== null && 'rename' in dlg && (
         <Dialog
           open
           title={t('dlg.renameStudent')}
@@ -278,6 +296,44 @@ export function ClassPanel({ onChange }: Props) {
             if (s.renameStudent(dlg.rename, v)) setMessage(t('toast.renamed'));
             setDlg(null);
           }}
+        />
+      )}
+      {dlg === 'share' && (
+        <Dialog
+          open
+          title={t('dlg.shareTitle')}
+          hint={t('dlg.shareHint')}
+          field={{ value: '', label: t('dlg.pwTitle'), password: true }}
+          okLabel={t('dlg.shareCreate')}
+          onClose={() => setDlg(null)}
+          onSubmit={(pw) => {
+            if (!shareSupported()) {
+              setMessage(t('toast.shareBad'));
+              setDlg(null);
+              return;
+            }
+            const base = `${location.origin}${location.pathname}`;
+            void buildShareLink(cls, base, pw).then(async (link) => {
+              try {
+                await navigator.clipboard.writeText(link);
+                setMessage(t('toast.shareCopied'));
+              } catch {
+                /* the person copies it from the next dialog */
+              }
+              setDlg({ link });
+            });
+          }}
+        />
+      )}
+      {typeof dlg === 'object' && dlg !== null && 'link' in dlg && (
+        <Dialog
+          open
+          title={t('dlg.shareLinkTitle')}
+          hint={t('dlg.shareLinkHint')}
+          field={{ value: dlg.link, label: t('dlg.shareLinkTitle'), multiline: true }}
+          okLabel={t('dlg.ok')}
+          onClose={() => setDlg(null)}
+          onSubmit={() => setDlg(null)}
         />
       )}
       {dlg === 'delete' && (

@@ -6,7 +6,13 @@ interface Props {
   title: string;
   hint?: string;
   /** when set, shows a text field with this initial value and returns its content */
-  field?: { value: string; label: string; multiline?: boolean };
+  field?: {
+    value: string;
+    label: string;
+    multiline?: boolean;
+    password?: boolean;
+    optional?: boolean;
+  };
   okLabel: string;
   danger?: boolean;
   onClose: () => void;
@@ -56,13 +62,15 @@ export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onS
                 id={fieldId}
                 defaultValue={field.value}
                 rows={8}
-                maxLength={5000}
+                maxLength={20000}
                 className="rounded-button border border-field-border bg-bg px-3 py-2"
               />
             ) : (
               <input
                 ref={input}
                 id={fieldId}
+                type={field.password ? 'password' : 'text'}
+                autoComplete="off"
                 defaultValue={field.value}
                 maxLength={40}
                 className="rounded-button border border-field-border bg-bg px-3 py-2"
