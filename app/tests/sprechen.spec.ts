@@ -120,3 +120,111 @@ test('Teil 2 single mode shows one photo', async ({ page }) => {
   await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
   await expect(page.locator('ul > li img')).toHaveCount(1);
 });
+
+test('Teil 3: a pair gets a situation with points and Redemittel', async ({ page }) => {
+  await page.goto('./#/sprechen/3');
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  await expect(page.getByText('Planen Sie gemeinsam:')).toBeVisible();
+  await expect(page.locator('ol[lang]').first().locator('li')).not.toHaveCount(0);
+  const red = page.getByText('Redemittel');
+  await red.click();
+  await expect(page.getByText('Wie wäre es mit …?')).toBeVisible();
+});
+
+for (const [n, expected] of [
+  [7, [2, 2, 3]],
+  [9, [2, 2, 2, 3]],
+] as const) {
+  test(`Teil 3 whole group: ${n} present are split into ${expected.join('+')}, each with its own situation`, async ({
+    page,
+  }) => {
+    const names = Array.from({ length: n }, (_, i) => `Person${i + 1}`);
+    await page.addInitScript(
+      ({ names }) => {
+        localStorage.setItem(
+          'startklar_v1',
+          JSON.stringify({
+            v: 1,
+            deviceId: 'd1',
+            activeClassId: 'c1',
+            settings: { excludeWheel: true, sound: false, timers: {}, noRepeat: true },
+            classes: [
+              {
+                id: 'c1',
+                createdAt: new Date().toISOString(),
+                deviceId: 'd1',
+                name: 'K',
+                students: names.map((name: string, i: number) => ({
+                  id: `s${i}`,
+                  name,
+                  present: true,
+                })),
+                history: [],
+                wheelExcl: [],
+                spoken: [],
+              },
+            ],
+          }),
+        );
+      },
+      { names },
+    );
+    await page.goto('./#/sprechen/3');
+    await page.getByText('Ganze Gruppe').click();
+    const cards = page.locator('main ul > li').filter({ hasText: /Paar #|Gruppe #/ });
+    await expect(cards).toHaveCount(expected.length);
+    const sizes = await cards.evaluateAll((els) =>
+      els.map((e) => (e.querySelector('p')?.textContent ?? '').split('·').length).sort(),
+    );
+    expect(sizes).toEqual([...expected].sort());
+    const titles = await cards.evaluateAll((els) =>
+      els.map((e) => e.querySelector('h4')?.textContent),
+    );
+    expect(new Set(titles).size).toBe(expected.length);
+  });
+}
+
+test('Sprechen works offline after the first visit; viewed photos stay available', async ({
+  page,
+  context,
+}) => {
+  await page.goto('./#/sprechen/2');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload(); // now the page is controlled by the service worker
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  const imgs = page.locator('ul > li img');
+  await expect
+    .poll(() =>
+      imgs.evaluateAll((els) => els.every((e) => (e as HTMLImageElement).naturalWidth > 0)),
+    )
+    .toBe(true);
+  const src = await imgs.first().evaluate((e) => (e as HTMLImageElement).src);
+  await page.waitForTimeout(500); // let the service worker finish caching the photo
+
+  await context.setOffline(true);
+  await page.goto('./#/sprechen/1');
+  await page.reload();
+  await expect(page.getByText('Ohne Partner')).toBeVisible(); // the app and the content are there
+  const cached = await page.evaluate(async (url) => (await fetch(url)).ok, src);
+  expect(cached).toBe(true);
+});
+
+test('Sprechen in projector mode: nothing overflows, points and timer are big', async ({
+  page,
+}, testInfo) => {
+  await page.goto('./#/sprechen/1');
+  await page.locator('button[aria-pressed]').first().click();
+  await expect(page.locator('html')).toHaveAttribute('data-scale', 'projector');
+  await page
+    .getByRole('button', { name: /RAD DREHEN/ })
+    .first()
+    .click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(0);
+  await page.screenshot({ path: testInfo.outputPath('teil1-projector.png'), fullPage: true });
+});

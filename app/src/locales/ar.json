@@ -245,5 +245,10 @@
   "sprechen.log": "نتائج هذه الجلسة",
   "sprechen.logEmpty": "لم يُحفظ شيء بعد. عند «إيقاف» تُسجَّل المدة مع الأسماء والموضوع.",
   "sprechen.logCopy": "نسخ",
-  "sprechen.logClear": "إفراغ القائمة"
+  "sprechen.logClear": "إفراغ القائمة",
+  "sprechen.t3.redemittel": "عبارات مفيدة",
+  "sprechen.t3.newSituation": "موقف جديد",
+  "sprechen.t3.pickSituation": "اختر موقفًا",
+  "sprechen.t3.points": "خططوا معًا:",
+  "sprechen.t3.shuffle": "إعادة الخلط"
 }

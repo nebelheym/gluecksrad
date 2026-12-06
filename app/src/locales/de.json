@@ -245,5 +245,10 @@
   "sprechen.log": "Ergebnisse dieser Sitzung",
   "sprechen.logEmpty": "Noch nichts gespeichert. Mit „Stopp“ wird die Zeit mit Namen und Thema notiert.",
   "sprechen.logCopy": "Kopieren",
-  "sprechen.logClear": "Liste leeren"
+  "sprechen.logClear": "Liste leeren",
+  "sprechen.t3.redemittel": "Redemittel",
+  "sprechen.t3.newSituation": "Neue Situation",
+  "sprechen.t3.pickSituation": "Situation wählen",
+  "sprechen.t3.points": "Planen Sie gemeinsam:",
+  "sprechen.t3.shuffle": "Neu mischen"
 }

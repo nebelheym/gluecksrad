@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  assignSituations,
   candidates,
   drawFromBag,
   formPairs,
@@ -112,4 +113,18 @@ describe('pickPhotos (Teil 2, SPK-03)', () => {
   });
   it('a theme with one photo gives one photo', () =>
     expect(pickPhotos(['only.jpg'], 2, [], lcg(1))).toEqual(['only.jpg']));
+});
+
+describe('assignSituations (Teil 3 whole group)', () => {
+  const sit = Array.from({ length: 15 }, (_, i) => `t3-${i}`);
+  it('every group gets its own situation', () => {
+    const a = assignSituations(sit, 4, lcg(11));
+    expect(a).toHaveLength(4);
+    expect(new Set(a).size).toBe(4);
+  });
+  it('refills when there are more groups than situations', () => {
+    const a = assignSituations(['x', 'y'], 5, lcg(2));
+    expect(a).toHaveLength(5);
+    expect(new Set(a.slice(0, 2)).size).toBe(2);
+  });
 });

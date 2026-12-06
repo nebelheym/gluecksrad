@@ -245,5 +245,10 @@
   "sprechen.log": "Resultados de esta sesión",
   "sprechen.logEmpty": "Todavía no se ha guardado nada. «Parar» anota el tiempo con los nombres y el tema.",
   "sprechen.logCopy": "Copiar",
-  "sprechen.logClear": "Vaciar lista"
+  "sprechen.logClear": "Vaciar lista",
+  "sprechen.t3.redemittel": "Frases útiles",
+  "sprechen.t3.newSituation": "Nueva situación",
+  "sprechen.t3.pickSituation": "Elegir situación",
+  "sprechen.t3.points": "Planificad juntos:",
+  "sprechen.t3.shuffle": "Mezclar de nuevo"
 }
