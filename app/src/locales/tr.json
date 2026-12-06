@@ -191,5 +191,9 @@
   "home.soon": "Yakında",
   "nav.home": "Ana sayfa",
   "nav.language": "Dil",
-  "nav.projector": "Projeksiyon modu"
+  "nav.projector": "Projeksiyon modu",
+  "data.reimport": "Glücksrad’dan yeniden içe aktar",
+  "dlg.reimportHint": "Buradaki sınıfları eski sitenin (Glücksrad) verileriyle değiştirir. Eski site değişmez.",
+  "toast.reimported": "Veriler Glücksrad’dan içe aktarıldı.",
+  "toast.reimportNone": "Eski sitede veri bulunamadı."
 }

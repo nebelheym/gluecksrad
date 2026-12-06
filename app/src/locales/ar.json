@@ -191,5 +191,9 @@
   "home.soon": "قريبًا",
   "nav.home": "الرئيسية",
   "nav.language": "اللغة",
-  "nav.projector": "وضع جهاز العرض"
+  "nav.projector": "وضع جهاز العرض",
+  "data.reimport": "استيراد من جديد من Glücksrad",
+  "dlg.reimportHint": "يستبدل الصفوف هنا ببيانات الموقع القديم (Glücksrad). يبقى الموقع القديم دون تغيير.",
+  "toast.reimported": "تم استيراد البيانات من Glücksrad.",
+  "toast.reimportNone": "لم يُعثر على بيانات في الموقع القديم."
 }

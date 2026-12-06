@@ -191,5 +191,9 @@
   "home.soon": "Kommt bald",
   "nav.home": "Startseite",
   "nav.language": "Sprache",
-  "nav.projector": "Beamer-Modus"
+  "nav.projector": "Beamer-Modus",
+  "data.reimport": "Aus Glücksrad neu importieren",
+  "dlg.reimportHint": "Ersetzt die Klassen hier durch die Daten der alten Seite (Glücksrad). Die alte Seite bleibt unverändert.",
+  "toast.reimported": "Daten aus Glücksrad importiert.",
+  "toast.reimportNone": "Auf der alten Seite wurden keine Daten gefunden."
 }

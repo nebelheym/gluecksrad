@@ -191,5 +191,9 @@
   "home.soon": "Скоро",
   "nav.home": "Главная",
   "nav.language": "Язык",
-  "nav.projector": "Режим проектора"
+  "nav.projector": "Режим проектора",
+  "data.reimport": "Импортировать заново из Glücksrad",
+  "dlg.reimportHint": "Заменит классы здесь данными старого сайта (Glücksrad). Старый сайт не изменится.",
+  "toast.reimported": "Данные из Glücksrad импортированы.",
+  "toast.reimportNone": "На старом сайте данных не найдено."
 }
