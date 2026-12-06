@@ -69,9 +69,28 @@ jobs:
       - name: Add photos to /next/
         if: steps.download.outcome == 'success'
         run: cp -r images _site/next/images
-      - name: Report skipped /next/
+      - name: Remember this green build of /next/
+        if: steps.download.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: _site/next
+          key: next-green-${{ github.sha }}
+      - name: Checks failed - reuse /next/ from the last green build
+        id: fallback
         if: steps.download.outcome != 'success'
-        run: echo "::warning::app checks failed - only the old site is published, /next/ is skipped"
+        uses: actions/cache/restore@v4
+        with:
+          path: _site/next
+          key: next-green-none
+          restore-keys: next-green-
+      - name: Report /next/ state
+        if: steps.download.outcome != 'success'
+        run: |
+          if [ "${{ steps.fallback.outputs.cache-hit }}" = "" ] && [ ! -d _site/next ]; then
+            echo "::warning::app checks failed and no green build exists - /next/ is not published"
+          else
+            echo "::warning::app checks failed - /next/ is taken from the last green build"
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
