@@ -2,7 +2,7 @@
 
 ## Design und Maskottchen / Design and mascot
 
-Visueller Stil und Maskottchen (Büffel) stammen aus dem Projekt Büffel (https://github.com/hatnerz/project-deutsch) und werden mit Erlaubnis des Autors verwendet. Visual style and mascot (buffalo) are from the Büffel project, used with the author's permission.
+Die Struktur der Design-Tokens (Radien, Schatten, Schriftskala, Abstände) und das Büffel-Maskottchen (nur neben dem Link zu Büffel) stammen aus dem Projekt Büffel (https://github.com/hatnerz/project-deutsch) und werden mit Erlaubnis des Autors verwendet. Farben und das Fuchs-Maskottchen Flinki sind eigene Arbeit (MIT). The design-token structure and the buffalo mascot (only next to the Büffel link) are from the Büffel project, used with the author's permission; colours and the Flinki fox are our own (MIT).
 
 Dateien / Files: `app/src/styles/buffel/`, `app/public/buffel/` — Lizenz / License: PolyForm Noncommercial 1.0.0, siehe / see `THIRD_PARTY_NOTICES.md`.
 
