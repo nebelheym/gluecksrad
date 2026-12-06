@@ -284,5 +284,10 @@
   "uben.data.wipeHint": "Üben’deki ilerleme ve tüm ayarlar silinir. Bu geri alınamaz.",
   "uben.data.wipeOk": "Hepsini sil",
   "uben.data.iosHint": "iPhone: “Paylaş”a, sonra “Ana Ekrana Ekle”ye dokun. Aksi halde Safari ilerlemeni 7 gün sonra silebilir.",
-  "motion.full": "Her zaman tam animasyon"
+  "motion.full": "Her zaman tam animasyon",
+  "desc.tip.prep": "Anahtar kelimeleri topla: yer, kişiler, eylem, duygular, kendi görüşün.",
+  "desc.tip.red": "Önce anlat: Burası neresi? Kimler görünüyor? Ön planda ve arka planda ne var?",
+  "desc.tip.yellow": "Şimdi: Ne oluyor? Neden? Tahminlerini söyle: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
+  "desc.tip.green": "Şimdi: Görüşün ve kendi deneyimlerin – ve kısa bir sonuç.",
+  "desc.tip.over": "Lütfen bitir: „Zusammenfassend kann man sagen, dass …“"
 }

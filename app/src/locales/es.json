@@ -284,5 +284,10 @@
   "uben.data.wipeHint": "Se borrarán el progreso en Üben y todos los ajustes. No se puede deshacer.",
   "uben.data.wipeOk": "Borrar todo",
   "uben.data.iosHint": "iPhone: toca «Compartir» y luego «Añadir a pantalla de inicio». Si no, Safari puede borrar tu progreso tras 7 días.",
-  "motion.full": "Animación siempre completa"
+  "motion.full": "Animación siempre completa",
+  "desc.tip.prep": "Reúne palabras clave: lugar, personas, acción, sentimientos, tu propia opinión.",
+  "desc.tip.red": "Describe primero: ¿Dónde es? ¿Quién se ve? ¿Qué hay en primer plano y al fondo?",
+  "desc.tip.yellow": "Ahora: ¿Qué está pasando? ¿Por qué? Di tus suposiciones: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
+  "desc.tip.green": "Ahora: tu opinión y tus propias experiencias – y una breve conclusión.",
+  "desc.tip.over": "Por favor, termina: „Zusammenfassend kann man sagen, dass …“"
 }

@@ -103,6 +103,7 @@ test('Teil 2: a pair gets two different photos of one theme; photos load; timer 
 
   // stopping the timer writes the session log
   await page.keyboard.press('Space');
+  await expect(page.getByTestId('zone-tip')).toContainText('Beschreibe zuerst');
   await page.waitForTimeout(1200);
   await page.getByRole('button', { name: 'Stopp' }).click();
   await expect(

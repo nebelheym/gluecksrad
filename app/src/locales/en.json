@@ -284,5 +284,10 @@
   "uben.data.wipeHint": "Your progress in Üben and all settings will be deleted. This cannot be undone.",
   "uben.data.wipeOk": "Delete everything",
   "uben.data.iosHint": "iPhone: tap “Share”, then “Add to Home Screen”. Otherwise Safari may delete your progress after 7 days.",
-  "motion.full": "Always full animation"
+  "motion.full": "Always full animation",
+  "desc.tip.prep": "Collect keywords: place, people, action, feelings, your own opinion.",
+  "desc.tip.red": "Describe first: Where is this? Who can be seen? What is in the foreground and in the background?",
+  "desc.tip.yellow": "Now: What is happening? Why? Say your guesses: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
+  "desc.tip.green": "Now: your opinion and your own experiences – and a short conclusion.",
+  "desc.tip.over": "Please wrap up: „Zusammenfassend kann man sagen, dass …“"
 }
