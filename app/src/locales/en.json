@@ -245,5 +245,10 @@
   "sprechen.log": "Results of this session",
   "sprechen.logEmpty": "Nothing saved yet. “Stop” notes the time with names and theme.",
   "sprechen.logCopy": "Copy",
-  "sprechen.logClear": "Clear list"
+  "sprechen.logClear": "Clear list",
+  "sprechen.t3.redemittel": "Useful phrases",
+  "sprechen.t3.newSituation": "New situation",
+  "sprechen.t3.pickSituation": "Choose a situation",
+  "sprechen.t3.points": "Plan together:",
+  "sprechen.t3.shuffle": "Shuffle again"
 }

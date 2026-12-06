@@ -84,3 +84,16 @@ export function pickPhotos(
   const pool = fresh.length >= count ? fresh : [...files];
   return shuffle(pool, int).slice(0, Math.min(count, pool.length));
 }
+
+/** `count` situations for `count` groups: all different while there are enough, then it refills (SPK-04). */
+export function assignSituations(ids: readonly string[], count: number, int: Rng): string[] {
+  const out: string[] = [];
+  let used: string[] = [];
+  for (let i = 0; i < count; i++) {
+    const r = drawFromBag(ids, used, int);
+    if (!r) break;
+    used = r.used;
+    out.push(r.item);
+  }
+  return out;
+}

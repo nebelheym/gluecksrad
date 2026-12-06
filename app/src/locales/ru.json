@@ -245,5 +245,10 @@
   "sprechen.log": "Результаты этого занятия",
   "sprechen.logEmpty": "Пока ничего не сохранено. По кнопке «Стоп» записывается время с именами и темой.",
   "sprechen.logCopy": "Копировать",
-  "sprechen.logClear": "Очистить список"
+  "sprechen.logClear": "Очистить список",
+  "sprechen.t3.redemittel": "Полезные фразы",
+  "sprechen.t3.newSituation": "Новая ситуация",
+  "sprechen.t3.pickSituation": "Выбрать ситуацию",
+  "sprechen.t3.points": "Спланируйте вместе:",
+  "sprechen.t3.shuffle": "Перемешать заново"
 }

@@ -245,5 +245,10 @@
   "sprechen.log": "Bu oturumun sonuçları",
   "sprechen.logEmpty": "Henüz bir şey kaydedilmedi. „Dur“ süreyi adlar ve konuyla birlikte not eder.",
   "sprechen.logCopy": "Kopyala",
-  "sprechen.logClear": "Listeyi boşalt"
+  "sprechen.logClear": "Listeyi boşalt",
+  "sprechen.t3.redemittel": "Kullanışlı kalıplar",
+  "sprechen.t3.newSituation": "Yeni durum",
+  "sprechen.t3.pickSituation": "Durum seç",
+  "sprechen.t3.points": "Birlikte planlayın:",
+  "sprechen.t3.shuffle": "Yeniden karıştır"
 }
