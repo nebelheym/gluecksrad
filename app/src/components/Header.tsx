@@ -31,7 +31,7 @@ export function Header({ scale, onScaleChange }: Props) {
         aria-label={t('nav.home')}
       >
         <Mascot size={32} />
-        Startklar
+        Flinki
       </Link>
       <div className="flex items-center gap-3">
         <button

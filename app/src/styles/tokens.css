@@ -13,9 +13,49 @@
   --color-wheel-text-muted: #e2dcf7; /* field-border */
 }
 
+/* Flinki palette: orange accent, warm neutrals. The token names and structure are Büffel's; only the values
+   differ. Tailwind utilities read these variables, so this block (loaded after buffel/styles.css) wins.
+   Contrast (WCAG AA) is checked by src/styles/contrast.test.ts, normal and projector mode separately. */
+:root {
+  --color-bg: #fbf6f0;
+  --color-surface: #ffffff;
+  --color-divider: #f3ebe1;
+  --color-field-border: #e8dccb;
+
+  --color-accent: #c2410c;
+  --color-accent-2: #e8590c;
+  --color-accent-soft: #ffede0;
+
+  --color-ink: #2b2118;
+  --color-ink-2: #5a4a3c;
+  --color-muted: #756555;
+
+  --color-prefix: #c2410c;
+  --color-highlight: #ffe3a3;
+  --color-pl: #a65800;
+
+  --color-hard: #a8520c;
+  --color-good: #17773f;
+
+  --color-status-new: #cdbfae;
+  --color-status-learning: #c2410c;
+
+  --color-label: #5e4f3f;
+  --color-label-bg: #ffede0;
+  --color-stripe-neutral: #e8dccb;
+
+  --shadow-card: 0 2px 12px rgba(60, 35, 10, 0.07);
+  --shadow-accent: 0 6px 16px rgba(194, 65, 12, 0.3);
+}
+
 /* Projector mode: one large scale for the whole interface (teacher on the big screen). */
 :root[data-scale="projector"] {
   --root-font-size: 131.25%; /* 21 px root */
+
+  /* a beamer washes colours out: secondary text gets darker */
+  --color-ink-2: #46382c;
+  --color-muted: #5f5142;
+  --color-label: #4a3d30;
 }
 
 /* Wheel (canvas cannot use utility classes: it reads these variables) */
