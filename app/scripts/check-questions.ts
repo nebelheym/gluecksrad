@@ -47,7 +47,12 @@ for (const f of readdirSync(hoerenDir).filter(
   shapeErrors += errs.length;
   if (!errs.length) hoeren.push(raw);
 }
-const hoerenIssues = hoeren.flatMap((s, i) => checkHoeren(s, i === 0 ? audioFiles : undefined));
+const hoerenIssues = hoeren.flatMap((s) =>
+  checkHoeren(
+    s,
+    audioFiles.filter((f) => f.startsWith(`${s.id}-`)),
+  ),
+);
 const issues = [...checkAll(sets, lock), ...lesen.flatMap((s) => checkLesen(s)), ...hoerenIssues];
 const errors = issues.filter((i) => i.level === 'error');
 const warnings = issues.filter((i) => i.level === 'warning');

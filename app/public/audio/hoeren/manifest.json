@@ -1,0 +1,142 @@
+{
+  "hoeren-01-t1-1": {
+    "hash": "545c808d3cbf84a8",
+    "bytes": 120912,
+    "seconds": 24.1
+  },
+  "hoeren-01-t1-2": {
+    "hash": "87e260b397427dea",
+    "bytes": 76634,
+    "seconds": 15.2
+  },
+  "hoeren-01-t1-3": {
+    "hash": "a12fb6df0546ef85",
+    "bytes": 80814,
+    "seconds": 16.1
+  },
+  "hoeren-01-t1-4": {
+    "hash": "b9ca8636b901ca4b",
+    "bytes": 78985,
+    "seconds": 15.7
+  },
+  "hoeren-01-t2-1": {
+    "hash": "09f26b0588ab0a30",
+    "bytes": 78593,
+    "seconds": 15.6
+  },
+  "hoeren-01-t2-2": {
+    "hash": "93f69ca363e8cb66",
+    "bytes": 82512,
+    "seconds": 16.4
+  },
+  "hoeren-01-t2-3": {
+    "hash": "781d23db8da0fe94",
+    "bytes": 88650,
+    "seconds": 17.6
+  },
+  "hoeren-01-t2-4": {
+    "hash": "b17ef0acfbcbc9f3",
+    "bytes": 60830,
+    "seconds": 12.1
+  },
+  "hoeren-01-t2-5": {
+    "hash": "52ab9307b8a04cb0",
+    "bytes": 79246,
+    "seconds": 15.7
+  },
+  "hoeren-01-t3-1": {
+    "hash": "6567809544e8f0d3",
+    "bytes": 150822,
+    "seconds": 30.1
+  },
+  "hoeren-01-t3-2": {
+    "hash": "5db7dd6d1dd1acba",
+    "bytes": 149646,
+    "seconds": 29.8
+  },
+  "hoeren-01-t3-3": {
+    "hash": "767cff046a21e7d6",
+    "bytes": 132275,
+    "seconds": 26.3
+  },
+  "hoeren-01-t3-4": {
+    "hash": "85657a776b2e6e58",
+    "bytes": 133450,
+    "seconds": 26.6
+  },
+  "hoeren-01-t4-1": {
+    "hash": "33f12133a4910568",
+    "bytes": 256618,
+    "seconds": 51.2
+  },
+  "hoeren-02-t1-1": {
+    "hash": "1c5e9461de799480",
+    "bytes": 60308,
+    "seconds": 11.9
+  },
+  "hoeren-02-t1-2": {
+    "hash": "6e632257abf34648",
+    "bytes": 72324,
+    "seconds": 14.4
+  },
+  "hoeren-02-t1-3": {
+    "hash": "c6478e6a06d36e20",
+    "bytes": 60569,
+    "seconds": 12
+  },
+  "hoeren-02-t1-4": {
+    "hash": "12a89206a07a9dd7",
+    "bytes": 67491,
+    "seconds": 13.4
+  },
+  "hoeren-02-t2-1": {
+    "hash": "d75c862941afeb25",
+    "bytes": 69450,
+    "seconds": 13.8
+  },
+  "hoeren-02-t2-2": {
+    "hash": "0c282316af2f06d2",
+    "bytes": 59001,
+    "seconds": 11.7
+  },
+  "hoeren-02-t2-3": {
+    "hash": "b9cea89e1c1881f0",
+    "bytes": 57565,
+    "seconds": 11.4
+  },
+  "hoeren-02-t2-4": {
+    "hash": "82368997f2e79dde",
+    "bytes": 61222,
+    "seconds": 12.1
+  },
+  "hoeren-02-t2-5": {
+    "hash": "7b442b799e6d80f1",
+    "bytes": 78332,
+    "seconds": 15.6
+  },
+  "hoeren-02-t3-1": {
+    "hash": "eda71d3ef3704cea",
+    "bytes": 119475,
+    "seconds": 23.8
+  },
+  "hoeren-02-t3-2": {
+    "hash": "88c121991607854d",
+    "bytes": 111246,
+    "seconds": 22.1
+  },
+  "hoeren-02-t3-3": {
+    "hash": "4fac7d07232d0f57",
+    "bytes": 110593,
+    "seconds": 22
+  },
+  "hoeren-02-t3-4": {
+    "hash": "bc385c51819eb7f2",
+    "bytes": 116601,
+    "seconds": 23.2
+  },
+  "hoeren-02-t4-1": {
+    "hash": "43ccecc19b363fd7",
+    "bytes": 214561,
+    "seconds": 42.8
+  }
+}
