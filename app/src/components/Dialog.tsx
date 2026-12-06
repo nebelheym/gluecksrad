@@ -39,11 +39,11 @@ export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onS
     <dialog
       ref={ref}
       onClose={onClose}
-      className="m-auto w-[min(92vw,26rem)] rounded-lg bg-surface p-5 text-text shadow-card backdrop:bg-black/50"
+      className="m-auto w-[min(92vw,26rem)] rounded-card bg-surface p-5 text-ink shadow-card backdrop:bg-ink/50"
     >
       <form onSubmit={submit} className="flex flex-col gap-3">
         <h2 className="text-xl font-extrabold">{title}</h2>
-        {hint && <p className="text-text-muted">{hint}</p>}
+        {hint && <p className="text-muted">{hint}</p>}
         {field && (
           <label className="flex flex-col gap-1">
             <span className="text-sm font-bold">{field.label}</span>
@@ -51,7 +51,7 @@ export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onS
               ref={input}
               defaultValue={field.value}
               maxLength={40}
-              className="rounded-md border border-border bg-bg px-3 py-2"
+              className="rounded-button border border-field-border bg-bg px-3 py-2"
             />
           </label>
         )}
@@ -59,13 +59,13 @@ export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onS
           <button
             type="button"
             onClick={onClose}
-            className="rounded-md border border-border px-4 py-2 font-bold"
+            className="rounded-button border border-field-border px-4 py-2 font-bold"
           >
             {t('dlg.cancel')}
           </button>
           <button
             type="submit"
-            className={`rounded-md px-4 py-2 font-bold text-primary-contrast ${danger ? 'bg-red-700' : 'bg-primary'}`}
+            className={`rounded-button px-4 py-2 font-bold text-white ${danger ? 'bg-again' : 'bg-accent'}`}
           >
             {okLabel}
           </button>

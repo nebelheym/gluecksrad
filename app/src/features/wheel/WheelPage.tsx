@@ -119,9 +119,9 @@ export function WheelPage() {
   return (
     <main className="mx-auto grid max-w-7xl gap-6 p-4 lg:grid-cols-[1fr_22rem]">
       <section className="flex flex-col items-center gap-4">
-        <p className="text-text-muted" aria-live="polite">
+        <p className="text-muted" aria-live="polite">
           {t('wheel.pointer')}{' '}
-          <strong className="text-text">{pointerName ?? t('wheel.ready')}</strong>
+          <strong className="text-ink">{pointerName ?? t('wheel.ready')}</strong>
           {' · '}
           {t('wheel.active')} {eligible.length} / {present.length}
         </p>
@@ -136,7 +136,7 @@ export function WheelPage() {
             <svg width="54" height="62" viewBox="0 0 46 54" fill="none" aria-hidden="true">
               <path
                 d="M23 52L6 16C3.5 10.5 7.5 4 13.5 4H32.5C38.5 4 42.5 10.5 40 16L23 52Z"
-                fill="var(--color-primary)"
+                fill="var(--color-accent)"
                 stroke="#fff"
                 strokeWidth="3"
               />
@@ -156,7 +156,7 @@ export function WheelPage() {
             disabled={spinning || eligible.length === 0}
             className="absolute z-10 flex size-24 flex-col items-center justify-center rounded-full border-4 border-white bg-wheel-hub font-extrabold uppercase text-white shadow-card transition active:scale-95 disabled:opacity-60 sm:size-28"
           >
-            <span className="text-xs text-primary">{t('wheel.center1')}</span>
+            <span className="text-xs text-accent">{t('wheel.center1')}</span>
             <span className="text-base">{t('wheel.center2')}</span>
           </button>
         </div>
@@ -165,26 +165,26 @@ export function WheelPage() {
           type="button"
           onClick={spin}
           disabled={spinning || eligible.length === 0}
-          className="w-full max-w-md rounded-lg bg-primary px-6 py-4 text-xl font-extrabold text-primary-contrast shadow-card disabled:opacity-50"
+          className="w-full max-w-md rounded-card bg-accent px-6 py-4 text-xl font-extrabold text-white shadow-card disabled:opacity-50"
         >
           🎡 {t('wheel.spin')}
         </button>
 
         {winner && (
           <div
-            className="w-full max-w-md rounded-lg border-2 border-primary bg-surface p-5 text-center shadow-card"
+            className="w-full max-w-md rounded-card border-2 border-accent bg-surface p-5 text-center shadow-card"
             aria-live="polite"
           >
-            <p className="font-bold text-accent">{t('winner.label')}</p>
+            <p className="font-bold text-good">{t('winner.label')}</p>
             <h2 className="my-2 break-words text-4xl font-extrabold">{winner.name}</h2>
-            <p className="mb-3 text-text-muted">
+            <p className="mb-3 text-muted">
               {winnerCalled ? t('winner.removed') : t('winner.stays')}
             </p>
             {winnerCalled ? (
               <button
                 type="button"
                 onClick={() => s.markCalled(winner.id, false)}
-                className="rounded-md border border-border px-4 py-2 font-bold"
+                className="rounded-button border border-field-border px-4 py-2 font-bold"
               >
                 {t('winner.keep')}
               </button>
@@ -195,7 +195,7 @@ export function WheelPage() {
                   s.setExcludeWheel(true);
                   s.markCalled(winner.id, true);
                 }}
-                className="rounded-md bg-primary px-4 py-2 font-bold text-primary-contrast"
+                className="rounded-button bg-accent px-4 py-2 font-bold text-white"
               >
                 {t('winner.markCalled')}
               </button>
@@ -220,7 +220,7 @@ export function WheelPage() {
               s.resetRound();
               setWinner(null);
             }}
-            className="rounded-md border border-border px-3 py-1.5 font-bold disabled:opacity-50"
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold disabled:opacity-50"
           >
             {t('wheel.reset', { n: called })}
           </button>
@@ -229,7 +229,7 @@ export function WheelPage() {
             aria-pressed={s.settings.sound}
             title={t('sound.title')}
             onClick={() => s.setSound(!s.settings.sound)}
-            className="rounded-md border border-border px-3 py-1.5 font-bold"
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold"
           >
             {s.settings.sound ? `🔊 ${t('sound.on')}` : `🔇 ${t('sound.off')}`}
           </button>
@@ -242,7 +242,7 @@ export function WheelPage() {
               <button
                 type="button"
                 onClick={s.clearHistory}
-                className="text-sm text-text-muted underline"
+                className="text-sm text-muted underline"
               >
                 {t('history.clear')}
               </button>
@@ -259,7 +259,7 @@ export function WheelPage() {
         )}
       </section>
 
-      <aside className="flex flex-col gap-3 rounded-lg bg-surface p-4 shadow-card">
+      <aside className="flex flex-col gap-3 rounded-card bg-surface p-4 shadow-card">
         <label className="flex flex-col gap-1">
           <span className="text-sm font-bold">{t('class.label')}</span>
           <select
@@ -268,7 +268,7 @@ export function WheelPage() {
               s.setActiveClass(e.target.value);
               setWinner(null);
             }}
-            className="rounded-md border border-border bg-bg px-2 py-1.5"
+            className="rounded-button border border-field-border bg-bg px-2 py-1.5"
           >
             {s.classes.map((c) => (
               <option key={c.id} value={c.id}>
@@ -281,14 +281,14 @@ export function WheelPage() {
           <button
             type="button"
             onClick={() => setDlg('new')}
-            className="rounded-md border border-border px-2.5 py-1"
+            className="rounded-button border border-field-border px-2.5 py-1"
           >
             {t('class.new')}
           </button>
           <button
             type="button"
             onClick={() => setDlg('rename')}
-            className="rounded-md border border-border px-2.5 py-1"
+            className="rounded-button border border-field-border px-2.5 py-1"
           >
             {t('class.rename')}
           </button>
@@ -296,7 +296,7 @@ export function WheelPage() {
             type="button"
             disabled={s.classes.length <= 1}
             onClick={() => setDlg('delete')}
-            className="rounded-md border border-border px-2.5 py-1 disabled:opacity-40"
+            className="rounded-button border border-field-border px-2.5 py-1 disabled:opacity-40"
           >
             {t('class.delete')}
           </button>
@@ -308,7 +308,7 @@ export function WheelPage() {
             type="button"
             onClick={() => s.setAllPresent(true)}
             title={t('side.allPresentTitle')}
-            className="rounded-md border border-border px-2.5 py-1"
+            className="rounded-button border border-field-border px-2.5 py-1"
           >
             {t('side.allPresent')}
           </button>
@@ -316,7 +316,7 @@ export function WheelPage() {
             type="button"
             onClick={() => s.setAllPresent(false)}
             title={t('side.allAbsentTitle')}
-            className="rounded-md border border-border px-2.5 py-1"
+            className="rounded-button border border-field-border px-2.5 py-1"
           >
             {t('side.allAbsent')}
           </button>
@@ -329,16 +329,19 @@ export function WheelPage() {
             autoComplete="off"
             placeholder={t('side.addPlaceholder')}
             aria-label={t('side.addPlaceholder')}
-            className="w-full rounded-md border border-border bg-bg px-3 py-2"
+            className="w-full rounded-button border border-field-border bg-bg px-3 py-2"
           />
         </form>
 
         {cls.students.length === 0 ? (
-          <p className="text-text-muted">{t('side.empty')}</p>
+          <p className="text-muted">{t('side.empty')}</p>
         ) : (
           <ul className="flex max-h-[50vh] flex-col gap-1 overflow-y-auto">
             {cls.students.map((st) => (
-              <li key={st.id} className="flex items-center gap-2 rounded-md px-1 py-1 hover:bg-bg">
+              <li
+                key={st.id}
+                className="flex items-center gap-2 rounded-button px-1 py-1 hover:bg-bg"
+              >
                 <label className="flex flex-1 items-center gap-2">
                   <input
                     type="checkbox"
@@ -346,11 +349,9 @@ export function WheelPage() {
                     onChange={(e) => s.setPresent(st.id, e.target.checked)}
                     className="size-5"
                   />
-                  <span className={st.present ? '' : 'text-text-muted line-through'}>
-                    {st.name}
-                  </span>
+                  <span className={st.present ? '' : 'text-muted line-through'}>{st.name}</span>
                   {cls.wheelExcl.includes(st.id) && (
-                    <span className="rounded-full bg-accent px-2 text-xs font-bold text-primary-contrast">
+                    <span className="rounded-full bg-good px-2 text-xs font-bold text-white">
                       {t('badge.wheel')}
                     </span>
                   )}
@@ -360,7 +361,7 @@ export function WheelPage() {
                   onClick={() => s.removeStudent(st.id)}
                   title={t('side.remove')}
                   aria-label={`${t('side.remove')}: ${st.name}`}
-                  className="px-2 text-text-muted hover:text-text"
+                  className="px-2 text-muted hover:text-ink"
                 >
                   ✕
                 </button>
@@ -372,12 +373,12 @@ export function WheelPage() {
         <button
           type="button"
           onClick={() => setDlg('reimport')}
-          className="rounded-md border border-border px-2.5 py-1 text-sm font-bold"
+          className="rounded-button border border-field-border px-2.5 py-1 text-sm font-bold"
         >
           {t('data.reimport')}
         </button>
-        <p className="text-sm text-text-muted">{t('data.privacy')}</p>
-        <p className="text-sm font-bold text-accent" aria-live="polite">
+        <p className="text-sm text-muted">{t('data.privacy')}</p>
+        <p className="text-sm font-bold text-good" aria-live="polite">
           {message}
         </p>
       </aside>
