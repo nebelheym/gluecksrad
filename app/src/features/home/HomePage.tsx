@@ -26,6 +26,13 @@ export function HomePage() {
           <p className="text-muted">{t('home.trainingDesc')}</p>
         </Link>
         <Link
+          to="/lesen"
+          className="rounded-card bg-surface p-5 shadow-card hover:outline-2 hover:outline-accent"
+        >
+          <h2 className="text-2xl font-bold">{t('lesen.title')}</h2>
+          <p className="text-muted">{t('home.lesenDesc')}</p>
+        </Link>
+        <Link
           to="/uben"
           className="rounded-card bg-surface p-5 shadow-card hover:outline-2 hover:outline-accent"
         >

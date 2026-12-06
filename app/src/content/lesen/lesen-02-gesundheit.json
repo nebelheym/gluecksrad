@@ -1,0 +1,564 @@
+{
+  "id": "lesen-02",
+  "number": 2,
+  "version": 1,
+  "title": "Gesundheit, Arbeit und Wohnen",
+  "reviewed": false,
+  "teile": [
+    {
+      "teil": 1,
+      "title": "Wegweiser",
+      "aufgabe": "Lesen Sie die Situationen 1 bis 5 und den Wegweiser. Wohin gehen Sie? Kreuzen Sie an: a, b oder c.",
+      "material": {
+        "kind": "wegweiser",
+        "title": "Ärztehaus Mitte",
+        "rows": [
+          {
+            "label": "3. Stock",
+            "text": "Zahnarzt Dr. Kraus · Physiotherapie"
+          },
+          {
+            "label": "2. Stock",
+            "text": "Frauenärztin Dr. Roth · Augenarzt Dr. Braun"
+          },
+          {
+            "label": "1. Stock",
+            "text": "Hausarzt Dr. Weber · Kinderärztin Dr. Yilmaz"
+          },
+          {
+            "label": "Erdgeschoss",
+            "text": "Anmeldung · Apotheke · Labor"
+          },
+          {
+            "label": "Untergeschoss",
+            "text": "Röntgen · Parkgarage"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-02-t1-1",
+          "type": "mc3",
+          "text": "Ihr Sohn hat Fieber. Sie brauchen eine Kinderärztin.",
+          "options": ["im 2. Stock", "im Erdgeschoss", "im 1. Stock"],
+          "correct": "c",
+          "explanation": {
+            "de": "„Kinderärztin“ steht im 1. Stock (Dr. Yilmaz).",
+            "ru": "«Kinderärztin» (детский врач) — на 1. Stock (Dr. Yilmaz).",
+            "en": "The „Kinderärztin“ (paediatrician) is on the 1st floor (Dr. Yilmaz).",
+            "tr": "„Kinderärztin“ (çocuk doktoru) 1. katta (Dr. Yilmaz).",
+            "ar": "„Kinderärztin“ (طبيبة أطفال) في الطابق الأول (Dr. Yilmaz).",
+            "es": "La „Kinderärztin“ (pediatra) está en el primer piso (Dr. Yilmaz)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t1-2",
+          "type": "mc3",
+          "text": "Sie haben starke Zahnschmerzen.",
+          "options": ["im Untergeschoss", "im 3. Stock", "im 2. Stock"],
+          "correct": "b",
+          "explanation": {
+            "de": "Der „Zahnarzt“ ist im 3. Stock.",
+            "ru": "«Zahnarzt» (зубной врач) — на 3. Stock.",
+            "en": "The „Zahnarzt“ (dentist) is on the 3rd floor.",
+            "tr": "„Zahnarzt“ (diş hekimi) 3. katta.",
+            "ar": "„Zahnarzt“ (طبيب أسنان) في الطابق الثالث.",
+            "es": "El „Zahnarzt“ (dentista) está en el tercer piso."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t1-3",
+          "type": "mc3",
+          "text": "Sie möchten ein Medikament abholen, das der Arzt verschrieben hat.",
+          "options": ["im Erdgeschoss", "im 3. Stock", "im 1. Stock"],
+          "correct": "a",
+          "explanation": {
+            "de": "Medikamente gibt es in der „Apotheke“, im Erdgeschoss.",
+            "ru": "Лекарства выдают в «Apotheke» (аптеке), на Erdgeschoss.",
+            "en": "Medicines are at the „Apotheke“ (pharmacy), on the ground floor.",
+            "tr": "İlaçlar „Apotheke“ (eczane) biriminde, zemin katta.",
+            "ar": "الأدوية في „Apotheke“ (الصيدلية) في الطابق الأرضي.",
+            "es": "Los medicamentos se recogen en la „Apotheke“ (farmacia), en la planta baja."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t1-4",
+          "type": "mc3",
+          "text": "Sie möchten Ihre Augen untersuchen lassen, weil Sie eine Brille brauchen.",
+          "options": ["im Erdgeschoss", "im 2. Stock", "im 1. Stock"],
+          "correct": "b",
+          "explanation": {
+            "de": "Der „Augenarzt“ ist im 2. Stock (Dr. Braun).",
+            "ru": "«Augenarzt» (окулист) — на 2. Stock (Dr. Braun).",
+            "en": "The „Augenarzt“ (eye doctor) is on the 2nd floor (Dr. Braun).",
+            "tr": "„Augenarzt“ (göz doktoru) 2. katta (Dr. Braun).",
+            "ar": "„Augenarzt“ (طبيب عيون) في الطابق الثاني (Dr. Braun).",
+            "es": "El „Augenarzt“ (oftalmólogo) está en el segundo piso (Dr. Braun)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t1-5",
+          "type": "mc3",
+          "text": "Sie haben nach einem Unfall Rückenschmerzen und brauchen Krankengymnastik.",
+          "options": ["im Untergeschoss", "im 3. Stock", "im 1. Stock"],
+          "correct": "b",
+          "explanation": {
+            "de": "Krankengymnastik macht die „Physiotherapie“ im 3. Stock.",
+            "ru": "Лечебную гимнастику делают в «Physiotherapie» на 3. Stock.",
+            "en": "Therapeutic exercise is done by the „Physiotherapie“ on the 3rd floor.",
+            "tr": "Tedavi jimnastiğini „Physiotherapie“ 3. katta yapar.",
+            "ar": "العلاج الطبيعي „Physiotherapie“ في الطابق الثالث.",
+            "es": "La gimnasia terapéutica la hace la „Physiotherapie“, en el tercer piso."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 2,
+      "title": "Anzeigen",
+      "aufgabe": "Lesen Sie die Situationen 6 bis 10 und die Anzeigen a bis h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige. Kreuzen Sie dann X an.",
+      "material": {
+        "kind": "anzeigen",
+        "title": "Arbeit, Wohnen und Beratung",
+        "ads": [
+          {
+            "id": "a",
+            "title": "Reinigungskraft gesucht",
+            "text": "Hotel Sonne sucht eine Reinigungskraft: 20 Stunden pro Woche, vormittags. Bewerbung persönlich an der Rezeption."
+          },
+          {
+            "id": "b",
+            "title": "Deutschkurs mit Kinderbetreuung",
+            "text": "Montag bis Freitag, 9 bis 12 Uhr. Kinder ab einem Jahr sind willkommen. Familienzentrum Süd."
+          },
+          {
+            "id": "c",
+            "title": "Zimmer frei",
+            "text": "Helles Zimmer in einer WG, 350 Euro warm, ab 1. Mai. Küche und Bad mit zwei Mitbewohnern."
+          },
+          {
+            "id": "d",
+            "title": "Fahrer gesucht",
+            "text": "Pizzeria Roma sucht Fahrer mit Führerschein, abends. 13 Euro pro Stunde."
+          },
+          {
+            "id": "e",
+            "title": "Nachhilfe Mathematik",
+            "text": "Studentin gibt Schülern Nachhilfe. 15 Euro pro Stunde."
+          },
+          {
+            "id": "f",
+            "title": "Flohmarkt",
+            "text": "Jeden ersten Sonntag im Monat auf dem Marktplatz, 9 bis 15 Uhr. Standgebühr 10 Euro."
+          },
+          {
+            "id": "g",
+            "title": "Rechtsberatung für Migranten",
+            "text": "Kostenlos, jeden Donnerstag von 16 bis 18 Uhr im Rathaus, Zimmer 12."
+          },
+          {
+            "id": "h",
+            "title": "Kochkurs",
+            "text": "Italienische Küche, freitagabends, 4 Termine, 80 Euro."
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-02-t2-1",
+          "type": "zuordnung",
+          "text": "Sie suchen eine Arbeit am Vormittag.",
+          "correct": "a",
+          "explanation": {
+            "de": "Anzeige a: Arbeit „vormittags“, 20 Stunden pro Woche.",
+            "ru": "Объявление a: работа «vormittags» — по утрам, 20 часов в неделю.",
+            "en": "Ad a: work „vormittags“ (in the morning), 20 hours a week.",
+            "tr": "a ilanı: „vormittags“ (sabahları) iş, haftada 20 saat.",
+            "ar": "الإعلان a: عمل „vormittags“ (في الصباح)، 20 ساعة أسبوعيًا.",
+            "es": "Anuncio a: trabajo „vormittags“ (por la mañana), 20 horas a la semana."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t2-2",
+          "type": "zuordnung",
+          "text": "Sie suchen einen Sportverein.",
+          "correct": "X",
+          "explanation": {
+            "de": "Keine Anzeige hat mit Sport zu tun. Deshalb: X.",
+            "ru": "Ни одно объявление не про спорт. Поэтому ответ: X.",
+            "en": "None of the ads is about sport. So the answer is X.",
+            "tr": "Hiçbir ilan spor ile ilgili değil. Bu yüzden cevap: X.",
+            "ar": "لا يوجد إعلان عن الرياضة. لذلك الإجابة: X.",
+            "es": "Ningún anuncio trata de deporte. Por eso la respuesta es X."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t2-3",
+          "type": "zuordnung",
+          "text": "Sie haben ein kleines Kind und möchten Deutsch lernen.",
+          "correct": "b",
+          "explanation": {
+            "de": "Anzeige b: Deutschkurs, Kinder „ab einem Jahr“ sind willkommen.",
+            "ru": "Объявление b: курс немецкого, дети «ab einem Jahr» — с одного года — приветствуются.",
+            "en": "Ad b: German course, children „ab einem Jahr“ (from one year) are welcome.",
+            "tr": "b ilanı: Almanca kursu, „ab einem Jahr“ (bir yaşından itibaren) çocuklar kabul.",
+            "ar": "الإعلان b: دورة ألمانية، الأطفال „ab einem Jahr“ (من عمر سنة) مرحَّب بهم.",
+            "es": "Anuncio b: curso de alemán, niños „ab einem Jahr“ (desde un año) bienvenidos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t2-4",
+          "type": "zuordnung",
+          "text": "Sie haben Fragen zum Aufenthaltsrecht und wollen dafür nichts bezahlen.",
+          "correct": "g",
+          "explanation": {
+            "de": "Anzeige g: Rechtsberatung für Migranten, „kostenlos“.",
+            "ru": "Объявление g: юридическая консультация для мигрантов, «kostenlos» — бесплатно.",
+            "en": "Ad g: legal advice for migrants, „kostenlos“ (free).",
+            "tr": "g ilanı: göçmenlere hukuki danışmanlık, „kostenlos“ (ücretsiz).",
+            "ar": "الإعلان g: استشارة قانونية للمهاجرين، „kostenlos“ (مجانية).",
+            "es": "Anuncio g: asesoría jurídica para migrantes, „kostenlos“ (gratis)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t2-5",
+          "type": "zuordnung",
+          "text": "Sie suchen ein günstiges Zimmer.",
+          "correct": "c",
+          "explanation": {
+            "de": "Anzeige c: „Zimmer frei“, 350 Euro warm.",
+            "ru": "Объявление c: «Zimmer frei» — свободная комната, 350 евро с коммунальными.",
+            "en": "Ad c: „Zimmer frei“ (room available), 350 euros including utilities.",
+            "tr": "c ilanı: „Zimmer frei“ (boş oda), yan giderler dahil 350 euro.",
+            "ar": "الإعلان c: „Zimmer frei“ (غرفة شاغرة)، 350 يورو شاملة.",
+            "es": "Anuncio c: „Zimmer frei“ (habitación libre), 350 euros todo incluido."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 3,
+      "title": "Mitteilungen und Zeitungstexte",
+      "aufgabe": "Lesen Sie die Texte A bis C und die Aufgaben 11 bis 16. Ist die Aussage richtig oder falsch? Oder: Welche Lösung (a, b oder c) ist richtig?",
+      "material": {
+        "kind": "texte",
+        "texts": [
+          {
+            "id": "A",
+            "title": "Zeitungsartikel: Supermarkt schließt",
+            "body": "Der Supermarkt „Frischmarkt“ in der Bahnhofstraße schließt Ende Juni. Das hat die Firma am Montag mitgeteilt. Der Grund: Es kommen nicht mehr genug Kunden, seit es in der Nähe zwei große Discounter gibt. 14 Mitarbeiterinnen und Mitarbeiter verlieren ihren Arbeitsplatz, aber die Firma will ihnen Arbeit in anderen Filialen anbieten. Viele ältere Anwohner sind traurig, denn der nächste Supermarkt ist dann zwei Kilometer entfernt."
+          },
+          {
+            "id": "B",
+            "title": "Mitteilung der Schule",
+            "body": "Liebe Eltern,\nam Donnerstag, den 12. Oktober, findet um 19 Uhr der Elternabend der Klasse 3b statt. Wir sprechen über den Ausflug im November und über die Hausaufgaben. Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen. Wer keine Kinderbetreuung hat, kann die Kinder mitbringen: Im Nebenraum gibt es eine Betreuung.\nMit freundlichen Grüßen\nFrau Lehmann, Klassenlehrerin"
+          },
+          {
+            "id": "C",
+            "title": "Mitteilung der Stadtwerke",
+            "body": "Am Dienstag, den 5. März, wird in der Lindenstraße zwischen 8 und 14 Uhr das Wasser abgestellt, weil die Stadtwerke eine neue Leitung legen. Bitte füllen Sie rechtzeitig Wasser in Eimer oder Flaschen. Nach der Arbeit kann das Wasser eine Zeit lang braun sein. Lassen Sie es dann einige Minuten laufen. Bei Fragen rufen Sie bitte die Nummer 0800 123456 an."
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-02-t3-1",
+          "type": "richtigFalsch",
+          "text": "Der Supermarkt schließt, weil nicht genug Kunden kommen.",
+          "ref": "A",
+          "correct": "richtig",
+          "explanation": {
+            "de": "Richtig: „Es kommen nicht mehr genug Kunden.“",
+            "ru": "Верно: «Es kommen nicht mehr genug Kunden» — приходит мало покупателей.",
+            "en": "True: „Es kommen nicht mehr genug Kunden.“ – too few customers come.",
+            "tr": "Doğru: „Es kommen nicht mehr genug Kunden.“ – yeterince müşteri gelmiyor.",
+            "ar": "صحيح: „Es kommen nicht mehr genug Kunden.“ – لا يأتي زبائن كفاية.",
+            "es": "Verdadero: „Es kommen nicht mehr genug Kunden.“ – ya no vienen suficientes clientes."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t3-2",
+          "type": "mc3",
+          "text": "Was bietet die Firma den Mitarbeitern an?",
+          "options": ["Eine Weiterbildung.", "Mehr Gehalt.", "Arbeit in anderen Filialen."],
+          "ref": "A",
+          "correct": "c",
+          "explanation": {
+            "de": "„… Arbeit in anderen Filialen anbieten.“",
+            "ru": "«… Arbeit in anderen Filialen anbieten» — предложит работу в других филиалах.",
+            "en": "„… Arbeit in anderen Filialen anbieten.“ – work in other branches.",
+            "tr": "„… Arbeit in anderen Filialen anbieten.“ – diğer şubelerde iş.",
+            "ar": "„… Arbeit in anderen Filialen anbieten.“ – عملًا في فروع أخرى.",
+            "es": "„… Arbeit in anderen Filialen anbieten.“ – trabajo en otras sucursales."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t3-3",
+          "type": "richtigFalsch",
+          "text": "Die Eltern müssen ihre Kinder zu Hause lassen.",
+          "ref": "B",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: „Wer keine Kinderbetreuung hat, kann die Kinder mitbringen.“",
+            "ru": "Неверно: «Wer keine Kinderbetreuung hat, kann die Kinder mitbringen» — детей можно взять с собой.",
+            "en": "False: „Wer keine Kinderbetreuung hat, kann die Kinder mitbringen.“ – children may come along.",
+            "tr": "Yanlış: „Wer keine Kinderbetreuung hat, kann die Kinder mitbringen.“ – çocuklar getirilebilir.",
+            "ar": "خطأ: „Wer keine Kinderbetreuung hat, kann die Kinder mitbringen.“ – يمكن إحضار الأطفال.",
+            "es": "Falso: „Wer keine Kinderbetreuung hat, kann die Kinder mitbringen.“ – se pueden llevar los niños."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t3-4",
+          "type": "mc3",
+          "text": "Was sollen die Eltern bis Montag tun?",
+          "options": [
+            "Die Hausaufgaben kontrollieren.",
+            "Geld für den Ausflug bezahlen.",
+            "Im Sekretariat sagen, ob sie kommen."
+          ],
+          "ref": "B",
+          "correct": "c",
+          "explanation": {
+            "de": "„Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen.“",
+            "ru": "«Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen» — до понедельника сообщить в секретариат.",
+            "en": "„Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen.“ – tell the office by Monday.",
+            "tr": "„Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen.“ – pazartesiye kadar sekreterliğe haber vermek.",
+            "ar": "„Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen.“ – إبلاغ السكرتارية حتى الاثنين.",
+            "es": "„Bitte sagen Sie bis Montag im Sekretariat Bescheid, ob Sie kommen.“ – avisar a la secretaría antes del lunes."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t3-5",
+          "type": "richtigFalsch",
+          "text": "Das Wasser ist am Dienstag den ganzen Tag abgestellt.",
+          "ref": "C",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Nur „zwischen 8 und 14 Uhr“.",
+            "ru": "Неверно: только «zwischen 8 und 14 Uhr» — с 8 до 14.",
+            "en": "False: only „zwischen 8 und 14 Uhr“ (between 8 and 2 p.m.).",
+            "tr": "Yanlış: sadece „zwischen 8 und 14 Uhr“ (8 ile 14 arası).",
+            "ar": "خطأ: فقط „zwischen 8 und 14 Uhr“ (بين 8 و14).",
+            "es": "Falso: solo „zwischen 8 und 14 Uhr“ (entre las 8 y las 14)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t3-6",
+          "type": "mc3",
+          "text": "Was soll man tun, wenn das Wasser nach der Arbeit braun ist?",
+          "options": [
+            "Das Wasser kochen.",
+            "Die Leitung selbst reparieren.",
+            "Das Wasser einige Minuten laufen lassen."
+          ],
+          "ref": "C",
+          "correct": "c",
+          "explanation": {
+            "de": "„Lassen Sie es dann einige Minuten laufen.“",
+            "ru": "«Lassen Sie es dann einige Minuten laufen» — дать воде течь несколько минут.",
+            "en": "„Lassen Sie es dann einige Minuten laufen.“ – let it run for a few minutes.",
+            "tr": "„Lassen Sie es dann einige Minuten laufen.“ – birkaç dakika akıtın.",
+            "ar": "„Lassen Sie es dann einige Minuten laufen.“ – اتركوه يجري بضع دقائق.",
+            "es": "„Lassen Sie es dann einige Minuten laufen.“ – déjelo correr unos minutos."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 4,
+      "title": "Informationsbroschüre",
+      "aufgabe": "Lesen Sie die Informationen und die Aufgaben 17 bis 19. Ist die Aussage richtig oder falsch?",
+      "material": {
+        "kind": "broschuere",
+        "title": "Mülltrennung in Neustadt",
+        "paragraphs": [
+          "Jeder Haushalt hat vier Tonnen: Die graue Tonne ist für Restmüll, die braune für Bioabfall, die blaue für Papier und die gelbe für Verpackungen aus Plastik und Metall.",
+          "Glas gehört nicht in die Tonnen, sondern in die Container an der Straße. Dort darf man es nur werktags zwischen 8 und 20 Uhr einwerfen.",
+          "Große Dinge wie Möbel holt die Stadt kostenlos ab, wenn Sie telefonisch einen Termin vereinbaren. Das geht zweimal im Jahr.",
+          "Wer seinen Müll falsch trennt, bekommt zuerst eine Verwarnung. Beim dritten Mal kostet es 50 Euro."
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-02-t4-1",
+          "type": "richtigFalsch",
+          "text": "Glas wirft man in die gelbe Tonne.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Glas gehört in die „Container an der Straße“.",
+            "ru": "Неверно: стекло — в «Container an der Straße», контейнеры на улице.",
+            "en": "False: glass goes into the „Container an der Straße“ (containers on the street).",
+            "tr": "Yanlış: cam „Container an der Straße“ (sokaktaki konteynerlere) atılır.",
+            "ar": "خطأ: الزجاج يوضع في „Container an der Straße“ (حاويات الشارع).",
+            "es": "Falso: el vidrio va a los „Container an der Straße“ (contenedores de la calle)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t4-2",
+          "type": "richtigFalsch",
+          "text": "Die Stadt holt Möbel zweimal im Jahr kostenlos ab.",
+          "correct": "richtig",
+          "explanation": {
+            "de": "Richtig: „kostenlos ab … zweimal im Jahr“, mit Termin.",
+            "ru": "Верно: «kostenlos» — бесплатно, «zweimal im Jahr» — дважды в год, по записи.",
+            "en": "True: „kostenlos“ (free), „zweimal im Jahr“ (twice a year), by appointment.",
+            "tr": "Doğru: „kostenlos“ (ücretsiz), „zweimal im Jahr“ (yılda iki kez), randevuyla.",
+            "ar": "صحيح: „kostenlos“ (مجانًا)، „zweimal im Jahr“ (مرتين في السنة)، بموعد.",
+            "es": "Verdadero: „kostenlos“ (gratis), „zweimal im Jahr“ (dos veces al año), con cita."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t4-3",
+          "type": "richtigFalsch",
+          "text": "Wer zum ersten Mal falsch trennt, muss sofort 50 Euro zahlen.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Zuerst gibt es nur eine „Verwarnung“, erst beim dritten Mal 50 Euro.",
+            "ru": "Неверно: сначала только «Verwarnung» — предупреждение, 50 евро — лишь в третий раз.",
+            "en": "False: first there is only a „Verwarnung“ (warning); 50 euros only the third time.",
+            "tr": "Yanlış: önce sadece „Verwarnung“ (uyarı) var; 50 euro ancak üçüncüde.",
+            "ar": "خطأ: في البداية فقط „Verwarnung“ (إنذار)، و50 يورو في المرة الثالثة.",
+            "es": "Falso: primero solo hay una „Verwarnung“ (advertencia); 50 euros solo la tercera vez."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 5,
+      "title": "Brief mit Lücken",
+      "aufgabe": "Lesen Sie den Brief. Welches Wort passt in die Lücken 20 bis 25? Kreuzen Sie an: a, b oder c.",
+      "material": {
+        "kind": "brief",
+        "paragraphs": [
+          "Sehr geehrter Herr Hoffmann,",
+          "ich schreibe Ihnen, {1} in meiner Wohnung die Heizung nicht funktioniert. Seit drei Tagen {2} es im Wohnzimmer sehr kalt. Ich habe schon versucht, die Heizung selbst zu reparieren, aber das hat nicht geklappt.",
+          "{3} könnten Sie bitte so schnell wie möglich einen Handwerker schicken? Ich bin von Montag bis Freitag erst ab 17 Uhr zu Hause, {4} der Handwerker kann auch am Samstag kommen. Bitte rufen Sie mich {5}, wenn Sie einen Termin haben. Vielen Dank {6} Ihre Hilfe.",
+          "Mit freundlichen Grüßen\nIvan Petrov"
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-02-t5-1",
+          "type": "luecke",
+          "text": "",
+          "options": ["ob", "damit", "dass"],
+          "gap": 1,
+          "correct": "c",
+          "explanation": {
+            "de": "Nach „ich schreibe Ihnen“ folgt ein Inhalt: „…, dass die Heizung nicht funktioniert.“",
+            "ru": "После «ich schreibe Ihnen» идёт содержание: «…, dass die Heizung nicht funktioniert».",
+            "en": "After „ich schreibe Ihnen“ comes the content: „…, dass die Heizung nicht funktioniert.“",
+            "tr": "„ich schreibe Ihnen“ sonrasında içerik gelir: „…, dass die Heizung nicht funktioniert.“",
+            "ar": "بعد „ich schreibe Ihnen“ يأتي المضمون: „…, dass die Heizung nicht funktioniert.“",
+            "es": "Tras „ich schreibe Ihnen“ viene el contenido: „…, dass die Heizung nicht funktioniert.“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t5-2",
+          "type": "luecke",
+          "text": "",
+          "options": ["hat", "wäre", "ist"],
+          "gap": 2,
+          "correct": "c",
+          "explanation": {
+            "de": "„Seit drei Tagen ist es kalt“ – „seit“ mit Gegenwart, „es ist kalt“.",
+            "ru": "«Seit drei Tagen ist es kalt» — «seit» с настоящим временем, «es ist kalt».",
+            "en": "„Seit drei Tagen ist es kalt“ – „seit“ goes with the present tense, „es ist kalt“.",
+            "tr": "„Seit drei Tagen ist es kalt“ – „seit“ şimdiki zamanla kullanılır, „es ist kalt“.",
+            "ar": "„Seit drei Tagen ist es kalt“ – „seit“ مع المضارع، „es ist kalt“.",
+            "es": "„Seit drei Tagen ist es kalt“ – „seit“ va con presente, „es ist kalt“."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t5-3",
+          "type": "luecke",
+          "text": "",
+          "options": ["Weil", "Dass", "Deshalb"],
+          "gap": 3,
+          "correct": "c",
+          "explanation": {
+            "de": "„Deshalb“ nennt die Folge und steht auf Position 1; danach kommt das Verb: „Deshalb könnten Sie …“",
+            "ru": "«Deshalb» («поэтому») называет следствие и стоит на 1-й позиции, затем глагол: «Deshalb könnten Sie …».",
+            "en": "„Deshalb“ (therefore) gives the consequence and is in position 1; the verb follows: „Deshalb könnten Sie …“",
+            "tr": "„Deshalb“ (bu yüzden) sonucu bildirir, 1. sıradadır; ardından fiil gelir: „Deshalb könnten Sie …“",
+            "ar": "„Deshalb“ (لذلك) تذكر النتيجة وتقف في الموضع الأول ثم الفعل: „Deshalb könnten Sie …“",
+            "es": "„Deshalb“ (por eso) expresa la consecuencia y va en posición 1; luego el verbo: „Deshalb könnten Sie …“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t5-4",
+          "type": "luecke",
+          "text": "",
+          "options": ["aber", "denn", "weil"],
+          "gap": 4,
+          "correct": "a",
+          "explanation": {
+            "de": "Gegensatz: „erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen“.",
+            "ru": "Противопоставление: «erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen».",
+            "en": "A contrast: „erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen“.",
+            "tr": "Karşıtlık: „erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen“.",
+            "ar": "تعارض: „erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen“.",
+            "es": "Contraste: „erst ab 17 Uhr zu Hause, aber der Handwerker kann auch am Samstag kommen“."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t5-5",
+          "type": "luecke",
+          "text": "",
+          "options": ["auf", "ab", "an"],
+          "gap": 5,
+          "correct": "c",
+          "explanation": {
+            "de": "„anrufen“ ist trennbar: „Bitte rufen Sie mich an.“",
+            "ru": "«anrufen» — отделяемый глагол: «Bitte rufen Sie mich an».",
+            "en": "„anrufen“ is separable: „Bitte rufen Sie mich an.“",
+            "tr": "„anrufen“ ayrılabilen bir fiildir: „Bitte rufen Sie mich an.“",
+            "ar": "„anrufen“ فعل منفصل: „Bitte rufen Sie mich an.“",
+            "es": "„anrufen“ es separable: „Bitte rufen Sie mich an.“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-02-t5-6",
+          "type": "luecke",
+          "text": "",
+          "options": ["an", "zu", "für"],
+          "gap": 6,
+          "correct": "c",
+          "explanation": {
+            "de": "„danken für“: „Vielen Dank für Ihre Hilfe.“",
+            "ru": "«danken für» — благодарить за: «Vielen Dank für Ihre Hilfe».",
+            "en": "„danken für“ – to thank for: „Vielen Dank für Ihre Hilfe.“",
+            "tr": "„danken für“ – için teşekkür: „Vielen Dank für Ihre Hilfe.“",
+            "ar": "„danken für“ – شكر على: „Vielen Dank für Ihre Hilfe.“",
+            "es": "„danken für“ – agradecer por: „Vielen Dank für Ihre Hilfe.“"
+          },
+          "explanationReviewed": []
+        }
+      ]
+    }
+  ]
+}

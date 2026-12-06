@@ -1,0 +1,565 @@
+{
+  "id": "lesen-01",
+  "number": 1,
+  "version": 1,
+  "title": "Alltag in Neustadt",
+  "reviewed": false,
+  "teile": [
+    {
+      "teil": 1,
+      "title": "Wegweiser",
+      "aufgabe": "Lesen Sie die Situationen 1 bis 5 und den Wegweiser. Wo bekommen Sie Hilfe? Kreuzen Sie an: a, b oder c.",
+      "material": {
+        "kind": "wegweiser",
+        "title": "Rathaus Neustadt – Bürgerbüro",
+        "rows": [
+          {
+            "label": "3. Stock",
+            "text": "Stadtkasse · Steuern · Bauamt"
+          },
+          {
+            "label": "2. Stock",
+            "text": "Sozialamt · Wohngeld · Jugendamt"
+          },
+          {
+            "label": "1. Stock",
+            "text": "Standesamt · Ausweise und Pässe · Führerscheinstelle"
+          },
+          {
+            "label": "Erdgeschoss",
+            "text": "Information · Anmeldung und Abmeldung (Wohnsitz) · Fundbüro"
+          },
+          {
+            "label": "Untergeschoss",
+            "text": "Toiletten · Café · Fahrradraum"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-01-t1-1",
+          "type": "mc3",
+          "text": "Sie haben Ihren Schirm im Bus verloren. Sie möchten fragen, ob ihn jemand abgegeben hat.",
+          "options": ["im Erdgeschoss", "im 3. Stock", "im 1. Stock"],
+          "correct": "a",
+          "explanation": {
+            "de": "Verlorene Dinge gehören zum „Fundbüro“. Das steht im Erdgeschoss.",
+            "ru": "Потерянные вещи — в «Fundbüro» (бюро находок). Оно на Erdgeschoss, то есть на первом этаже.",
+            "en": "Lost items go to the „Fundbüro“ (lost property office). It is on the ground floor („Erdgeschoss“).",
+            "tr": "Kayıp eşyalar „Fundbüro“ (kayıp eşya bürosu) birimine gider. O da zemin katta („Erdgeschoss“).",
+            "ar": "الأغراض المفقودة تذهب إلى „Fundbüro“ (مكتب المفقودات). وهو في الطابق الأرضي („Erdgeschoss“).",
+            "es": "Los objetos perdidos van al „Fundbüro“ (oficina de objetos perdidos). Está en la planta baja („Erdgeschoss“)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t1-2",
+          "type": "mc3",
+          "text": "Sie möchten einen neuen Reisepass beantragen.",
+          "options": ["im 1. Stock", "im Untergeschoss", "im 2. Stock"],
+          "correct": "a",
+          "explanation": {
+            "de": "„Ausweise und Pässe“ stehen im 1. Stock.",
+            "ru": "«Ausweise und Pässe» (удостоверения и паспорта) — на 1. Stock, то есть на втором этаже.",
+            "en": "„Ausweise und Pässe“ (ID cards and passports) are on the 1st floor („1. Stock“).",
+            "tr": "„Ausweise und Pässe“ (kimlik ve pasaport) 1. katta („1. Stock“).",
+            "ar": "„Ausweise und Pässe“ (بطاقات الهوية وجوازات السفر) في الطابق الأول („1. Stock“).",
+            "es": "„Ausweise und Pässe“ (documentos de identidad y pasaportes) están en el primer piso („1. Stock“)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t1-3",
+          "type": "mc3",
+          "text": "Sie brauchen Hilfe bei der Miete und wollen Wohngeld beantragen.",
+          "options": ["im 3. Stock", "im Erdgeschoss", "im 2. Stock"],
+          "correct": "c",
+          "explanation": {
+            "de": "„Wohngeld“ steht beim Sozialamt im 2. Stock.",
+            "ru": "«Wohngeld» (жилищное пособие) — в Sozialamt на 2. Stock.",
+            "en": "„Wohngeld“ (housing benefit) is handled by the Sozialamt on the 2nd floor.",
+            "tr": "„Wohngeld“ (konut yardımı) Sozialamt biriminde, 2. katta.",
+            "ar": "„Wohngeld“ (إعانة السكن) عند Sozialamt في الطابق الثاني („2. Stock“).",
+            "es": "„Wohngeld“ (ayuda para la vivienda) se tramita en el Sozialamt, en el segundo piso („2. Stock“)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t1-4",
+          "type": "mc3",
+          "text": "Sie sind umgezogen und möchten sich an der neuen Adresse anmelden.",
+          "options": ["im 1. Stock", "im Erdgeschoss", "im 3. Stock"],
+          "correct": "b",
+          "explanation": {
+            "de": "„Anmeldung und Abmeldung“ steht im Erdgeschoss.",
+            "ru": "«Anmeldung und Abmeldung» (регистрация по месту жительства) — на Erdgeschoss.",
+            "en": "„Anmeldung und Abmeldung“ (registering your address) is on the ground floor.",
+            "tr": "„Anmeldung und Abmeldung“ (adres kaydı) zemin katta.",
+            "ar": "„Anmeldung und Abmeldung“ (تسجيل العنوان) في الطابق الأرضي.",
+            "es": "„Anmeldung und Abmeldung“ (registro del domicilio) está en la planta baja."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t1-5",
+          "type": "mc3",
+          "text": "Sie kommen mit dem Fahrrad und suchen einen Platz dafür.",
+          "options": ["im Untergeschoss", "im 3. Stock", "im Erdgeschoss"],
+          "correct": "a",
+          "explanation": {
+            "de": "Der „Fahrradraum“ ist im Untergeschoss.",
+            "ru": "«Fahrradraum» (комната для велосипедов) — в Untergeschoss, то есть в подвале.",
+            "en": "The „Fahrradraum“ (bicycle room) is in the basement („Untergeschoss“).",
+            "tr": "„Fahrradraum“ (bisiklet odası) bodrum katta („Untergeschoss“).",
+            "ar": "„Fahrradraum“ (غرفة الدراجات) في الطابق السفلي („Untergeschoss“).",
+            "es": "El „Fahrradraum“ (sala de bicicletas) está en el sótano („Untergeschoss“)."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 2,
+      "title": "Anzeigen",
+      "aufgabe": "Lesen Sie die Situationen 6 bis 10 und die Anzeigen a bis h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige. Kreuzen Sie dann X an.",
+      "material": {
+        "kind": "anzeigen",
+        "title": "Freizeit und Kurse",
+        "ads": [
+          {
+            "id": "a",
+            "title": "Deutsch sprechen",
+            "text": "Jeden Dienstag um 18 Uhr im Café Lingua: Üben Sie Deutsch mit Muttersprachlern. Kostenlos, ohne Anmeldung."
+          },
+          {
+            "id": "b",
+            "title": "Fahrrad-Werkstatt",
+            "text": "Reparieren Sie Ihr Rad selbst! Werkzeug und Hilfe gibt es samstags von 10 bis 14 Uhr im Jugendzentrum."
+          },
+          {
+            "id": "c",
+            "title": "Nähkurs für Anfänger",
+            "text": "6 Abende, mittwochs um 19 Uhr, Volkshochschule. Materialkosten: 15 Euro."
+          },
+          {
+            "id": "d",
+            "title": "Wohnung gesucht",
+            "text": "Familie mit zwei Kindern sucht 3-Zimmer-Wohnung bis 800 Euro warm. Telefon: 0151 2345678."
+          },
+          {
+            "id": "e",
+            "title": "Kinderbetreuung",
+            "text": "Studentin passt nachmittags auf Ihre Kinder auf. 10 Euro pro Stunde."
+          },
+          {
+            "id": "f",
+            "title": "Schwimmkurs für Erwachsene",
+            "text": "Im Hallenbad, montags um 20 Uhr, 8 Termine, 60 Euro. Keine Vorkenntnisse nötig."
+          },
+          {
+            "id": "g",
+            "title": "Gebrauchte Möbel",
+            "text": "Sofa, Tisch und Stühle günstig abzugeben. Abholung im Stadtteil Nord, am Wochenende."
+          },
+          {
+            "id": "h",
+            "title": "Computerkurs für Senioren",
+            "text": "Vormittags, ab 55 Jahren, Grundlagen für den Alltag. Stadtbibliothek."
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-01-t2-1",
+          "type": "zuordnung",
+          "text": "Sie möchten schwimmen lernen.",
+          "correct": "f",
+          "explanation": {
+            "de": "Anzeige f: Ein Schwimmkurs für Erwachsene, ohne Vorkenntnisse.",
+            "ru": "Объявление f: курс плавания для взрослых, без предварительных знаний.",
+            "en": "Ad f: a swimming course for adults, no previous knowledge needed.",
+            "tr": "f ilanı: yetişkinler için yüzme kursu, ön bilgi gerekmez.",
+            "ar": "الإعلان f: دورة سباحة للبالغين بدون معرفة مسبقة.",
+            "es": "Anuncio f: curso de natación para adultos, sin conocimientos previos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t2-2",
+          "type": "zuordnung",
+          "text": "Sie möchten Gitarre spielen lernen.",
+          "correct": "X",
+          "explanation": {
+            "de": "Keine Anzeige hat mit Musik zu tun. Deshalb: X.",
+            "ru": "Ни одно объявление не про музыку. Поэтому ответ: X.",
+            "en": "None of the ads is about music. So the answer is X.",
+            "tr": "Hiçbir ilan müzikle ilgili değil. Bu yüzden cevap: X.",
+            "ar": "لا يوجد إعلان عن الموسيقى. لذلك الإجابة: X.",
+            "es": "Ningún anuncio trata de música. Por eso la respuesta es X."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t2-3",
+          "type": "zuordnung",
+          "text": "Sie brauchen Möbel für Ihre neue Wohnung, aber Sie haben wenig Geld.",
+          "correct": "g",
+          "explanation": {
+            "de": "Anzeige g: „günstig abzugeben“ – Sofa, Tisch und Stühle.",
+            "ru": "Объявление g: «günstig abzugeben» — недорого отдают диван, стол и стулья.",
+            "en": "Ad g: „günstig abzugeben“ – a sofa, table and chairs cheaply.",
+            "tr": "g ilanı: „günstig abzugeben“ – ucuza koltuk, masa ve sandalye.",
+            "ar": "الإعلان g: „günstig abzugeben“ – أريكة وطاولة وكراسي بسعر رخيص.",
+            "es": "Anuncio g: „günstig abzugeben“ – sofá, mesa y sillas baratos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t2-4",
+          "type": "zuordnung",
+          "text": "Sie möchten Ihr Deutsch verbessern und wollen nichts bezahlen.",
+          "correct": "a",
+          "explanation": {
+            "de": "Anzeige a: Deutsch sprechen, „kostenlos, ohne Anmeldung“.",
+            "ru": "Объявление a: разговорная практика, «kostenlos, ohne Anmeldung» — бесплатно, без записи.",
+            "en": "Ad a: speaking German, „kostenlos, ohne Anmeldung“ (free, no registration).",
+            "tr": "a ilanı: Almanca konuşma, „kostenlos, ohne Anmeldung“ (ücretsiz, kayıt yok).",
+            "ar": "الإعلان a: ممارسة الألمانية، „kostenlos, ohne Anmeldung“ (مجاني وبدون تسجيل).",
+            "es": "Anuncio a: conversación en alemán, „kostenlos, ohne Anmeldung“ (gratis, sin inscripción)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t2-5",
+          "type": "zuordnung",
+          "text": "Ihr Fahrrad ist kaputt, und Sie möchten es selbst reparieren.",
+          "correct": "b",
+          "explanation": {
+            "de": "Anzeige b: „Reparieren Sie Ihr Rad selbst“ – mit Werkzeug und Hilfe.",
+            "ru": "Объявление b: «Reparieren Sie Ihr Rad selbst» — чините велосипед сами, инструменты и помощь есть.",
+            "en": "Ad b: „Reparieren Sie Ihr Rad selbst“ – with tools and help.",
+            "tr": "b ilanı: „Reparieren Sie Ihr Rad selbst“ – alet ve yardım var.",
+            "ar": "الإعلان b: „Reparieren Sie Ihr Rad selbst“ – مع الأدوات والمساعدة.",
+            "es": "Anuncio b: „Reparieren Sie Ihr Rad selbst“ – con herramientas y ayuda."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 3,
+      "title": "Mitteilungen und Zeitungstexte",
+      "aufgabe": "Lesen Sie die Texte A bis C und die Aufgaben 11 bis 16. Ist die Aussage richtig oder falsch? Oder: Welche Lösung (a, b oder c) ist richtig?",
+      "material": {
+        "kind": "texte",
+        "texts": [
+          {
+            "id": "A",
+            "title": "Mitteilung der Stadtbibliothek",
+            "body": "Liebe Leserinnen und Leser,\nwegen Umbauarbeiten ist die Stadtbibliothek vom 3. bis zum 14. März geschlossen. Bücher, die Sie in dieser Zeit zurückgeben müssen, können Sie in den Rückgabekasten vor dem Eingang werfen. Die Leihfrist wird automatisch um zwei Wochen verlängert. Ab dem 17. März ist die Bibliothek wieder zu den gewohnten Zeiten geöffnet. Im neuen Lesecafé können Sie dann auch Kaffee trinken."
+          },
+          {
+            "id": "B",
+            "title": "Zeitungsartikel: Mehr Radfahrer in Neustadt",
+            "body": "Immer mehr Menschen in Neustadt fahren mit dem Fahrrad zur Arbeit. Das zeigt eine Umfrage der Stadt: 2015 waren es 12 Prozent, heute sind es schon 24 Prozent. Deshalb baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze am Bahnhof. Die Radwege kosten zusammen zwei Millionen Euro. Viele Radfahrer wünschen sich außerdem eine bessere Beleuchtung, besonders im Winter."
+          },
+          {
+            "id": "C",
+            "title": "Mitteilung der Müllabfuhr",
+            "body": "Ab dem 1. April ändern sich die Abholzeiten in der Gartenstraße. Die Restmülltonne wird nicht mehr donnerstags, sondern montags geleert. Die Biotonne wird weiterhin freitags abgeholt. Bitte stellen Sie die Tonnen am Abend vorher an die Straße. Gelbe Säcke bekommen Sie kostenlos im Rathaus."
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-01-t3-1",
+          "type": "richtigFalsch",
+          "text": "Während des Umbaus darf man keine Bücher zurückgeben.",
+          "ref": "A",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Man kann die Bücher in den „Rückgabekasten“ vor dem Eingang werfen.",
+            "ru": "Неверно: книги можно бросить в «Rückgabekasten» (ящик для возврата) у входа.",
+            "en": "False: you can put the books into the „Rückgabekasten“ (return box) at the entrance.",
+            "tr": "Yanlış: Kitaplar girişteki „Rückgabekasten“ (iade kutusu) içine atılabilir.",
+            "ar": "خطأ: يمكن وضع الكتب في „Rückgabekasten“ (صندوق الإرجاع) أمام المدخل.",
+            "es": "Falso: los libros se pueden echar en el „Rückgabekasten“ (buzón de devolución) de la entrada."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t3-2",
+          "type": "mc3",
+          "text": "Was passiert mit den ausgeliehenen Büchern?",
+          "options": [
+            "Man hat zwei Wochen länger Zeit.",
+            "Sie müssen sofort zurückgebracht werden.",
+            "Man muss sie in der Bibliothek kaufen."
+          ],
+          "ref": "A",
+          "correct": "a",
+          "explanation": {
+            "de": "„Die Leihfrist wird automatisch um zwei Wochen verlängert.“",
+            "ru": "«Die Leihfrist wird automatisch um zwei Wochen verlängert» — срок возврата автоматически продлевают на две недели.",
+            "en": "„Die Leihfrist wird automatisch um zwei Wochen verlängert.“ – the loan period is extended by two weeks.",
+            "tr": "„Die Leihfrist wird automatisch um zwei Wochen verlängert.“ – ödünç süresi iki hafta uzatılır.",
+            "ar": "„Die Leihfrist wird automatisch um zwei Wochen verlängert.“ – تُمدَّد مدة الإعارة أسبوعين.",
+            "es": "„Die Leihfrist wird automatisch um zwei Wochen verlängert.“ – el plazo se alarga dos semanas."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t3-3",
+          "type": "richtigFalsch",
+          "text": "Heute fahren doppelt so viele Menschen mit dem Rad zur Arbeit wie 2015.",
+          "ref": "B",
+          "correct": "richtig",
+          "explanation": {
+            "de": "Richtig: 2015 waren es 12 Prozent, heute 24 Prozent – das ist doppelt so viel.",
+            "ru": "Верно: в 2015 было 12 процентов, сейчас 24 — это вдвое больше.",
+            "en": "True: in 2015 it was 12 percent, now it is 24 percent – twice as many.",
+            "tr": "Doğru: 2015'te yüzde 12'ydi, şimdi yüzde 24 – yani iki katı.",
+            "ar": "صحيح: في 2015 كانت النسبة 12 بالمئة والآن 24 بالمئة – أي الضعف.",
+            "es": "Verdadero: en 2015 era el 12 por ciento, ahora el 24 – el doble."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t3-4",
+          "type": "mc3",
+          "text": "Was plant die Stadt in diesem Jahr?",
+          "options": [
+            "Eine bessere Beleuchtung im Winter.",
+            "Neue Radwege und mehr Abstellplätze.",
+            "Eine neue U-Bahn-Linie."
+          ],
+          "ref": "B",
+          "correct": "b",
+          "explanation": {
+            "de": "„… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze.“ Die Beleuchtung wünschen sich nur die Radfahrer.",
+            "ru": "«… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze» — три новые велодорожки и больше парковок. Освещение — только пожелание велосипедистов.",
+            "en": "„… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze.“ Better lighting is only a wish of the cyclists.",
+            "tr": "„… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze.“ Daha iyi aydınlatma sadece bisikletçilerin isteği.",
+            "ar": "„… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze.“ الإضاءة الأفضل مجرد رغبة لراكبي الدراجات.",
+            "es": "„… baut die Stadt in diesem Jahr drei neue Radwege und mehr Abstellplätze.“ La mejor iluminación es solo un deseo de los ciclistas."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t3-5",
+          "type": "richtigFalsch",
+          "text": "Die Biotonne wird ab April an einem anderen Tag geleert.",
+          "ref": "C",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: „Die Biotonne wird weiterhin freitags abgeholt.“ Nur der Restmüll ändert sich.",
+            "ru": "Неверно: «Die Biotonne wird weiterhin freitags abgeholt» — по пятницам, как раньше. Меняется только Restmüll.",
+            "en": "False: „Die Biotonne wird weiterhin freitags abgeholt.“ Only the residual waste changes.",
+            "tr": "Yanlış: „Die Biotonne wird weiterhin freitags abgeholt.“ Sadece Restmüll değişiyor.",
+            "ar": "خطأ: „Die Biotonne wird weiterhin freitags abgeholt.“ فقط Restmüll يتغيّر.",
+            "es": "Falso: „Die Biotonne wird weiterhin freitags abgeholt.“ Solo cambia el Restmüll."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t3-6",
+          "type": "mc3",
+          "text": "Wann soll man die Tonnen an die Straße stellen?",
+          "options": ["Am Abend vor der Abholung.", "Am Morgen der Abholung.", "Am Wochenende."],
+          "ref": "C",
+          "correct": "a",
+          "explanation": {
+            "de": "„Bitte stellen Sie die Tonnen am Abend vorher an die Straße.“",
+            "ru": "«Bitte stellen Sie die Tonnen am Abend vorher an die Straße» — вечером накануне.",
+            "en": "„Bitte stellen Sie die Tonnen am Abend vorher an die Straße.“ – the evening before.",
+            "tr": "„Bitte stellen Sie die Tonnen am Abend vorher an die Straße.“ – bir önceki akşam.",
+            "ar": "„Bitte stellen Sie die Tonnen am Abend vorher an die Straße.“ – في المساء السابق.",
+            "es": "„Bitte stellen Sie die Tonnen am Abend vorher an die Straße.“ – la tarde anterior."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 4,
+      "title": "Informationsbroschüre",
+      "aufgabe": "Lesen Sie die Informationen und die Aufgaben 17 bis 19. Ist die Aussage richtig oder falsch?",
+      "material": {
+        "kind": "broschuere",
+        "title": "Deutschkurse an der Volkshochschule Neustadt",
+        "paragraphs": [
+          "Unsere Kurse finden in kleinen Gruppen mit höchstens 15 Teilnehmenden statt. Es gibt Vormittags-, Nachmittags- und Abendkurse.",
+          "Die Anmeldung ist persönlich im Sekretariat oder online möglich. Die Kursgebühr bezahlen Sie bei der Anmeldung.",
+          "Wer wenig verdient, bekommt 50 Prozent Ermäßigung. Bringen Sie dazu bitte einen Nachweis mit.",
+          "Wenn Sie öfter als dreimal fehlen, bekommen Sie keine Teilnahmebescheinigung.",
+          "Am Ende des Kurses können Sie freiwillig eine Prüfung machen. Die Prüfungsgebühr ist nicht im Kurspreis enthalten."
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-01-t4-1",
+          "type": "richtigFalsch",
+          "text": "In einem Kurs sind mehr als 15 Personen.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: „höchstens 15 Teilnehmenden“ – mehr als 15 gibt es nicht.",
+            "ru": "Неверно: «höchstens 15 Teilnehmenden» — не больше 15 человек.",
+            "en": "False: „höchstens 15 Teilnehmenden“ – there are never more than 15.",
+            "tr": "Yanlış: „höchstens 15 Teilnehmenden“ – en fazla 15 kişi.",
+            "ar": "خطأ: „höchstens 15 Teilnehmenden“ – بحد أقصى 15 مشاركًا.",
+            "es": "Falso: „höchstens 15 Teilnehmenden“ – como máximo 15 personas."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t4-2",
+          "type": "richtigFalsch",
+          "text": "Man kann sich auch im Internet anmelden.",
+          "correct": "richtig",
+          "explanation": {
+            "de": "Richtig: „persönlich im Sekretariat oder online“.",
+            "ru": "Верно: «persönlich im Sekretariat oder online» — лично в секретариате или онлайн.",
+            "en": "True: „persönlich im Sekretariat oder online“.",
+            "tr": "Doğru: „persönlich im Sekretariat oder online“ – sekreterlikte veya internetten.",
+            "ar": "صحيح: „persönlich im Sekretariat oder online“ – شخصيًا أو عبر الإنترنت.",
+            "es": "Verdadero: „persönlich im Sekretariat oder online“ – en persona o por internet."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t4-3",
+          "type": "richtigFalsch",
+          "text": "Die Prüfung am Kursende kostet nichts extra.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Die Prüfungsgebühr ist „nicht im Kurspreis enthalten“.",
+            "ru": "Неверно: «nicht im Kurspreis enthalten» — плата за экзамен не входит в цену курса.",
+            "en": "False: the exam fee is „nicht im Kurspreis enthalten“ (not included in the course price).",
+            "tr": "Yanlış: Sınav ücreti „nicht im Kurspreis enthalten“ (kurs ücretine dahil değil).",
+            "ar": "خطأ: رسوم الامتحان „nicht im Kurspreis enthalten“ (غير مشمولة في سعر الدورة).",
+            "es": "Falso: la tasa del examen es „nicht im Kurspreis enthalten“ (no está incluida en el precio)."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 5,
+      "title": "Brief mit Lücken",
+      "aufgabe": "Lesen Sie den Brief. Welches Wort passt in die Lücken 20 bis 25? Kreuzen Sie an: a, b oder c.",
+      "material": {
+        "kind": "brief",
+        "paragraphs": [
+          "Liebe Marta,",
+          "vielen Dank für deine Einladung zu deinem Geburtstag! Ich {1} sehr gern kommen, aber leider habe ich am Samstag einen Termin beim Arzt. {2} würde ich dich am Sonntag besuchen, wenn das für dich passt. Ich bringe auch einen Kuchen {3}.",
+          "Hast du am Sonntag schon etwas vor? Wenn ja, können wir auch {4} Woche einen Tag finden. Ich freue mich {5} auf ein Wiedersehen. Bitte schreib mir {6}, ob es am Sonntag klappt.",
+          "Liebe Grüße\nAnna"
+        ]
+      },
+      "items": [
+        {
+          "id": "lesen-01-t5-1",
+          "type": "luecke",
+          "text": "",
+          "options": ["wollen", "würde", "wurde"],
+          "gap": 1,
+          "correct": "b",
+          "explanation": {
+            "de": "Konjunktiv II für einen höflichen Wunsch: „Ich würde sehr gern kommen.“",
+            "ru": "Вежливое пожелание — Konjunktiv II: «Ich würde sehr gern kommen».",
+            "en": "A polite wish needs the subjunctive: „Ich würde sehr gern kommen.“",
+            "tr": "Nazik bir istek için Konjunktiv II gerekir: „Ich würde sehr gern kommen.“",
+            "ar": "الرغبة المهذّبة تحتاج Konjunktiv II: „Ich würde sehr gern kommen.“",
+            "es": "Un deseo cortés pide el Konjunktiv II: „Ich würde sehr gern kommen.“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t5-2",
+          "type": "luecke",
+          "text": "",
+          "options": ["Obwohl", "Weil", "Stattdessen"],
+          "gap": 2,
+          "correct": "c",
+          "explanation": {
+            "de": "„Stattdessen“ steht auf Position 1, danach kommt das Verb: „Stattdessen würde ich …“. Nach „obwohl“ und „weil“ steht das Verb am Ende.",
+            "ru": "«Stattdessen» («вместо этого») стоит на 1-й позиции, затем глагол: «Stattdessen würde ich …». После «obwohl» и «weil» глагол в конце.",
+            "en": "„Stattdessen“ (instead) is in position 1, the verb follows: „Stattdessen würde ich …“. After „obwohl“ and „weil“ the verb goes to the end.",
+            "tr": "„Stattdessen“ (onun yerine) 1. sırada, ardından fiil gelir: „Stattdessen würde ich …“. „obwohl“ ve „weil“ sonrasında fiil sona gider.",
+            "ar": "„Stattdessen“ (بدلًا من ذلك) في الموضع الأول ثم الفعل: „Stattdessen würde ich …“. بعد „obwohl“ و„weil“ يذهب الفعل إلى النهاية.",
+            "es": "„Stattdessen“ (en su lugar) va en posición 1 y luego el verbo: „Stattdessen würde ich …“. Tras „obwohl“ y „weil“ el verbo va al final."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t5-3",
+          "type": "luecke",
+          "text": "",
+          "options": ["mit", "an", "zu"],
+          "gap": 3,
+          "correct": "a",
+          "explanation": {
+            "de": "„mitbringen“ ist ein trennbares Verb: „Ich bringe einen Kuchen mit.“",
+            "ru": "«mitbringen» — отделяемый глагол: «Ich bringe einen Kuchen mit».",
+            "en": "„mitbringen“ is a separable verb: „Ich bringe einen Kuchen mit.“",
+            "tr": "„mitbringen“ ayrılabilen bir fiildir: „Ich bringe einen Kuchen mit.“",
+            "ar": "„mitbringen“ فعل منفصل: „Ich bringe einen Kuchen mit.“",
+            "es": "„mitbringen“ es un verbo separable: „Ich bringe einen Kuchen mit.“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t5-4",
+          "type": "luecke",
+          "text": "",
+          "options": ["nächster", "nächste", "nächsten"],
+          "gap": 4,
+          "correct": "b",
+          "explanation": {
+            "de": "Zeitangabe im Akkusativ ohne Präposition, „die Woche“: „nächste Woche“.",
+            "ru": "Время в Akkusativ без предлога, «die Woche»: «nächste Woche».",
+            "en": "A time expression in the accusative without a preposition, „die Woche“: „nächste Woche“.",
+            "tr": "Edatsız Akkusativ zaman ifadesi, „die Woche“: „nächste Woche“.",
+            "ar": "تعبير زمني بحالة Akkusativ بدون حرف جر، „die Woche“: „nächste Woche“.",
+            "es": "Expresión de tiempo en acusativo sin preposición, „die Woche“: „nächste Woche“."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t5-5",
+          "type": "luecke",
+          "text": "",
+          "options": ["viel", "sehr", "gut"],
+          "gap": 5,
+          "correct": "b",
+          "explanation": {
+            "de": "„sich sehr freuen auf“ – „sehr“ verstärkt das Verb.",
+            "ru": "«sich sehr freuen auf» — «sehr» усиливает глагол.",
+            "en": "„sich sehr freuen auf“ – „sehr“ strengthens the verb.",
+            "tr": "„sich sehr freuen auf“ – „sehr“ fiili güçlendirir.",
+            "ar": "„sich sehr freuen auf“ – „sehr“ تقوّي الفعل.",
+            "es": "„sich sehr freuen auf“ – „sehr“ refuerza el verbo."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "lesen-01-t5-6",
+          "type": "luecke",
+          "text": "",
+          "options": ["kurze", "kurzer", "kurz"],
+          "gap": 6,
+          "correct": "c",
+          "explanation": {
+            "de": "Hier ist es ein Adverb (wie schreiben?) – es bekommt keine Endung: „kurz“.",
+            "ru": "Здесь наречие (как писать?) — без окончания: «kurz».",
+            "en": "Here it is an adverb (how to write?) – no ending: „kurz“.",
+            "tr": "Burada zarf (nasıl yaz?) – ek almaz: „kurz“.",
+            "ar": "هنا ظرف (كيف تكتب؟) – بلا نهاية: „kurz“.",
+            "es": "Aquí es un adverbio (¿cómo escribir?) – sin terminación: „kurz“."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    }
+  ]
+}

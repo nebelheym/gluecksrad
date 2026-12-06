@@ -1,7 +1,13 @@
-import type { QuestionSet } from '../../content/questions';
 import { newId, nowIso } from '../../data/ids';
 import type { Attempt } from '../../data/types';
 import { db as defaultDb, type StartklarDb } from './db';
+
+/** Anything with an id, a version and questions: a QST set, a Lesen set, a Hören set. */
+export interface SetLike {
+  id: string;
+  version: number;
+  questions: { id: string }[];
+}
 
 export interface NewAttempt {
   setId: string;
@@ -23,7 +29,7 @@ export async function recordAttempt(
   return row;
 }
 
-export function attemptsFor(set: QuestionSet, db: StartklarDb = defaultDb): Promise<Attempt[]> {
+export function attemptsFor(set: SetLike, db: StartklarDb = defaultDb): Promise<Attempt[]> {
   return db.attempts.where('[setId+setVersion]').equals([set.id, set.version]).sortBy('createdAt');
 }
 
@@ -36,7 +42,7 @@ export function latestByQuestion(attempts: Attempt[]): Map<string, Attempt> {
 }
 
 /** Questions of this set version whose latest answer was wrong, in set order. */
-export function wrongQuestionIds(set: QuestionSet, attempts: Attempt[]): string[] {
+export function wrongQuestionIds(set: SetLike, attempts: Attempt[]): string[] {
   const latest = latestByQuestion(
     attempts.filter((a) => a.setId === set.id && a.setVersion === set.version),
   );
@@ -50,7 +56,7 @@ export interface SetSummary {
 }
 
 /** Progress by the latest answer to each question of this set version. */
-export function summarize(set: QuestionSet, attempts: Attempt[]): SetSummary {
+export function summarize(set: SetLike, attempts: Attempt[]): SetSummary {
   const latest = latestByQuestion(
     attempts.filter((a) => a.setId === set.id && a.setVersion === set.version),
   );

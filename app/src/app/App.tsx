@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { HomePage } from '../features/home/HomePage';
+import { LesenHub, LesenMode, LesenSetMenu } from '../features/lesen/LesenPage';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { WheelPage } from '../features/wheel/WheelPage';
@@ -26,6 +27,9 @@ export function App() {
         <Route path="/wheel" element={<WheelPage />} />
         <Route path="/sprechen" element={<SprechenHub />} />
         <Route path="/sprechen/:part" element={<SprechenPage />} />
+        <Route path="/lesen" element={<LesenHub />} />
+        <Route path="/lesen/:setId" element={<LesenSetMenu />} />
+        <Route path="/lesen/:setId/:mode" element={<LesenMode />} />
         <Route path="/uben" element={<UbenHub />} />
         <Route path="/uben/:setId" element={<UbenSet />} />
       </Routes>
