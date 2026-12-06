@@ -1,13 +1,13 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { Mascot } from '../../styles/buffel/Mascot';
+import { Flinki } from '../../components/mascot/Flinki';
 
 export function HomePage() {
   const { t } = useTranslation();
   return (
     <main className="mx-auto max-w-3xl p-6">
       <div className="mb-6 flex items-center gap-4">
-        <Mascot size={72} />
+        <Flinki pose="greeting" size={72} />
         <h1 className="text-3xl font-extrabold">{t('home.choose')}</h1>
       </div>
       <div className="grid gap-4 sm:grid-cols-2">

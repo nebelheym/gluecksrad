@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "Lädt … {c} von {n}",
   "hoeren.dlFailed": "Herunterladen fehlgeschlagen. Prüfe das Internet oder versuche es später noch einmal.",
   "hoeren.dlRemove": "Audios vom Gerät löschen",
-  "dtz.disclaimer": "Das ist eine Bewertung zum Üben, kein offizielles DTZ-Ergebnis."
+  "dtz.disclaimer": "Das ist eine Bewertung zum Üben, kein offizielles DTZ-Ergebnis.",
+  "mascot.title": "Flinki, der Fuchs",
+  "mascot.intro": "Flinki begleitet dich durch die Aufgaben.",
+  "mascot.greeting": "Hallo",
+  "mascot.correct": "Richtig",
+  "mascot.error": "Fehler",
+  "mascot.waiting": "Warten"
 }

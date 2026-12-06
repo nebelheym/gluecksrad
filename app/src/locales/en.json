@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "Downloading … {c} of {n}",
   "hoeren.dlFailed": "Download failed. Check your connection or try again later.",
   "hoeren.dlRemove": "Delete audio from this device",
-  "dtz.disclaimer": "This is a practice score, not an official DTZ result."
+  "dtz.disclaimer": "This is a practice score, not an official DTZ result.",
+  "mascot.title": "Flinki the fox",
+  "mascot.intro": "Flinki goes along with you through the tasks.",
+  "mascot.greeting": "Hello",
+  "mascot.correct": "Correct",
+  "mascot.error": "Mistake",
+  "mascot.waiting": "Waiting"
 }

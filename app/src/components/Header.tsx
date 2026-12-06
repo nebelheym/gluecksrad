@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
-import { Mascot } from '../styles/buffel/Mascot';
+import { Flinki } from './mascot/Flinki';
 
 // Language names are shown in their own language, never translated.
 const NAMES: Record<Language, string> = {
@@ -30,7 +30,7 @@ export function Header({ scale, onScaleChange }: Props) {
         className="flex items-center gap-2 text-xl font-extrabold text-accent"
         aria-label={t('nav.home')}
       >
-        <Mascot size={32} />
+        <Flinki pose="greeting" size={32} />
         Flinki
       </Link>
       <div className="flex items-center gap-3">

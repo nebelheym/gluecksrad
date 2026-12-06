@@ -359,5 +359,11 @@
   "hoeren.dlBusy": "Descargando … {c} de {n}",
   "hoeren.dlFailed": "Error de descarga. Revisa la conexión o inténtalo más tarde.",
   "hoeren.dlRemove": "Borrar el audio del dispositivo",
-  "dtz.disclaimer": "Esta es una puntuación de práctica, no un resultado oficial del DTZ."
+  "dtz.disclaimer": "Esta es una puntuación de práctica, no un resultado oficial del DTZ.",
+  "mascot.title": "El zorro Flinki",
+  "mascot.intro": "Flinki te acompaña en las tareas.",
+  "mascot.greeting": "Hola",
+  "mascot.correct": "Correcto",
+  "mascot.error": "Error",
+  "mascot.waiting": "Esperando"
 }

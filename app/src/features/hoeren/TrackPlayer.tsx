@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Flinki } from '../../components/mascot/Flinki';
 import { type TrackSource, trackSource } from './audio';
 
 interface Props {
@@ -42,7 +43,13 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
     };
   }, [trackId]);
 
-  if (src === 'loading') return <p className="text-sm text-muted">{t('hoeren.loading')}</p>;
+  if (src === 'loading')
+    return (
+      <p className="flex items-center gap-2 text-sm text-muted">
+        <Flinki pose="waiting" size={28} />
+        {t('hoeren.loading')}
+      </p>
+    );
   if (!src || failed)
     return (
       <p

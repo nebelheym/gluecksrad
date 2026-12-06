@@ -7,6 +7,7 @@ export type ItemLike = Pick<
   'id' | 'type' | 'text' | 'options' | 'correct' | 'explanation' | 'explanationReviewed'
 > & { ref?: string; gap?: number };
 
+import { Flinki } from '../../components/mascot/Flinki';
 import { pickExplanation, splitGerman } from '../questions/explain';
 
 interface Props {
@@ -102,10 +103,13 @@ export function ItemView({
       {reveal && (
         <div aria-live="polite" className="flex flex-col gap-1">
           <p
-            className={`font-extrabold ${right ? 'text-good' : 'text-again'}`}
+            className={`flex items-center gap-2 font-extrabold ${right ? 'text-good' : 'text-again'}`}
             data-testid={`verdict-${number}`}
           >
-            {right ? '✓' : '✗'} {!answer && t('lesen.noAnswer')}
+            <Flinki pose={right ? 'correct' : 'error'} size={28} />
+            <span>
+              {right ? '✓' : '✗'} {!answer && t('lesen.noAnswer')}
+            </span>
           </p>
           {ex && (
             <div data-testid={`explanation-${number}`}>
