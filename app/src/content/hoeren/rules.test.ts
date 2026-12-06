@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { checkHoeren, hoerenSets } from './index.ts';
+import type { HoerenSet } from './types.ts';
 
 describe('Hören content (LH-04)', () => {
   it('ships two valid sets', () => {
@@ -10,7 +11,7 @@ describe('Hören content (LH-04)', () => {
   });
 
   it('flags audio without a transcript', () => {
-    const errs = checkHoeren(hoerenSets[0], ['hoeren-99-orphan']).filter(
+    const errs = checkHoeren(hoerenSets[0] as HoerenSet, ['hoeren-99-orphan']).filter(
       (i) => i.level === 'error',
     );
     expect(errs.length).toBe(1);
