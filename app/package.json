@@ -12,7 +12,8 @@
     "format": "biome format --write .",
     "test": "vitest run",
     "e2e": "playwright test --trace off",
-    "check:questions": "node scripts/check-questions.ts"
+    "check:questions": "node scripts/check-questions.ts",
+    "audio:generate": "node scripts/audio-generate.ts"
   },
   "dependencies": {
     "@fontsource/noto-sans-arabic": "^5.3.1",

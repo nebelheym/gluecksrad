@@ -1,0 +1,804 @@
+{
+  "id": "hoeren-02",
+  "number": 2,
+  "version": 1,
+  "title": "Arbeit und Freizeit",
+  "reviewed": false,
+  "teile": [
+    {
+      "teil": 1,
+      "title": "Ansagen und Durchsagen",
+      "aufgabe": "Sie hören vier kurze Texte. Sie hören jeden Text einmal. Zu jedem Text gibt es eine Aufgabe (1 bis 4). Kreuzen Sie an: a, b oder c.",
+      "tracks": [
+        {
+          "id": "hoeren-02-t1-1",
+          "title": "Ansage im Schwimmbad",
+          "speakers": {
+            "S": {
+              "name": "Ansage",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Liebe Gäste, das Hallenbad schließt heute wegen einer Reparatur schon um achtzehn Uhr. Das Freibad ist wie immer bis zwanzig Uhr geöffnet. Bitte verlassen Sie das Hallenbad bis siebzehn Uhr fünfundvierzig. Vielen Dank für Ihr Verständnis."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t1-2",
+          "title": "Nachricht von der Schule",
+          "speakers": {
+            "S": {
+              "name": "Frau Weber",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Guten Tag, hier ist Weber von der Grundschule. Ihr Sohn Emil hat heute Fieber bekommen. Bitte holen Sie ihn so schnell wie möglich ab. Er wartet im Sekretariat. Sie erreichen mich unter der Nummer null sieben eins, vier fünf sechs, sieben acht."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t1-3",
+          "title": "Durchsage im Bus",
+          "speakers": {
+            "S": {
+              "name": "Durchsage",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Nächste Haltestelle: Rathausplatz. Wegen einer Baustelle hält die Linie zwölf heute nicht am Rathausplatz. Bitte steigen Sie an der Haltestelle Marktstraße aus, sie ist nur zwei Minuten zu Fuß entfernt. Vielen Dank."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t1-4",
+          "title": "Ansage der Bibliothek",
+          "speakers": {
+            "S": {
+              "name": "Ansage",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Die Stadtbibliothek ist am Montag wegen eines Betriebsausflugs geschlossen. Bücher, die Sie bis Montag zurückgeben müssen, können Sie am Dienstag ohne Gebühr abgeben. Wir sind ab Dienstag um neun Uhr wieder für Sie da."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-02-t1-1-q",
+          "type": "mc3",
+          "track": "hoeren-02-t1-1",
+          "text": "Bis wann ist das Hallenbad heute geöffnet?",
+          "options": ["Bis 18 Uhr", "Bis 20 Uhr", "Bis 17.45 Uhr"],
+          "correct": "a",
+          "explanation": {
+            "de": "„schon um achtzehn Uhr“",
+            "ru": "«schon um achtzehn Uhr» — закрывается уже в 18:00; открытый бассейн работает до 20:00.",
+            "en": "„schon um achtzehn Uhr“ – closes at 6 p.m.; the outdoor pool stays open until 8 p.m.",
+            "tr": "„schon um achtzehn Uhr“ – saat 18.00'de kapanıyor; açık havuz 20.00'ye kadar açık.",
+            "ar": "„schon um achtzehn Uhr“ – يغلق في 18:00؛ المسبح المكشوف مفتوح حتى 20:00.",
+            "es": "„schon um achtzehn Uhr“ – cierra a las 18:00; la piscina exterior sigue abierta hasta las 20:00."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t1-2-q",
+          "type": "mc3",
+          "track": "hoeren-02-t1-2",
+          "text": "Was soll die Mutter oder der Vater tun?",
+          "options": ["Emil Medikamente bringen", "Emil abholen", "Frau Weber zurückrufen"],
+          "correct": "b",
+          "explanation": {
+            "de": "„Bitte holen Sie ihn so schnell wie möglich ab“",
+            "ru": "«Bitte holen Sie ihn so schnell wie möglich ab» — нужно как можно скорее забрать сына.",
+            "en": "„Bitte holen Sie ihn so schnell wie möglich ab“ – pick him up as soon as possible.",
+            "tr": "„Bitte holen Sie ihn so schnell wie möglich ab“ – onu mümkün olan en kısa sürede almalısınız.",
+            "ar": "„Bitte holen Sie ihn so schnell wie möglich ab“ – يجب أخذه في أقرب وقت ممكن.",
+            "es": "„Bitte holen Sie ihn so schnell wie möglich ab“ – hay que recogerlo lo antes posible."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t1-3-q",
+          "type": "mc3",
+          "track": "hoeren-02-t1-3",
+          "text": "Wo sollen die Fahrgäste aussteigen?",
+          "options": ["Am Rathausplatz", "Am Bahnhof", "An der Marktstraße"],
+          "correct": "c",
+          "explanation": {
+            "de": "„Bitte steigen Sie an der Haltestelle Marktstraße aus“",
+            "ru": "«Bitte steigen Sie an der Haltestelle Marktstraße aus» — выходить на остановке Marktstraße.",
+            "en": "„Bitte steigen Sie an der Haltestelle Marktstraße aus“ – get off at the stop Marktstraße.",
+            "tr": "„Bitte steigen Sie an der Haltestelle Marktstraße aus“ – Marktstraße durağında inmelisiniz.",
+            "ar": "„Bitte steigen Sie an der Haltestelle Marktstraße aus“ – النزول في محطة Marktstraße.",
+            "es": "„Bitte steigen Sie an der Haltestelle Marktstraße aus“ – hay que bajar en la parada Marktstraße."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t1-4-q",
+          "type": "mc3",
+          "track": "hoeren-02-t1-4",
+          "text": "Was gilt für Bücher, die man am Montag zurückgeben muss?",
+          "options": [
+            "Man kann sie am Dienstag ohne Gebühr zurückgeben.",
+            "Man muss sie in den Briefkasten werfen.",
+            "Man muss eine Gebühr zahlen."
+          ],
+          "correct": "a",
+          "explanation": {
+            "de": "„am Dienstag ohne Gebühr abgeben“",
+            "ru": "«am Dienstag ohne Gebühr abgeben» — можно сдать во вторник без платы.",
+            "en": "„am Dienstag ohne Gebühr abgeben“ – can be returned on Tuesday without a fee.",
+            "tr": "„am Dienstag ohne Gebühr abgeben“ – salı günü ücretsiz iade edilebilir.",
+            "ar": "„am Dienstag ohne Gebühr abgeben“ – يمكن إرجاعها يوم الثلاثاء دون رسوم.",
+            "es": "„am Dienstag ohne Gebühr abgeben“ – se pueden devolver el martes sin recargo."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 2,
+      "title": "Radiobeiträge",
+      "aufgabe": "Sie hören fünf kurze Radiobeiträge. Sie hören jeden Text einmal. Zu jedem Text gibt es eine Aufgabe (5 bis 9). Kreuzen Sie an: a, b oder c.",
+      "tracks": [
+        {
+          "id": "hoeren-02-t2-1",
+          "title": "Radio: Stadtbus",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Gute Nachrichten für alle, die mit dem Bus fahren: Ab dem ersten Januar fahren die Busse in Neustadt abends länger. Die letzte Fahrt beginnt dann nicht mehr um dreiundzwanzig Uhr, sondern erst um null Uhr dreißig. Die Preise bleiben gleich."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t2-2",
+          "title": "Radio: Wochenendwetter",
+          "speakers": {
+            "S": {
+              "name": "Sprecher",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Das Wetter am Wochenende: Am Samstag ist es kalt und neblig, die Temperaturen liegen nur bei zwei Grad. Am Sonntag kommt die Sonne heraus, und es wird etwas wärmer. Passen Sie am Samstagmorgen auf glatte Straßen auf."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t2-3",
+          "title": "Radio: Markt",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Der Wochenmarkt auf dem Marktplatz findet ab nächster Woche nicht mehr am Freitag, sondern am Donnerstag statt. Er ist dann von sieben bis dreizehn Uhr geöffnet. Neu ist auch ein Stand mit frischem Fisch."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t2-4",
+          "title": "Radio: Kinderkonzert",
+          "speakers": {
+            "S": {
+              "name": "Sprecher",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Am Sonntag gibt es in der Stadthalle ein Konzert für Kinder. Das Orchester spielt bekannte Märchen als Musik. Das Konzert dauert eine Stunde, und Kinder unter sechs Jahren zahlen keinen Eintritt. Karten gibt es an der Kasse."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t2-5",
+          "title": "Radio: Tipp zum Energiesparen",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Wussten Sie, dass Sie im Winter Heizkosten sparen können? Wenn Sie die Temperatur im Wohnzimmer nur um ein Grad senken, sparen Sie etwa sechs Prozent Energie. Außerdem sollten Sie die Fenster nicht dauerhaft kippen, sondern mehrmals am Tag kurz richtig öffnen."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-02-t2-1-q",
+          "type": "mc3",
+          "track": "hoeren-02-t2-1",
+          "text": "Was ist ab Januar anders?",
+          "options": [
+            "Die Busse werden billiger.",
+            "Die Busse fahren abends länger.",
+            "Die Busse fahren nicht mehr."
+          ],
+          "correct": "b",
+          "explanation": {
+            "de": "„fahren die Busse … abends länger“",
+            "ru": "«fahren die Busse … abends länger» — автобусы ходят по вечерам дольше; цены прежние.",
+            "en": "„fahren die Busse … abends länger“ – buses run later in the evening; prices stay the same.",
+            "tr": "„fahren die Busse … abends länger“ – otobüsler akşamları daha geç çalışıyor; fiyatlar aynı.",
+            "ar": "„fahren die Busse … abends länger“ – الحافلات تعمل لوقت أطول مساءً؛ الأسعار ثابتة.",
+            "es": "„fahren die Busse … abends länger“ – los autobuses circulan más tarde por la noche; los precios no cambian."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t2-2-q",
+          "type": "mc3",
+          "track": "hoeren-02-t2-2",
+          "text": "Wie wird das Wetter am Samstag?",
+          "options": ["Kalt und neblig", "Sonnig und warm", "Es regnet viel."],
+          "correct": "a",
+          "explanation": {
+            "de": "„Am Samstag ist es kalt und neblig“",
+            "ru": "«Am Samstag ist es kalt und neblig» — в субботу холодно и туманно.",
+            "en": "„Am Samstag ist es kalt und neblig“ – on Saturday it is cold and foggy.",
+            "tr": "„Am Samstag ist es kalt und neblig“ – cumartesi soğuk ve sisli.",
+            "ar": "„Am Samstag ist es kalt und neblig“ – السبت بارد وضبابي.",
+            "es": "„Am Samstag ist es kalt und neblig“ – el sábado hace frío y hay niebla."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t2-3-q",
+          "type": "mc3",
+          "track": "hoeren-02-t2-3",
+          "text": "Wann ist der Markt ab nächster Woche?",
+          "options": ["Am Freitag", "Am Donnerstag", "Am Samstag"],
+          "correct": "b",
+          "explanation": {
+            "de": "„nicht mehr am Freitag, sondern am Donnerstag“",
+            "ru": "«nicht mehr am Freitag, sondern am Donnerstag» — рынок теперь по четвергам, а не по пятницам.",
+            "en": "„nicht mehr am Freitag, sondern am Donnerstag“ – the market is now on Thursday, not Friday.",
+            "tr": "„nicht mehr am Freitag, sondern am Donnerstag“ – pazar artık cuma değil perşembe günü.",
+            "ar": "„nicht mehr am Freitag, sondern am Donnerstag“ – السوق الآن يوم الخميس لا الجمعة.",
+            "es": "„nicht mehr am Freitag, sondern am Donnerstag“ – el mercado ahora es el jueves, no el viernes."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t2-4-q",
+          "type": "mc3",
+          "track": "hoeren-02-t2-4",
+          "text": "Wer muss keinen Eintritt zahlen?",
+          "options": ["Alle Kinder", "Alle Erwachsenen", "Kinder unter sechs Jahren"],
+          "correct": "c",
+          "explanation": {
+            "de": "„Kinder unter sechs Jahren zahlen keinen Eintritt“",
+            "ru": "«Kinder unter sechs Jahren zahlen keinen Eintritt» — дети до шести лет бесплатно.",
+            "en": "„Kinder unter sechs Jahren zahlen keinen Eintritt“ – children under six pay no entrance fee.",
+            "tr": "„Kinder unter sechs Jahren zahlen keinen Eintritt“ – altı yaşın altındaki çocuklar ücretsiz.",
+            "ar": "„Kinder unter sechs Jahren zahlen keinen Eintritt“ – الأطفال دون السادسة مجانًا.",
+            "es": "„Kinder unter sechs Jahren zahlen keinen Eintritt“ – los niños menores de seis años no pagan."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t2-5-q",
+          "type": "mc3",
+          "track": "hoeren-02-t2-5",
+          "text": "Was empfiehlt der Beitrag?",
+          "options": [
+            "Die Fenster mehrmals kurz öffnen",
+            "Die Heizung nie ausmachen",
+            "Das Wohnzimmer wärmer machen"
+          ],
+          "correct": "a",
+          "explanation": {
+            "de": "„mehrmals am Tag kurz richtig öffnen“",
+            "ru": "«mehrmals am Tag kurz richtig öffnen» — окна не держать открытыми в наклон, а несколько раз в день открывать полностью.",
+            "en": "„mehrmals am Tag kurz richtig öffnen“ – do not leave windows tilted; open them fully several times a day.",
+            "tr": "„mehrmals am Tag kurz richtig öffnen“ – pencereleri sürekli aralık bırakmayın, günde birkaç kez tamamen açın.",
+            "ar": "„mehrmals am Tag kurz richtig öffnen“ – لا تتركوا النوافذ مائلة، بل افتحوها كاملًا عدة مرات يوميًا.",
+            "es": "„mehrmals am Tag kurz richtig öffnen“ – no dejar las ventanas entreabiertas, sino abrirlas del todo varias veces al día."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 3,
+      "title": "Alltägliche Gespräche",
+      "aufgabe": "Sie hören vier Gespräche. Sie hören jedes Gespräch einmal. Zu jedem Gespräch gibt es zwei Aufgaben (10 bis 17). Ist die Aussage richtig oder falsch? Oder: Welche Lösung (a, b oder c) ist richtig?",
+      "tracks": [
+        {
+          "id": "hoeren-02-t3-1",
+          "title": "Im Restaurant",
+          "speakers": {
+            "A": {
+              "name": "Gast",
+              "voice": "thorsten"
+            },
+            "B": {
+              "name": "Kellnerin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "B",
+              "text": "Guten Abend, haben Sie reserviert?"
+            },
+            {
+              "who": "A",
+              "text": "Ja, auf den Namen Berger, für vier Personen."
+            },
+            {
+              "who": "B",
+              "text": "Ihr Tisch ist leider noch nicht frei. Es dauert etwa zehn Minuten. Möchten Sie an der Bar warten?"
+            },
+            {
+              "who": "A",
+              "text": "Gern. Gibt es heute ein Tagesgericht?"
+            },
+            {
+              "who": "B",
+              "text": "Ja, Fischsuppe mit Brot für acht Euro fünfzig. Das Dessert kostet extra."
+            },
+            {
+              "who": "A",
+              "text": "Dann nehme ich die Suppe."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t3-2",
+          "title": "Im Fahrradgeschäft",
+          "speakers": {
+            "A": {
+              "name": "Kunde",
+              "voice": "thorsten"
+            },
+            "B": {
+              "name": "Verkäuferin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Guten Tag, mein Fahrrad hat einen platten Reifen. Können Sie das reparieren?"
+            },
+            {
+              "who": "B",
+              "text": "Ja, das geht. Aber heute schaffen wir es nicht mehr. Sie können das Rad morgen ab zwölf Uhr abholen."
+            },
+            {
+              "who": "A",
+              "text": "Was kostet das?"
+            },
+            {
+              "who": "B",
+              "text": "Mit dem neuen Schlauch fünfundzwanzig Euro."
+            },
+            {
+              "who": "A",
+              "text": "In Ordnung. Ich brauche es für die Arbeit, deshalb komme ich morgen sofort um zwölf."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t3-3",
+          "title": "Telefonat mit einer Kollegin",
+          "speakers": {
+            "A": {
+              "name": "Frau Sahin",
+              "voice": "kerstin"
+            },
+            "B": {
+              "name": "Herr Lorenz",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Herr Lorenz, ich bin leider krank und kann heute nicht ins Büro kommen."
+            },
+            {
+              "who": "B",
+              "text": "Das tut mir leid. Gute Besserung! Haben Sie den Bericht schon fertig?"
+            },
+            {
+              "who": "A",
+              "text": "Ja, er liegt auf meinem Schreibtisch. Ich schicke ihn Ihnen aber gleich per E-Mail."
+            },
+            {
+              "who": "B",
+              "text": "Prima. Und die Besprechung am Mittwoch?"
+            },
+            {
+              "who": "A",
+              "text": "Dazu bin ich bestimmt wieder gesund."
+            },
+            {
+              "who": "B",
+              "text": "Gut, dann bis Mittwoch."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-02-t3-4",
+          "title": "Beim Sprachkurs",
+          "speakers": {
+            "A": {
+              "name": "Sofia",
+              "voice": "kerstin"
+            },
+            "B": {
+              "name": "Murat",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Murat, ich suche einen Deutschkurs am Abend. Kennst du einen?"
+            },
+            {
+              "who": "B",
+              "text": "Ich besuche einen Kurs an der Volkshochschule, immer dienstags und donnerstags von neunzehn bis einundzwanzig Uhr."
+            },
+            {
+              "who": "A",
+              "text": "Ist der Kurs teuer?"
+            },
+            {
+              "who": "B",
+              "text": "Er kostet achtzig Euro für drei Monate. Du kannst dich online anmelden."
+            },
+            {
+              "who": "A",
+              "text": "Super, das mache ich gleich heute Abend."
+            },
+            {
+              "who": "B",
+              "text": "Ich glaube, am Dienstag fängt ein neuer Kurs an."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-02-t3-1-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-02-t3-1",
+          "text": "Der Tisch für Herrn Berger ist sofort frei.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "„Ihr Tisch ist leider noch nicht frei“",
+            "ru": "«Ihr Tisch ist leider noch nicht frei» — стол ещё не готов, ждать около десяти минут.",
+            "en": "„Ihr Tisch ist leider noch nicht frei“ – the table is not free yet; about ten minutes.",
+            "tr": "„Ihr Tisch ist leider noch nicht frei“ – masa henüz boş değil; yaklaşık on dakika.",
+            "ar": "„Ihr Tisch ist leider noch nicht frei“ – الطاولة ليست جاهزة بعد؛ نحو عشر دقائق.",
+            "es": "„Ihr Tisch ist leider noch nicht frei“ – la mesa aún no está libre; unos diez minutos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-1-q",
+          "type": "mc3",
+          "track": "hoeren-02-t3-1",
+          "text": "Was kostet das Tagesgericht?",
+          "options": ["Sieben Euro", "8,50 Euro", "Zehn Euro"],
+          "correct": "b",
+          "explanation": {
+            "de": "„Fischsuppe mit Brot für acht Euro fünfzig“",
+            "ru": "«Fischsuppe mit Brot für acht Euro fünfzig» — суп с хлебом стоит 8,50 €; десерт отдельно.",
+            "en": "„Fischsuppe mit Brot für acht Euro fünfzig“ – the soup with bread costs 8.50 euros; dessert is extra.",
+            "tr": "„Fischsuppe mit Brot für acht Euro fünfzig“ – çorba ve ekmek 8,50 euro; tatlı ayrı.",
+            "ar": "„Fischsuppe mit Brot für acht Euro fünfzig“ – الحساء مع الخبز 8,50 يورو؛ الحلوى إضافية.",
+            "es": "„Fischsuppe mit Brot für acht Euro fünfzig“ – la sopa con pan cuesta 8,50 euros; el postre aparte."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-2-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-02-t3-2",
+          "text": "Der Kunde kann sein Fahrrad noch heute abholen.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "„Heute schaffen wir es nicht mehr“",
+            "ru": "«Heute schaffen wir es nicht mehr» — сегодня не успеют — велосипед будет завтра после 12:00.",
+            "en": "„Heute schaffen wir es nicht mehr“ – not today – tomorrow after twelve.",
+            "tr": "„Heute schaffen wir es nicht mehr“ – bugün yetişmez – yarın saat 12'den sonra.",
+            "ar": "„Heute schaffen wir es nicht mehr“ – لن يُنجز اليوم – غدًا بعد الثانية عشرة.",
+            "es": "„Heute schaffen wir es nicht mehr“ – hoy no llegan – mañana a partir de las doce."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-2-q",
+          "type": "mc3",
+          "track": "hoeren-02-t3-2",
+          "text": "Wann holt der Kunde das Rad ab?",
+          "options": ["Heute Abend", "Morgen früh", "Morgen um zwölf Uhr"],
+          "correct": "c",
+          "explanation": {
+            "de": "„komme ich morgen sofort um zwölf“",
+            "ru": "«komme ich morgen sofort um zwölf» — завтра ровно в двенадцать.",
+            "en": "„komme ich morgen sofort um zwölf“ – tomorrow right at twelve.",
+            "tr": "„komme ich morgen sofort um zwölf“ – yarın hemen saat on ikide.",
+            "ar": "„komme ich morgen sofort um zwölf“ – غدًا في الثانية عشرة تمامًا.",
+            "es": "„komme ich morgen sofort um zwölf“ – mañana a las doce en punto."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-3-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-02-t3-3",
+          "text": "Frau Sahin ist krank und schickt den Bericht per E-Mail.",
+          "correct": "richtig",
+          "explanation": {
+            "de": "„Ich schicke ihn Ihnen aber gleich per E-Mail“",
+            "ru": "«Ich schicke ihn Ihnen aber gleich per E-Mail» — она больна и сразу отправит отчёт по почте.",
+            "en": "„Ich schicke ihn Ihnen aber gleich per E-Mail“ – she is ill and sends the report by e-mail.",
+            "tr": "„Ich schicke ihn Ihnen aber gleich per E-Mail“ – hasta ve raporu e-postayla gönderiyor.",
+            "ar": "„Ich schicke ihn Ihnen aber gleich per E-Mail“ – هي مريضة وسترسل التقرير بالبريد الإلكتروني.",
+            "es": "„Ich schicke ihn Ihnen aber gleich per E-Mail“ – está enferma y envía el informe por correo."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-3-q",
+          "type": "mc3",
+          "track": "hoeren-02-t3-3",
+          "text": "Wann sehen sich die beiden wieder?",
+          "options": ["Heute Nachmittag", "Am Mittwoch", "Am Freitag"],
+          "correct": "b",
+          "explanation": {
+            "de": "„bis Mittwoch“",
+            "ru": "«bis Mittwoch» — до среды — на совещании.",
+            "en": "„bis Mittwoch“ – until Wednesday – at the meeting.",
+            "tr": "„bis Mittwoch“ – çarşamba günü toplantıda.",
+            "ar": "„bis Mittwoch“ – حتى الأربعاء – في الاجتماع.",
+            "es": "„bis Mittwoch“ – hasta el miércoles – en la reunión."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-4-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-02-t3-4",
+          "text": "Murats Kurs findet jeden Tag statt.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "„immer dienstags und donnerstags“",
+            "ru": "«immer dienstags und donnerstags» — только по вторникам и четвергам.",
+            "en": "„immer dienstags und donnerstags“ – only on Tuesdays and Thursdays.",
+            "tr": "„immer dienstags und donnerstags“ – sadece salı ve perşembe.",
+            "ar": "„immer dienstags und donnerstags“ – فقط الثلاثاء والخميس.",
+            "es": "„immer dienstags und donnerstags“ – solo martes y jueves."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t3-4-q",
+          "type": "mc3",
+          "track": "hoeren-02-t3-4",
+          "text": "Wie kann sich Sofia anmelden?",
+          "options": ["Online", "Per Telefon", "Direkt bei Murat"],
+          "correct": "a",
+          "explanation": {
+            "de": "„Du kannst dich online anmelden“",
+            "ru": "«Du kannst dich online anmelden» — записаться можно онлайн.",
+            "en": "„Du kannst dich online anmelden“ – you can register online.",
+            "tr": "„Du kannst dich online anmelden“ – internetten kayıt olabilirsin.",
+            "ar": "„Du kannst dich online anmelden“ – يمكنك التسجيل عبر الإنترنت.",
+            "es": "„Du kannst dich online anmelden“ – puedes inscribirte en línea."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 4,
+      "title": "Meinungen",
+      "aufgabe": "Sie hören vier Personen zum Thema „Arbeiten im Homeoffice“. Sie hören den Text einmal. Wer sagt was? Ordnen Sie die Aussagen a bis f zu (Aufgaben 18 bis 20). Eine Aussage passt zu Person 1 (Beispiel: a). Zwei Aussagen passen zu niemandem.",
+      "tracks": [
+        {
+          "id": "hoeren-02-t4-1",
+          "title": "Meinungen: Arbeiten im Homeoffice",
+          "speakers": {
+            "N": {
+              "name": "Ansage",
+              "voice": "thorsten"
+            },
+            "P1": {
+              "name": "Anna",
+              "voice": "kerstin"
+            },
+            "P2": {
+              "name": "Boris",
+              "voice": "thorsten2"
+            },
+            "P3": {
+              "name": "Clemens",
+              "voice": "thorsten"
+            },
+            "P4": {
+              "name": "Dora",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "N",
+              "text": "Thema: Arbeiten von zu Hause. Person eins."
+            },
+            {
+              "who": "P1",
+              "text": "Ich arbeite zwei Tage in der Woche zu Hause. Das spart mir den langen Weg ins Büro. Ich bin morgens entspannter und habe mehr Zeit für meine Familie."
+            },
+            {
+              "who": "N",
+              "text": "Person zwei."
+            },
+            {
+              "who": "P2",
+              "text": "Zu Hause kann ich mich nicht konzentrieren. Meine Kinder sind laut, und ständig klingelt jemand an der Tür. Im Büro arbeite ich viel besser."
+            },
+            {
+              "who": "N",
+              "text": "Person drei."
+            },
+            {
+              "who": "P3",
+              "text": "Mir fehlen die Kollegen. Wir reden nicht mehr beim Kaffee, und alles läuft nur über den Computer. Ich gehe so oft wie möglich ins Büro."
+            },
+            {
+              "who": "N",
+              "text": "Person vier."
+            },
+            {
+              "who": "P4",
+              "text": "Ich finde es toll, dass ich zu Hause selbst planen kann. Wenn ich müde bin, mache ich eine Pause und gehe spazieren. Dafür arbeite ich abends ein bisschen länger."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ich spare Zeit, weil ich nicht ins Büro fahren muss."
+        },
+        {
+          "id": "b",
+          "text": "Ich kann meine Arbeitszeit selbst einteilen."
+        },
+        {
+          "id": "c",
+          "text": "Ich vermisse den Kontakt zu meinen Kollegen."
+        },
+        {
+          "id": "d",
+          "text": "Ich arbeite lieber im Büro, weil es zu Hause zu laut ist."
+        },
+        {
+          "id": "e",
+          "text": "Ich bekomme zu Hause keinen Computer von der Firma."
+        },
+        {
+          "id": "f",
+          "text": "Mein Chef erlaubt kein Homeoffice."
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-02-t4-1-p2",
+          "type": "zuordnung",
+          "track": "hoeren-02-t4-1",
+          "text": "Person 2",
+          "correct": "d",
+          "explanation": {
+            "de": "„Zu Hause kann ich mich nicht konzentrieren“",
+            "ru": "«Zu Hause kann ich mich nicht konzentrieren» — дома шумно — предпочитает офис: высказывание d.",
+            "en": "„Zu Hause kann ich mich nicht konzentrieren“ – it is too loud at home – prefers the office: statement d.",
+            "tr": "„Zu Hause kann ich mich nicht konzentrieren“ – evde çok gürültülü, ofisi tercih ediyor: d ifadesi.",
+            "ar": "„Zu Hause kann ich mich nicht konzentrieren“ – البيت صاخب، يفضل المكتب: العبارة d.",
+            "es": "„Zu Hause kann ich mich nicht konzentrieren“ – en casa hay mucho ruido, prefiere la oficina: afirmación d."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t4-1-p3",
+          "type": "zuordnung",
+          "track": "hoeren-02-t4-1",
+          "text": "Person 3",
+          "correct": "c",
+          "explanation": {
+            "de": "„Mir fehlen die Kollegen“",
+            "ru": "«Mir fehlen die Kollegen» — ему не хватает коллег: высказывание c.",
+            "en": "„Mir fehlen die Kollegen“ – he misses his colleagues: statement c.",
+            "tr": "„Mir fehlen die Kollegen“ – iş arkadaşlarını özlüyor: c ifadesi.",
+            "ar": "„Mir fehlen die Kollegen“ – يفتقد زملاءه: العبارة c.",
+            "es": "„Mir fehlen die Kollegen“ – echa de menos a sus compañeros: afirmación c."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-02-t4-1-p4",
+          "type": "zuordnung",
+          "track": "hoeren-02-t4-1",
+          "text": "Person 4",
+          "correct": "b",
+          "explanation": {
+            "de": "„zu Hause selbst planen“",
+            "ru": "«zu Hause selbst planen» — сама планирует время: высказывание b.",
+            "en": "„zu Hause selbst planen“ – she plans her own time: statement b.",
+            "tr": "„zu Hause selbst planen“ – zamanını kendisi planlıyor: b ifadesi.",
+            "ar": "„zu Hause selbst planen“ – تنظم وقتها بنفسها: العبارة b.",
+            "es": "„zu Hause selbst planen“ – planifica ella misma su tiempo: afirmación b."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    }
+  ]
+}
