@@ -63,3 +63,15 @@ test('wheel page in Arabic: mirrored layout, no horizontal overflow', async ({
   expect(overflow).toBeLessThanOrEqual(0);
   await page.screenshot({ path: testInfo.outputPath('wheel-ar.png'), fullPage: true });
 });
+
+test('paste a list of names and rename a student', async ({ page }) => {
+  await page.goto('./#/wheel');
+  await page.getByRole('button', { name: 'Liste einfügen' }).click();
+  await page.locator('dialog textarea').fill('Zora, Yusra\nZora\nXaver');
+  await page.getByRole('button', { name: 'Hinzufügen' }).click();
+  await expect(page.getByText('3 Namen hinzugefügt.')).toBeVisible();
+  await page.getByRole('button', { name: /Umbenennen: Xaver/ }).click();
+  await page.locator('dialog input').fill('Xaviera');
+  await page.getByRole('button', { name: 'Speichern' }).click();
+  await expect(page.getByText('Xaviera')).toBeVisible();
+});

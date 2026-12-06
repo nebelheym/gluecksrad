@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useStore } from '../data/store';
+import { MAX_STUDENTS, useStore } from '../data/store';
 import { Dialog } from './Dialog';
 
-type Dlg = 'new' | 'rename' | 'delete' | 'reimport' | null;
+type Dlg = 'new' | 'rename' | 'delete' | 'reimport' | 'paste' | { rename: string } | null;
 
 interface Props {
   /** called after the active class was switched or replaced by a re-import */
@@ -90,6 +90,13 @@ export function ClassPanel({ onChange }: Props) {
           </button>
         </div>
 
+        <button
+          type="button"
+          onClick={() => setDlg('paste')}
+          className="self-start rounded-button border border-field-border px-2.5 py-1 text-sm font-bold"
+        >
+          {t('side.paste')}
+        </button>
         <form onSubmit={addName}>
           <input
             name="name"
@@ -124,6 +131,15 @@ export function ClassPanel({ onChange }: Props) {
                     </span>
                   )}
                 </label>
+                <button
+                  type="button"
+                  onClick={() => setDlg({ rename: st.id })}
+                  title={t('side.rename')}
+                  aria-label={`${t('side.rename')}: ${st.name}`}
+                  className="px-2 text-muted hover:text-ink"
+                >
+                  ✏️
+                </button>
                 <button
                   type="button"
                   onClick={() => s.removeStudent(st.id)}
@@ -174,6 +190,44 @@ export function ClassPanel({ onChange }: Props) {
           onClose={() => setDlg(null)}
           onSubmit={(v) => {
             s.renameClass(v);
+            setDlg(null);
+          }}
+        />
+      )}
+      {dlg === 'paste' && (
+        <Dialog
+          open
+          title={t('dlg.pasteTitle')}
+          hint={t('dlg.pasteHint')}
+          field={{ value: '', label: t('dlg.pasteTitle'), multiline: true }}
+          okLabel={t('dlg.add')}
+          onClose={() => setDlg(null)}
+          onSubmit={(v) => {
+            const r = s.addNames(v.split(/[\n\r,;]+/));
+            setMessage(
+              r.hitLimit
+                ? t('toast.limit', { n: MAX_STUDENTS })
+                : r.added
+                  ? t('toast.imported', { n: r.added })
+                  : t('toast.importNone'),
+            );
+            setDlg(null);
+          }}
+        />
+      )}
+      {typeof dlg === 'object' && dlg !== null && (
+        <Dialog
+          open
+          title={t('dlg.renameStudent')}
+          hint={t('dlg.renameStudentHint')}
+          field={{
+            value: cls.students.find((x) => x.id === dlg.rename)?.name ?? '',
+            label: t('dlg.renameStudentHint'),
+          }}
+          okLabel={t('dlg.save')}
+          onClose={() => setDlg(null)}
+          onSubmit={(v) => {
+            if (s.renameStudent(dlg.rename, v)) setMessage(t('toast.renamed'));
             setDlg(null);
           }}
         />
