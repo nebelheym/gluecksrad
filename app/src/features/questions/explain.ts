@@ -10,7 +10,10 @@ export interface PickedExplanation {
 }
 
 /** QST-05: the UI language if there is an explanation, otherwise German. */
-export function pickExplanation(q: Question, uiLang: string): PickedExplanation | null {
+/** Anything that carries explanations per language (a QST question, a Lesen item). */
+export type Explained = Pick<Question, 'explanation' | 'explanationReviewed'>;
+
+export function pickExplanation(q: Explained, uiLang: string): PickedExplanation | null {
   const own = q.explanation[uiLang as ExplanationLang];
   const lang = (
     own ? uiLang : q.explanation.de ? 'de' : (Object.keys(q.explanation)[0] ?? 'de')
