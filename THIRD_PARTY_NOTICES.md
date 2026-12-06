@@ -1,0 +1,11 @@
+# Third-party notices
+
+## Büffel
+
+Files in `app/src/styles/buffel/` and `app/public/buffel/` (design tokens, styles, mascot and other assets) are taken from the Büffel project (https://github.com/hatnerz/project-deutsch, commit `4dc3f91`).
+
+They are licensed under the **PolyForm Noncommercial License 1.0.0**: https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Required Notice: Copyright (c) 2026 Vladyslav Tsvyk
+
+The MIT license in `LICENSE` does not apply to these files. While they are part of this project, it may only be used for noncommercial purposes.
