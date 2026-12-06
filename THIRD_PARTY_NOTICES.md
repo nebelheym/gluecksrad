@@ -2,7 +2,7 @@
 
 ## Büffel
 
-Files in `app/src/styles/buffel/` and `app/public/buffel/` (design tokens, styles, mascot and other assets) are taken from the Büffel project (https://github.com/hatnerz/project-deutsch, commit `4dc3f91`).
+Files in `app/src/styles/buffel/` and `app/public/buffel/` are taken from the Büffel project (https://github.com/hatnerz/project-deutsch, commit `4dc3f91`): the **design-token structure** (radii, shadows, typography scale, spacing rhythm) and the **buffalo mascot** (shown only next to the link to Büffel). Colours are our own. The Flinki fox mascot is our own work under the repository's MIT license and is not part of these files.
 
 They are licensed under the **PolyForm Noncommercial License 1.0.0**: https://polyformproject.org/licenses/noncommercial/1.0.0
 
