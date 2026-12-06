@@ -1,0 +1,99 @@
+name: Deploy
+
+# Old site is published to the root as-is; the new app (app/) to /next/.
+# App checks gate only /next/: if they fail, the old site is still published (docs/ARCHITECTURE.md §7).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    # A failure here must not block publishing the old site.
+    continue-on-error: true
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+        env:
+          BASE: /gluecksrad/next/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: next
+          path: app/dist
+          if-no-files-found: error
+
+  publish:
+    needs: app
+    if: github.event_name != 'pull_request' && !cancelled()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site (old site as-is in the root)
+        run: |
+          mkdir -p _site
+          cp -r index.html js css images sw.js manifest.webmanifest icon.svg CREDITS.md _site/
+      - uses: actions/download-artifact@v4
+        id: download
+        continue-on-error: true
+        with:
+          name: next
+          path: _site/next
+      - name: Add photos to /next/
+        if: steps.download.outcome == 'success'
+        run: cp -r images _site/next/images
+      - name: Remember this green build of /next/
+        if: steps.download.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: _site/next
+          key: next-green-${{ github.sha }}
+      - name: Checks failed - reuse /next/ from the last green build
+        id: fallback
+        if: steps.download.outcome != 'success'
+        uses: actions/cache/restore@v4
+        with:
+          path: _site/next
+          key: next-green-none
+          restore-keys: next-green-
+      - name: Report /next/ state
+        if: steps.download.outcome != 'success'
+        run: |
+          if [ "${{ steps.fallback.outputs.cache-hit }}" = "" ] && [ ! -d _site/next ]; then
+            echo "::warning::app checks failed and no green build exists - /next/ is not published"
+          else
+            echo "::warning::app checks failed - /next/ is taken from the last green build"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
