@@ -18,7 +18,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„stellen“ fragt „wohin?“. Dann steht der Akkusativ: auf den Tisch.",
-        "ru": "stellen — wohin? → Akk.: den Tisch."
+        "en": "“stellen” asks “wohin?”. So the Akkusativ follows: auf den Tisch.",
+        "ru": "stellen — wohin? → Akk.: den Tisch.",
+        "tr": "“stellen” “wohin?” sorusunu sorar. Bu yüzden Akkusativ gelir: auf den Tisch.",
+        "ar": "⁨stellen⁩ تسأل ⁨wohin?⁩. لذلك تأتي حالة ⁨Akkusativ⁩: ⁨auf den Tisch⁩.",
+        "es": "«stellen» pregunta «wohin?». Por eso va Akkusativ: auf den Tisch."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -32,7 +36,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "Nach „mit“ steht immer der Dativ: mit dem Bus.",
-        "ru": "mit всегда + Dat.: dem Bus."
+        "en": "“mit” always takes the Dativ: mit dem Bus.",
+        "ru": "mit всегда + Dat.: dem Bus.",
+        "tr": "“mit”ten sonra her zaman Dativ gelir: mit dem Bus.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩: ⁨mit dem Bus⁩.",
+        "es": "Después de «mit» siempre va Dativ: mit dem Bus."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -45,8 +53,12 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
-        "de": "Es hat in der Vergangenheit begonnen und dauert noch an. Dafür nimmt man „seit“.",
-        "ru": "Началось в прошлом и продолжается сейчас → seit."
+        "de": "„seit“: Es hat vor zwei Jahren begonnen, und ich wohne immer noch hier.",
+        "en": "“seit”: it started two years ago and I still live here.",
+        "ru": "Началось в прошлом и продолжается сейчас → seit.",
+        "tr": "“seit”: İki yıl önce başladı ve hâlâ burada yaşıyorum.",
+        "ar": "⁨seit⁩: بدأ ذلك قبل سنتين وما زلت أسكن هنا.",
+        "es": "«seit»: empezó hace dos años y todavía vivo aquí."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -60,7 +72,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "Der Urlaub kommt noch („nächste Woche“): sich freuen auf.",
-        "ru": "Отпуск впереди («nächste Woche») → sich freuen auf."
+        "en": "The holiday is still to come (“nächste Woche”): sich freuen auf.",
+        "ru": "Отпуск впереди («nächste Woche») → sich freuen auf.",
+        "tr": "Tatil henüz gelmedi (“nächste Woche”): sich freuen auf.",
+        "ar": "العطلة لم تأتِ بعد (⁨nächste Woche⁩): ⁨sich freuen auf⁩.",
+        "es": "Las vacaciones todavía no han llegado («nächste Woche»): sich freuen auf."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -74,7 +90,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„stehen“ fragt „wo?“. Dann steht der Dativ: auf dem Tisch.",
-        "ru": "stehen — wo? → Dat.: dem Tisch."
+        "en": "“stehen” asks “wo?”. So the Dativ follows: auf dem Tisch.",
+        "ru": "stehen — wo? → Dat.: dem Tisch.",
+        "tr": "“stehen” “wo?” sorusunu sorar. Bu yüzden Dativ gelir: auf dem Tisch.",
+        "ar": "⁨stehen⁩ تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨auf dem Tisch⁩.",
+        "es": "«stehen» pregunta «wo?». Por eso va Dativ: auf dem Tisch."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -88,7 +108,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„hängen“ (= es hängt) fragt „wo?“. Dann steht der Dativ: an der Wand.",
-        "ru": "hängen = «висит» (wo?) → Dat., die Wand → der."
+        "en": "“hängen” (= it hangs) asks “wo?”. So the Dativ follows: an der Wand.",
+        "ru": "hängen = «висит» (wo?) → Dat., die Wand → der.",
+        "tr": "“hängen” (= asılı durmak) “wo?” sorusunu sorar. Bu yüzden Dativ gelir: an der Wand.",
+        "ar": "⁨hängen⁩ (بمعنى: معلّق) تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨an der Wand⁩.",
+        "es": "«hängen» (= estar colgado) pregunta «wo?». Por eso va Dativ: an der Wand."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -102,7 +126,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "Nach „für“ steht immer der Akkusativ: für den Chef.",
-        "ru": "für всегда + Akk.: den Chef."
+        "en": "“für” always takes the Akkusativ: für den Chef.",
+        "ru": "für всегда + Akk.: den Chef.",
+        "tr": "“für”dan sonra her zaman Akkusativ gelir: für den Chef.",
+        "ar": "بعد ⁨für⁩ تأتي دائمًا حالة ⁨Akkusativ⁩: ⁨für den Chef⁩.",
+        "es": "Después de «für» siempre va Akkusativ: für den Chef."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -116,7 +144,11 @@
       "topic": "Zeitpräpositionen",
       "explanation": {
         "de": "Ein Zeitpunkt in der Vergangenheit (Perfekt): „vor drei Monaten“.",
-        "ru": "Момент в прошлом + Perfekt → Vor."
+        "en": "A point in the past (Perfekt): “vor drei Monaten”.",
+        "ru": "Момент в прошлом + Perfekt → Vor.",
+        "tr": "Geçmişte bir zaman noktası (Perfekt): “vor drei Monaten”.",
+        "ar": "لحظة في الماضي (⁨Perfekt⁩): ⁨vor drei Monaten⁩.",
+        "es": "Un momento en el pasado (Perfekt): «vor drei Monaten»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -130,7 +162,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„hängen“ (= ich hänge etwas auf) fragt „wohin?“. Dann steht der Akkusativ: an die Wand.",
-        "ru": "hängen = «вешаю» (wohin?) → Akk.: die Wand."
+        "en": "“hängen” (= I hang something up) asks “wohin?”. So the Akkusativ follows: an die Wand.",
+        "ru": "hängen = «вешаю» (wohin?) → Akk.: die Wand.",
+        "tr": "“hängen” (= bir şeyi asmak) “wohin?” sorusunu sorar. Bu yüzden Akkusativ gelir: an die Wand.",
+        "ar": "⁨hängen⁩ (بمعنى: أعلّق شيئًا) تسأل ⁨wohin?⁩. لذلك تأتي حالة ⁨Akkusativ⁩: ⁨an die Wand⁩.",
+        "es": "«hängen» (= colgar algo) pregunta «wohin?». Por eso va Akkusativ: an die Wand."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -144,7 +180,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "Das Geschenk ist schon da („Danke!“): sich freuen über.",
-        "ru": "Подарок уже получен («Danke!») → sich freuen über."
+        "en": "The present is already here (“Danke!”): sich freuen über.",
+        "ru": "Подарок уже получен («Danke!») → sich freuen über.",
+        "tr": "Hediye zaten geldi (“Danke!”): sich freuen über.",
+        "ar": "الهدية وصلت بالفعل (⁨Danke!⁩): ⁨sich freuen über⁩.",
+        "es": "El regalo ya está aquí («Danke!»): sich freuen über."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -158,7 +198,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "Zum Arzt gehen: zu + dem = zum. („beim“ antwortet auf „wo?“.)",
-        "ru": "К врачу: zu + dem = zum (beim — это wo?)."
+        "en": "Going to the doctor: zu + dem = zum. (“beim” answers “wo?”.)",
+        "ru": "К врачу: zu + dem = zum (beim — это wo?).",
+        "tr": "Doktora gitmek: zu + dem = zum. (“beim” “wo?” sorusuna cevap verir.)",
+        "ar": "الذهاب إلى الطبيب: ⁨zu + dem = zum⁩. (⁨beim⁩ تجيب عن ⁨wo?⁩.)",
+        "es": "Ir al médico: zu + dem = zum. («beim» responde a «wo?».)"
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -172,7 +216,11 @@
       "topic": "Zeitpräpositionen",
       "explanation": {
         "de": "„bis“ nennt das Ende: Der Kurs dauert bis 12 Uhr.",
-        "ru": "До какого времени → bis."
+        "en": "“bis” names the end: Der Kurs dauert bis 12 Uhr.",
+        "ru": "До какого времени → bis.",
+        "tr": "“bis” bitişi bildirir: Der Kurs dauert bis 12 Uhr.",
+        "ar": "⁨bis⁩ تدل على النهاية: ⁨Der Kurs dauert bis 12 Uhr.⁩",
+        "es": "«bis» indica el final: Der Kurs dauert bis 12 Uhr."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -186,7 +234,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„schlafen“ fragt „wo?“. Dann steht der Dativ: unter dem Bett.",
-        "ru": "schlafen — wo? → Dat.: dem Bett."
+        "en": "“schlafen” asks “wo?”. So the Dativ follows: unter dem Bett.",
+        "ru": "schlafen — wo? → Dat.: dem Bett.",
+        "tr": "“schlafen” “wo?” sorusunu sorar. Bu yüzden Dativ gelir: unter dem Bett.",
+        "ar": "⁨schlafen⁩ تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨unter dem Bett⁩.",
+        "es": "«schlafen» pregunta «wo?». Por eso va Dativ: unter dem Bett."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -200,7 +252,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "Das Verb braucht eine feste Präposition: sich interessieren für.",
-        "ru": "sich interessieren für."
+        "en": "The verb needs a fixed preposition: sich interessieren für.",
+        "ru": "sich interessieren für.",
+        "tr": "Bu fiil sabit bir edat ister: sich interessieren für.",
+        "ar": "هذا الفعل يحتاج حرف جر ثابتًا: ⁨sich interessieren für⁩.",
+        "es": "El verbo necesita una preposición fija: sich interessieren für."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -214,7 +270,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "„zu Hause“ heißt „wo?“ (daheim). „nach Hause“ heißt „wohin?“.",
-        "ru": "zu Hause = дома, nach Hause = домой."
+        "en": "“zu Hause” means “wo?” (at home). “nach Hause” means “wohin?” (home).",
+        "ru": "zu Hause = дома, nach Hause = домой.",
+        "tr": "“zu Hause” “wo?” demektir (evde). “nach Hause” “wohin?” demektir (eve).",
+        "ar": "⁨zu Hause⁩ تعني ⁨wo?⁩ (في البيت). و⁨nach Hause⁩ تعني ⁨wohin?⁩ (إلى البيت).",
+        "es": "«zu Hause» significa «wo?» (en casa). «nach Hause» significa «wohin?» (a casa)."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -228,7 +288,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„legen“ fragt „wohin?“. Dann steht der Akkusativ: neben den Laptop.",
-        "ru": "legen — wohin? → Akk.: den Laptop."
+        "en": "“legen” asks “wohin?”. So the Akkusativ follows: neben den Laptop.",
+        "ru": "legen — wohin? → Akk.: den Laptop.",
+        "tr": "“legen” “wohin?” sorusunu sorar. Bu yüzden Akkusativ gelir: neben den Laptop.",
+        "ar": "⁨legen⁩ تسأل ⁨wohin?⁩. لذلك تأتي حالة ⁨Akkusativ⁩: ⁨neben den Laptop⁩.",
+        "es": "«legen» pregunta «wohin?». Por eso va Akkusativ: neben den Laptop."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -241,8 +305,12 @@
       "timeLimit": 20,
       "topic": "Zeitpräpositionen",
       "explanation": {
-        "de": "„ab“ nennt einen Anfang in der Zukunft. „seit“ gibt es nur für die Vergangenheit.",
-        "ru": "Начало в будущем → Ab; seit только для прошлого."
+        "de": "„ab“ nennt einen Anfang in der Zukunft: ab nächster Woche. „seit“ beginnt in der Vergangenheit.",
+        "en": "“ab” names a start in the future: ab nächster Woche. “seit” starts in the past.",
+        "ru": "Начало в будущем → Ab; seit только для прошлого.",
+        "tr": "“ab” gelecekte bir başlangıç bildirir: ab nächster Woche. “seit” geçmişte başlar.",
+        "ar": "⁨ab⁩ تدل على بداية في المستقبل: ⁨ab nächster Woche⁩. أما ⁨seit⁩ فتبدأ في الماضي.",
+        "es": "«ab» indica un comienzo en el futuro: ab nächster Woche. «seit» empieza en el pasado."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -256,7 +324,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "Das Verb braucht eine feste Präposition mit Akkusativ: sich bewerben um eine Stelle.",
-        "ru": "sich bewerben um + Akk.: eine Stelle."
+        "en": "The verb needs a fixed preposition with the Akkusativ: sich bewerben um eine Stelle.",
+        "ru": "sich bewerben um + Akk.: eine Stelle.",
+        "tr": "Bu fiil Akkusativ alan sabit bir edat ister: sich bewerben um eine Stelle.",
+        "ar": "هذا الفعل يحتاج حرف جر ثابتًا مع حالة ⁨Akkusativ⁩: ⁨sich bewerben um eine Stelle⁩.",
+        "es": "El verbo necesita una preposición fija con Akkusativ: sich bewerben um eine Stelle."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -270,7 +342,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„gehen“ fragt „wohin?“: in + das = ins.",
-        "ru": "gehen — wohin? → in + das = ins."
+        "en": "“gehen” asks “wohin?”: in + das = ins.",
+        "ru": "gehen — wohin? → in + das = ins.",
+        "tr": "“gehen” “wohin?” sorusunu sorar: in + das = ins.",
+        "ar": "⁨gehen⁩ تسأل ⁨wohin?⁩: ⁨in + das = ins⁩.",
+        "es": "«gehen» pregunta «wohin?»: in + das = ins."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -284,7 +360,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "Nach „ohne“ steht der Akkusativ. Plural: ohne die Kinder.",
-        "ru": "ohne + Akk., мн. ч. → die."
+        "en": "“ohne” takes the Akkusativ. Plural: ohne die Kinder.",
+        "ru": "ohne + Akk., мн. ч. → die.",
+        "tr": "“ohne”den sonra Akkusativ gelir. Çoğul: ohne die Kinder.",
+        "ar": "بعد ⁨ohne⁩ تأتي حالة ⁨Akkusativ⁩. في الجمع: ⁨ohne die Kinder⁩.",
+        "es": "Después de «ohne» va Akkusativ. Plural: ohne die Kinder."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -298,7 +378,11 @@
       "topic": "Zeitpräpositionen",
       "explanation": {
         "de": "„für“ nennt die Dauer („für zwei Wochen“). Wegen „morgen“ passt „vor“ nicht.",
-        "ru": "На какой срок → für; «morgen» исключает vor."
+        "en": "“für” names the duration (“für zwei Wochen”). Because of “morgen”, “vor” does not fit.",
+        "ru": "На какой срок → für; «morgen» исключает vor.",
+        "tr": "“für” süreyi bildirir (“für zwei Wochen”). “morgen” yüzünden “vor” uymaz.",
+        "ar": "⁨für⁩ تدل على المدة (⁨für zwei Wochen⁩). وبسبب ⁨morgen⁩ لا تصلح ⁨vor⁩.",
+        "es": "«für» indica la duración («für zwei Wochen»). Por «morgen», «vor» no encaja."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -311,8 +395,12 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
-        "de": "„wo?“ + in + dem = im: im dritten Stock.",
-        "ru": "Где живу → in + dem = im."
+        "de": "„wohnen“ fragt „wo?“. Dann steht der Dativ: in + dem = im.",
+        "en": "“wohnen” asks “wo?”. So the Dativ follows: in + dem = im.",
+        "ru": "Где живу → in + dem = im.",
+        "tr": "“wohnen” “wo?” sorusunu sorar. Bu yüzden Dativ gelir: in + dem = im.",
+        "ar": "⁨wohnen⁩ تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨in + dem = im⁩.",
+        "es": "«wohnen» pregunta «wo?». Por eso va Dativ: in + dem = im."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -326,7 +414,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "sich treffen mit + Dativ. „die Freundin“ wird zu „meiner Freundin“.",
-        "ru": "sich treffen mit + Dat., ж. р. → meiner."
+        "en": "sich treffen mit + Dativ. “die Freundin” becomes “meiner Freundin”.",
+        "ru": "sich treffen mit + Dat., ж. р. → meiner.",
+        "tr": "sich treffen mit + Dativ. “die Freundin” → “meiner Freundin”.",
+        "ar": "⁨sich treffen mit⁩ + ⁨Dativ⁩. ⁨die Freundin⁩ تصبح ⁨meiner Freundin⁩.",
+        "es": "sich treffen mit + Dativ. «die Freundin» pasa a «meiner Freundin»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -340,7 +432,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "zu + der = zur: zur Post.",
-        "ru": "zu + der Post = zur."
+        "en": "zu + der = zur: zur Post.",
+        "ru": "zu + der Post = zur.",
+        "tr": "zu + der = zur: zur Post.",
+        "ar": "⁨zu + der = zur⁩: ⁨zur Post⁩.",
+        "es": "zu + der = zur: zur Post."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -354,7 +450,11 @@
       "topic": "Zeitpräpositionen",
       "explanation": {
         "de": "Ein Zeitpunkt in der Vergangenheit („vor einer Stunde“).",
-        "ru": "Момент в прошлом (час назад) → vor."
+        "en": "A point in the past (“vor einer Stunde”).",
+        "ru": "Момент в прошлом (час назад) → vor.",
+        "tr": "Geçmişte bir zaman noktası (“vor einer Stunde”).",
+        "ar": "لحظة في الماضي (⁨vor einer Stunde⁩).",
+        "es": "Un momento en el pasado («vor einer Stunde»)."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -367,8 +467,12 @@
       "timeLimit": 20,
       "topic": "Wechselpräpositionen",
       "explanation": {
-        "de": "„stehen“ fragt „wo?“. Dann steht der Dativ: zwischen dem Sofa.",
-        "ru": "stehen — wo? → Dat., das Sofa → dem."
+        "de": "„stehen“ fragt „wo?“. Dann steht der Dativ: zwischen dem Sofa und dem Regal.",
+        "en": "“stehen” asks “wo?”. So the Dativ follows: zwischen dem Sofa und dem Regal.",
+        "ru": "stehen — wo? → Dat., das Sofa → dem.",
+        "tr": "“stehen” “wo?” sorusunu sorar. Bu yüzden Dativ gelir: zwischen dem Sofa und dem Regal.",
+        "ar": "⁨stehen⁩ تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨zwischen dem Sofa und dem Regal⁩.",
+        "es": "«stehen» pregunta «wo?». Por eso va Dativ: zwischen dem Sofa und dem Regal."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -382,7 +486,11 @@
       "topic": "Präpositionen Dat/Akk",
       "explanation": {
         "de": "Nach „durch“ steht der Akkusativ: durch den Park.",
-        "ru": "durch + Akk., der Park → den."
+        "en": "“durch” takes the Akkusativ: durch den Park.",
+        "ru": "durch + Akk., der Park → den.",
+        "tr": "“durch”tan sonra Akkusativ gelir: durch den Park.",
+        "ar": "بعد ⁨durch⁩ تأتي حالة ⁨Akkusativ⁩: ⁨durch den Park⁩.",
+        "es": "Después de «durch» va Akkusativ: durch den Park."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -396,7 +504,11 @@
       "topic": "Zeitpräpositionen",
       "explanation": {
         "de": "„bis“ nennt die Grenze: Ich bleibe bis Sonntag.",
-        "ru": "Граница: остаюсь до воскресенья → bis."
+        "en": "“bis” names the limit: Ich bleibe bis Sonntag.",
+        "ru": "Граница: остаюсь до воскресенья → bis.",
+        "tr": "“bis” sınırı bildirir: Ich bleibe bis Sonntag.",
+        "ar": "⁨bis⁩ تدل على الحد: ⁨Ich bleibe bis Sonntag.⁩",
+        "es": "«bis» indica el límite: Ich bleibe bis Sonntag."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -410,7 +522,11 @@
       "topic": "Verben mit Präposition",
       "explanation": {
         "de": "Das Verb braucht eine feste Präposition mit Akkusativ: sich unterhalten über.",
-        "ru": "sich unterhalten über + Akk."
+        "en": "The verb needs a fixed preposition with the Akkusativ: sich unterhalten über.",
+        "ru": "sich unterhalten über + Akk.",
+        "tr": "Bu fiil Akkusativ alan sabit bir edat ister: sich unterhalten über.",
+        "ar": "هذا الفعل يحتاج حرف جر ثابتًا مع حالة ⁨Akkusativ⁩: ⁨sich unterhalten über⁩.",
+        "es": "El verbo necesita una preposición fija con Akkusativ: sich unterhalten über."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -424,7 +540,11 @@
       "topic": "Wechselpräpositionen",
       "explanation": {
         "de": "„sein“ fragt „wo?“. Dann steht der Dativ: vor der Bank.",
-        "ru": "sein — wo? → Dat., die Bank → der."
+        "en": "“sein” asks “wo?”. So the Dativ follows: vor der Bank.",
+        "ru": "sein — wo? → Dat., die Bank → der.",
+        "tr": "“sein” “wo?” sorusunu sorar. Bu yüzden Dativ gelir: vor der Bank.",
+        "ar": "⁨sein⁩ تسأل ⁨wo?⁩. لذلك تأتي حالة ⁨Dativ⁩: ⁨vor der Bank⁩.",
+        "es": "«sein» pregunta «wo?». Por eso va Dativ: vor der Bank."
       },
       "explanationReviewed": [],
       "reviewed": false

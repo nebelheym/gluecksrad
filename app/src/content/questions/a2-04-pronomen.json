@@ -18,7 +18,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„schenken“ fragt „wem?“. Das ist der Dativ. Zu „du“ gehört „dir“.",
-        "ru": "schenken: кому? → Dat., на «du» → dir."
+        "en": "“schenken” asks “wem?”. That is the Dativ. “du” becomes “dir”.",
+        "ru": "schenken: кому? → Dat., на «du» → dir.",
+        "tr": "“schenken” “wem?” sorusunu sorar. Bu Dativ’tir. “du” → “dir”.",
+        "ar": "⁨schenken⁩ تسأل ⁨wem?⁩، وهذه حالة ⁨Dativ⁩. ⁨du⁩ تصبح ⁨dir⁩.",
+        "es": "«schenken» pregunta «wem?». Eso es Dativ. «du» pasa a «dir»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -32,7 +36,11 @@
       "topic": "einer/keiner/welche",
       "explanation": {
         "de": "„der Stift“ im Akkusativ: „keinen“ (ich habe keinen Stift).",
-        "ru": "der Stift, Akk. → keinen."
+        "en": "“der Stift” in the Akkusativ: “keinen” (ich habe keinen Stift).",
+        "ru": "der Stift, Akk. → keinen.",
+        "tr": "Akkusativ’te “der Stift”: “keinen” (ich habe keinen Stift).",
+        "ar": "⁨der Stift⁩ في حالة ⁨Akkusativ⁩: ⁨keinen⁩ (⁨ich habe keinen Stift⁩).",
+        "es": "«der Stift» en Akkusativ: «keinen» (ich habe keinen Stift)."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -46,7 +54,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "Nach „mit“ steht der Dativ. „der Mann“ wird zu „dem“.",
-        "ru": "mit + Dat., der Mann → dem."
+        "en": "“mit” takes the Dativ. “der Mann” becomes “dem”.",
+        "ru": "mit + Dat., der Mann → dem.",
+        "tr": "“mit”ten sonra Dativ gelir. “der Mann” → “dem”.",
+        "ar": "بعد ⁨mit⁩ تأتي حالة ⁨Dativ⁩. ⁨der Mann⁩ تصبح ⁨dem⁩.",
+        "es": "Después de «mit» va Dativ. «der Mann» pasa a «dem»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -60,7 +72,11 @@
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
         "de": "Die Frage „Ist jemand zu Hause?“ passt zur Antwort „niemand“.",
-        "ru": "Спрашиваем «кто-нибудь?» (ответ niemand) → jemand."
+        "en": "The question “Ist jemand zu Hause?” fits the answer “niemand”.",
+        "ru": "Спрашиваем «кто-нибудь?» (ответ niemand) → jemand.",
+        "tr": "“Ist jemand zu Hause?” sorusu “niemand” cevabına uyar.",
+        "ar": "السؤال ⁨Ist jemand zu Hause?⁩ يناسب الجواب ⁨niemand⁩.",
+        "es": "La pregunta «Ist jemand zu Hause?» encaja con la respuesta «niemand»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -74,7 +90,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„sehen“ braucht den Akkusativ. „Peter“ wird zu „ihn“.",
-        "ru": "sehen + Akk., Peter → ihn."
+        "en": "“sehen” takes the Akkusativ. “Peter” becomes “ihn”.",
+        "ru": "sehen + Akk., Peter → ihn.",
+        "tr": "“sehen” Akkusativ ister. “Peter” → “ihn”.",
+        "ar": "⁨sehen⁩ يحتاج حالة ⁨Akkusativ⁩. ⁨Peter⁩ تصبح ⁨ihn⁩.",
+        "es": "«sehen» necesita Akkusativ. «Peter» pasa a «ihn»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -88,7 +108,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "„mieten“ braucht den Akkusativ. „die Wohnung“ wird zu „die“.",
-        "ru": "mieten + Akk., die Wohnung → die."
+        "en": "“mieten” takes the Akkusativ. “die Wohnung” becomes “die”.",
+        "ru": "mieten + Akk., die Wohnung → die.",
+        "tr": "“mieten” Akkusativ ister. “die Wohnung” → “die”.",
+        "ar": "⁨mieten⁩ يحتاج حالة ⁨Akkusativ⁩. ⁨die Wohnung⁩ تصبح ⁨die⁩.",
+        "es": "«mieten» necesita Akkusativ. «die Wohnung» pasa a «die»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -101,8 +125,12 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
-        "de": "„das Handy“ (Nominativ) ohne Nomen heißt „eins“.",
-        "ru": "das Handy, Nom., без существительного → eins."
+        "de": "Ohne Nomen sagt man für „ein Handy“ (Nominativ) „eins“.",
+        "en": "Without a noun, “ein Handy” (Nominativ) becomes “eins”.",
+        "ru": "das Handy, Nom., без существительного → eins.",
+        "tr": "İsim olmadan “ein Handy” (Nominativ) yerine “eins” denir.",
+        "ar": "بدون الاسم تصبح ⁨ein Handy⁩ (حالة ⁨Nominativ⁩) ⁨eins⁩.",
+        "es": "Sin sustantivo, «ein Handy» (Nominativ) pasa a «eins»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -115,8 +143,12 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
-        "de": "„helfen“ braucht den Dativ. Die Antwort „ich helfe dir“ zeigt: Die Frage geht um die Person selbst: „mir“.",
-        "ru": "helfen + Dat.; ответ «ich helfe dir» → спрашивающий о себе: mir."
+        "de": "„helfen“ braucht den Dativ. Die Antwort ist „ich helfe dir“, also heißt die Frage „Hilfst du mir?“.",
+        "en": "“helfen” takes the Dativ. The answer is “ich helfe dir”, so the question is “Hilfst du mir?”.",
+        "ru": "helfen + Dat.; ответ «ich helfe dir» → спрашивающий о себе: mir.",
+        "tr": "“helfen” Dativ ister. Cevap “ich helfe dir”, yani soru “Hilfst du mir?”.",
+        "ar": "⁨helfen⁩ يحتاج حالة ⁨Dativ⁩. الجواب ⁨ich helfe dir⁩، إذن السؤال ⁨Hilfst du mir?⁩.",
+        "es": "«helfen» necesita Dativ. La respuesta es «ich helfe dir», así que la pregunta es «Hilfst du mir?»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -130,7 +162,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "Das Buch ist das Subjekt (Nominativ): „das“.",
-        "ru": "Подлежащее (Nom.), das Buch → das."
+        "en": "The book is the subject (Nominativ): “das”.",
+        "ru": "Подлежащее (Nom.), das Buch → das.",
+        "tr": "Kitap öznedir (Nominativ): “das”.",
+        "ar": "الكتاب هو الفاعل (حالة ⁨Nominativ⁩): ⁨das⁩.",
+        "es": "El libro es el sujeto (Nominativ): «das»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -143,8 +179,12 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
-        "de": "Man hat Hunger, aber im Kühlschrank ist nichts. „niemand“ gibt es nur für Personen.",
-        "ru": "Голоден, а в холодильнике пусто → nichts (niemand — только о людях)."
+        "de": "Im Kühlschrank ist kein Essen: „nichts“. „niemand“ sagt man nur für Personen.",
+        "en": "There is no food in the fridge: “nichts”. “niemand” is only for people.",
+        "ru": "Голоден, а в холодильнике пусто → nichts (niemand — только о людях).",
+        "tr": "Buzdolabında yiyecek yok: “nichts”. “niemand” sadece insanlar için kullanılır.",
+        "ar": "لا يوجد طعام في الثلاجة: ⁨nichts⁩. أما ⁨niemand⁩ فتُقال للأشخاص فقط.",
+        "es": "No hay comida en la nevera: «nichts». «niemand» solo se dice de personas."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -158,7 +198,11 @@
       "topic": "einer/keiner/welche",
       "explanation": {
         "de": "„die Bank“ im Nominativ: „eine“.",
-        "ru": "die Bank, Nom. → eine."
+        "en": "“die Bank” in the Nominativ: “eine”.",
+        "ru": "die Bank, Nom. → eine.",
+        "tr": "Nominativ’te “die Bank”: “eine”.",
+        "ar": "⁨die Bank⁩ في حالة ⁨Nominativ⁩: ⁨eine⁩.",
+        "es": "«die Bank» en Nominativ: «eine»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -172,7 +216,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„helfen“ braucht den Dativ. Höflich zu Frau Klein: „Ihnen“.",
-        "ru": "helfen + Dat., вежливо к Frau Klein → Ihnen."
+        "en": "“helfen” takes the Dativ. Polite form for Frau Klein: “Ihnen”.",
+        "ru": "helfen + Dat., вежливо к Frau Klein → Ihnen.",
+        "tr": "“helfen” Dativ ister. Frau Klein’a kibar hitap: “Ihnen”.",
+        "ar": "⁨helfen⁩ يحتاج حالة ⁨Dativ⁩. صيغة الاحترام لـ ⁨Frau Klein⁩: ⁨Ihnen⁩.",
+        "es": "«helfen» necesita Dativ. Forma de cortesía para Frau Klein: «Ihnen»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -185,8 +233,12 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
-        "de": "Dativ Plural des Relativpronomens: „denen“ (nicht „den“).",
-        "ru": "Dat. мн. ч. относительного местоимения → denen, не den."
+        "de": "Nach „mit“ steht der Dativ. Im Plural heißt das Relativpronomen dann „denen“, nicht „den“.",
+        "en": "“mit” takes the Dativ. In the plural the relative pronoun is then “denen”, not “den”.",
+        "ru": "Dat. мн. ч. относительного местоимения → denen, не den.",
+        "tr": "“mit”ten sonra Dativ gelir. Çoğulda ilgi zamiri o zaman “denen” olur, “den” değil.",
+        "ar": "بعد ⁨mit⁩ تأتي حالة ⁨Dativ⁩. وفي الجمع يكون الضمير الموصول ⁨denen⁩ وليس ⁨den⁩.",
+        "es": "Después de «mit» va Dativ. En plural el pronombre relativo es entonces «denen», no «den»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -200,7 +252,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„gratulieren“ braucht den Dativ. „Maria“ wird zu „ihr“.",
-        "ru": "gratulieren + Dat., Maria → ihr."
+        "en": "“gratulieren” takes the Dativ. “Maria” becomes “ihr”.",
+        "ru": "gratulieren + Dat., Maria → ihr.",
+        "tr": "“gratulieren” Dativ ister. “Maria” → “ihr”.",
+        "ar": "⁨gratulieren⁩ يحتاج حالة ⁨Dativ⁩. ⁨Maria⁩ تصبح ⁨ihr⁩.",
+        "es": "«gratulieren» necesita Dativ. «Maria» pasa a «ihr»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -213,8 +269,12 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
-        "de": "Es geht um „irgendwelche“ im Plural. „Hier, bitte!“ passt nicht zu „keine“: „welche“.",
-        "ru": "«Какие-то» во мн. ч.; «Hier, bitte!» исключает keine → welche."
+        "de": "„welche“ heißt hier „einige“. „Hier, bitte!“ zeigt: Ich habe Briefmarken.",
+        "en": "Here “welche” means “some”. “Hier, bitte!” shows: I have stamps.",
+        "ru": "«Какие-то» во мн. ч.; «Hier, bitte!» исключает keine → welche.",
+        "tr": "Burada “welche” “birkaç” demektir. “Hier, bitte!” gösteriyor: Pulum var.",
+        "ar": "هنا ⁨welche⁩ تعني «بعضًا». و⁨Hier, bitte!⁩ تُظهر أن عندي طوابع.",
+        "es": "Aquí «welche» significa «algunos». «Hier, bitte!» muestra: tengo sellos."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -228,7 +288,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "„der Bus“ ist das Subjekt (Nominativ): „der“.",
-        "ru": "der Bus, подлежащее (Nom.) → der."
+        "en": "“der Bus” is the subject (Nominativ): “der”.",
+        "ru": "der Bus, подлежащее (Nom.) → der.",
+        "tr": "“der Bus” öznedir (Nominativ): “der”.",
+        "ar": "⁨der Bus⁩ هو الفاعل (حالة ⁨Nominativ⁩): ⁨der⁩.",
+        "es": "«der Bus» es el sujeto (Nominativ): «der»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -241,8 +305,12 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
-        "de": "Die Frage nach „irgendetwas“ zum Trinken: „etwas“.",
-        "ru": "«Что-нибудь» выпить → etwas."
+        "de": "„etwas“ heißt hier „ein Getränk“. Die Antwort ist „einen Kaffee“.",
+        "en": "Here “etwas” means “a drink”. The answer is “einen Kaffee”.",
+        "ru": "«Что-нибудь» выпить → etwas.",
+        "tr": "Burada “etwas” “bir içecek” demektir. Cevap “einen Kaffee”.",
+        "ar": "هنا ⁨etwas⁩ تعني «مشروبًا». والجواب ⁨einen Kaffee⁩.",
+        "es": "Aquí «etwas» significa «una bebida». La respuesta es «einen Kaffee»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -256,7 +324,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„anrufen“ braucht den Akkusativ. Zu „ihr“ (mehrere Kinder) gehört „euch“.",
-        "ru": "anrufen + Akk., к нескольким на «ihr» → euch."
+        "en": "“anrufen” takes the Akkusativ. “ihr” (several children) becomes “euch”.",
+        "ru": "anrufen + Akk., к нескольким на «ihr» → euch.",
+        "tr": "“anrufen” Akkusativ ister. “ihr” (birkaç çocuk) → “euch”.",
+        "ar": "⁨anrufen⁩ يحتاج حالة ⁨Akkusativ⁩. ⁨ihr⁩ (عدة أطفال) تصبح ⁨euch⁩.",
+        "es": "«anrufen» necesita Akkusativ. «ihr» (varios niños) pasa a «euch»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -270,7 +342,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "„besuchen“ braucht den Akkusativ. „der Arzt“ wird zu „den“. Das Subjekt ist „ich“.",
-        "ru": "besuchen + Akk., der Arzt; подлежащее — ich → den."
+        "en": "“besuchen” takes the Akkusativ. “der Arzt” becomes “den”. The subject is “ich”.",
+        "ru": "besuchen + Akk., der Arzt; подлежащее — ich → den.",
+        "tr": "“besuchen” Akkusativ ister. “der Arzt” → “den”. Özne “ich”.",
+        "ar": "⁨besuchen⁩ يحتاج حالة ⁨Akkusativ⁩. ⁨der Arzt⁩ تصبح ⁨den⁩، والفاعل هو ⁨ich⁩.",
+        "es": "«besuchen» necesita Akkusativ. «der Arzt» pasa a «den». El sujeto es «ich»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -284,7 +360,11 @@
       "topic": "einer/keiner/welche",
       "explanation": {
         "de": "„der Arzt“ im Nominativ: „keiner“.",
-        "ru": "der Arzt, Nom. → keiner."
+        "en": "“der Arzt” in the Nominativ: “keiner”.",
+        "ru": "der Arzt, Nom. → keiner.",
+        "tr": "Nominativ’te “der Arzt”: “keiner”.",
+        "ar": "⁨der Arzt⁩ في حالة ⁨Nominativ⁩: ⁨keiner⁩.",
+        "es": "«der Arzt» en Nominativ: «keiner»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -298,7 +378,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„gehören“ braucht den Dativ. „Herr Braun“ wird zu „ihm“.",
-        "ru": "gehören + Dat., Herr Braun → ihm."
+        "en": "“gehören” takes the Dativ. “Herr Braun” becomes “ihm”.",
+        "ru": "gehören + Dat., Herr Braun → ihm.",
+        "tr": "“gehören” Dativ ister. “Herr Braun” → “ihm”.",
+        "ar": "⁨gehören⁩ يحتاج حالة ⁨Dativ⁩. ⁨Herr Braun⁩ تصبح ⁨ihm⁩.",
+        "es": "«gehören» necesita Dativ. «Herr Braun» pasa a «ihm»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -312,7 +396,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "„helfen“ braucht den Dativ. „die Frau“ wird zu „der“.",
-        "ru": "helfen + Dat., die Frau → der."
+        "en": "“helfen” takes the Dativ. “die Frau” becomes “der”.",
+        "ru": "helfen + Dat., die Frau → der.",
+        "tr": "“helfen” Dativ ister. “die Frau” → “der”.",
+        "ar": "⁨helfen⁩ يحتاج حالة ⁨Dativ⁩. ⁨die Frau⁩ تصبح ⁨der⁩.",
+        "es": "«helfen» necesita Dativ. «die Frau» pasa a «der»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -326,7 +414,11 @@
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
         "de": "„Jetzt ist alles klar!“ bedeutet: Jetzt verstehe ich alles.",
-        "ru": "«Теперь всё ясно» → alles."
+        "en": "“Jetzt ist alles klar!” means: now I understand everything.",
+        "ru": "«Теперь всё ясно» → alles.",
+        "tr": "“Jetzt ist alles klar!” şu demek: Şimdi her şeyi anlıyorum.",
+        "ar": "⁨Jetzt ist alles klar!⁩ تعني: الآن فهمت كل شيء.",
+        "es": "«Jetzt ist alles klar!» significa: ahora lo entiendo todo."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -340,7 +432,11 @@
       "topic": "einer/keiner/welche",
       "explanation": {
         "de": "„das Fahrrad“ im Akkusativ: „keins“.",
-        "ru": "das Fahrrad, Akk. → keins."
+        "en": "“das Fahrrad” in the Akkusativ: “keins”.",
+        "ru": "das Fahrrad, Akk. → keins.",
+        "tr": "Akkusativ’te “das Fahrrad”: “keins”.",
+        "ar": "⁨das Fahrrad⁩ في حالة ⁨Akkusativ⁩: ⁨keins⁩.",
+        "es": "«das Fahrrad» en Akkusativ: «keins»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -354,7 +450,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "Bei zwei Pronomen steht der Akkusativ vor dem Dativ: „ihn dir“.",
-        "ru": "der Schlüssel, Akk.; два местоимения: Akk. перед Dat. → ihn dir."
+        "en": "With two pronouns, the Akkusativ comes before the Dativ: “ihn dir”.",
+        "ru": "der Schlüssel, Akk.; два местоимения: Akk. перед Dat. → ihn dir.",
+        "tr": "İki zamir varsa Akkusativ, Dativ’ten önce gelir: “ihn dir”.",
+        "ar": "عند وجود ضميرين يأتي ⁨Akkusativ⁩ قبل ⁨Dativ⁩: ⁨ihn dir⁩.",
+        "es": "Con dos pronombres, el Akkusativ va antes del Dativ: «ihn dir»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -368,7 +468,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "„ausfüllen“ braucht den Akkusativ. „das Formular“ wird zu „das“.",
-        "ru": "ausfüllen + Akk., das Formular → das."
+        "en": "“ausfüllen” takes the Akkusativ. “das Formular” becomes “das”.",
+        "ru": "ausfüllen + Akk., das Formular → das.",
+        "tr": "“ausfüllen” Akkusativ ister. “das Formular” → “das”.",
+        "ar": "⁨ausfüllen⁩ يحتاج حالة ⁨Akkusativ⁩. ⁨das Formular⁩ تصبح ⁨das⁩.",
+        "es": "«ausfüllen» necesita Akkusativ. «das Formular» pasa a «das»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -382,7 +486,11 @@
       "topic": "einer/keiner/welche",
       "explanation": {
         "de": "„der Parkplatz“ im Nominativ („da ist …“): „einer“.",
-        "ru": "der Parkplatz, Nom. (da ist …) → einer."
+        "en": "“der Parkplatz” in the Nominativ (“da ist …”): “einer”.",
+        "ru": "der Parkplatz, Nom. (da ist …) → einer.",
+        "tr": "Nominativ’te “der Parkplatz” (“da ist …”): “einer”.",
+        "ar": "⁨der Parkplatz⁩ في حالة ⁨Nominativ⁩ (⁨da ist …⁩): ⁨einer⁩.",
+        "es": "«der Parkplatz» en Nominativ («da ist …»): «einer»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -396,7 +504,11 @@
       "topic": "Personalpronomen",
       "explanation": {
         "de": "„helfen“ braucht den Dativ. Zu „wir“ gehört „uns“.",
-        "ru": "helfen + Dat., «мы» → uns."
+        "en": "“helfen” takes the Dativ. “wir” becomes “uns”.",
+        "ru": "helfen + Dat., «мы» → uns.",
+        "tr": "“helfen” Dativ ister. “wir” → “uns”.",
+        "ar": "⁨helfen⁩ يحتاج حالة ⁨Dativ⁩. ⁨wir⁩ تصبح ⁨uns⁩.",
+        "es": "«helfen» necesita Dativ. «wir» pasa a «uns»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -410,7 +522,11 @@
       "topic": "Relativpronomen",
       "explanation": {
         "de": "Die Kinder sind das Subjekt (Plural, Nominativ): „die“.",
-        "ru": "Подлежащее во мн. ч. (Nom.) → die."
+        "en": "The children are the subject (plural, Nominativ): “die”.",
+        "ru": "Подлежащее во мн. ч. (Nom.) → die.",
+        "tr": "Çocuklar öznedir (çoğul, Nominativ): “die”.",
+        "ar": "الأطفال هم الفاعل (جمع، حالة ⁨Nominativ⁩): ⁨die⁩.",
+        "es": "Los niños son el sujeto (plural, Nominativ): «die»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -424,7 +540,11 @@
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
         "de": "Ich rufe an, aber keine Person antwortet: „niemand“.",
-        "ru": "Звоню, а никто не отвечает → niemand."
+        "en": "I call, but no person answers: “niemand”.",
+        "ru": "Звоню, а никто не отвечает → niemand.",
+        "tr": "Arıyorum ama hiç kimse cevap vermiyor: “niemand”.",
+        "ar": "أتصل، لكن لا أحد يرد: ⁨niemand⁩.",
+        "es": "Llamo, pero no contesta nadie: «niemand»."
       },
       "explanationReviewed": [],
       "reviewed": false
