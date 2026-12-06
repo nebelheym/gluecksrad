@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { MAX_STUDENTS, useStore } from '../data/store';
+import { exportClasses, parseBackup } from '../data/backup';
+import { MAX_CLASSES, MAX_STUDENTS, useStore } from '../data/store';
 import { Dialog } from './Dialog';
 
 type Dlg = 'new' | 'rename' | 'delete' | 'reimport' | 'paste' | { rename: string } | null;
@@ -18,6 +19,29 @@ export function ClassPanel({ onChange }: Props) {
   const [dlg, setDlg] = useState<Dlg>(null);
   const [newName, setNewName] = useState('');
   const [message, setMessage] = useState('');
+  const file = useRef<HTMLInputElement>(null);
+
+  const saveBackup = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(
+      new Blob([exportClasses(s.classes)], { type: 'application/json' }),
+    );
+    a.download = `startklar-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const loadBackup = async (f: File | undefined) => {
+    if (!f) return;
+    try {
+      const room = MAX_CLASSES - s.classes.length;
+      const n = s.addClasses(parseBackup(await f.text(), s.deviceId, room));
+      setMessage(n ? t('toast.backupLoaded', { n }) : t('toast.classLimit', { n: MAX_CLASSES }));
+      onChange?.();
+    } catch {
+      setMessage(t('toast.backupBad'));
+    }
+    if (file.current) file.current.value = '';
+  };
 
   const addName = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -154,6 +178,30 @@ export function ClassPanel({ onChange }: Props) {
           </ul>
         )}
 
+        <div className="flex flex-wrap gap-2 text-sm font-bold">
+          <button
+            type="button"
+            onClick={saveBackup}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('data.export')}
+          </button>
+          <button
+            type="button"
+            onClick={() => file.current?.click()}
+            className="rounded-button border border-field-border px-2.5 py-1"
+          >
+            {t('data.import')}
+          </button>
+          <input
+            ref={file}
+            type="file"
+            accept="application/json,.json"
+            hidden
+            data-testid="backup-file"
+            onChange={(e) => void loadBackup(e.target.files?.[0])}
+          />
+        </div>
         <button
           type="button"
           onClick={() => setDlg('reimport')}
