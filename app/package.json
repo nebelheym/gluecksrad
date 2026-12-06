@@ -11,7 +11,8 @@
     "lint": "biome check .",
     "format": "biome format --write .",
     "test": "vitest run",
-    "e2e": "playwright test --trace off"
+    "e2e": "playwright test --trace off",
+    "check:questions": "node scripts/check-questions.ts"
   },
   "dependencies": {
     "@fontsource/noto-sans-arabic": "^5.3.1",

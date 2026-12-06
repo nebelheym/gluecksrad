@@ -17,6 +17,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "Nach „der“ im Nominativ endet das Adjektiv auf -e: der neue Pullover.",
         "ru": "der Pullover, Nom. после der → -e: neue."
       },
       "explanationReviewed": [],
@@ -30,6 +31,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "Nach „den“ (Akkusativ, maskulin) endet das Adjektiv auf -en: den blauen Mantel.",
         "ru": "der Mantel, Akk.: den → -en: blauen."
       },
       "explanationReviewed": [],
@@ -43,6 +45,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„ein“ zeigt hier das Geschlecht nicht, darum braucht das Adjektiv -er: ein billiger Rock.",
         "ru": "ein в Nom. м. р. не показывает род → прилагательное берёт -er: billiger."
       },
       "explanationReviewed": [],
@@ -56,6 +59,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„ein“ ohne Endung (Akkusativ, neutral): Das Adjektiv braucht -es: ein rotes Kleid.",
         "ru": "ein в Akk. ср. р. без окончания → -es: rotes."
       },
       "explanationReviewed": [],
@@ -69,6 +73,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„mein“ funktioniert wie „ein“. Nominativ maskulin: Das Adjektiv endet auf -er: mein alter Chef.",
         "ru": "mein устроен как ein: Nom. м. р. → -er: alter."
       },
       "explanationReviewed": [],
@@ -82,6 +87,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„keine Jacke“ ist Akkusativ feminin. Das Adjektiv endet auf -e: keine warme Jacke.",
         "ru": "keine Jacke, Akk. ж. р. → -e: warme."
       },
       "explanationReviewed": [],
@@ -95,6 +101,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„kein“ funktioniert wie „ein“. Nominativ maskulin: Das Adjektiv endet auf -er: kein guter Arzt.",
         "ru": "kein как ein: Nom. м. р. → -er: guter."
       },
       "explanationReviewed": [],
@@ -108,6 +115,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„eine Wohnung“ ist Akkusativ feminin. Das Adjektiv endet auf -e: eine große Wohnung.",
         "ru": "eine Wohnung, Akk. ж. р. → -e: große."
       },
       "explanationReviewed": [],
@@ -121,6 +129,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„einen“ ist Akkusativ maskulin. Das Adjektiv endet auf -en: einen kleinen Rucksack.",
         "ru": "einen, Akk. м. р. → -en: kleinen."
       },
       "explanationReviewed": [],
@@ -134,6 +143,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "Im Plural endet das Adjektiv nach „die“ immer auf -en: die schwarzen Schuhe.",
         "ru": "die + мн. ч. → всегда -en: schwarzen."
       },
       "explanationReviewed": [],
@@ -147,6 +157,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„das Hemd“ im Akkusativ: Nach „das“ endet das Adjektiv auf -e: das grüne Hemd.",
         "ru": "das Hemd, Akk.: после das → -e: grüne."
       },
       "explanationReviewed": [],
@@ -160,6 +171,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„mein Handy“ ist Nominativ neutral. Das Adjektiv endet auf -es: mein neues Handy.",
         "ru": "mein Handy, Nom. ср. р. → -es: neues."
       },
       "explanationReviewed": [],
@@ -173,6 +185,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "Im Plural nach „keine“ endet das Adjektiv auf -en: keine guten Noten.",
         "ru": "keine + мн. ч. → -en: guten."
       },
       "explanationReviewed": [],
@@ -186,6 +199,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„ein Hobby“ ist Akkusativ neutral. Das Adjektiv endet auf -es: ein interessantes Hobby.",
         "ru": "ein Hobby, Akk. ср. р. → -es: interessantes."
       },
       "explanationReviewed": [],
@@ -199,6 +213,7 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
+        "de": "„meinen“ ist Akkusativ maskulin. Das Adjektiv endet auf -en: meinen neuen Job.",
         "ru": "meinen, Akk. м. р. → -en: neuen."
       },
       "explanationReviewed": [],
@@ -212,6 +227,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „mit“ steht immer der Dativ. „der Bruder“ wird zu „meinem Bruder“.",
         "ru": "mit + Dat., der Bruder → meinem."
       },
       "explanationReviewed": [],
@@ -225,6 +241,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „von“ steht der Dativ. „die Freundin“ wird zu „deiner Freundin“.",
         "ru": "von + Dat., die Freundin → deiner."
       },
       "explanationReviewed": [],
@@ -238,6 +255,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Dativ Plural: „unseren Kindern“. Auch das Nomen bekommt ein -n.",
         "ru": "Dat. мн. ч. → unseren, и у существительного -n: Kindern."
       },
       "explanationReviewed": [],
@@ -251,6 +269,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „mit“ steht der Dativ. „die Chefin“ wird zu „ihrer Chefin“.",
         "ru": "mit + Dat., die Chefin → ihrer."
       },
       "explanationReviewed": [],
@@ -264,6 +283,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „mit“ steht der Dativ. „die Mutter“ wird zu „seiner Mutter“.",
         "ru": "mit + Dat., die Mutter → seiner."
       },
       "explanationReviewed": [],
@@ -277,6 +297,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „bei“ steht der Dativ. „Eltern“ ist Plural: „meinen Eltern“.",
         "ru": "bei + Dat., Eltern мн. ч. → meinen."
       },
       "explanationReviewed": [],
@@ -290,6 +311,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „mit“ steht der Dativ. „das Kind“ wird zu „seinem Kind“.",
         "ru": "mit + Dat., das Kind → seinem (как м. р.)."
       },
       "explanationReviewed": [],
@@ -303,6 +325,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "„Wie geht es …?“ braucht den Dativ. „der Hund“ wird zu „eurem Hund“ („euer“ verliert das e).",
         "ru": "es geht + Dat., der Hund → eurem (из euer выпадает e)."
       },
       "explanationReviewed": [],
@@ -316,6 +339,7 @@
       "timeLimit": 20,
       "topic": "Possessivartikel Dativ",
       "explanation": {
+        "de": "Nach „mit“ steht der Dativ. „die Kreditkarte“ wird zu „seiner Kreditkarte“.",
         "ru": "mit + Dat., die Kreditkarte → seiner."
       },
       "explanationReviewed": [],
@@ -329,6 +353,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "Eine Zeitangabe steht im Akkusativ: „der Tag“ wird zu „jeden Tag“.",
         "ru": "Время в Akk., der Tag → jeden Tag."
       },
       "explanationReviewed": [],
@@ -342,6 +367,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "„die Woche“ wird zu „jede Woche“ (Nominativ und Akkusativ sind gleich).",
         "ru": "die Woche → jede Woche (Nom. и Akk. совпадают)."
       },
       "explanationReviewed": [],
@@ -355,6 +381,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "Im Plural sagt man „alle“. „jeder, jede, jedes“ gibt es nur im Singular.",
         "ru": "Мн. ч. → alle; jede/jeder/jedes — только ед. ч."
       },
       "explanationReviewed": [],
@@ -368,6 +395,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "„das Wochenende“ im Akkusativ: „jedes Wochenende“.",
         "ru": "das Wochenende, Akk. → jedes Wochenende."
       },
       "explanationReviewed": [],
@@ -381,6 +409,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "„der Kunde“ ist Subjekt (Nominativ): „jeder Kunde“.",
         "ru": "der Kunde, Nom. → jeder."
       },
       "explanationReviewed": [],
@@ -394,6 +423,7 @@
       "timeLimit": 20,
       "topic": "jeder/alle",
       "explanation": {
+        "de": "„Hausaufgaben“ ist Plural, darum nur „alle“.",
         "ru": "Hausaufgaben — мн. ч. → только alle."
       },
       "explanationReviewed": [],

@@ -17,6 +17,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„schenken“ fragt „wem?“. Das ist der Dativ. Zu „du“ gehört „dir“.",
         "ru": "schenken: кому? → Dat., на «du» → dir."
       },
       "explanationReviewed": [],
@@ -30,6 +31,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„der Stift“ im Akkusativ: „keinen“ (ich habe keinen Stift).",
         "ru": "der Stift, Akk. → keinen."
       },
       "explanationReviewed": [],
@@ -43,6 +45,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "Nach „mit“ steht der Dativ. „der Mann“ wird zu „dem“.",
         "ru": "mit + Dat., der Mann → dem."
       },
       "explanationReviewed": [],
@@ -56,6 +59,7 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
+        "de": "Die Frage „Ist jemand zu Hause?“ passt zur Antwort „niemand“.",
         "ru": "Спрашиваем «кто-нибудь?» (ответ niemand) → jemand."
       },
       "explanationReviewed": [],
@@ -69,6 +73,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„sehen“ braucht den Akkusativ. „Peter“ wird zu „ihn“.",
         "ru": "sehen + Akk., Peter → ihn."
       },
       "explanationReviewed": [],
@@ -82,6 +87,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "„mieten“ braucht den Akkusativ. „die Wohnung“ wird zu „die“.",
         "ru": "mieten + Akk., die Wohnung → die."
       },
       "explanationReviewed": [],
@@ -95,6 +101,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„das Handy“ (Nominativ) ohne Nomen heißt „eins“.",
         "ru": "das Handy, Nom., без существительного → eins."
       },
       "explanationReviewed": [],
@@ -108,6 +115,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„helfen“ braucht den Dativ. Die Antwort „ich helfe dir“ zeigt: Die Frage geht um die Person selbst: „mir“.",
         "ru": "helfen + Dat.; ответ «ich helfe dir» → спрашивающий о себе: mir."
       },
       "explanationReviewed": [],
@@ -121,6 +129,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "Das Buch ist das Subjekt (Nominativ): „das“.",
         "ru": "Подлежащее (Nom.), das Buch → das."
       },
       "explanationReviewed": [],
@@ -134,6 +143,7 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
+        "de": "Man hat Hunger, aber im Kühlschrank ist nichts. „niemand“ gibt es nur für Personen.",
         "ru": "Голоден, а в холодильнике пусто → nichts (niemand — только о людях)."
       },
       "explanationReviewed": [],
@@ -147,6 +157,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„die Bank“ im Nominativ: „eine“.",
         "ru": "die Bank, Nom. → eine."
       },
       "explanationReviewed": [],
@@ -160,6 +171,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„helfen“ braucht den Dativ. Höflich zu Frau Klein: „Ihnen“.",
         "ru": "helfen + Dat., вежливо к Frau Klein → Ihnen."
       },
       "explanationReviewed": [],
@@ -173,6 +185,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "Dativ Plural des Relativpronomens: „denen“ (nicht „den“).",
         "ru": "Dat. мн. ч. относительного местоимения → denen, не den."
       },
       "explanationReviewed": [],
@@ -186,6 +199,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„gratulieren“ braucht den Dativ. „Maria“ wird zu „ihr“.",
         "ru": "gratulieren + Dat., Maria → ihr."
       },
       "explanationReviewed": [],
@@ -199,6 +213,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "Es geht um „irgendwelche“ im Plural. „Hier, bitte!“ passt nicht zu „keine“: „welche“.",
         "ru": "«Какие-то» во мн. ч.; «Hier, bitte!» исключает keine → welche."
       },
       "explanationReviewed": [],
@@ -212,6 +227,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "„der Bus“ ist das Subjekt (Nominativ): „der“.",
         "ru": "der Bus, подлежащее (Nom.) → der."
       },
       "explanationReviewed": [],
@@ -225,6 +241,7 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
+        "de": "Die Frage nach „irgendetwas“ zum Trinken: „etwas“.",
         "ru": "«Что-нибудь» выпить → etwas."
       },
       "explanationReviewed": [],
@@ -238,6 +255,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„anrufen“ braucht den Akkusativ. Zu „ihr“ (mehrere Kinder) gehört „euch“.",
         "ru": "anrufen + Akk., к нескольким на «ihr» → euch."
       },
       "explanationReviewed": [],
@@ -251,6 +269,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "„besuchen“ braucht den Akkusativ. „der Arzt“ wird zu „den“. Das Subjekt ist „ich“.",
         "ru": "besuchen + Akk., der Arzt; подлежащее — ich → den."
       },
       "explanationReviewed": [],
@@ -264,6 +283,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„der Arzt“ im Nominativ: „keiner“.",
         "ru": "der Arzt, Nom. → keiner."
       },
       "explanationReviewed": [],
@@ -277,6 +297,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„gehören“ braucht den Dativ. „Herr Braun“ wird zu „ihm“.",
         "ru": "gehören + Dat., Herr Braun → ihm."
       },
       "explanationReviewed": [],
@@ -290,6 +311,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "„helfen“ braucht den Dativ. „die Frau“ wird zu „der“.",
         "ru": "helfen + Dat., die Frau → der."
       },
       "explanationReviewed": [],
@@ -303,6 +325,7 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
+        "de": "„Jetzt ist alles klar!“ bedeutet: Jetzt verstehe ich alles.",
         "ru": "«Теперь всё ясно» → alles."
       },
       "explanationReviewed": [],
@@ -316,6 +339,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„das Fahrrad“ im Akkusativ: „keins“.",
         "ru": "das Fahrrad, Akk. → keins."
       },
       "explanationReviewed": [],
@@ -329,6 +353,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "Bei zwei Pronomen steht der Akkusativ vor dem Dativ: „ihn dir“.",
         "ru": "der Schlüssel, Akk.; два местоимения: Akk. перед Dat. → ihn dir."
       },
       "explanationReviewed": [],
@@ -342,6 +367,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "„ausfüllen“ braucht den Akkusativ. „das Formular“ wird zu „das“.",
         "ru": "ausfüllen + Akk., das Formular → das."
       },
       "explanationReviewed": [],
@@ -355,6 +381,7 @@
       "timeLimit": 20,
       "topic": "einer/keiner/welche",
       "explanation": {
+        "de": "„der Parkplatz“ im Nominativ („da ist …“): „einer“.",
         "ru": "der Parkplatz, Nom. (da ist …) → einer."
       },
       "explanationReviewed": [],
@@ -368,6 +395,7 @@
       "timeLimit": 20,
       "topic": "Personalpronomen",
       "explanation": {
+        "de": "„helfen“ braucht den Dativ. Zu „wir“ gehört „uns“.",
         "ru": "helfen + Dat., «мы» → uns."
       },
       "explanationReviewed": [],
@@ -381,6 +409,7 @@
       "timeLimit": 20,
       "topic": "Relativpronomen",
       "explanation": {
+        "de": "Die Kinder sind das Subjekt (Plural, Nominativ): „die“.",
         "ru": "Подлежащее во мн. ч. (Nom.) → die."
       },
       "explanationReviewed": [],
@@ -394,6 +423,7 @@
       "timeLimit": 20,
       "topic": "jemand/niemand/etwas/nichts/alles",
       "explanation": {
+        "de": "Ich rufe an, aber keine Person antwortet: „niemand“.",
         "ru": "Звоню, а никто не отвечает → niemand."
       },
       "explanationReviewed": [],

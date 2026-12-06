@@ -17,6 +17,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · trotzdem",
       "explanation": {
+        "de": "„trotzdem“ zeigt einen Gegensatz: Ich bin krank, aber ich gehe zur Arbeit. Danach kommt das Verb direkt. „weil“ und „denn“ passen nicht.",
         "ru": "Болен, но всё равно иду: trotzdem. После пропуска инверсия, поэтому weil и denn не подходят."
       },
       "explanationReviewed": [],
@@ -35,6 +36,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · deshalb",
       "explanation": {
+        "de": "„deshalb“ steht auf Position 1. Das Verb kommt direkt danach: Deshalb gehe ich ins Bett.",
         "ru": "deshalb на позиции 1, глагол сразу после него: gehe ich."
       },
       "explanationReviewed": [],
@@ -48,6 +50,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · denn",
       "explanation": {
+        "de": "Nach der Lücke steht die normale Wortstellung („ich habe“). Das gibt es nur bei „denn“.",
         "ru": "После пропуска обычный порядок «ich habe» — так бывает только после denn."
       },
       "explanationReviewed": [],
@@ -66,6 +69,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · weil",
       "explanation": {
+        "de": "Nach „weil“ steht das Verb am Ende: …, weil ich eine Prüfung habe.",
         "ru": "После weil глагол в конце: ich eine Prüfung habe."
       },
       "explanationReviewed": [],
@@ -79,6 +83,7 @@
       "timeLimit": 20,
       "topic": "Regel · deshalb",
       "explanation": {
+        "de": "„deshalb“ steht auf Position 1. Das Verb steht direkt danach.",
         "ru": "deshalb на позиции 1 → глагол сразу после deshalb."
       },
       "explanationReviewed": [],
@@ -97,6 +102,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · denn",
       "explanation": {
+        "de": "„denn“ steht auf Position 0. Danach gilt die normale Wortstellung: …, denn ich brauche einen Pass.",
         "ru": "denn на позиции 0, дальше обычный порядок: ich brauche einen Pass."
       },
       "explanationReviewed": [],
@@ -110,6 +116,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · damit",
       "explanation": {
+        "de": "„damit“ nennt das Ziel, und das Verb steht am Ende („kann“): …, damit ich … machen kann.",
         "ru": "Цель + глагол в конце (kann) → damit."
       },
       "explanationReviewed": [],
@@ -128,6 +135,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · trotzdem",
       "explanation": {
+        "de": "„trotzdem“ steht auf Position 1. Danach kommt das Verb: Trotzdem trägt er keine Jacke.",
         "ru": "trotzdem на позиции 1, потом глагол: trägt er."
       },
       "explanationReviewed": [],
@@ -146,6 +154,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · dass",
       "explanation": {
+        "de": "Nach „dass“ steht das Verb am Ende: …, dass das Konto leer ist.",
         "ru": "После dass глагол в конце: das Konto leer ist."
       },
       "explanationReviewed": [],
@@ -159,6 +168,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · ob",
       "explanation": {
+        "de": "„fragen“ + Ja/Nein-Frage (indirekt) braucht „ob“.",
         "ru": "fragen + косвенный вопрос «да/нет» → ob."
       },
       "explanationReviewed": [],
@@ -172,6 +182,7 @@
       "timeLimit": 20,
       "topic": "Regel · dass",
       "explanation": {
+        "de": "Im „dass“-Satz steht das Verb am Ende.",
         "ru": "В dass-предложении глагол в конце."
       },
       "explanationReviewed": [],
@@ -190,6 +201,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · damit",
       "explanation": {
+        "de": "Im „damit“-Satz steht das Modalverb ganz am Ende: …, damit ich ein Auto kaufen kann.",
         "ru": "Модальный глагол стоит самым последним: ich ein Auto kaufen kann."
       },
       "explanationReviewed": [],
@@ -203,6 +215,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · dass",
       "explanation": {
+        "de": "Nach „glauben“ folgt „dass“. „ob“ passt hier nicht.",
         "ru": "После glauben идёт dass; ob с glauben не используется."
       },
       "explanationReviewed": [],
@@ -221,6 +234,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · ob",
       "explanation": {
+        "de": "Nach „ob“ steht das Verb am Ende. Das trennbare Verb wird zusammengeschrieben: stattfindet.",
         "ru": "После ob глагол в конце, приставка пишется слитно: stattfindet."
       },
       "explanationReviewed": [],
@@ -239,6 +253,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · wenn",
       "explanation": {
+        "de": "Der „wenn“-Satz steht auf Position 1. Danach kommt sofort das Verb: Wenn ich Zeit habe, spiele ich Tennis.",
         "ru": "Придаточное с wenn занимает позицию 1 → дальше сразу глагол: spiele ich."
       },
       "explanationReviewed": [],
@@ -252,6 +267,7 @@
       "timeLimit": 20,
       "topic": "Regel · denn",
       "explanation": {
+        "de": "„denn“ steht auf Position 0, also außerhalb des Satzes.",
         "ru": "denn стоит на позиции 0."
       },
       "explanationReviewed": [],
@@ -265,6 +281,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · wenn",
       "explanation": {
+        "de": "„Wenn“ nennt die Bedingung, das Verb steht am Ende („bin“). Danach folgt das Verb des Hauptsatzes.",
         "ru": "Условие + глагол в конце (bin), потом инверсия → Wenn."
       },
       "explanationReviewed": [],
@@ -283,6 +300,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · weil",
       "explanation": {
+        "de": "Nach „weil“ steht das Verb am Ende: …, weil ich Kopfschmerzen habe.",
         "ru": "weil → глагол в конце: ich Kopfschmerzen habe."
       },
       "explanationReviewed": [],
@@ -296,6 +314,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · deshalb",
       "explanation": {
+        "de": "„deshalb“ zeigt die Folge: Der Chef ist nett, deshalb arbeite ich gern hier.",
         "ru": "Следствие: шеф хороший, поэтому работаю с удовольствием → deshalb."
       },
       "explanationReviewed": [],
@@ -314,6 +333,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · deshalb",
       "explanation": {
+        "de": "Nach „deshalb“ steht das Verb vor dem Subjekt. Das Partizip steht am Ende: bin ich zu spät gekommen.",
         "ru": "Инверсия, причастие уходит в конец: bin ich zu spät gekommen."
       },
       "explanationReviewed": [],
@@ -327,6 +347,7 @@
       "timeLimit": 20,
       "topic": "Regel · wenn",
       "explanation": {
+        "de": "Der „wenn“-Satz ist Position 1. Darum kommt danach zuerst das Verb.",
         "ru": "Придаточное с wenn — позиция 1, поэтому дальше сразу глагол."
       },
       "explanationReviewed": [],
@@ -345,6 +366,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · dass",
       "explanation": {
+        "de": "Nach „dass“ steht das Verb am Ende: …, dass ich die Stelle bekomme.",
         "ru": "dass → глагол в конце: ich die Stelle bekomme."
       },
       "explanationReviewed": [],
@@ -358,6 +380,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · denn",
       "explanation": {
+        "de": "Nach der Lücke steht die normale Wortstellung („ich bin“). Das passt nur zu „denn“.",
         "ru": "Обычный порядок «ich bin» после пропуска → denn."
       },
       "explanationReviewed": [],
@@ -376,6 +399,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · ob",
       "explanation": {
+        "de": "Nach „ob“ steht das Verb am Ende: …, ob wir morgen frei haben.",
         "ru": "ob → глагол в конце: wir morgen frei haben."
       },
       "explanationReviewed": [],
@@ -389,6 +413,7 @@
       "timeLimit": 20,
       "topic": "Regel · ob",
       "explanation": {
+        "de": "„ob“ steht in einer indirekten Frage ohne Fragewort, also bei Ja/Nein-Fragen.",
         "ru": "ob вводит косвенный вопрос «да/нет»."
       },
       "explanationReviewed": [],
@@ -407,6 +432,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · trotzdem",
       "explanation": {
+        "de": "„trotzdem“ steht auf Position 1. Danach kommt das Verb: Trotzdem geht sie zur Arbeit.",
         "ru": "trotzdem на позиции 1, глагол сразу после: geht sie."
       },
       "explanationReviewed": [],
@@ -420,6 +446,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · weil",
       "explanation": {
+        "de": "Die Wortstellung „er krank ist“ (Verb am Ende) passt nur zu „weil“.",
         "ru": "Порядок «er krank ist» подходит только к weil."
       },
       "explanationReviewed": [],
@@ -438,6 +465,7 @@
       "timeLimit": 30,
       "topic": "Wortstellung · damit",
       "explanation": {
+        "de": "Nach „damit“ steht das Verb am Ende. Das trennbare Verb wird zusammengeschrieben: …, damit er pünktlich ankommt.",
         "ru": "damit → глагол в конце, приставка слитно: er pünktlich ankommt."
       },
       "explanationReviewed": [],
@@ -451,6 +479,7 @@
       "timeLimit": 20,
       "topic": "Regel · damit",
       "explanation": {
+        "de": "„damit“ nennt ein Ziel. „weil“ nennt den Grund, „deshalb“ die Folge, „trotzdem“ einen Gegensatz.",
         "ru": "damit — цель (Ziel); weil — причина, deshalb — следствие, trotzdem — противопоставление."
       },
       "explanationReviewed": [],
@@ -464,6 +493,7 @@
       "timeLimit": 20,
       "topic": "Bedeutung · trotzdem",
       "explanation": {
+        "de": "„trotzdem“ zeigt einen Gegensatz: Es regnet, aber wir fahren mit dem Rad.",
         "ru": "Идёт дождь, а мы всё равно едем на велосипеде → trotzdem."
       },
       "explanationReviewed": [],
