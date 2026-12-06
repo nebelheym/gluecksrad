@@ -289,5 +289,6 @@
   "desc.tip.red": "Beschreibe zuerst: Wo ist das? Wer ist zu sehen? Was sieht man im Vordergrund und im Hintergrund?",
   "desc.tip.yellow": "Jetzt: Was passiert gerade? Warum? Sprich Vermutungen aus: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Jetzt: Deine Meinung und eigene Erfahrungen – und ein kurzes Fazit.",
-  "desc.tip.over": "Bitte zum Schluss kommen: „Zusammenfassend kann man sagen, dass …“"
+  "desc.tip.over": "Bitte zum Schluss kommen: „Zusammenfassend kann man sagen, dass …“",
+  "sprechen.t2.textMode": "Nur Text-Themen (ohne Foto)"
 }

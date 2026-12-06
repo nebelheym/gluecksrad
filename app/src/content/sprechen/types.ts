@@ -56,11 +56,18 @@ export type RedemittelGroup =
 
 export type RedemittelContent = { reviewed: boolean } & Record<RedemittelGroup, string[]>;
 
+/** Teil 2 without photos: topics to describe from the imagination (carried over from the old site). */
+export interface TextThemenContent {
+  reviewed: boolean;
+  themen: string[];
+}
+
 export interface SprechenContent {
   teil1: Teil1Content;
   teil2: Teil2Content;
   teil3: Teil3Content;
   redemittel: RedemittelContent;
+  textThemen: TextThemenContent;
 }
 
 /** `images/manifest.json` of the photo sets */

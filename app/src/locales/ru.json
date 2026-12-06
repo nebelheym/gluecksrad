@@ -289,5 +289,6 @@
   "desc.tip.red": "Сначала опишите: Где это? Кто на фото? Что на переднем плане и что на заднем?",
   "desc.tip.yellow": "Теперь: Что происходит? Почему? Выскажите предположения: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Теперь: ваше мнение и личный опыт – и короткий вывод.",
-  "desc.tip.over": "Пора заканчивать: „Zusammenfassend kann man sagen, dass …“"
+  "desc.tip.over": "Пора заканчивать: „Zusammenfassend kann man sagen, dass …“",
+  "sprechen.t2.textMode": "Только текстовые темы (без фото)"
 }

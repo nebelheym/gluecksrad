@@ -57,6 +57,13 @@ export function validateContent(c: SprechenContent, manifest: PhotoManifest): st
     for (const p of s.leitpunkte) text(p, `teil3 ${s.id} punkt`);
   }
 
+  if (c.textThemen.themen.length === 0) errors.push('textThemen: empty');
+  if (new Set(c.textThemen.themen).size !== c.textThemen.themen.length)
+    errors.push('textThemen: duplicate topic');
+  for (const th of c.textThemen.themen) text(th, 'textThemen');
+  if (typeof c.textThemen.reviewed !== 'boolean')
+    errors.push('textThemen: reviewed must be a boolean');
+
   const r: RedemittelContent = c.redemittel;
   for (const g of GROUPS) {
     if (!Array.isArray(r[g]) || r[g].length === 0) errors.push(`redemittel: group ${g} is empty`);

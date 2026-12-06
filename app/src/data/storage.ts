@@ -1,3 +1,4 @@
+import textThemen from '../content/sprechen/textthemen.json';
 import { ensureDeviceId, newId, nowIso } from './ids';
 import { readLegacy } from './legacy';
 import type { ClassRecord, Settings, StartklarState } from './types';
@@ -10,6 +11,14 @@ export const DEFAULT_SETTINGS: Settings = {
   timers: {},
   noRepeat: true,
 };
+
+/** Topic list of the old site, only when the teacher changed it (the default list is built in). */
+export function customTopics(list: string[] | undefined): string[] | undefined {
+  if (!list?.length) return undefined;
+  const same =
+    list.length === textThemen.themen.length && list.every((x, i) => x === textThemen.themen[i]);
+  return same ? undefined : list;
+}
 
 export function makeClass(deviceId: string, name: string, names: string[] = []): ClassRecord {
   return {
@@ -69,7 +78,12 @@ export function loadState(storage: Storage, names: Names): StartklarState {
       deviceId,
       activeClassId: legacy.activeClassId,
       classes: legacy.classes,
-      settings: { ...DEFAULT_SETTINGS, excludeWheel: legacy.excludeWheel, sound: legacy.sound },
+      settings: {
+        ...DEFAULT_SETTINGS,
+        excludeWheel: legacy.excludeWheel,
+        sound: legacy.sound,
+        textTopics: customTopics(legacy.picTopics),
+      },
     };
   }
   const demo = makeClass(deviceId, names.demoClass, names.demoNames);
@@ -96,6 +110,11 @@ export function reimportLegacy(
     ...state,
     classes: legacy.classes,
     activeClassId: legacy.activeClassId,
-    settings: { ...state.settings, excludeWheel: legacy.excludeWheel, sound: legacy.sound },
+    settings: {
+      ...state.settings,
+      excludeWheel: legacy.excludeWheel,
+      sound: legacy.sound,
+      textTopics: customTopics(legacy.picTopics) ?? state.settings.textTopics,
+    },
   };
 }

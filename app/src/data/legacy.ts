@@ -78,6 +78,8 @@ export interface LegacyImport {
   activeClassId: string;
   sound: boolean;
   excludeWheel: boolean;
+  /** the teacher's own topic list for the picture description, if it differs from the default */
+  picTopics?: string[];
 }
 
 /** Returns null when the old site has no usable data. `defaultName` is used for the unnamed v4 class. */
@@ -100,6 +102,12 @@ export function readLegacy(
         activeClassId: active.id,
         sound: v5.sound !== false,
         excludeWheel: v5.excludeWheel !== false,
+        picTopics: Array.isArray(v5.picTopics)
+          ? v5.picTopics
+              .map((x) => clean(x, 100))
+              .filter(Boolean)
+              .slice(0, 300)
+          : undefined,
       };
     }
   }
