@@ -1,0 +1,820 @@
+{
+  "id": "hoeren-01",
+  "number": 1,
+  "version": 1,
+  "title": "Alltag und Service",
+  "reviewed": false,
+  "teile": [
+    {
+      "teil": 1,
+      "title": "Ansagen und Durchsagen",
+      "aufgabe": "Sie hören vier kurze Texte. Sie hören jeden Text einmal. Zu jedem Text gibt es eine Aufgabe (1 bis 4). Kreuzen Sie an: a, b oder c.",
+      "tracks": [
+        {
+          "id": "hoeren-01-t1-1",
+          "title": "Telefonansage einer Arztpraxis",
+          "speakers": {
+            "S": {
+              "name": "Ansage",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Guten Tag, Sie haben die Praxis von Doktor Meier erreicht. Unsere Sprechzeiten sind Montag bis Freitag von acht bis zwölf Uhr. Am Dienstag und am Donnerstag sind wir auch nachmittags von fünfzehn bis achtzehn Uhr für Sie da. Am Mittwochnachmittag ist die Praxis geschlossen. Für einen Termin rufen Sie bitte während der Sprechzeiten an. In dringenden Fällen wählen Sie die Nummer eins eins sechs, eins eins sieben."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t1-2",
+          "title": "Durchsage am Bahnhof",
+          "speakers": {
+            "S": {
+              "name": "Durchsage",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Achtung am Gleis vier! Der Regionalexpress nach München fährt heute nicht um vierzehn Uhr zehn, sondern erst um vierzehn Uhr vierzig ab. Der Grund ist eine Störung an einem Signal. Wir bitten um Entschuldigung. Reisende nach München nehmen bitte auch die S-Bahn von Gleis zwei."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t1-3",
+          "title": "Ansage im Supermarkt",
+          "speakers": {
+            "S": {
+              "name": "Ansage",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Liebe Kundinnen und Kunden, heute im Angebot: frische Äpfel aus der Region, das Kilo für einen Euro neunundneunzig. Außerdem sind heute alle Milchprodukte zehn Prozent billiger. Die Kasse drei ist jetzt geöffnet. Wir wünschen Ihnen einen angenehmen Einkauf."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t1-4",
+          "title": "Nachricht auf dem Anrufbeantworter",
+          "speakers": {
+            "S": {
+              "name": "Herr Braun",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Hallo Frau Yilmaz, hier spricht Peter Braun von der Firma Braun. Ich komme morgen nicht um acht, sondern erst um zehn Uhr zu Ihnen, um die Heizung zu reparieren. Bitte seien Sie dann zu Hause. Wenn das nicht geht, rufen Sie mich zurück unter null eins fünf eins, zwei drei vier, fünf sechs."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-01-t1-1-q",
+          "type": "mc3",
+          "track": "hoeren-01-t1-1",
+          "text": "Wann ist die Praxis nachmittags geöffnet?",
+          "options": ["Montag und Mittwoch", "Dienstag und Donnerstag", "Jeden Tag"],
+          "correct": "b",
+          "explanation": {
+            "de": "„Am Dienstag und am Donnerstag sind wir auch nachmittags … für Sie da.“",
+            "ru": "«Am Dienstag und am Donnerstag … nachmittags» — во вторник и четверг после обеда.",
+            "en": "„Am Dienstag und am Donnerstag sind wir auch nachmittags … für Sie da.“ – Tuesday and Thursday afternoons.",
+            "tr": "„Am Dienstag und am Donnerstag sind wir auch nachmittags … für Sie da.“ – salı ve perşembe öğleden sonra.",
+            "ar": "„Am Dienstag und am Donnerstag sind wir auch nachmittags … für Sie da.“ – الثلاثاء والخميس بعد الظهر.",
+            "es": "„Am Dienstag und am Donnerstag sind wir auch nachmittags … für Sie da.“ – martes y jueves por la tarde."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t1-2-q",
+          "type": "mc3",
+          "track": "hoeren-01-t1-2",
+          "text": "Was ist mit dem Zug nach München?",
+          "options": ["Er fährt später ab.", "Er fällt aus.", "Er fährt von einem anderen Gleis."],
+          "correct": "a",
+          "explanation": {
+            "de": "Er fährt „erst um vierzehn Uhr vierzig“ ab, also später.",
+            "ru": "Он отправляется «erst um vierzehn Uhr vierzig» — только в 14:40, то есть позже.",
+            "en": "It leaves „erst um vierzehn Uhr vierzig“ (only at 2:40 p.m.), so it is later.",
+            "tr": "„erst um vierzehn Uhr vierzig“ kalkıyor, yani daha geç.",
+            "ar": "يغادر „erst um vierzehn Uhr vierzig“ أي في 14:40، أي متأخرًا.",
+            "es": "Sale „erst um vierzehn Uhr vierzig“ (a las 14:40), es decir, más tarde."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t1-3-q",
+          "type": "mc3",
+          "track": "hoeren-01-t1-3",
+          "text": "Was ist heute billiger?",
+          "options": ["Das Obst aus dem Ausland", "Alle Milchprodukte", "Brot und Kuchen"],
+          "correct": "b",
+          "explanation": {
+            "de": "„Heute sind alle Milchprodukte zehn Prozent billiger.“ Die Äpfel sind nur ein Angebot.",
+            "ru": "«Alle Milchprodukte zehn Prozent billiger» — все молочные продукты дешевле на 10 %. Яблоки — просто акция.",
+            "en": "„Alle Milchprodukte zehn Prozent billiger“ – all dairy products are 10 % cheaper.",
+            "tr": "„Alle Milchprodukte zehn Prozent billiger“ – tüm süt ürünleri yüzde 10 daha ucuz.",
+            "ar": "„Alle Milchprodukte zehn Prozent billiger“ – كل منتجات الحليب أرخص بنسبة 10 بالمئة.",
+            "es": "„Alle Milchprodukte zehn Prozent billiger“ – todos los lácteos un 10 % más baratos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t1-4-q",
+          "type": "mc3",
+          "track": "hoeren-01-t1-4",
+          "text": "Wann kommt der Handwerker?",
+          "options": ["Um acht Uhr", "Um zehn Uhr", "Am Nachmittag"],
+          "correct": "b",
+          "explanation": {
+            "de": "„… nicht um acht, sondern erst um zehn Uhr.“",
+            "ru": "«… nicht um acht, sondern erst um zehn Uhr» — не в восемь, а в десять.",
+            "en": "„… nicht um acht, sondern erst um zehn Uhr.“ – not at eight, but at ten.",
+            "tr": "„… nicht um acht, sondern erst um zehn Uhr.“ – sekizde değil, ancak onda.",
+            "ar": "„… nicht um acht, sondern erst um zehn Uhr.“ – ليس في الثامنة بل في العاشرة.",
+            "es": "„… nicht um acht, sondern erst um zehn Uhr.“ – no a las ocho, sino a las diez."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 2,
+      "title": "Radiobeiträge",
+      "aufgabe": "Sie hören fünf kurze Radiobeiträge. Sie hören jeden Text einmal. Zu jedem Text gibt es eine Aufgabe (5 bis 9). Kreuzen Sie an: a, b oder c.",
+      "tracks": [
+        {
+          "id": "hoeren-01-t2-1",
+          "title": "Radio: Wetter",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Und jetzt das Wetter für morgen. Im Norden regnet es am Vormittag, am Nachmittag wird es trocken. Im Süden scheint die Sonne, und es wird bis zu vierundzwanzig Grad warm. Am Abend ziehen im Westen Gewitter auf. Am Wochenende bleibt das Wetter unbeständig."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t2-2",
+          "title": "Radio: Verkehrsmeldung",
+          "speakers": {
+            "S": {
+              "name": "Sprecher",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Verkehrsmeldung für die Autobahn A acht in Richtung Stuttgart. Zwischen Ulm und Augsburg gibt es einen Unfall. Der Verkehr staut sich auf zehn Kilometern. Bitte fahren Sie vorsichtig und rechnen Sie mit einer Verspätung von etwa vierzig Minuten. Sie können die Autobahn bei Günzburg verlassen."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t2-3",
+          "title": "Radio: Neuer Service der Stadt",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Ab nächster Woche können Sie in Neustadt Ihren Wohnort auch online anmelden. Die Stadt will damit die langen Wartezeiten im Bürgerbüro verkürzen. Sie brauchen dafür nur Ihren Personalausweis mit Online-Funktion und ein Smartphone. Wer das nicht hat, kann weiterhin persönlich ins Bürgerbüro kommen."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t2-4",
+          "title": "Radio: Sommerfest",
+          "speakers": {
+            "S": {
+              "name": "Sprecher",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Am Samstag findet im Stadtpark das große Sommerfest statt. Es beginnt um vierzehn Uhr mit Musik für Kinder. Um achtzehn Uhr spielt eine Band, und der Eintritt ist frei. Wenn es regnet, wird das Fest in die Stadthalle verlegt."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t2-5",
+          "title": "Radio: Gesundheitsmagazin",
+          "speakers": {
+            "S": {
+              "name": "Sprecherin",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "S",
+              "text": "Heute im Gesundheitsmagazin: Schlafen Sie genug? Experten sagen, Erwachsene brauchen sieben bis acht Stunden Schlaf. Wer abends lange auf das Handy schaut, schläft oft schlechter. Deshalb ist es besser, eine Stunde vor dem Schlafen das Handy wegzulegen."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-01-t2-1-q",
+          "type": "mc3",
+          "track": "hoeren-01-t2-1",
+          "text": "Wie wird das Wetter im Süden?",
+          "options": ["Es regnet.", "Die Sonne scheint.", "Es gibt Gewitter."],
+          "correct": "b",
+          "explanation": {
+            "de": "„Im Süden scheint die Sonne.“ Regen gibt es im Norden, Gewitter im Westen.",
+            "ru": "«Im Süden scheint die Sonne» — на юге солнечно. Дождь на севере, грозы на западе.",
+            "en": "„Im Süden scheint die Sonne.“ Rain is in the north, thunderstorms in the west.",
+            "tr": "„Im Süden scheint die Sonne.“ Yağmur kuzeyde, fırtına batıda.",
+            "ar": "„Im Süden scheint die Sonne.“ المطر في الشمال والعواصف في الغرب.",
+            "es": "„Im Süden scheint die Sonne.“ La lluvia es en el norte, las tormentas en el oeste."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t2-2-q",
+          "type": "mc3",
+          "track": "hoeren-01-t2-2",
+          "text": "Was ist auf der A8 passiert?",
+          "options": [
+            "Es gibt einen Unfall.",
+            "Es gibt eine Baustelle.",
+            "Die Autobahn ist wegen Schnee gesperrt."
+          ],
+          "correct": "a",
+          "explanation": {
+            "de": "„Zwischen Ulm und Augsburg gibt es einen Unfall.“",
+            "ru": "«Zwischen Ulm und Augsburg gibt es einen Unfall» — авария между Ульмом и Аугсбургом.",
+            "en": "„Zwischen Ulm und Augsburg gibt es einen Unfall.“ – an accident.",
+            "tr": "„Zwischen Ulm und Augsburg gibt es einen Unfall.“ – bir kaza var.",
+            "ar": "„Zwischen Ulm und Augsburg gibt es einen Unfall.“ – هناك حادث.",
+            "es": "„Zwischen Ulm und Augsburg gibt es einen Unfall.“ – hay un accidente."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t2-3-q",
+          "type": "mc3",
+          "track": "hoeren-01-t2-3",
+          "text": "Was ist neu in Neustadt?",
+          "options": [
+            "Das Bürgerbüro schließt.",
+            "Man kann sich online anmelden.",
+            "Man braucht keinen Ausweis mehr."
+          ],
+          "correct": "b",
+          "explanation": {
+            "de": "„… können Sie … Ihren Wohnort auch online anmelden.“",
+            "ru": "«… können Sie … Ihren Wohnort auch online anmelden» — теперь можно зарегистрироваться онлайн.",
+            "en": "„… können Sie … Ihren Wohnort auch online anmelden.“ – you can register online.",
+            "tr": "„… können Sie … Ihren Wohnort auch online anmelden.“ – internetten kayıt yapılabilir.",
+            "ar": "„… können Sie … Ihren Wohnort auch online anmelden.“ – يمكن التسجيل عبر الإنترنت.",
+            "es": "„… können Sie … Ihren Wohnort auch online anmelden.“ – se puede registrar el domicilio en línea."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t2-4-q",
+          "type": "mc3",
+          "track": "hoeren-01-t2-4",
+          "text": "Wo findet das Fest bei Regen statt?",
+          "options": ["Im Stadtpark", "In der Stadthalle", "Es fällt aus."],
+          "correct": "b",
+          "explanation": {
+            "de": "„Wenn es regnet, wird das Fest in die Stadthalle verlegt.“",
+            "ru": "«Wenn es regnet, wird das Fest in die Stadthalle verlegt» — при дожде праздник переносят в Stadthalle.",
+            "en": "„Wenn es regnet, wird das Fest in die Stadthalle verlegt.“ – moved to the town hall.",
+            "tr": "„Wenn es regnet, wird das Fest in die Stadthalle verlegt.“ – belediye salonuna taşınır.",
+            "ar": "„Wenn es regnet, wird das Fest in die Stadthalle verlegt.“ – يُنقل إلى القاعة.",
+            "es": "„Wenn es regnet, wird das Fest in die Stadthalle verlegt.“ – se traslada al salón municipal."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t2-5-q",
+          "type": "mc3",
+          "track": "hoeren-01-t2-5",
+          "text": "Was empfehlen die Experten?",
+          "options": [
+            "Abends mehr Sport machen",
+            "Vor dem Schlafen das Handy weglegen",
+            "Weniger als sieben Stunden schlafen"
+          ],
+          "correct": "b",
+          "explanation": {
+            "de": "„… eine Stunde vor dem Schlafen das Handy wegzulegen.“",
+            "ru": "«… eine Stunde vor dem Schlafen das Handy wegzulegen» — за час до сна убрать телефон.",
+            "en": "„… eine Stunde vor dem Schlafen das Handy wegzulegen.“ – put the phone away an hour before bed.",
+            "tr": "„… eine Stunde vor dem Schlafen das Handy wegzulegen.“ – uykudan bir saat önce telefonu bırakmak.",
+            "ar": "„… eine Stunde vor dem Schlafen das Handy wegzulegen.“ – ترك الهاتف قبل النوم بساعة.",
+            "es": "„… eine Stunde vor dem Schlafen das Handy wegzulegen.“ – dejar el móvil una hora antes de dormir."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 3,
+      "title": "Alltägliche Gespräche",
+      "aufgabe": "Sie hören vier Gespräche. Sie hören jedes Gespräch einmal. Zu jedem Gespräch gibt es zwei Aufgaben (10 bis 17). Ist die Aussage richtig oder falsch? Oder: Welche Lösung (a, b oder c) ist richtig?",
+      "tracks": [
+        {
+          "id": "hoeren-01-t3-1",
+          "title": "Gespräch im Büro",
+          "speakers": {
+            "A": {
+              "name": "Anna",
+              "voice": "kerstin"
+            },
+            "B": {
+              "name": "Tom",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Hallo Tom, hast du schon die Einladung für Freitag gesehen?"
+            },
+            {
+              "who": "B",
+              "text": "Ja, die Feier für Herrn Schulz, oder? Ich weiß noch nicht, ob ich kommen kann. Ich muss am Freitag bis sechs Uhr arbeiten."
+            },
+            {
+              "who": "A",
+              "text": "Die Feier beginnt erst um acht Uhr, und sie ist im Restaurant neben dem Büro."
+            },
+            {
+              "who": "B",
+              "text": "Dann komme ich gern. Sollen wir zusammen ein Geschenk kaufen?"
+            },
+            {
+              "who": "A",
+              "text": "Gute Idee. Ich habe schon eine Karte gekauft. Wir können zehn Euro pro Person sammeln."
+            },
+            {
+              "who": "B",
+              "text": "Okay, ich gebe dir das Geld morgen."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t3-2",
+          "title": "Wohnungsbesichtigung",
+          "speakers": {
+            "A": {
+              "name": "Herr Koch",
+              "voice": "thorsten"
+            },
+            "B": {
+              "name": "Frau Petrova",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Das ist das Wohnzimmer. Es ist zweiundzwanzig Quadratmeter groß und hat einen Balkon."
+            },
+            {
+              "who": "B",
+              "text": "Schön hell. Und wie hoch ist die Miete?"
+            },
+            {
+              "who": "A",
+              "text": "Die Kaltmiete beträgt sechshundertfünfzig Euro. Dazu kommen hundertfünfzig Euro Nebenkosten."
+            },
+            {
+              "who": "B",
+              "text": "Sind Haustiere erlaubt? Ich habe eine kleine Katze."
+            },
+            {
+              "who": "A",
+              "text": "Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten."
+            },
+            {
+              "who": "B",
+              "text": "Das ist in Ordnung. Wann kann ich einziehen?"
+            },
+            {
+              "who": "A",
+              "text": "Ab dem ersten Juni. Sie müssen aber noch den Mietvertrag unterschreiben."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t3-3",
+          "title": "Anruf in der Arztpraxis",
+          "speakers": {
+            "A": {
+              "name": "Herr Ali",
+              "voice": "thorsten"
+            },
+            "B": {
+              "name": "Sprechstundenhilfe",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "B",
+              "text": "Praxis Doktor Meier, guten Tag."
+            },
+            {
+              "who": "A",
+              "text": "Guten Tag, hier ist Ali. Ich brauche einen Termin. Ich habe seit drei Tagen Husten."
+            },
+            {
+              "who": "B",
+              "text": "Heute ist leider alles voll. Morgen um neun Uhr dreißig hätten wir einen Termin frei."
+            },
+            {
+              "who": "A",
+              "text": "Morgen früh muss ich arbeiten. Gibt es auch einen Termin am Nachmittag?"
+            },
+            {
+              "who": "B",
+              "text": "Morgen um sechzehn Uhr fünfzehn. Bringen Sie bitte Ihre Versichertenkarte mit."
+            },
+            {
+              "who": "A",
+              "text": "Gut, den nehme ich."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        },
+        {
+          "id": "hoeren-01-t3-4",
+          "title": "Ausflug am Sonntag",
+          "speakers": {
+            "A": {
+              "name": "Lena",
+              "voice": "kerstin"
+            },
+            "B": {
+              "name": "Max",
+              "voice": "thorsten"
+            }
+          },
+          "lines": [
+            {
+              "who": "A",
+              "text": "Max, wollen wir am Sonntag an den See fahren?"
+            },
+            {
+              "who": "B",
+              "text": "Gern, aber ich habe kein Auto. Fahren wir mit dem Zug?"
+            },
+            {
+              "who": "A",
+              "text": "Der Zug braucht fast zwei Stunden. Mit dem Auto von meinem Bruder sind wir in fünfundvierzig Minuten dort."
+            },
+            {
+              "who": "B",
+              "text": "Prima. Dann bringe ich das Essen mit. Was möchtest du?"
+            },
+            {
+              "who": "A",
+              "text": "Salat und Brot. Getränke habe ich schon."
+            },
+            {
+              "who": "B",
+              "text": "Und wenn es regnet?"
+            },
+            {
+              "who": "A",
+              "text": "Dann gehen wir in das Museum am See."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-01-t3-1-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-01-t3-1",
+          "text": "Tom muss am Freitag lange arbeiten, deshalb kann er auf keinen Fall zur Feier kommen.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Die Feier beginnt erst um acht Uhr. Tom sagt: „Dann komme ich gern.“",
+            "ru": "Неверно: праздник начинается только в восемь. Том говорит: «Dann komme ich gern».",
+            "en": "False: the party only starts at eight. Tom says: „Dann komme ich gern.“",
+            "tr": "Yanlış: kutlama ancak sekizde başlıyor. Tom: „Dann komme ich gern.“ diyor.",
+            "ar": "خطأ: الحفل يبدأ في الثامنة فقط. يقول توم: „Dann komme ich gern.“",
+            "es": "Falso: la fiesta empieza a las ocho. Tom dice: „Dann komme ich gern.“"
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-1-q",
+          "type": "mc3",
+          "track": "hoeren-01-t3-1",
+          "text": "Was machen Anna und Tom?",
+          "options": [
+            "Sie kaufen zusammen ein Geschenk.",
+            "Sie gehen zusammen zur Arbeit.",
+            "Sie machen die Feier im Büro."
+          ],
+          "correct": "a",
+          "explanation": {
+            "de": "„Sollen wir zusammen ein Geschenk kaufen?“ – „Gute Idee.“",
+            "ru": "«Sollen wir zusammen ein Geschenk kaufen?» — «Gute Idee» — вместе покупают подарок.",
+            "en": "„Sollen wir zusammen ein Geschenk kaufen?“ – „Gute Idee.“ – they buy a present together.",
+            "tr": "„Sollen wir zusammen ein Geschenk kaufen?“ – „Gute Idee.“ – birlikte hediye alıyorlar.",
+            "ar": "„Sollen wir zusammen ein Geschenk kaufen?“ – „Gute Idee.“ – يشتريان هدية معًا.",
+            "es": "„Sollen wir zusammen ein Geschenk kaufen?“ – „Gute Idee.“ – compran un regalo juntos."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-2-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-01-t3-2",
+          "text": "In der Wohnung darf man Hunde halten.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: „Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten.“",
+            "ru": "Неверно: «Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten» — кошек можно, собак нельзя.",
+            "en": "False: „Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten.“ – cats yes, dogs no.",
+            "tr": "Yanlış: „Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten.“ – kedi olur, köpek olmaz.",
+            "ar": "خطأ: „Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten.“ – القطط مسموحة والكلاب لا.",
+            "es": "Falso: „Katzen sind kein Problem, aber Hunde dürfen Sie nicht halten.“ – gatos sí, perros no."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-2-q",
+          "type": "mc3",
+          "track": "hoeren-01-t3-2",
+          "text": "Wie viel muss Frau Petrova im Monat insgesamt bezahlen?",
+          "options": ["650 Euro", "800 Euro", "150 Euro"],
+          "correct": "b",
+          "explanation": {
+            "de": "650 Euro Kaltmiete und 150 Euro Nebenkosten ergeben 800 Euro.",
+            "ru": "650 евро аренда без коммунальных плюс 150 евро Nebenkosten — всего 800 евро.",
+            "en": "650 euros basic rent plus 150 euros extra costs make 800 euros.",
+            "tr": "650 euro kira ve 150 euro yan gider toplam 800 euro eder.",
+            "ar": "650 يورو إيجار أساسي مع 150 يورو تكاليف إضافية تساوي 800 يورو.",
+            "es": "650 euros de alquiler más 150 de gastos adicionales son 800 euros."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-3-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-01-t3-3",
+          "text": "Herr Ali bekommt noch heute einen Termin.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: „Heute ist leider alles voll.“",
+            "ru": "Неверно: «Heute ist leider alles voll» — на сегодня всё занято.",
+            "en": "False: „Heute ist leider alles voll.“ – today is fully booked.",
+            "tr": "Yanlış: „Heute ist leider alles voll.“ – bugün hepsi dolu.",
+            "ar": "خطأ: „Heute ist leider alles voll.“ – اليوم كل المواعيد محجوزة.",
+            "es": "Falso: „Heute ist leider alles voll.“ – hoy está todo lleno."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-3-q",
+          "type": "mc3",
+          "track": "hoeren-01-t3-3",
+          "text": "Wann hat Herr Ali den Termin?",
+          "options": ["Morgen um 9.30 Uhr", "Morgen um 16.15 Uhr", "Heute Nachmittag"],
+          "correct": "b",
+          "explanation": {
+            "de": "Morgen früh muss er arbeiten, deshalb nimmt er den Termin „morgen um sechzehn Uhr fünfzehn“.",
+            "ru": "Утром ему на работу, поэтому он берёт время «morgen um sechzehn Uhr fünfzehn» — завтра в 16:15.",
+            "en": "He has to work in the morning, so he takes „morgen um sechzehn Uhr fünfzehn“ (tomorrow at 4:15 p.m.).",
+            "tr": "Sabah çalışması gerekiyor, bu yüzden „morgen um sechzehn Uhr fünfzehn“ (yarın 16.15) randevusunu alıyor.",
+            "ar": "عليه العمل صباحًا، لذلك يأخذ موعد „morgen um sechzehn Uhr fünfzehn“ (غدًا 16:15).",
+            "es": "Por la mañana trabaja, así que toma „morgen um sechzehn Uhr fünfzehn“ (mañana a las 16:15)."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-4-rf",
+          "type": "richtigFalsch",
+          "track": "hoeren-01-t3-4",
+          "text": "Lena und Max fahren mit dem Zug an den See.",
+          "correct": "falsch",
+          "explanation": {
+            "de": "Falsch: Sie fahren „mit dem Auto von meinem Bruder“, weil der Zug fast zwei Stunden braucht.",
+            "ru": "Неверно: они едут «mit dem Auto von meinem Bruder» — на машине брата, поезд идёт почти два часа.",
+            "en": "False: they go „mit dem Auto von meinem Bruder“ (in her brother's car); the train takes almost two hours.",
+            "tr": "Yanlış: „mit dem Auto von meinem Bruder“ (ağabeyinin arabasıyla) gidiyorlar; tren neredeyse iki saat sürüyor.",
+            "ar": "خطأ: يذهبان „mit dem Auto von meinem Bruder“ (بسيارة أخيها)، فالقطار يستغرق ساعتين تقريبًا.",
+            "es": "Falso: van „mit dem Auto von meinem Bruder“ (en el coche de su hermano); el tren tarda casi dos horas."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t3-4-q",
+          "type": "mc3",
+          "track": "hoeren-01-t3-4",
+          "text": "Was bringt Max mit?",
+          "options": ["Das Auto", "Die Getränke", "Das Essen"],
+          "correct": "c",
+          "explanation": {
+            "de": "„Dann bringe ich das Essen mit.“ Die Getränke hat Lena schon.",
+            "ru": "«Dann bringe ich das Essen mit» — Макс берёт еду. Напитки уже есть у Лены.",
+            "en": "„Dann bringe ich das Essen mit.“ Lena already has the drinks.",
+            "tr": "„Dann bringe ich das Essen mit.“ İçecekler zaten Lena'da.",
+            "ar": "„Dann bringe ich das Essen mit.“ المشروبات عند لينا.",
+            "es": "„Dann bringe ich das Essen mit.“ Las bebidas ya las tiene Lena."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    },
+    {
+      "teil": 4,
+      "title": "Meinungen",
+      "aufgabe": "Sie hören vier Personen zum Thema „Braucht man in der Stadt ein Auto?“. Sie hören den Text einmal. Wer sagt was? Ordnen Sie die Aussagen a bis f zu (Aufgaben 18 bis 20). Eine Aussage passt zu Person 1 (Beispiel: b). Zwei Aussagen passen zu niemandem.",
+      "tracks": [
+        {
+          "id": "hoeren-01-t4-1",
+          "title": "Meinungen: Ein Auto in der Stadt?",
+          "speakers": {
+            "N": {
+              "name": "Ansage",
+              "voice": "thorsten"
+            },
+            "P1": {
+              "name": "Anna",
+              "voice": "kerstin"
+            },
+            "P2": {
+              "name": "Boris",
+              "voice": "thorsten2"
+            },
+            "P3": {
+              "name": "Clemens",
+              "voice": "thorsten"
+            },
+            "P4": {
+              "name": "Dora",
+              "voice": "kerstin"
+            }
+          },
+          "lines": [
+            {
+              "who": "N",
+              "text": "Thema: Braucht man in der Stadt ein Auto? Person eins."
+            },
+            {
+              "who": "P1",
+              "text": "Ich wohne mitten in der Stadt und fahre alles mit dem Fahrrad. Im Verkehr stehe ich nie im Stau, und einen Parkplatz muss ich auch nicht suchen. Mit dem Rad bin ich fast immer schneller als die Autos."
+            },
+            {
+              "who": "N",
+              "text": "Person zwei."
+            },
+            {
+              "who": "P2",
+              "text": "Ich arbeite in einem Dorf, vierzig Kilometer von hier entfernt. Dorthin fährt kein Bus. Deshalb brauche ich jeden Tag mein Auto. Ohne Auto könnte ich die Stelle nicht behalten."
+            },
+            {
+              "who": "N",
+              "text": "Person drei."
+            },
+            {
+              "who": "P3",
+              "text": "Ein eigenes Auto lohnt sich für mich nicht. Versicherung, Benzin, Reparaturen: Das kostet viel Geld. Wenn ich am Wochenende meine Eltern besuche, leihe ich mir bei einer Firma ein Auto. Das ist viel günstiger."
+            },
+            {
+              "who": "N",
+              "text": "Person vier."
+            },
+            {
+              "who": "P4",
+              "text": "Früher hatte ich ein Auto. Jetzt fahre ich mit Bus und Bahn und habe eine Monatskarte. Sie kostet nur neunundvierzig Euro, und ich muss nie tanken."
+            }
+          ],
+          "transcriptReviewed": false,
+          "audioReviewed": false
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ein Auto ist für mich wichtig, weil ich weit zur Arbeit fahre."
+        },
+        {
+          "id": "b",
+          "text": "In der Stadt bin ich mit dem Fahrrad schneller als mit dem Auto."
+        },
+        {
+          "id": "c",
+          "text": "Ich fahre lieber mit Bus und Bahn, weil das billiger ist."
+        },
+        {
+          "id": "d",
+          "text": "Mein Auto ist teuer, aber ich brauche es für meine Kinder."
+        },
+        {
+          "id": "e",
+          "text": "Ich würde gern ein Auto kaufen, habe aber kein Geld."
+        },
+        {
+          "id": "f",
+          "text": "Am Wochenende leihe ich ein Auto, wenn ich es brauche."
+        }
+      ],
+      "items": [
+        {
+          "id": "hoeren-01-t4-1-p2",
+          "type": "zuordnung",
+          "track": "hoeren-01-t4-1",
+          "text": "Person 2",
+          "correct": "a",
+          "explanation": {
+            "de": "Person 2 braucht das Auto „jeden Tag“ für die Arbeit im Dorf: Aussage a.",
+            "ru": "Человек 2 каждый день ездит на работу в деревню на машине: высказывание a.",
+            "en": "Person 2 needs the car „jeden Tag“ for work in the village: statement a.",
+            "tr": "2. kişi köydeki işi için arabaya „jeden Tag“ ihtiyaç duyuyor: a ifadesi.",
+            "ar": "الشخص 2 يحتاج السيارة „jeden Tag“ للعمل في القرية: العبارة a.",
+            "es": "La persona 2 necesita el coche „jeden Tag“ para trabajar en el pueblo: afirmación a."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t4-1-p3",
+          "type": "zuordnung",
+          "track": "hoeren-01-t4-1",
+          "text": "Person 3",
+          "correct": "f",
+          "explanation": {
+            "de": "Person 3 „leiht“ nur am Wochenende ein Auto bei einer Firma: Aussage f.",
+            "ru": "Человек 3 только по выходным «leiht» — берёт напрокат машину в фирме: высказывание f.",
+            "en": "Person 3 only „leiht“ (rents) a car at the weekend: statement f.",
+            "tr": "3. kişi sadece hafta sonu bir firmadan araba „leiht“ (kiralıyor): f ifadesi.",
+            "ar": "الشخص 3 „leiht“ (يستأجر) سيارة في عطلة الأسبوع فقط: العبارة f.",
+            "es": "La persona 3 solo „leiht“ (alquila) un coche el fin de semana: afirmación f."
+          },
+          "explanationReviewed": []
+        },
+        {
+          "id": "hoeren-01-t4-1-p4",
+          "type": "zuordnung",
+          "track": "hoeren-01-t4-1",
+          "text": "Person 4",
+          "correct": "c",
+          "explanation": {
+            "de": "Person 4 fährt mit Bus und Bahn: Die Monatskarte „kostet nur neunundvierzig Euro“. Aussage c.",
+            "ru": "Человек 4 ездит на автобусе и поезде: проездной «kostet nur neunundvierzig Euro» — всего 49 евро. Высказывание c.",
+            "en": "Person 4 uses bus and train: the monthly ticket „kostet nur neunundvierzig Euro“ (only 49 euros). Statement c.",
+            "tr": "4. kişi otobüs ve trenle gidiyor: aylık bilet „kostet nur neunundvierzig Euro“ (sadece 49 euro). c ifadesi.",
+            "ar": "الشخص 4 يستخدم الحافلة والقطار: التذكرة الشهرية „kostet nur neunundvierzig Euro“ (49 يورو فقط). العبارة c.",
+            "es": "La persona 4 usa autobús y tren: el abono „kostet nur neunundvierzig Euro“ (solo 49 euros). Afirmación c."
+          },
+          "explanationReviewed": []
+        }
+      ]
+    }
+  ]
+}

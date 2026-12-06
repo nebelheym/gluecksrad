@@ -1,6 +1,8 @@
 // QST-02 / QST-06: `npm run check:questions`. Report in Russian; exit 1 on errors.
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { checkHoeren, validateHoerenShape } from '../src/content/hoeren/rules.ts';
+import type { HoerenSet } from '../src/content/hoeren/types.ts';
 import { checkLesen, validateLesenShape } from '../src/content/lesen/rules.ts';
 import type { LesenSet } from '../src/content/lesen/types.ts';
 import { checkAll, validateShape } from '../src/content/questions/rules.ts';
@@ -27,12 +29,31 @@ for (const f of readdirSync(lesenDir).filter((f) => f.endsWith('.json'))) {
   shapeErrors += errs.length;
   if (!errs.length) lesen.push(raw);
 }
-const issues = [...checkAll(sets, lock), ...lesen.flatMap((s) => checkLesen(s))];
+// Hören sets (LH-04): transcripts beside audio; audio without transcript is an error
+const hoerenDir = join(import.meta.dirname, '../src/content/hoeren');
+const audioDir = join(import.meta.dirname, '../public/audio/hoeren');
+const audioFiles = existsSync(audioDir)
+  ? readdirSync(audioDir)
+      .filter((f) => f.endsWith('.mp3'))
+      .map((f) => f.replace(/\.mp3$/, ''))
+  : [];
+const hoeren: HoerenSet[] = [];
+for (const f of readdirSync(hoerenDir).filter(
+  (f) => f.startsWith('hoeren-') && f.endsWith('.json'),
+)) {
+  const raw = JSON.parse(readFileSync(join(hoerenDir, f), 'utf8'));
+  const errs = validateHoerenShape(raw, f);
+  for (const e of errs) console.error(`ОШИБКА  ${e}`);
+  shapeErrors += errs.length;
+  if (!errs.length) hoeren.push(raw);
+}
+const hoerenIssues = hoeren.flatMap((s, i) => checkHoeren(s, i === 0 ? audioFiles : undefined));
+const issues = [...checkAll(sets, lock), ...lesen.flatMap((s) => checkLesen(s)), ...hoerenIssues];
 const errors = issues.filter((i) => i.level === 'error');
 const warnings = issues.filter((i) => i.level === 'warning');
 for (const i of errors) console.error(`ОШИБКА  ${i.message}`);
 for (const i of warnings) console.warn(`предупреждение  ${i.message}`);
 console.log(
-  `\nНаборов: ${sets.length} (QST) + ${lesen.length} (Lesen). ${errors.length + shapeErrors} ошибок, ${warnings.length} предупреждений.`,
+  `\nНаборов: ${sets.length} (QST) + ${lesen.length} (Lesen) + ${hoeren.length} (Hören). ${errors.length + shapeErrors} ошибок, ${warnings.length} предупреждений.`,
 );
 process.exit(errors.length + shapeErrors > 0 ? 1 : 0);

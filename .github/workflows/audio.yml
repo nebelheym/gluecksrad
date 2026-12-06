@@ -1,0 +1,33 @@
+# LH-04: manual audio generation (Piper). Not run on every build.
+# Run from the Actions tab; download the artifact and commit app/public/audio/hoeren/.
+name: audio
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Regenerate all tracks'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install piper-tts
+      - run: node scripts/audio-generate.ts ${{ inputs.force && '--force' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hoeren-audio
+          path: app/public/audio/hoeren/

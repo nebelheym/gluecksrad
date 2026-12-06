@@ -15,3 +15,7 @@ Anyone who receives a copy of these files from us must also receive the license 
 ## Fonts
 
 Nunito and Noto Sans Arabic (SIL Open Font License 1.1), bundled via `@fontsource`.
+
+## Hören audio (Piper voices)
+
+Audio files in `app/public/audio/hoeren/` are synthesized from our own transcripts with Piper (https://github.com/OHF-Voice/piper1-gpl, used only as a tool at generation time; it is not shipped) and the German voices `de_DE-thorsten-medium` and `de_DE-kerstin-low` by Thorsten Müller (Thorsten-Voice, https://www.thorsten-voice.de), published under CC0 1.0. The third voice is Thorsten with a changed pitch and speed. Voice licenses must be re-checked on the Piper voices page before each new release of audio.
