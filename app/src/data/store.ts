@@ -30,6 +30,7 @@ interface Actions {
   clearHistory: () => void;
   setExcludeWheel: (v: boolean) => void;
   setSound: (v: boolean) => void;
+  setFullMotion: (v: boolean) => void;
   markSpoken: (ids: string[]) => void;
   resetSpoken: () => void;
   setNoRepeat: (v: boolean) => void;
@@ -159,6 +160,7 @@ export const useStore = create<Store>((set, get) => {
     setSound: (v) => set((s) => ({ settings: { ...s.settings, sound: v } })),
     markSpoken: (ids) => patchClass((c) => ({ ...c, spoken: [...new Set([...c.spoken, ...ids])] })),
     resetSpoken: () => patchClass((c) => ({ ...c, spoken: [] })),
+    setFullMotion: (v) => set((s) => ({ settings: { ...s.settings, fullMotion: v } })),
     setNoRepeat: (v) => set((s) => ({ settings: { ...s.settings, noRepeat: v } })),
     setTimer: (part, cfg) =>
       set((s) => ({ settings: { ...s.settings, timers: { ...s.settings.timers, [part]: cfg } } })),

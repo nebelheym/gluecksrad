@@ -31,6 +31,8 @@ export interface ClassRecord extends RecordBase {
 export interface Settings {
   excludeWheel: boolean;
   sound: boolean;
+  /** ignore the system "reduce motion" setting: full spin and confetti */
+  fullMotion?: boolean;
   /** Sprechen: timer settings per part (SPK-05); missing = defaults */
   timers: Partial<Record<Part, TimerConfig>>;
   /** Sprechen: do not draw anyone twice before everybody has spoken (SPK-01) */

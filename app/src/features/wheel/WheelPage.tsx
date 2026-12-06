@@ -142,6 +142,14 @@ export function WheelPage() {
           >
             {s.settings.sound ? `🔊 ${t('sound.on')}` : `🔇 ${t('sound.off')}`}
           </button>
+          <button
+            type="button"
+            aria-pressed={!!s.settings.fullMotion}
+            onClick={() => s.setFullMotion(!s.settings.fullMotion)}
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:border-accent aria-pressed:bg-accent-soft"
+          >
+            ✨ {t('motion.full')}
+          </button>
         </div>
 
         {cls.history.length > 0 && (

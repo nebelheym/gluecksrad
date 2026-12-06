@@ -283,5 +283,6 @@
   "uben.data.wipeTitle": "¿Borrar todos los datos?",
   "uben.data.wipeHint": "Se borrarán el progreso en Üben y todos los ajustes. No se puede deshacer.",
   "uben.data.wipeOk": "Borrar todo",
-  "uben.data.iosHint": "iPhone: toca «Compartir» y luego «Añadir a pantalla de inicio». Si no, Safari puede borrar tu progreso tras 7 días."
+  "uben.data.iosHint": "iPhone: toca «Compartir» y luego «Añadir a pantalla de inicio». Si no, Safari puede borrar tu progreso tras 7 días.",
+  "motion.full": "Animación siempre completa"
 }

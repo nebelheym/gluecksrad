@@ -283,5 +283,6 @@
   "uben.data.wipeTitle": "Delete all data?",
   "uben.data.wipeHint": "Your progress in Üben and all settings will be deleted. This cannot be undone.",
   "uben.data.wipeOk": "Delete everything",
-  "uben.data.iosHint": "iPhone: tap “Share”, then “Add to Home Screen”. Otherwise Safari may delete your progress after 7 days."
+  "uben.data.iosHint": "iPhone: tap “Share”, then “Add to Home Screen”. Otherwise Safari may delete your progress after 7 days.",
+  "motion.full": "Always full animation"
 }

@@ -75,3 +75,22 @@ test('paste a list of names and rename a student', async ({ page }) => {
   await page.getByRole('button', { name: 'Speichern' }).click();
   await expect(page.getByText('Xaviera')).toBeVisible();
 });
+
+test('confetti after a draw, but not with reduced motion (unless "always full animation")', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./#/wheel');
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText(/An die Tafel kommt/)).toBeVisible({ timeout: 15000 });
+  await expect(page.locator('body > canvas[aria-hidden=true]')).toHaveCount(0);
+
+  await page.getByRole('button', { name: /Immer volle Animation/ }).click();
+  await page
+    .getByRole('button', { name: /Im Rad lassen|Als „aufgerufen“/ })
+    .first()
+    .click()
+    .catch(() => {});
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.locator('body > canvas[aria-hidden=true]')).toHaveCount(1, { timeout: 15000 });
+});

@@ -283,5 +283,6 @@
   "uben.data.wipeTitle": "Tüm veriler silinsin mi?",
   "uben.data.wipeHint": "Üben’deki ilerleme ve tüm ayarlar silinir. Bu geri alınamaz.",
   "uben.data.wipeOk": "Hepsini sil",
-  "uben.data.iosHint": "iPhone: “Paylaş”a, sonra “Ana Ekrana Ekle”ye dokun. Aksi halde Safari ilerlemeni 7 gün sonra silebilir."
+  "uben.data.iosHint": "iPhone: “Paylaş”a, sonra “Ana Ekrana Ekle”ye dokun. Aksi halde Safari ilerlemeni 7 gün sonra silebilir.",
+  "motion.full": "Her zaman tam animasyon"
 }

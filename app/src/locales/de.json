@@ -283,5 +283,6 @@
   "uben.data.wipeTitle": "Alle Daten löschen?",
   "uben.data.wipeHint": "Der Fortschritt in Üben und alle Einstellungen werden gelöscht. Das kann man nicht rückgängig machen.",
   "uben.data.wipeOk": "Alles löschen",
-  "uben.data.iosHint": "iPhone: Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Sonst kann Safari deinen Fortschritt nach 7 Tagen löschen."
+  "uben.data.iosHint": "iPhone: Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Sonst kann Safari deinen Fortschritt nach 7 Tagen löschen.",
+  "motion.full": "Immer volle Animation"
 }
