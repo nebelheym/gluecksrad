@@ -53,7 +53,7 @@ test('Russian UI shows the Russian explanation with an unverified mark', async (
   await expect(page.getByTestId('unverified')).toHaveText('перевод не проверен');
 });
 
-test('Arabic UI is mirrored, German content stays left-to-right with a German explanation', async ({
+test('Arabic UI is mirrored, German content stays left-to-right inside the Arabic explanation', async ({
   page,
 }, testInfo) => {
   await lang('ar')(page);
@@ -63,8 +63,11 @@ test('Arabic UI is mirrored, German content stays left-to-right with a German ex
   await expect(page.getByTestId('qtext')).toHaveAttribute('lang', 'de');
   await page.getByTestId('opt-0').click();
   const p = page.getByTestId('explanation').locator('p').first();
-  await expect(p).toHaveAttribute('lang', 'de');
-  await expect(p).toHaveAttribute('dir', 'ltr');
+  await expect(p).toHaveAttribute('lang', 'ar');
+  await expect(p).toHaveAttribute('dir', 'rtl');
+  // QST-05.4: German words inside the Arabic text are marked left-to-right
+  await expect(p.locator('span[lang="de"][dir="ltr"]').first()).toBeVisible();
+  await expect(page.getByTestId('unverified')).toBeVisible();
   await page.screenshot({ path: testInfo.outputPath('uben-ar.png') });
 });
 

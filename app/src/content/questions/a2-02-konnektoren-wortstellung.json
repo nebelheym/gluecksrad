@@ -17,8 +17,12 @@
       "timeLimit": 20,
       "topic": "Bedeutung · trotzdem",
       "explanation": {
-        "de": "„trotzdem“ zeigt einen Gegensatz: Ich bin krank, aber ich gehe zur Arbeit. Danach kommt das Verb direkt. „weil“ und „denn“ passen nicht.",
-        "ru": "Болен, но всё равно иду: trotzdem. После пропуска инверсия, поэтому weil и denn не подходят."
+        "de": "„trotzdem“ zeigt einen Gegensatz: Ich bin krank, aber ich gehe zur Arbeit. Danach kommt direkt das Verb.",
+        "en": "“trotzdem” shows a contrast: I am ill, but I go to work. The verb comes right after it.",
+        "ru": "Болен, но всё равно иду: trotzdem. После пропуска инверсия, поэтому weil и denn не подходят.",
+        "tr": "“trotzdem” bir zıtlık gösterir: Hastayım ama işe gidiyorum. Hemen ardından fiil gelir.",
+        "ar": "⁨trotzdem⁩ تدل على التناقض: أنا مريض، ومع ذلك أذهب إلى العمل. بعدها يأتي الفعل مباشرة.",
+        "es": "«trotzdem» muestra un contraste: estoy enfermo, pero voy a trabajar. Justo después va el verbo."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -37,7 +41,11 @@
       "topic": "Wortstellung · deshalb",
       "explanation": {
         "de": "„deshalb“ steht auf Position 1. Das Verb kommt direkt danach: Deshalb gehe ich ins Bett.",
-        "ru": "deshalb на позиции 1, глагол сразу после него: gehe ich."
+        "en": "“deshalb” is in position 1. The verb comes right after it: Deshalb gehe ich ins Bett.",
+        "ru": "deshalb на позиции 1, глагол сразу после него: gehe ich.",
+        "tr": "“deshalb” 1. pozisyondadır. Fiil hemen ardından gelir: Deshalb gehe ich ins Bett.",
+        "ar": "⁨deshalb⁩ في الموضع 1. يأتي الفعل بعدها مباشرة: ⁨Deshalb gehe ich ins Bett.⁩",
+        "es": "«deshalb» está en la posición 1. El verbo va justo después: Deshalb gehe ich ins Bett."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -51,7 +59,11 @@
       "topic": "Bedeutung · denn",
       "explanation": {
         "de": "Nach der Lücke steht die normale Wortstellung („ich habe“). Das gibt es nur bei „denn“.",
-        "ru": "После пропуска обычный порядок «ich habe» — так бывает только после denn."
+        "en": "After the gap comes normal word order (“ich habe”). That only happens after “denn”.",
+        "ru": "После пропуска обычный порядок «ich habe» — так бывает только после denn.",
+        "tr": "Boşluktan sonra normal kelime sırası var (“ich habe”). Bu sadece “denn”den sonra olur.",
+        "ar": "بعد الفراغ يأتي الترتيب العادي (⁨ich habe⁩). وهذا لا يحدث إلا بعد ⁨denn⁩.",
+        "es": "Después del hueco va el orden normal («ich habe»). Eso solo pasa con «denn»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -70,7 +82,11 @@
       "topic": "Wortstellung · weil",
       "explanation": {
         "de": "Nach „weil“ steht das Verb am Ende: …, weil ich eine Prüfung habe.",
-        "ru": "После weil глагол в конце: ich eine Prüfung habe."
+        "en": "After “weil” the verb goes to the end: …, weil ich eine Prüfung habe.",
+        "ru": "После weil глагол в конце: ich eine Prüfung habe.",
+        "tr": "“weil”den sonra fiil sona gider: …, weil ich eine Prüfung habe.",
+        "ar": "بعد ⁨weil⁩ يذهب الفعل إلى النهاية: ⁨…, weil ich eine Prüfung habe.⁩",
+        "es": "Después de «weil» el verbo va al final: …, weil ich eine Prüfung habe."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -84,7 +100,11 @@
       "topic": "Regel · deshalb",
       "explanation": {
         "de": "„deshalb“ steht auf Position 1. Das Verb steht direkt danach.",
-        "ru": "deshalb на позиции 1 → глагол сразу после deshalb."
+        "en": "“deshalb” is in position 1. The verb comes right after it.",
+        "ru": "deshalb на позиции 1 → глагол сразу после deshalb.",
+        "tr": "“deshalb” 1. pozisyondadır. Fiil hemen ardından gelir.",
+        "ar": "⁨deshalb⁩ في الموضع 1. يأتي الفعل بعدها مباشرة.",
+        "es": "«deshalb» está en la posición 1. El verbo va justo después."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -103,7 +123,11 @@
       "topic": "Wortstellung · denn",
       "explanation": {
         "de": "„denn“ steht auf Position 0. Danach gilt die normale Wortstellung: …, denn ich brauche einen Pass.",
-        "ru": "denn на позиции 0, дальше обычный порядок: ich brauche einen Pass."
+        "en": "“denn” is in position 0. After it comes normal word order: …, denn ich brauche einen Pass.",
+        "ru": "denn на позиции 0, дальше обычный порядок: ich brauche einen Pass.",
+        "tr": "“denn” 0. pozisyondadır. Ardından normal kelime sırası gelir: …, denn ich brauche einen Pass.",
+        "ar": "⁨denn⁩ في الموضع 0. بعدها يأتي الترتيب العادي: ⁨…, denn ich brauche einen Pass.⁩",
+        "es": "«denn» está en la posición 0. Después va el orden normal: …, denn ich brauche einen Pass."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -116,8 +140,12 @@
       "timeLimit": 20,
       "topic": "Bedeutung · damit",
       "explanation": {
-        "de": "„damit“ nennt das Ziel, und das Verb steht am Ende („kann“): …, damit ich … machen kann.",
-        "ru": "Цель + глагол в конце (kann) → damit."
+        "de": "„damit“ nennt ein Ziel. Das Verb steht am Ende: …, damit ich eine Ausbildung machen kann.",
+        "en": "“damit” names a goal. The verb goes to the end: …, damit ich eine Ausbildung machen kann.",
+        "ru": "Цель + глагол в конце (kann) → damit.",
+        "tr": "“damit” bir amaç bildirir. Fiil sona gider: …, damit ich eine Ausbildung machen kann.",
+        "ar": "⁨damit⁩ تدل على الهدف. يذهب الفعل إلى النهاية: ⁨…, damit ich eine Ausbildung machen kann.⁩",
+        "es": "«damit» expresa una finalidad. El verbo va al final: …, damit ich eine Ausbildung machen kann."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -136,7 +164,11 @@
       "topic": "Wortstellung · trotzdem",
       "explanation": {
         "de": "„trotzdem“ steht auf Position 1. Danach kommt das Verb: Trotzdem trägt er keine Jacke.",
-        "ru": "trotzdem на позиции 1, потом глагол: trägt er."
+        "en": "“trotzdem” is in position 1. Then comes the verb: Trotzdem trägt er keine Jacke.",
+        "ru": "trotzdem на позиции 1, потом глагол: trägt er.",
+        "tr": "“trotzdem” 1. pozisyondadır. Ardından fiil gelir: Trotzdem trägt er keine Jacke.",
+        "ar": "⁨trotzdem⁩ في الموضع 1. ثم يأتي الفعل: ⁨Trotzdem trägt er keine Jacke.⁩",
+        "es": "«trotzdem» está en la posición 1. Después va el verbo: Trotzdem trägt er keine Jacke."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -155,7 +187,11 @@
       "topic": "Wortstellung · dass",
       "explanation": {
         "de": "Nach „dass“ steht das Verb am Ende: …, dass das Konto leer ist.",
-        "ru": "После dass глагол в конце: das Konto leer ist."
+        "en": "After “dass” the verb goes to the end: …, dass das Konto leer ist.",
+        "ru": "После dass глагол в конце: das Konto leer ist.",
+        "tr": "“dass”tan sonra fiil sona gider: …, dass das Konto leer ist.",
+        "ar": "بعد ⁨dass⁩ يذهب الفعل إلى النهاية: ⁨…, dass das Konto leer ist.⁩",
+        "es": "Después de «dass» el verbo va al final: …, dass das Konto leer ist."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -168,8 +204,12 @@
       "timeLimit": 20,
       "topic": "Bedeutung · ob",
       "explanation": {
-        "de": "„fragen“ + Ja/Nein-Frage (indirekt) braucht „ob“.",
-        "ru": "fragen + косвенный вопрос «да/нет» → ob."
+        "de": "Eine indirekte Ja/Nein-Frage beginnt mit „ob“: Er fragt, ob ich einen Pass habe.",
+        "en": "An indirect yes/no question starts with “ob”: Er fragt, ob ich einen Pass habe.",
+        "ru": "fragen + косвенный вопрос «да/нет» → ob.",
+        "tr": "Dolaylı evet/hayır sorusu “ob” ile başlar: Er fragt, ob ich einen Pass habe.",
+        "ar": "السؤال غير المباشر بنعم/لا يبدأ بـ ⁨ob⁩: ⁨Er fragt, ob ich einen Pass habe.⁩",
+        "es": "Una pregunta indirecta de sí/no empieza con «ob»: Er fragt, ob ich einen Pass habe."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -183,7 +223,11 @@
       "topic": "Regel · dass",
       "explanation": {
         "de": "Im „dass“-Satz steht das Verb am Ende.",
-        "ru": "В dass-предложении глагол в конце."
+        "en": "In a “dass” clause the verb is at the end.",
+        "ru": "В dass-предложении глагол в конце.",
+        "tr": "“dass” cümlesinde fiil sondadır.",
+        "ar": "في جملة ⁨dass⁩ يكون الفعل في النهاية.",
+        "es": "En una frase con «dass» el verbo va al final."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -202,7 +246,11 @@
       "topic": "Wortstellung · damit",
       "explanation": {
         "de": "Im „damit“-Satz steht das Modalverb ganz am Ende: …, damit ich ein Auto kaufen kann.",
-        "ru": "Модальный глагол стоит самым последним: ich ein Auto kaufen kann."
+        "en": "In a “damit” clause the modal verb is at the very end: …, damit ich ein Auto kaufen kann.",
+        "ru": "Модальный глагол стоит самым последним: ich ein Auto kaufen kann.",
+        "tr": "“damit” cümlesinde modal fiil en sondadır: …, damit ich ein Auto kaufen kann.",
+        "ar": "في جملة ⁨damit⁩ يأتي الفعل المساعد في آخر الجملة: ⁨…, damit ich ein Auto kaufen kann.⁩",
+        "es": "En una frase con «damit» el verbo modal va al final del todo: …, damit ich ein Auto kaufen kann."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -216,7 +264,11 @@
       "topic": "Bedeutung · dass",
       "explanation": {
         "de": "Nach „glauben“ folgt „dass“. „ob“ passt hier nicht.",
-        "ru": "После glauben идёт dass; ob с glauben не используется."
+        "en": "After “glauben” comes “dass”. “ob” does not fit here.",
+        "ru": "После glauben идёт dass; ob с glauben не используется.",
+        "tr": "“glauben”den sonra “dass” gelir. “ob” burada uymaz.",
+        "ar": "بعد ⁨glauben⁩ تأتي ⁨dass⁩. ولا تصلح ⁨ob⁩ هنا.",
+        "es": "Después de «glauben» va «dass». «ob» no encaja aquí."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -235,7 +287,11 @@
       "topic": "Wortstellung · ob",
       "explanation": {
         "de": "Nach „ob“ steht das Verb am Ende. Das trennbare Verb wird zusammengeschrieben: stattfindet.",
-        "ru": "После ob глагол в конце, приставка пишется слитно: stattfindet."
+        "en": "After “ob” the verb goes to the end. The separable verb is written as one word: stattfindet.",
+        "ru": "После ob глагол в конце, приставка пишется слитно: stattfindet.",
+        "tr": "“ob”dan sonra fiil sona gider. Ayrılabilen fiil bitişik yazılır: stattfindet.",
+        "ar": "بعد ⁨ob⁩ يذهب الفعل إلى النهاية. والفعل المنفصل يُكتب كلمة واحدة: ⁨stattfindet⁩.",
+        "es": "Después de «ob» el verbo va al final. El verbo separable se escribe junto: stattfindet."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -254,7 +310,11 @@
       "topic": "Wortstellung · wenn",
       "explanation": {
         "de": "Der „wenn“-Satz steht auf Position 1. Danach kommt sofort das Verb: Wenn ich Zeit habe, spiele ich Tennis.",
-        "ru": "Придаточное с wenn занимает позицию 1 → дальше сразу глагол: spiele ich."
+        "en": "The “wenn” clause is in position 1. The verb comes right after it: Wenn ich Zeit habe, spiele ich Tennis.",
+        "ru": "Придаточное с wenn занимает позицию 1 → дальше сразу глагол: spiele ich.",
+        "tr": "“wenn” cümlesi 1. pozisyondadır. Hemen ardından fiil gelir: Wenn ich Zeit habe, spiele ich Tennis.",
+        "ar": "جملة ⁨wenn⁩ في الموضع 1. بعدها يأتي الفعل مباشرة: ⁨Wenn ich Zeit habe, spiele ich Tennis.⁩",
+        "es": "La frase con «wenn» está en la posición 1. Justo después va el verbo: Wenn ich Zeit habe, spiele ich Tennis."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -267,8 +327,12 @@
       "timeLimit": 20,
       "topic": "Regel · denn",
       "explanation": {
-        "de": "„denn“ steht auf Position 0, also außerhalb des Satzes.",
-        "ru": "denn стоит на позиции 0."
+        "de": "„denn“ steht auf Position 0. Danach kommt die normale Wortstellung: Subjekt, dann Verb.",
+        "en": "“denn” is in position 0. After it comes normal word order: subject, then verb.",
+        "ru": "denn стоит на позиции 0.",
+        "tr": "“denn” 0. pozisyondadır. Ardından normal sıra gelir: önce özne, sonra fiil.",
+        "ar": "⁨denn⁩ في الموضع 0. بعدها يأتي الترتيب العادي: الفاعل ثم الفعل.",
+        "es": "«denn» está en la posición 0. Después va el orden normal: sujeto y luego verbo."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -281,8 +345,12 @@
       "timeLimit": 20,
       "topic": "Bedeutung · wenn",
       "explanation": {
-        "de": "„Wenn“ nennt die Bedingung, das Verb steht am Ende („bin“). Danach folgt das Verb des Hauptsatzes.",
-        "ru": "Условие + глагол в конце (bin), потом инверсия → Wenn."
+        "de": "„Wenn“ nennt eine Bedingung. Im wenn-Satz steht das Verb am Ende („bin“), danach kommt sofort das Verb „gehe“.",
+        "en": "“Wenn” names a condition. In the wenn clause the verb is at the end (“bin”), then the verb “gehe” comes right away.",
+        "ru": "Условие + глагол в конце (bin), потом инверсия → Wenn.",
+        "tr": "“Wenn” bir koşul bildirir. wenn cümlesinde fiil sondadır (“bin”), ardından hemen “gehe” fiili gelir.",
+        "ar": "⁨Wenn⁩ تدل على الشرط. في جملة ⁨wenn⁩ يكون الفعل في النهاية (⁨bin⁩)، ثم يأتي الفعل ⁨gehe⁩ مباشرة.",
+        "es": "«Wenn» expresa una condición. En la frase con wenn el verbo va al final («bin») y luego va enseguida el verbo «gehe»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -301,7 +369,11 @@
       "topic": "Wortstellung · weil",
       "explanation": {
         "de": "Nach „weil“ steht das Verb am Ende: …, weil ich Kopfschmerzen habe.",
-        "ru": "weil → глагол в конце: ich Kopfschmerzen habe."
+        "en": "After “weil” the verb goes to the end: …, weil ich Kopfschmerzen habe.",
+        "ru": "weil → глагол в конце: ich Kopfschmerzen habe.",
+        "tr": "“weil”den sonra fiil sona gider: …, weil ich Kopfschmerzen habe.",
+        "ar": "بعد ⁨weil⁩ يذهب الفعل إلى النهاية: ⁨…, weil ich Kopfschmerzen habe.⁩",
+        "es": "Después de «weil» el verbo va al final: …, weil ich Kopfschmerzen habe."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -315,7 +387,11 @@
       "topic": "Bedeutung · deshalb",
       "explanation": {
         "de": "„deshalb“ zeigt die Folge: Der Chef ist nett, deshalb arbeite ich gern hier.",
-        "ru": "Следствие: шеф хороший, поэтому работаю с удовольствием → deshalb."
+        "en": "“deshalb” shows a result: the boss is nice, so I like working here.",
+        "ru": "Следствие: шеф хороший, поэтому работаю с удовольствием → deshalb.",
+        "tr": "“deshalb” bir sonuç gösterir: Şef iyi, bu yüzden burada seve seve çalışıyorum.",
+        "ar": "⁨deshalb⁩ تدل على النتيجة: المدير لطيف، لذلك أعمل هنا بسرور.",
+        "es": "«deshalb» muestra una consecuencia: el jefe es simpático, por eso trabajo aquí con gusto."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -333,8 +409,12 @@
       "timeLimit": 30,
       "topic": "Wortstellung · deshalb",
       "explanation": {
-        "de": "Nach „deshalb“ steht das Verb vor dem Subjekt. Das Partizip steht am Ende: bin ich zu spät gekommen.",
-        "ru": "Инверсия, причастие уходит в конец: bin ich zu spät gekommen."
+        "de": "„deshalb“ steht auf Position 1, dann kommt das Verb: bin ich. Das Partizip „gekommen“ steht am Ende.",
+        "en": "“deshalb” is in position 1, then comes the verb: bin ich. The participle “gekommen” is at the end.",
+        "ru": "Инверсия, причастие уходит в конец: bin ich zu spät gekommen.",
+        "tr": "“deshalb” 1. pozisyondadır, ardından fiil gelir: bin ich. “gekommen” ortacı sondadır.",
+        "ar": "⁨deshalb⁩ في الموضع 1، ثم يأتي الفعل: ⁨bin ich⁩. واسم المفعول ⁨gekommen⁩ في النهاية.",
+        "es": "«deshalb» está en la posición 1 y luego va el verbo: bin ich. El participio «gekommen» va al final."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -348,7 +428,11 @@
       "topic": "Regel · wenn",
       "explanation": {
         "de": "Der „wenn“-Satz ist Position 1. Darum kommt danach zuerst das Verb.",
-        "ru": "Придаточное с wenn — позиция 1, поэтому дальше сразу глагол."
+        "en": "The “wenn” clause is position 1. So the verb comes first after it.",
+        "ru": "Придаточное с wenn — позиция 1, поэтому дальше сразу глагол.",
+        "tr": "“wenn” cümlesi 1. pozisyondur. Bu yüzden ondan sonra önce fiil gelir.",
+        "ar": "جملة ⁨wenn⁩ هي الموضع 1. لذلك يأتي الفعل أولًا بعدها.",
+        "es": "La frase con «wenn» es la posición 1. Por eso después va primero el verbo."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -367,7 +451,11 @@
       "topic": "Wortstellung · dass",
       "explanation": {
         "de": "Nach „dass“ steht das Verb am Ende: …, dass ich die Stelle bekomme.",
-        "ru": "dass → глагол в конце: ich die Stelle bekomme."
+        "en": "After “dass” the verb goes to the end: …, dass ich die Stelle bekomme.",
+        "ru": "dass → глагол в конце: ich die Stelle bekomme.",
+        "tr": "“dass”tan sonra fiil sona gider: …, dass ich die Stelle bekomme.",
+        "ar": "بعد ⁨dass⁩ يذهب الفعل إلى النهاية: ⁨…, dass ich die Stelle bekomme.⁩",
+        "es": "Después de «dass» el verbo va al final: …, dass ich die Stelle bekomme."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -381,7 +469,11 @@
       "topic": "Bedeutung · denn",
       "explanation": {
         "de": "Nach der Lücke steht die normale Wortstellung („ich bin“). Das passt nur zu „denn“.",
-        "ru": "Обычный порядок «ich bin» после пропуска → denn."
+        "en": "After the gap comes normal word order (“ich bin”). That only fits “denn”.",
+        "ru": "Обычный порядок «ich bin» после пропуска → denn.",
+        "tr": "Boşluktan sonra normal kelime sırası var (“ich bin”). Bu sadece “denn”e uyar.",
+        "ar": "بعد الفراغ يأتي الترتيب العادي (⁨ich bin⁩). وهذا يناسب ⁨denn⁩ فقط.",
+        "es": "Después del hueco va el orden normal («ich bin»). Eso solo encaja con «denn»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -400,7 +492,11 @@
       "topic": "Wortstellung · ob",
       "explanation": {
         "de": "Nach „ob“ steht das Verb am Ende: …, ob wir morgen frei haben.",
-        "ru": "ob → глагол в конце: wir morgen frei haben."
+        "en": "After “ob” the verb goes to the end: …, ob wir morgen frei haben.",
+        "ru": "ob → глагол в конце: wir morgen frei haben.",
+        "tr": "“ob”dan sonra fiil sona gider: …, ob wir morgen frei haben.",
+        "ar": "بعد ⁨ob⁩ يذهب الفعل إلى النهاية: ⁨…, ob wir morgen frei haben.⁩",
+        "es": "Después de «ob» el verbo va al final: …, ob wir morgen frei haben."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -413,8 +509,12 @@
       "timeLimit": 20,
       "topic": "Regel · ob",
       "explanation": {
-        "de": "„ob“ steht in einer indirekten Frage ohne Fragewort, also bei Ja/Nein-Fragen.",
-        "ru": "ob вводит косвенный вопрос «да/нет»."
+        "de": "„ob“ braucht man für indirekte Ja/Nein-Fragen: Ich frage, ob wir morgen frei haben.",
+        "en": "“ob” is used for indirect yes/no questions: Ich frage, ob wir morgen frei haben.",
+        "ru": "ob вводит косвенный вопрос «да/нет».",
+        "tr": "“ob” dolaylı evet/hayır soruları için kullanılır: Ich frage, ob wir morgen frei haben.",
+        "ar": "تُستعمل ⁨ob⁩ للأسئلة غير المباشرة بنعم/لا: ⁨Ich frage, ob wir morgen frei haben.⁩",
+        "es": "«ob» se usa para preguntas indirectas de sí/no: Ich frage, ob wir morgen frei haben."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -433,7 +533,11 @@
       "topic": "Wortstellung · trotzdem",
       "explanation": {
         "de": "„trotzdem“ steht auf Position 1. Danach kommt das Verb: Trotzdem geht sie zur Arbeit.",
-        "ru": "trotzdem на позиции 1, глагол сразу после: geht sie."
+        "en": "“trotzdem” is in position 1. Then comes the verb: Trotzdem geht sie zur Arbeit.",
+        "ru": "trotzdem на позиции 1, глагол сразу после: geht sie.",
+        "tr": "“trotzdem” 1. pozisyondadır. Ardından fiil gelir: Trotzdem geht sie zur Arbeit.",
+        "ar": "⁨trotzdem⁩ في الموضع 1. ثم يأتي الفعل: ⁨Trotzdem geht sie zur Arbeit.⁩",
+        "es": "«trotzdem» está en la posición 1. Después va el verbo: Trotzdem geht sie zur Arbeit."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -447,7 +551,11 @@
       "topic": "Bedeutung · weil",
       "explanation": {
         "de": "Die Wortstellung „er krank ist“ (Verb am Ende) passt nur zu „weil“.",
-        "ru": "Порядок «er krank ist» подходит только к weil."
+        "en": "The word order “er krank ist” (verb at the end) only fits “weil”.",
+        "ru": "Порядок «er krank ist» подходит только к weil.",
+        "tr": "“er krank ist” sırası (fiil sonda) sadece “weil”e uyar.",
+        "ar": "الترتيب ⁨er krank ist⁩ (الفعل في النهاية) يناسب ⁨weil⁩ فقط.",
+        "es": "El orden «er krank ist» (verbo al final) solo encaja con «weil»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -466,7 +574,11 @@
       "topic": "Wortstellung · damit",
       "explanation": {
         "de": "Nach „damit“ steht das Verb am Ende. Das trennbare Verb wird zusammengeschrieben: …, damit er pünktlich ankommt.",
-        "ru": "damit → глагол в конце, приставка слитно: er pünktlich ankommt."
+        "en": "After “damit” the verb goes to the end. The separable verb is written as one word: …, damit er pünktlich ankommt.",
+        "ru": "damit → глагол в конце, приставка слитно: er pünktlich ankommt.",
+        "tr": "“damit”ten sonra fiil sona gider. Ayrılabilen fiil bitişik yazılır: …, damit er pünktlich ankommt.",
+        "ar": "بعد ⁨damit⁩ يذهب الفعل إلى النهاية، والفعل المنفصل يُكتب كلمة واحدة: ⁨…, damit er pünktlich ankommt.⁩",
+        "es": "Después de «damit» el verbo va al final. El verbo separable se escribe junto: …, damit er pünktlich ankommt."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -480,7 +592,11 @@
       "topic": "Regel · damit",
       "explanation": {
         "de": "„damit“ nennt ein Ziel. „weil“ nennt den Grund, „deshalb“ die Folge, „trotzdem“ einen Gegensatz.",
-        "ru": "damit — цель (Ziel); weil — причина, deshalb — следствие, trotzdem — противопоставление."
+        "en": "“damit” names a goal. “weil” gives the reason, “deshalb” the result, “trotzdem” a contrast.",
+        "ru": "damit — цель (Ziel); weil — причина, deshalb — следствие, trotzdem — противопоставление.",
+        "tr": "“damit” amaç bildirir. “weil” sebep, “deshalb” sonuç, “trotzdem” zıtlık bildirir.",
+        "ar": "⁨damit⁩ تدل على الهدف. ⁨weil⁩ للسبب، و⁨deshalb⁩ للنتيجة، و⁨trotzdem⁩ للتناقض.",
+        "es": "«damit» expresa una finalidad. «weil» da la causa, «deshalb» la consecuencia y «trotzdem» un contraste."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -494,7 +610,11 @@
       "topic": "Bedeutung · trotzdem",
       "explanation": {
         "de": "„trotzdem“ zeigt einen Gegensatz: Es regnet, aber wir fahren mit dem Rad.",
-        "ru": "Идёт дождь, а мы всё равно едем на велосипеде → trotzdem."
+        "en": "“trotzdem” shows a contrast: it is raining, but we ride our bikes.",
+        "ru": "Идёт дождь, а мы всё равно едем на велосипеде → trotzdem.",
+        "tr": "“trotzdem” zıtlık gösterir: Yağmur yağıyor ama bisikletle gidiyoruz.",
+        "ar": "⁨trotzdem⁩ تدل على التناقض: إنها تمطر، ومع ذلك نذهب بالدراجة.",
+        "es": "«trotzdem» muestra un contraste: llueve, pero vamos en bici."
       },
       "explanationReviewed": [],
       "reviewed": false

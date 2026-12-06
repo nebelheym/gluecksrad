@@ -18,7 +18,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "Nach „der“ im Nominativ endet das Adjektiv auf -e: der neue Pullover.",
-        "ru": "der Pullover, Nom. после der → -e: neue."
+        "en": "After “der” in the Nominativ, the adjective ends in -e: der neue Pullover.",
+        "ru": "der Pullover, Nom. после der → -e: neue.",
+        "tr": "Nominativ’de “der”den sonra sıfat -e ile biter: der neue Pullover.",
+        "ar": "بعد ⁨der⁩ في حالة ⁨Nominativ⁩ تنتهي الصفة بـ ⁨-e⁩: ⁨der neue Pullover⁩.",
+        "es": "Después de «der» en Nominativ, el adjetivo termina en -e: der neue Pullover."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -32,7 +36,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "Nach „den“ (Akkusativ, maskulin) endet das Adjektiv auf -en: den blauen Mantel.",
-        "ru": "der Mantel, Akk.: den → -en: blauen."
+        "en": "After “den” (Akkusativ, masculine), the adjective ends in -en: den blauen Mantel.",
+        "ru": "der Mantel, Akk.: den → -en: blauen.",
+        "tr": "“den”den sonra (Akkusativ, eril) sıfat -en ile biter: den blauen Mantel.",
+        "ar": "بعد ⁨den⁩ (حالة ⁨Akkusativ⁩، مذكر) تنتهي الصفة بـ ⁨-en⁩: ⁨den blauen Mantel⁩.",
+        "es": "Después de «den» (Akkusativ, masculino), el adjetivo termina en -en: den blauen Mantel."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -46,7 +54,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„ein“ zeigt hier das Geschlecht nicht, darum braucht das Adjektiv -er: ein billiger Rock.",
-        "ru": "ein в Nom. м. р. не показывает род → прилагательное берёт -er: billiger."
+        "en": "Here “ein” does not show the gender, so the adjective needs -er: ein billiger Rock.",
+        "ru": "ein в Nom. м. р. не показывает род → прилагательное берёт -er: billiger.",
+        "tr": "Burada “ein” cinsiyeti göstermiyor, bu yüzden sıfat -er alır: ein billiger Rock.",
+        "ar": "هنا لا تُظهر ⁨ein⁩ الجنس، لذلك تأخذ الصفة ⁨-er⁩: ⁨ein billiger Rock⁩.",
+        "es": "Aquí «ein» no muestra el género, por eso el adjetivo lleva -er: ein billiger Rock."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -59,8 +71,12 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
-        "de": "„ein“ ohne Endung (Akkusativ, neutral): Das Adjektiv braucht -es: ein rotes Kleid.",
-        "ru": "ein в Akk. ср. р. без окончания → -es: rotes."
+        "de": "„ein Kleid“ ist Akkusativ neutral. Das Adjektiv endet auf -es: ein rotes Kleid.",
+        "en": "“ein Kleid” is Akkusativ, neuter. The adjective ends in -es: ein rotes Kleid.",
+        "ru": "ein в Akk. ср. р. без окончания → -es: rotes.",
+        "tr": "“ein Kleid” Akkusativ ve nötr. Sıfat -es ile biter: ein rotes Kleid.",
+        "ar": "⁨ein Kleid⁩ في حالة ⁨Akkusativ⁩ ومحايد. تنتهي الصفة بـ ⁨-es⁩: ⁨ein rotes Kleid⁩.",
+        "es": "«ein Kleid» es Akkusativ neutro. El adjetivo termina en -es: ein rotes Kleid."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -73,8 +89,12 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
-        "de": "„mein“ funktioniert wie „ein“. Nominativ maskulin: Das Adjektiv endet auf -er: mein alter Chef.",
-        "ru": "mein устроен как ein: Nom. м. р. → -er: alter."
+        "de": "„mein“ funktioniert wie „ein“. Nominativ maskulin, also endet das Adjektiv auf -er: mein alter Chef.",
+        "en": "“mein” works like “ein”. Nominativ, masculine, so the adjective ends in -er: mein alter Chef.",
+        "ru": "mein устроен как ein: Nom. м. р. → -er: alter.",
+        "tr": "“mein”, “ein” gibi çalışır. Nominativ ve eril, bu yüzden sıfat -er ile biter: mein alter Chef.",
+        "ar": "⁨mein⁩ تعمل مثل ⁨ein⁩. الحالة ⁨Nominativ⁩ ومذكر، لذلك تنتهي الصفة بـ ⁨-er⁩: ⁨mein alter Chef⁩.",
+        "es": "«mein» funciona como «ein». Nominativ masculino, así que el adjetivo termina en -er: mein alter Chef."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -88,7 +108,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„keine Jacke“ ist Akkusativ feminin. Das Adjektiv endet auf -e: keine warme Jacke.",
-        "ru": "keine Jacke, Akk. ж. р. → -e: warme."
+        "en": "“keine Jacke” is Akkusativ, feminine. The adjective ends in -e: keine warme Jacke.",
+        "ru": "keine Jacke, Akk. ж. р. → -e: warme.",
+        "tr": "“keine Jacke” Akkusativ ve dişil. Sıfat -e ile biter: keine warme Jacke.",
+        "ar": "⁨keine Jacke⁩ في حالة ⁨Akkusativ⁩ ومؤنث. تنتهي الصفة بـ ⁨-e⁩: ⁨keine warme Jacke⁩.",
+        "es": "«keine Jacke» es Akkusativ femenino. El adjetivo termina en -e: keine warme Jacke."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -101,8 +125,12 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
-        "de": "„kein“ funktioniert wie „ein“. Nominativ maskulin: Das Adjektiv endet auf -er: kein guter Arzt.",
-        "ru": "kein как ein: Nom. м. р. → -er: guter."
+        "de": "„kein“ funktioniert wie „ein“. Nominativ maskulin, also endet das Adjektiv auf -er: kein guter Arzt.",
+        "en": "“kein” works like “ein”. Nominativ, masculine, so the adjective ends in -er: kein guter Arzt.",
+        "ru": "kein как ein: Nom. м. р. → -er: guter.",
+        "tr": "“kein”, “ein” gibi çalışır. Nominativ ve eril, bu yüzden sıfat -er ile biter: kein guter Arzt.",
+        "ar": "⁨kein⁩ تعمل مثل ⁨ein⁩. الحالة ⁨Nominativ⁩ ومذكر، لذلك تنتهي الصفة بـ ⁨-er⁩: ⁨kein guter Arzt⁩.",
+        "es": "«kein» funciona como «ein». Nominativ masculino, así que el adjetivo termina en -er: kein guter Arzt."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -116,7 +144,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„eine Wohnung“ ist Akkusativ feminin. Das Adjektiv endet auf -e: eine große Wohnung.",
-        "ru": "eine Wohnung, Akk. ж. р. → -e: große."
+        "en": "“eine Wohnung” is Akkusativ, feminine. The adjective ends in -e: eine große Wohnung.",
+        "ru": "eine Wohnung, Akk. ж. р. → -e: große.",
+        "tr": "“eine Wohnung” Akkusativ ve dişil. Sıfat -e ile biter: eine große Wohnung.",
+        "ar": "⁨eine Wohnung⁩ في حالة ⁨Akkusativ⁩ ومؤنث. تنتهي الصفة بـ ⁨-e⁩: ⁨eine große Wohnung⁩.",
+        "es": "«eine Wohnung» es Akkusativ femenino. El adjetivo termina en -e: eine große Wohnung."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -130,7 +162,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„einen“ ist Akkusativ maskulin. Das Adjektiv endet auf -en: einen kleinen Rucksack.",
-        "ru": "einen, Akk. м. р. → -en: kleinen."
+        "en": "“einen” is Akkusativ, masculine. The adjective ends in -en: einen kleinen Rucksack.",
+        "ru": "einen, Akk. м. р. → -en: kleinen.",
+        "tr": "“einen” Akkusativ ve eril. Sıfat -en ile biter: einen kleinen Rucksack.",
+        "ar": "⁨einen⁩ في حالة ⁨Akkusativ⁩ ومذكر. تنتهي الصفة بـ ⁨-en⁩: ⁨einen kleinen Rucksack⁩.",
+        "es": "«einen» es Akkusativ masculino. El adjetivo termina en -en: einen kleinen Rucksack."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -144,7 +180,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "Im Plural endet das Adjektiv nach „die“ immer auf -en: die schwarzen Schuhe.",
-        "ru": "die + мн. ч. → всегда -en: schwarzen."
+        "en": "In the plural after “die”, the adjective always ends in -en: die schwarzen Schuhe.",
+        "ru": "die + мн. ч. → всегда -en: schwarzen.",
+        "tr": "Çoğulda “die”den sonra sıfat her zaman -en ile biter: die schwarzen Schuhe.",
+        "ar": "في الجمع بعد ⁨die⁩ تنتهي الصفة دائمًا بـ ⁨-en⁩: ⁨die schwarzen Schuhe⁩.",
+        "es": "En plural, después de «die» el adjetivo siempre termina en -en: die schwarzen Schuhe."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -157,8 +197,12 @@
       "timeLimit": 20,
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
-        "de": "„das Hemd“ im Akkusativ: Nach „das“ endet das Adjektiv auf -e: das grüne Hemd.",
-        "ru": "das Hemd, Akk.: после das → -e: grüne."
+        "de": "„das Hemd“ ist Akkusativ. Nach „das“ endet das Adjektiv auf -e: das grüne Hemd.",
+        "en": "“das Hemd” is Akkusativ. After “das”, the adjective ends in -e: das grüne Hemd.",
+        "ru": "das Hemd, Akk.: после das → -e: grüne.",
+        "tr": "“das Hemd” Akkusativ’te. “das”tan sonra sıfat -e ile biter: das grüne Hemd.",
+        "ar": "⁨das Hemd⁩ في حالة ⁨Akkusativ⁩. بعد ⁨das⁩ تنتهي الصفة بـ ⁨-e⁩: ⁨das grüne Hemd⁩.",
+        "es": "«das Hemd» está en Akkusativ. Después de «das», el adjetivo termina en -e: das grüne Hemd."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -172,7 +216,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„mein Handy“ ist Nominativ neutral. Das Adjektiv endet auf -es: mein neues Handy.",
-        "ru": "mein Handy, Nom. ср. р. → -es: neues."
+        "en": "“mein Handy” is Nominativ, neuter. The adjective ends in -es: mein neues Handy.",
+        "ru": "mein Handy, Nom. ср. р. → -es: neues.",
+        "tr": "“mein Handy” Nominativ ve nötr. Sıfat -es ile biter: mein neues Handy.",
+        "ar": "⁨mein Handy⁩ في حالة ⁨Nominativ⁩ ومحايد. تنتهي الصفة بـ ⁨-es⁩: ⁨mein neues Handy⁩.",
+        "es": "«mein Handy» es Nominativ neutro. El adjetivo termina en -es: mein neues Handy."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -186,7 +234,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "Im Plural nach „keine“ endet das Adjektiv auf -en: keine guten Noten.",
-        "ru": "keine + мн. ч. → -en: guten."
+        "en": "In the plural after “keine”, the adjective ends in -en: keine guten Noten.",
+        "ru": "keine + мн. ч. → -en: guten.",
+        "tr": "Çoğulda “keine”den sonra sıfat -en ile biter: keine guten Noten.",
+        "ar": "في الجمع بعد ⁨keine⁩ تنتهي الصفة بـ ⁨-en⁩: ⁨keine guten Noten⁩.",
+        "es": "En plural, después de «keine» el adjetivo termina en -en: keine guten Noten."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -200,7 +252,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„ein Hobby“ ist Akkusativ neutral. Das Adjektiv endet auf -es: ein interessantes Hobby.",
-        "ru": "ein Hobby, Akk. ср. р. → -es: interessantes."
+        "en": "“ein Hobby” is Akkusativ, neuter. The adjective ends in -es: ein interessantes Hobby.",
+        "ru": "ein Hobby, Akk. ср. р. → -es: interessantes.",
+        "tr": "“ein Hobby” Akkusativ ve nötr. Sıfat -es ile biter: ein interessantes Hobby.",
+        "ar": "⁨ein Hobby⁩ في حالة ⁨Akkusativ⁩ ومحايد. تنتهي الصفة بـ ⁨-es⁩: ⁨ein interessantes Hobby⁩.",
+        "es": "«ein Hobby» es Akkusativ neutro. El adjetivo termina en -es: ein interessantes Hobby."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -214,7 +270,11 @@
       "topic": "Adjektivendungen Nom/Akk",
       "explanation": {
         "de": "„meinen“ ist Akkusativ maskulin. Das Adjektiv endet auf -en: meinen neuen Job.",
-        "ru": "meinen, Akk. м. р. → -en: neuen."
+        "en": "“meinen” is Akkusativ, masculine. The adjective ends in -en: meinen neuen Job.",
+        "ru": "meinen, Akk. м. р. → -en: neuen.",
+        "tr": "“meinen” Akkusativ ve eril. Sıfat -en ile biter: meinen neuen Job.",
+        "ar": "⁨meinen⁩ في حالة ⁨Akkusativ⁩ ومذكر. تنتهي الصفة بـ ⁨-en⁩: ⁨meinen neuen Job⁩.",
+        "es": "«meinen» es Akkusativ masculino. El adjetivo termina en -en: meinen neuen Job."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -228,7 +288,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „mit“ steht immer der Dativ. „der Bruder“ wird zu „meinem Bruder“.",
-        "ru": "mit + Dat., der Bruder → meinem."
+        "en": "“mit” always takes the Dativ. “der Bruder” becomes “meinem Bruder”.",
+        "ru": "mit + Dat., der Bruder → meinem.",
+        "tr": "“mit”ten sonra her zaman Dativ gelir. “der Bruder” → “meinem Bruder”.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩. ⁨der Bruder⁩ تصبح ⁨meinem Bruder⁩.",
+        "es": "Después de «mit» siempre va Dativ. «der Bruder» pasa a «meinem Bruder»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -242,7 +306,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „von“ steht der Dativ. „die Freundin“ wird zu „deiner Freundin“.",
-        "ru": "von + Dat., die Freundin → deiner."
+        "en": "“von” takes the Dativ. “die Freundin” becomes “deiner Freundin”.",
+        "ru": "von + Dat., die Freundin → deiner.",
+        "tr": "“von”dan sonra Dativ gelir. “die Freundin” → “deiner Freundin”.",
+        "ar": "بعد ⁨von⁩ تأتي حالة ⁨Dativ⁩. ⁨die Freundin⁩ تصبح ⁨deiner Freundin⁩.",
+        "es": "Después de «von» va Dativ. «die Freundin» pasa a «deiner Freundin»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -256,7 +324,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Dativ Plural: „unseren Kindern“. Auch das Nomen bekommt ein -n.",
-        "ru": "Dat. мн. ч. → unseren, и у существительного -n: Kindern."
+        "en": "Dativ plural: “unseren Kindern”. The noun also gets an -n.",
+        "ru": "Dat. мн. ч. → unseren, и у существительного -n: Kindern.",
+        "tr": "Dativ çoğul: “unseren Kindern”. İsim de -n alır.",
+        "ar": "⁨Dativ⁩ في الجمع: ⁨unseren Kindern⁩. والاسم أيضًا يأخذ ⁨-n⁩.",
+        "es": "Dativ plural: «unseren Kindern». El sustantivo también lleva -n."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -270,7 +342,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „mit“ steht der Dativ. „die Chefin“ wird zu „ihrer Chefin“.",
-        "ru": "mit + Dat., die Chefin → ihrer."
+        "en": "“mit” always takes the Dativ. “die Chefin” becomes “ihrer Chefin”.",
+        "ru": "mit + Dat., die Chefin → ihrer.",
+        "tr": "“mit”ten sonra her zaman Dativ gelir. “die Chefin” → “ihrer Chefin”.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩. ⁨die Chefin⁩ تصبح ⁨ihrer Chefin⁩.",
+        "es": "Después de «mit» siempre va Dativ. «die Chefin» pasa a «ihrer Chefin»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -284,7 +360,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „mit“ steht der Dativ. „die Mutter“ wird zu „seiner Mutter“.",
-        "ru": "mit + Dat., die Mutter → seiner."
+        "en": "“mit” always takes the Dativ. “die Mutter” becomes “seiner Mutter”.",
+        "ru": "mit + Dat., die Mutter → seiner.",
+        "tr": "“mit”ten sonra her zaman Dativ gelir. “die Mutter” → “seiner Mutter”.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩. ⁨die Mutter⁩ تصبح ⁨seiner Mutter⁩.",
+        "es": "Después de «mit» siempre va Dativ. «die Mutter» pasa a «seiner Mutter»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -298,7 +378,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „bei“ steht der Dativ. „Eltern“ ist Plural: „meinen Eltern“.",
-        "ru": "bei + Dat., Eltern мн. ч. → meinen."
+        "en": "“bei” takes the Dativ. “Eltern” is plural: “meinen Eltern”.",
+        "ru": "bei + Dat., Eltern мн. ч. → meinen.",
+        "tr": "“bei”den sonra Dativ gelir. “Eltern” çoğul: “meinen Eltern”.",
+        "ar": "بعد ⁨bei⁩ تأتي حالة ⁨Dativ⁩. ⁨Eltern⁩ جمع: ⁨meinen Eltern⁩.",
+        "es": "Después de «bei» va Dativ. «Eltern» es plural: «meinen Eltern»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -312,7 +396,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „mit“ steht der Dativ. „das Kind“ wird zu „seinem Kind“.",
-        "ru": "mit + Dat., das Kind → seinem (как м. р.)."
+        "en": "“mit” always takes the Dativ. “das Kind” becomes “seinem Kind”.",
+        "ru": "mit + Dat., das Kind → seinem (как м. р.).",
+        "tr": "“mit”ten sonra her zaman Dativ gelir. “das Kind” → “seinem Kind”.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩. ⁨das Kind⁩ تصبح ⁨seinem Kind⁩.",
+        "es": "Después de «mit» siempre va Dativ. «das Kind» pasa a «seinem Kind»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -326,7 +414,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "„Wie geht es …?“ braucht den Dativ. „der Hund“ wird zu „eurem Hund“ („euer“ verliert das e).",
-        "ru": "es geht + Dat., der Hund → eurem (из euer выпадает e)."
+        "en": "“Wie geht es …?” needs the Dativ. “der Hund” becomes “eurem Hund” (“euer” loses the e).",
+        "ru": "es geht + Dat., der Hund → eurem (из euer выпадает e).",
+        "tr": "“Wie geht es …?” Dativ ister. “der Hund” → “eurem Hund” (“euer” e harfini kaybeder).",
+        "ar": "⁨Wie geht es …?⁩ تحتاج حالة ⁨Dativ⁩. ⁨der Hund⁩ تصبح ⁨eurem Hund⁩ (تسقط ⁨e⁩ من ⁨euer⁩).",
+        "es": "«Wie geht es …?» necesita Dativ. «der Hund» pasa a «eurem Hund» («euer» pierde la e)."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -340,7 +432,11 @@
       "topic": "Possessivartikel Dativ",
       "explanation": {
         "de": "Nach „mit“ steht der Dativ. „die Kreditkarte“ wird zu „seiner Kreditkarte“.",
-        "ru": "mit + Dat., die Kreditkarte → seiner."
+        "en": "“mit” always takes the Dativ. “die Kreditkarte” becomes “seiner Kreditkarte”.",
+        "ru": "mit + Dat., die Kreditkarte → seiner.",
+        "tr": "“mit”ten sonra her zaman Dativ gelir. “die Kreditkarte” → “seiner Kreditkarte”.",
+        "ar": "بعد ⁨mit⁩ تأتي دائمًا حالة ⁨Dativ⁩. ⁨die Kreditkarte⁩ تصبح ⁨seiner Kreditkarte⁩.",
+        "es": "Después de «mit» siempre va Dativ. «die Kreditkarte» pasa a «seiner Kreditkarte»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -354,7 +450,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "Eine Zeitangabe steht im Akkusativ: „der Tag“ wird zu „jeden Tag“.",
-        "ru": "Время в Akk., der Tag → jeden Tag."
+        "en": "A time expression is in the Akkusativ: “der Tag” becomes “jeden Tag”.",
+        "ru": "Время в Akk., der Tag → jeden Tag.",
+        "tr": "Zaman ifadesi Akkusativ’tedir: “der Tag” → “jeden Tag”.",
+        "ar": "تعبير الزمن يكون في حالة ⁨Akkusativ⁩: ⁨der Tag⁩ تصبح ⁨jeden Tag⁩.",
+        "es": "Una expresión de tiempo va en Akkusativ: «der Tag» pasa a «jeden Tag»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -368,7 +468,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "„die Woche“ wird zu „jede Woche“ (Nominativ und Akkusativ sind gleich).",
-        "ru": "die Woche → jede Woche (Nom. и Akk. совпадают)."
+        "en": "“die Woche” becomes “jede Woche” (Nominativ and Akkusativ are the same).",
+        "ru": "die Woche → jede Woche (Nom. и Akk. совпадают).",
+        "tr": "“die Woche” → “jede Woche” (Nominativ ve Akkusativ aynıdır).",
+        "ar": "⁨die Woche⁩ تصبح ⁨jede Woche⁩ (حالتا ⁨Nominativ⁩ و⁨Akkusativ⁩ متطابقتان).",
+        "es": "«die Woche» pasa a «jede Woche» (Nominativ y Akkusativ son iguales)."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -382,7 +486,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "Im Plural sagt man „alle“. „jeder, jede, jedes“ gibt es nur im Singular.",
-        "ru": "Мн. ч. → alle; jede/jeder/jedes — только ед. ч."
+        "en": "In the plural we say “alle”. “jeder, jede, jedes” exist only in the singular.",
+        "ru": "Мн. ч. → alle; jede/jeder/jedes — только ед. ч.",
+        "tr": "Çoğulda “alle” denir. “jeder, jede, jedes” sadece tekilde kullanılır.",
+        "ar": "في الجمع نقول ⁨alle⁩. أما ⁨jeder, jede, jedes⁩ فهي للمفرد فقط.",
+        "es": "En plural se dice «alle». «jeder, jede, jedes» solo existen en singular."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -396,7 +504,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "„das Wochenende“ im Akkusativ: „jedes Wochenende“.",
-        "ru": "das Wochenende, Akk. → jedes Wochenende."
+        "en": "“das Wochenende” in the Akkusativ: “jedes Wochenende”.",
+        "ru": "das Wochenende, Akk. → jedes Wochenende.",
+        "tr": "Akkusativ’te “das Wochenende”: “jedes Wochenende”.",
+        "ar": "⁨das Wochenende⁩ في حالة ⁨Akkusativ⁩: ⁨jedes Wochenende⁩.",
+        "es": "«das Wochenende» en Akkusativ: «jedes Wochenende»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -410,7 +522,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "„der Kunde“ ist Subjekt (Nominativ): „jeder Kunde“.",
-        "ru": "der Kunde, Nom. → jeder."
+        "en": "“der Kunde” is the subject (Nominativ): “jeder Kunde”.",
+        "ru": "der Kunde, Nom. → jeder.",
+        "tr": "“der Kunde” öznedir (Nominativ): “jeder Kunde”.",
+        "ar": "⁨der Kunde⁩ هو الفاعل (حالة ⁨Nominativ⁩): ⁨jeder Kunde⁩.",
+        "es": "«der Kunde» es el sujeto (Nominativ): «jeder Kunde»."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -424,7 +540,11 @@
       "topic": "jeder/alle",
       "explanation": {
         "de": "„Hausaufgaben“ ist Plural, darum nur „alle“.",
-        "ru": "Hausaufgaben — мн. ч. → только alle."
+        "en": "“Hausaufgaben” is plural, so only “alle” fits.",
+        "ru": "Hausaufgaben — мн. ч. → только alle.",
+        "tr": "“Hausaufgaben” çoğul, bu yüzden sadece “alle” olur.",
+        "ar": "⁨Hausaufgaben⁩ جمع، لذلك تصلح ⁨alle⁩ فقط.",
+        "es": "«Hausaufgaben» es plural, por eso solo vale «alle»."
       },
       "explanationReviewed": [],
       "reviewed": false
