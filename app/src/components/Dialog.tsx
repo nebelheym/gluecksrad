@@ -1,4 +1,4 @@
-import { type FormEvent, type ReactNode, useEffect, useRef } from 'react';
+import { type FormEvent, type ReactNode, useEffect, useId, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 
 interface Props {
@@ -6,7 +6,7 @@ interface Props {
   title: string;
   hint?: string;
   /** when set, shows a text field with this initial value and returns its content */
-  field?: { value: string; label: string };
+  field?: { value: string; label: string; multiline?: boolean };
   okLabel: string;
   danger?: boolean;
   onClose: () => void;
@@ -18,7 +18,8 @@ interface Props {
 export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onSubmit }: Props) {
   const { t } = useTranslation();
   const ref = useRef<HTMLDialogElement>(null);
-  const input = useRef<HTMLInputElement>(null);
+  const fieldId = useId();
+  const input = useRef<HTMLInputElement & HTMLTextAreaElement>(null);
 
   useEffect(() => {
     const d = ref.current;
@@ -45,15 +46,29 @@ export function Dialog({ open, title, hint, field, okLabel, danger, onClose, onS
         <h2 className="text-xl font-extrabold">{title}</h2>
         {hint && <p className="text-muted">{hint}</p>}
         {field && (
-          <label className="flex flex-col gap-1">
-            <span className="text-sm font-bold">{field.label}</span>
-            <input
-              ref={input}
-              defaultValue={field.value}
-              maxLength={40}
-              className="rounded-button border border-field-border bg-bg px-3 py-2"
-            />
-          </label>
+          <div className="flex flex-col gap-1">
+            <label htmlFor={fieldId} className="text-sm font-bold">
+              {field.label}
+            </label>
+            {field.multiline ? (
+              <textarea
+                ref={input}
+                id={fieldId}
+                defaultValue={field.value}
+                rows={8}
+                maxLength={5000}
+                className="rounded-button border border-field-border bg-bg px-3 py-2"
+              />
+            ) : (
+              <input
+                ref={input}
+                id={fieldId}
+                defaultValue={field.value}
+                maxLength={40}
+                className="rounded-button border border-field-border bg-bg px-3 py-2"
+              />
+            )}
+          </div>
         )}
         <div className="flex justify-end gap-2">
           <button

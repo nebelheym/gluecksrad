@@ -18,6 +18,9 @@ interface Actions {
   deleteActiveClass: () => void;
   addStudent: (name: string) => boolean;
   removeStudent: (id: string) => void;
+  renameStudent: (id: string, name: string) => boolean;
+  /** adds several names at once (pasted list); duplicates and empty lines are skipped */
+  addNames: (names: string[]) => { added: number; hitLimit: boolean };
   setPresent: (id: string, present: boolean) => void;
   setAllPresent: (present: boolean) => void;
   /** a winner was drawn: remember the name, and take it out of the wheel when exclusion is on */
@@ -82,6 +85,39 @@ export const useStore = create<Store>((set, get) => {
         students: [...cl.students, { id: newId(), name: clean, present: true }],
       }));
       return true;
+    },
+    renameStudent: (id, name) => {
+      const clean = name.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
+      const c = get().activeClass();
+      if (!clean) return false;
+      if (c.students.some((x) => x.id !== id && x.name.toLowerCase() === clean.toLowerCase()))
+        return false;
+      patchClass((cl) => ({
+        ...cl,
+        students: cl.students.map((x) => (x.id === id ? { ...x, name: clean } : x)),
+      }));
+      return true;
+    },
+    addNames: (names) => {
+      let added = 0;
+      let hitLimit = false;
+      patchClass((cl) => {
+        const students = [...cl.students];
+        const seen = new Set(students.map((x) => x.name.toLowerCase()));
+        for (const raw of names) {
+          const clean = raw.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
+          if (!clean || seen.has(clean.toLowerCase())) continue;
+          if (students.length >= MAX_STUDENTS) {
+            hitLimit = true;
+            break;
+          }
+          seen.add(clean.toLowerCase());
+          students.push({ id: newId(), name: clean, present: true });
+          added++;
+        }
+        return { ...cl, students };
+      });
+      return { added, hitLimit };
     },
     removeStudent: (id) =>
       patchClass((c) => ({
