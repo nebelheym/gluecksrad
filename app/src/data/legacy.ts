@@ -48,7 +48,7 @@ function toStudents(list: unknown): Student[] {
   return out.slice(0, MAX_STUDENTS);
 }
 
-function toClass(raw: unknown, deviceId: string, fallbackName: string): ClassRecord | null {
+export function toClass(raw: unknown, deviceId: string, fallbackName: string): ClassRecord | null {
   if (!isObject(raw)) return null;
   const students = toStudents(raw.students);
   const ids = new Set(students.map((s) => s.id));

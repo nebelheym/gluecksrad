@@ -72,7 +72,7 @@ test('paste a list of names and rename a student', async ({ page }) => {
   await expect(page.getByText('3 Namen hinzugefügt.')).toBeVisible();
   await page.getByRole('button', { name: /Umbenennen: Xaver/ }).click();
   await page.locator('dialog input').fill('Xaviera');
-  await page.getByRole('button', { name: 'Speichern' }).click();
+  await page.getByRole('button', { name: 'Speichern', exact: true }).click();
   await expect(page.getByText('Xaviera')).toBeVisible();
 });
 
@@ -93,4 +93,16 @@ test('confetti after a draw, but not with reduced motion (unless "always full an
     .catch(() => {});
   await page.getByRole('button', { name: /RAD DREHEN/ }).click();
   await expect(page.locator('body > canvas[aria-hidden=true]')).toHaveCount(1, { timeout: 15000 });
+});
+
+test('backup file: save and load classes again', async ({ page }) => {
+  await page.goto('./#/wheel');
+  const [dl] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Sicherung speichern' }).click(),
+  ]);
+  expect(dl.suggestedFilename()).toMatch(/^startklar-backup-\d{4}-\d\d-\d\d\.json$/);
+  const path = await dl.path();
+  await page.getByTestId('backup-file').setInputFiles(path);
+  await expect(page.getByText('1 Klasse(n) aus der Sicherung geladen.')).toBeVisible();
 });

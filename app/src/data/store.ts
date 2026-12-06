@@ -36,6 +36,8 @@ interface Actions {
   setNoRepeat: (v: boolean) => void;
   setTimer: (part: Part, cfg: TimerConfig) => void;
   reimport: () => boolean;
+  /** adds classes from a backup or a share link; returns how many were added */
+  addClasses: (classes: ClassRecord[]) => number;
 }
 
 export type Store = StartklarState & Actions;
@@ -164,6 +166,14 @@ export const useStore = create<Store>((set, get) => {
     setNoRepeat: (v) => set((s) => ({ settings: { ...s.settings, noRepeat: v } })),
     setTimer: (part, cfg) =>
       set((s) => ({ settings: { ...s.settings, timers: { ...s.settings.timers, [part]: cfg } } })),
+    addClasses: (classes) => {
+      const s = get();
+      const take = classes.slice(0, Math.max(0, MAX_CLASSES - s.classes.length));
+      const first = take[0];
+      if (!first) return 0;
+      set({ classes: [...s.classes, ...take], activeClassId: first.id });
+      return take.length;
+    },
     reimport: () => {
       const next = reimportLegacy(localStorage, get(), t('class.defaultName'));
       if (!next) return false;
