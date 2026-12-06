@@ -290,5 +290,7 @@
   "desc.tip.yellow": "Jetzt: Was passiert gerade? Warum? Sprich Vermutungen aus: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Jetzt: Deine Meinung und eigene Erfahrungen – und ein kurzes Fazit.",
   "desc.tip.over": "Bitte zum Schluss kommen: „Zusammenfassend kann man sagen, dass …“",
-  "sprechen.t2.textMode": "Nur Text-Themen (ohne Foto)"
+  "sprechen.t2.textMode": "Nur Text-Themen (ohne Foto)",
+  "sprechen.t2.ownTopic": "Eigene Bilder",
+  "desc.imagesSaved": "Die Bilder bleiben nur auf diesem Gerät gespeichert – nichts wird hochgeladen. „Bilder entfernen“ löscht sie. Bitte nur Bilder verwenden, die du nutzen darfst."
 }

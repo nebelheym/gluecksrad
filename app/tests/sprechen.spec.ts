@@ -253,3 +253,22 @@ test('Teil 2 text topics: no photos, own list is remembered', async ({ page }) =
   );
   expect(stored).toEqual(['Mein erstes Thema', 'Mein zweites Thema']);
 });
+
+test('Teil 2 own pictures: load, appear as a theme, survive reload, can be removed', async ({
+  page,
+}) => {
+  await page.goto('./#/sprechen/2');
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  await page.getByText('Eigene Bilder laden').first().click();
+  await page.getByTestId('own-files').setInputFiles(['/tmp/own/a.png', '/tmp/own/b.png']);
+  await expect(page.getByText('2 Bild(er) in 1 Thema/Themen geladen.')).toBeVisible();
+  await expect(page.locator('select option', { hasText: 'Eigene Bilder' })).toHaveCount(1);
+  await page.reload();
+  await page.getByRole('button', { name: /RAD DREHEN/ }).click();
+  await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
+  await expect(page.locator('select option', { hasText: 'Eigene Bilder' })).toHaveCount(1);
+  await page.getByText('Eigene Bilder laden').first().click();
+  await page.getByRole('button', { name: /Bilder entfernen \(2\)/ }).click();
+  await expect(page.locator('select option', { hasText: 'Eigene Bilder' })).toHaveCount(0);
+});

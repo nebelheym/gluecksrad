@@ -290,5 +290,7 @@
   "desc.tip.yellow": "Now: What is happening? Why? Say your guesses: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
   "desc.tip.green": "Now: your opinion and your own experiences – and a short conclusion.",
   "desc.tip.over": "Please wrap up: „Zusammenfassend kann man sagen, dass …“",
-  "sprechen.t2.textMode": "Text topics only (no photo)"
+  "sprechen.t2.textMode": "Text topics only (no photo)",
+  "sprechen.t2.ownTopic": "Own pictures",
+  "desc.imagesSaved": "The pictures stay on this device only – nothing is uploaded. “Remove pictures” deletes them. Please only use pictures you are allowed to use."
 }

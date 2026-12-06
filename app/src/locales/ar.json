@@ -290,5 +290,7 @@
   "desc.tip.yellow": "الآن: ماذا يحدث؟ لماذا؟ قل توقعاتك: „wahrscheinlich“ و„vielleicht“ و„es sieht so aus, als ob …“.",
   "desc.tip.green": "الآن: رأيك وتجاربك الشخصية – ثم خلاصة قصيرة.",
   "desc.tip.over": "أنهِ كلامك من فضلك: „Zusammenfassend kann man sagen, dass …“",
-  "sprechen.t2.textMode": "مواضيع نصية فقط (بدون صورة)"
+  "sprechen.t2.textMode": "مواضيع نصية فقط (بدون صورة)",
+  "sprechen.t2.ownTopic": "صوري الخاصة",
+  "desc.imagesSaved": "تبقى الصور على هذا الجهاز فقط ولا يتم رفع أي شيء. «إزالة الصور» تحذفها. يرجى استخدام الصور المسموح لك باستخدامها فقط."
 }
