@@ -236,6 +236,11 @@ export function Timer({ part, onStop, resetKey }: Props) {
           <span className="sr-only">{sound ? t('sound.on') : t('sound.off')}</span>
         </button>
       </div>
+      {part === 'teil2' && phase !== 'idle' && (
+        <p className="max-w-prose text-center text-lead" data-testid="zone-tip">
+          <QuotedGerman text={t(`desc.tip.${phase === 'prep' ? 'prep' : zone}` as const)} />
+        </p>
+      )}
       <p className="text-caption text-ink-2">{t('timer.hint')}</p>
       <TimerSettings part={part} cfg={cfg} onChange={(c) => setTimer(part, c)} />
     </section>
@@ -299,5 +304,20 @@ function TimerSettings({
         {field(t('desc.prepMin'), cfg.prep, (v) => update({ prep: v }), 'prep')}
       </div>
     </details>
+  );
+}
+
+/** German phrases in „…“ keep their language and direction, also inside Arabic text. */
+function QuotedGerman({ text }: { text: string }) {
+  return text.split(/(„[^“]*“)/).map((part, i) =>
+    part.startsWith('„') ? (
+      // biome-ignore lint/suspicious/noArrayIndexKey: static split of one string
+      <span key={i} lang="de" dir="ltr">
+        {part}
+      </span>
+    ) : (
+      // biome-ignore lint/suspicious/noArrayIndexKey: static split of one string
+      <span key={i}>{part}</span>
+    ),
   );
 }

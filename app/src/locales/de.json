@@ -284,5 +284,10 @@
   "uben.data.wipeHint": "Der Fortschritt in Üben und alle Einstellungen werden gelöscht. Das kann man nicht rückgängig machen.",
   "uben.data.wipeOk": "Alles löschen",
   "uben.data.iosHint": "iPhone: Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Sonst kann Safari deinen Fortschritt nach 7 Tagen löschen.",
-  "motion.full": "Immer volle Animation"
+  "motion.full": "Immer volle Animation",
+  "desc.tip.prep": "Sammle Stichwörter: Ort, Personen, Handlung, Gefühle, eigene Meinung.",
+  "desc.tip.red": "Beschreibe zuerst: Wo ist das? Wer ist zu sehen? Was sieht man im Vordergrund und im Hintergrund?",
+  "desc.tip.yellow": "Jetzt: Was passiert gerade? Warum? Sprich Vermutungen aus: „wahrscheinlich“, „vielleicht“, „es sieht so aus, als ob …“.",
+  "desc.tip.green": "Jetzt: Deine Meinung und eigene Erfahrungen – und ein kurzes Fazit.",
+  "desc.tip.over": "Bitte zum Schluss kommen: „Zusammenfassend kann man sagen, dass …“"
 }
