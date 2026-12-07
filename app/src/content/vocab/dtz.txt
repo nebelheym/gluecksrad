@@ -1,0 +1,151 @@
+# behoerden
+das Amt | Ämter | ведомство | authority
+die Behörde | Behörden | учреждение | authority
+das Einwohnermeldeamt | Einwohnermeldeämter | бюро регистрации жителей | residents' registration office
+das Jobcenter | Jobcenter | джобцентр | job centre
+die Ausländerbehörde | Ausländerbehörden | миграционная служба | immigration office
+das Formular | Formulare | бланк | form
+der Antrag | Anträge | заявление | application
+die Anmeldung | Anmeldungen | регистрация | registration
+die Aufenthaltserlaubnis | Aufenthaltserlaubnisse | вид на жительство | residence permit
+der Termin | Termine | назначенное время | appointment
+die Bescheinigung | Bescheinigungen | справка | certificate
+der Bescheid | Bescheide | уведомление, решение | notification
+die Frist | Fristen | срок | deadline
+beantragen | | подавать заявление | to apply for
+ausfüllen | | заполнять | to fill in
+einreichen | | подавать (документы) | to submit
+die Unterlagen | pl | документы | documents
+die Genehmigung | Genehmigungen | разрешение | approval
+# arbeit
+der Arbeitsplatz | Arbeitsplätze | рабочее место | workplace
+der Arbeitgeber | Arbeitgeber | работодатель | employer
+der Arbeitsvertrag | Arbeitsverträge | трудовой договор | employment contract
+die Kündigung | Kündigungen | увольнение | notice
+das Gehalt | Gehälter | оклад | salary
+die Überstunden | pl | сверхурочные | overtime
+der Urlaubsanspruch | Urlaubsansprüche | право на отпуск | leave entitlement
+die Krankmeldung | Krankmeldungen | больничный | sick note
+die Schicht | Schichten | смена | shift
+der Betriebsrat | Betriebsräte | совет предприятия | works council
+die Bewerbung | Bewerbungen | заявка на работу | application
+der Lebenslauf | Lebensläufe | резюме | CV
+die Arbeitslosigkeit | - | безработица | unemployment
+sich bewerben | | подавать заявку | to apply
+kündigen | | увольняться, расторгать | to give notice
+einstellen | | нанимать | to hire
+verdienen | | зарабатывать | to earn
+die Weiterbildung | Weiterbildungen | повышение квалификации | further training
+# wohnen
+die Wohnung | Wohnungen | квартира | flat
+die Miete | Mieten | арендная плата | rent
+die Nebenkosten | pl | коммунальные платежи | extra costs
+der Mietvertrag | Mietverträge | договор аренды | rental contract
+der Vermieter | Vermieter | арендодатель | landlord
+die Kaution | Kautionen | залог | deposit
+die Besichtigung | Besichtigungen | осмотр | viewing
+die Hausverwaltung | Hausverwaltungen | управляющая компания | property management
+der Hausmeister | Hausmeister | завхоз | caretaker
+die Heizung | Heizungen | отопление | heating
+der Schimmel | - | плесень | mould
+der Schaden | Schäden | повреждение | damage
+die Reparatur | Reparaturen | ремонт | repair
+umziehen | | переезжать | to move
+mieten | | арендовать | to rent
+kündigen | | расторгать | to terminate
+die Hausordnung | Hausordnungen | правила проживания в доме | house rules
+# gesundheit
+der Hausarzt | Hausärzte | семейный врач | GP
+der Facharzt | Fachärzte | врач-специалист | specialist
+die Überweisung | Überweisungen | направление | referral
+die Krankenkasse | Krankenkassen | больничная касса | health insurer
+die Versichertenkarte | Versichertenkarten | страховая карта | insurance card
+die Krankschreibung | Krankschreibungen | больничный лист | sick leave certificate
+das Medikament | Medikamente | лекарство | medicine
+das Rezept | Rezepte | рецепт | prescription
+die Sprechstunde | Sprechstunden | приёмные часы | consultation hours
+die Untersuchung | Untersuchungen | обследование | examination
+die Impfung | Impfungen | прививка | vaccination
+der Notfall | Notfälle | экстренный случай | emergency
+die Nebenwirkung | Nebenwirkungen | побочное действие | side effect
+untersuchen | | обследовать | to examine
+verschreiben | | выписывать (рецепт) | to prescribe
+einnehmen | | принимать (лекарство) | to take
+die Allergie | Allergien | аллергия | allergy
+die Schmerzen | pl | боль | pain
+# schule-kinder
+die Grundschule | Grundschulen | начальная школа | primary school
+die Kita | Kitas | детский сад (ясли) | day care
+der Kindergarten | Kindergärten | детский сад | kindergarten
+die Klassenlehrerin | Klassenlehrerinnen | классный руководитель | class teacher
+der Elternabend | Elternabende | родительское собрание | parents' evening
+das Elterngespräch | Elterngespräche | беседа с родителями | parent-teacher talk
+das Zeugnis | Zeugnisse | табель | report card
+die Note | Noten | оценка | grade
+die Hausaufgabe | Hausaufgaben | домашнее задание | homework
+der Ausflug | Ausflüge | экскурсия | school trip
+die Entschuldigung | Entschuldigungen | записка о причине отсутствия | absence note
+das Schuljahr | Schuljahre | учебный год | school year
+die Ferien | pl | каникулы | holidays
+fehlen | | отсутствовать | to be absent
+anmelden | | записывать | to enrol
+abholen | | забирать | to pick up
+die Betreuung | - | присмотр, уход | childcare
+das Schulgeld | - | плата за обучение | school fees
+# dienstleistungen
+das Geschäft | Geschäfte | магазин | shop
+das Angebot | Angebote | предложение | offer
+der Rabatt | Rabatte | скидка | discount
+die Rechnung | Rechnungen | счёт | bill
+die Quittung | Quittungen | квитанция | receipt
+der Kassenbon | Kassenbons | чек | receipt
+die Garantie | Garantien | гарантия | warranty
+die Reklamation | Reklamationen | рекламация | complaint
+der Umtausch | - | обмен | exchange
+die Post | - | почта | post office
+das Paket | Pakete | посылка | parcel
+der Brief | Briefe | письмо | letter
+die Bank | Banken | банк | bank
+das Konto | Konten | счёт | account
+die Überweisung | Überweisungen | перевод | transfer
+der Friseur | Friseure | парикмахер | hairdresser
+die Reinigung | Reinigungen | химчистка | dry cleaner
+die Öffnungszeiten | pl | часы работы | opening hours
+# verkehr
+der Fahrplan | Fahrpläne | расписание | timetable
+die Fahrkarte | Fahrkarten | билет | ticket
+die Monatskarte | Monatskarten | месячный проездной | monthly pass
+die Haltestelle | Haltestellen | остановка | stop
+der Bahnhof | Bahnhöfe | вокзал | station
+das Gleis | Gleise | путь | platform
+die Verspätung | Verspätungen | опоздание | delay
+der Ausfall | Ausfälle | отмена рейса | cancellation
+die Umleitung | Umleitungen | объезд | diversion
+die Baustelle | Baustellen | ремонт дороги | roadworks
+der Führerschein | Führerscheine | водительские права | driving licence
+die Fahrschule | Fahrschulen | автошкола | driving school
+der Parkplatz | Parkplätze | парковка | parking space
+das Bußgeld | Bußgelder | штраф | fine
+umsteigen | | пересаживаться | to change
+abfahren | | отправляться | to depart
+verpassen | | пропустить | to miss
+der Reisepass | Reisepässe | загранпаспорт | passport
+# alltag-medien
+die Nachrichten | pl | новости | news
+die Zeitung | Zeitungen | газета | newspaper
+das Fernsehen | - | телевидение | television
+das Radio | Radios | радио | radio
+das Internet | - | интернет | internet
+die Werbung | - | реклама | advertising
+der Verein | Vereine | клуб | club
+das Hobby | Hobbys | хобби | hobby
+der Ausflug | Ausflüge | поездка | trip
+die Veranstaltung | Veranstaltungen | мероприятие | event
+die Einladung | Einladungen | приглашение | invitation
+die Meinung | Meinungen | мнение | opinion
+der Datenschutz | - | защита данных | data protection
+das Passwort | Passwörter | пароль | password
+verbreiten | | распространять | to spread
+berichten | | сообщать | to report
+sich informieren | | получать информацию | to get informed
+empfehlen | | рекомендовать | to recommend

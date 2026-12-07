@@ -19,3 +19,7 @@ Nunito and Noto Sans Arabic (SIL Open Font License 1.1), bundled via `@fontsourc
 ## Hören audio (Piper voices)
 
 Audio files in `app/public/audio/hoeren/` are synthesized from our own transcripts with Piper (https://github.com/OHF-Voice/piper1-gpl, used only as a tool at generation time; it is not shipped) and the German voices `de_DE-thorsten-medium` and `de_DE-kerstin-low` by Thorsten Müller (Thorsten-Voice, https://www.thorsten-voice.de), published under CC0 1.0. The third voice is Thorsten with a changed pitch and speed. Voice licenses must be re-checked on the Piper voices page before each new release of audio.
+
+## Hören audio (Gemini TTS)
+
+Since 2026-12-07 new Hören audio is synthesized ahead of time with Gemini text-to-speech (Google AI Studio, German) from our own transcripts, under the Google Gemini API terms of service. Piper (above) remains the offline fallback. Background sounds (`app/audio-assets/ambience/`) are listed here with author and licence once added; only CC0 and CC-BY material is used.

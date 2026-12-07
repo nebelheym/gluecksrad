@@ -301,6 +301,7 @@
   "sync.status.done": "Synchronisiert: {time}",
   "sync.status.waiting": "Verbunden, wartet auf Synchronisierung",
   "sync.status.needsTap": "Tippe auf „Jetzt synchronisieren“, um dich bei Google anzumelden.",
+  "sync.popupHint": "Die Google-Anmeldung gilt eine Stunde. Damit sie danach ohne Tippen verlängert wird, erlaube Pop-ups für diese Seite in den Browser-Einstellungen.",
   "sync.status.offline": "Kein Netz. Die Synchronisierung läuft, sobald es wieder Netz gibt.",
   "sync.status.error": "Synchronisieren hat nicht geklappt. Versuch es später noch einmal.",
   "sync.status.denied": "Google hat keinen Zugriff auf Drive gegeben. Versuch es noch einmal und erlaube den Zugriff.",
@@ -414,5 +415,10 @@
   "lsn.type.gap_free": "Form ergänzen",
   "lsn.type.transform": "Sätze umformen",
   "lsn.type.match": "Zuordnen",
-  "lsn.type.build": "Sätze bilden"
+  "lsn.type.build": "Sätze bilden",
+  "vocab.button": "Wörter in Büffel lernen",
+  "vocab.count": "{n} Wörter zu dieser Lektion",
+  "vocab.download": "1. Wörterliste herunterladen (CSV)",
+  "vocab.open": "2. Büffel öffnen",
+  "vocab.howto": "In Büffel: Import wählen und die heruntergeladene Datei auswählen."
 }

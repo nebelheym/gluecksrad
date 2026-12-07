@@ -9,6 +9,11 @@ on:
         description: 'Regenerate all tracks'
         type: boolean
         default: false
+      engine:
+        description: 'TTS engine (gemini needs the GEMINI_API_KEY secret)'
+        type: choice
+        options: [gemini, piper]
+        default: gemini
 permissions:
   contents: write
 jobs:
@@ -25,9 +30,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .tts-cache
+          key: tts-cache-${{ github.run_id }}
+          restore-keys: tts-cache-
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install piper-tts
-      - run: node scripts/audio-generate.ts ${{ inputs.force && '--force' || '' }}
+        if: ${{ inputs.engine == 'piper' }}
+      - run: node scripts/audio-generate.ts --engine=${{ inputs.engine }} ${{ inputs.force && '--force' || '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_DELAY_MS: '8000'
+          AUDIO_CACHE_DIR: ${{ github.workspace }}/.tts-cache
+      - uses: actions/cache/save@v4
+        if: ${{ always() }}
+        with:
+          path: .tts-cache
+          key: tts-cache-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
           name: hoeren-audio

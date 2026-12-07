@@ -129,14 +129,37 @@ test('SYNC-01…05: answers from the phone appear on the laptop through Google D
   await expect(l.getByTestId('attempt-count')).toHaveText('5 Antworten gespeichert');
   await expect(l.getByTestId('sync-added')).toContainText('3');
 
-  // reload on the laptop: still connected, the Google window needs no tap in this fake
+  // reload on the laptop: the saved token (valid 1 h) is used, Google is not asked again
   await l.reload();
+  await expect(l.getByTestId('sync-status')).toContainText('Synchronisiert');
+  expect(await l.evaluate(() => 'google' in window)).toBe(false);
+
+  // the token expired and Chrome blocks the Google window without a tap: one tap is asked for
+  await l.evaluate(() => {
+    const k = 'startklar_sync_token';
+    const s = JSON.parse(localStorage.getItem(k) ?? '{}');
+    localStorage.setItem(k, JSON.stringify({ ...s, expires: Date.now() - 1000 }));
+  });
+  await laptop.route('https://accounts.google.com/gsi/client', (r) =>
+    r.fulfill({
+      contentType: 'text/javascript',
+      body: GIS_STUB.replace(
+        'requestAccessToken: () =>',
+        'requestAccessToken: () => (window.__asked = (window.__asked || 0) + 1) === 1 ? c.error_callback({ type: "popup_failed_to_open" }) :',
+      ),
+    }),
+  );
+  await l.reload();
+  await expect(l.getByTestId('sync-status')).toContainText('Jetzt synchronisieren');
+  await expect(l.getByTestId('sync-popup-hint')).toBeVisible();
+  await l.getByTestId('sync-now').click();
   await expect(l.getByTestId('sync-status')).toContainText('Synchronisiert');
 
   // disconnect keeps the local data
   await l.getByTestId('sync-off').click();
   await expect(l.getByTestId('sync-connect')).toBeVisible();
   await expect(l.getByTestId('attempt-count')).toHaveText('5 Antworten gespeichert');
+  expect(await l.evaluate(() => localStorage.getItem('startklar_sync_token'))).toBeNull();
 
   // delete the copy in the Drive from the phone
   await p.getByTestId('sync-delete').click();

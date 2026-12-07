@@ -1,6 +1,6 @@
 /**
  * Google sign-in in the browser (Google Identity Services, token model), SYNC-02.
- * Only an access token for `drive.appdata` (1 hour), kept in memory. No email, no profile, no server.
+ * Only an access token for `drive.appdata` (1 hour). No email, no profile, no refresh token, no server.
  */
 export const SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const GIS_SRC = 'https://accounts.google.com/gsi/client';
@@ -62,8 +62,37 @@ function loadGis(): Promise<Gis> {
   return gisLoad;
 }
 
-let token = '';
-let expires = 0;
+/**
+ * The access token (1 hour, `drive.appdata` only) is kept until it expires, so reloading or reopening
+ * the app within the hour needs no new Google window (SYNC-02.3). Removed on disconnect and by
+ * "delete all my data" (`startklar_*`).
+ */
+export const TOKEN_KEY = 'startklar_sync_token';
+
+function loadSaved(): { token: string; expires: number } {
+  try {
+    const s = JSON.parse(localStorage.getItem(TOKEN_KEY) ?? 'null') as {
+      token?: unknown;
+      expires?: unknown;
+    } | null;
+    if (s && typeof s.token === 'string' && typeof s.expires === 'number' && s.expires > Date.now())
+      return { token: s.token, expires: s.expires };
+  } catch {
+    // storage blocked or broken: sign in again
+  }
+  return { token: '', expires: 0 };
+}
+
+let { token, expires } = loadSaved();
+
+function persist() {
+  try {
+    if (token) localStorage.setItem(TOKEN_KEY, JSON.stringify({ token, expires }));
+    else localStorage.removeItem(TOKEN_KEY);
+  } catch {
+    // storage blocked: the token lives only in memory
+  }
+}
 
 export const currentToken = () => token;
 /** valid for at least one more minute */
@@ -71,6 +100,7 @@ export const hasToken = () => !!token && Date.now() < expires - 60_000;
 export const dropToken = () => {
   token = '';
   expires = 0;
+  persist();
 };
 
 /**
@@ -89,6 +119,7 @@ export async function requestToken(consent = false): Promise<string> {
           return reject(new TokenError('scope'));
         token = r.access_token;
         expires = Date.now() + (r.expires_in ?? 3600) * 1000;
+        persist();
         resolve(token);
       },
       error_callback: (e) =>

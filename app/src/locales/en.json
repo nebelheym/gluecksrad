@@ -301,6 +301,7 @@
   "sync.status.done": "Synced: {time}",
   "sync.status.waiting": "Connected, waiting to sync",
   "sync.status.needsTap": "Tap “Sync now” to sign in to Google.",
+  "sync.popupHint": "The Google sign-in lasts an hour. To renew it later without a tap, allow pop-ups for this site in your browser settings.",
   "sync.status.offline": "No connection. Sync will run when you are back online.",
   "sync.status.error": "Sync did not work. Please try again later.",
   "sync.status.denied": "Google did not give access to Drive. Try again and allow access.",
@@ -414,5 +415,10 @@
   "lsn.type.gap_free": "Write the form",
   "lsn.type.transform": "Rewrite the sentence",
   "lsn.type.match": "Match the pairs",
-  "lsn.type.build": "Build the sentence"
+  "lsn.type.build": "Build the sentence",
+  "vocab.button": "Learn the words in Büffel",
+  "vocab.count": "{n} words for this lesson",
+  "vocab.download": "1. Download the word list (CSV)",
+  "vocab.open": "2. Open Büffel",
+  "vocab.howto": "In Büffel: choose Import and pick the file you downloaded."
 }

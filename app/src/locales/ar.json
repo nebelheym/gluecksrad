@@ -301,6 +301,7 @@
   "sync.status.done": "تمت المزامنة: {time}",
   "sync.status.waiting": "تم الربط، بانتظار المزامنة",
   "sync.status.needsTap": "اضغط «زامن الآن» لتسجيل الدخول إلى Google.",
+  "sync.popupHint": "يبقى تسجيل الدخول إلى Google ساعة واحدة. لكي يتجدد بعدها دون ضغط، اسمح بالنوافذ المنبثقة لهذا الموقع في إعدادات المتصفح.",
   "sync.status.offline": "لا يوجد اتصال. ستتم المزامنة عند عودة الاتصال.",
   "sync.status.error": "لم تنجح المزامنة. حاول مرة أخرى لاحقًا.",
   "sync.status.denied": "لم يمنح Google الوصول إلى Drive. حاول مرة أخرى واسمح بالوصول.",
@@ -414,5 +415,10 @@
   "lsn.type.gap_free": "اكتب الصيغة",
   "lsn.type.transform": "أعد صياغة الجملة",
   "lsn.type.match": "صِل الأزواج",
-  "lsn.type.build": "كوّن الجملة"
+  "lsn.type.build": "كوّن الجملة",
+  "vocab.button": "تعلّم الكلمات في Büffel",
+  "vocab.count": "{n} كلمة لهذا الدرس",
+  "vocab.download": "1. نزّل قائمة الكلمات (CSV)",
+  "vocab.open": "2. افتح Büffel",
+  "vocab.howto": "في Büffel: اختر «استيراد» ثم الملف الذي نزّلته."
 }

@@ -10,7 +10,7 @@
 - Промежуточный тест после каждых трёх уроков, в конце тома пробный экзамен. B1.2, урок 12 — подготовка к DTZ, без новой грамматики.
 - Для наборов Üben: набор относится к одному уроку и берёт грамматику **не дальше этого урока**; лексику — из урока и пройденного.
 
-Типы заданий в таблицах под уроками описаны в `task-types.md`; для A2.2 они ещё не собраны.
+Типы заданий в таблицах под уроками описаны в `task-types.md`.
 
 «GA» — номера разделов «Grammatik aktiv». Соответствие подобрано по названиям разделов, содержимое разделов построчно не сверялось.
 
@@ -90,6 +90,17 @@
 | 10 | Здоровье и забота о себе | Possessivpronomen im Akkusativ; Nebensätze mit damit; Verben mit Dativ | здоровье и профилактика, методы лечения и домашние средства, питание, медицинская страховая касса | понимать информацию о способах лечения, просить совета и консультировать по вопросам питания и домашних средств, общаться с медицинской страховой кассой, понимать указания и реагировать на них | 18, 74, 22 |
 | 11 | Банк и банковские услуги | Relativpronomen im Nominativ, Akkusativ und Dativ; Satzverbindung mit Relativpronomen; Indirekte Fragen mit was, wie, wo; Passiv Präsens | банковские услуги и операции, банкомат, информационные брошюры, символы удачи | узнавать об услугах банков, извлекать важную информацию из брошюр, рассказывать о символах удачи и сравнивать их со своей страной | 70, 71, 67, 57 |
 | 12 | Свободное время и развлечения | Indefinitpronomen einer und welche; Reflexive Verben; Wiederholung: Adjektivdeklination im Akkusativ; Konjunktionen deshalb und trotzdem | свободное время и досуг, хобби и увлечения, мероприятия и события, совместный отдых с друзьями | понимать анонсы мероприятий, рассказывать о возможностях досуга и хобби, планировать совместные занятия | 29, 79, 41 (einer / welche в GA нет) |
+
+### A2.2: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 7 | fragen_frei_beantworten 7, zuordnung 7, multiple_choice 6, luecke_frei 5, wortschatz_sammeln_ordnen 5 |
+| 8 | umformen 8, tabelle_notizen_ergaenzen 5, satzbau_reihenfolge_woerter 5, multiple_choice 3, luecke_mit_vorgaben 3 |
+| 9 | luecke_mit_vorgaben 11, fragen_frei_beantworten 8, freies_schreiben 4, zuordnung 3, richtig_falsch 3 |
+| 10 | zuordnung 7, luecke_mit_vorgaben 5, fragen_frei_beantworten 4, multiple_choice 4, freies_schreiben 3 |
+| 11 | luecke_mit_vorgaben 10, umformen 9, zuordnung 4, fragen_frei_beantworten 3, dialog_nach_muster 3 |
+| 12 | luecke_frei 6, zuordnung 5, luecke_mit_vorgaben 5, fragen_frei_beantworten 4, tabelle_notizen_ergaenzen 4 |
 
 ## B1.1 (`b1-1`)
 

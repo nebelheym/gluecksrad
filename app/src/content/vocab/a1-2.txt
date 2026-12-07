@@ -1,0 +1,117 @@
+# l7
+der Bus | Busse | автобус | bus
+die U-Bahn | U-Bahnen | метро | underground
+der Zug | Züge | поезд | train
+die Straßenbahn | Straßenbahnen | трамвай | tram
+der Bahnhof | Bahnhöfe | вокзал | station
+die Haltestelle | Haltestellen | остановка | stop
+die Fahrkarte | Fahrkarten | билет | ticket
+der Fahrplan | Fahrpläne | расписание | timetable
+das Gleis | Gleise | путь, платформа | platform, track
+fahren | | ехать | to go, to drive
+nehmen | | брать; ехать (на транспорте) | to take
+abfahren | | отправляться | to depart
+ankommen | | прибывать | to arrive
+umsteigen | | пересаживаться | to change (trains)
+geradeaus | | прямо | straight on
+links | | налево | left
+rechts | | направо | right
+die Kreuzung | Kreuzungen | перекрёсток | crossing
+# l8
+der Beruf | Berufe | профессия | profession
+die Arbeit | Arbeiten | работа | work
+der Arzt | Ärzte | врач | doctor
+der Fahrer | Fahrer | водитель | driver
+der Koch | Köche | повар | cook
+der Verkäufer | Verkäufer | продавец | shop assistant
+die Stelle | Stellen | должность, вакансия | job, position
+die Bewerbung | Bewerbungen | заявка, резюме | application
+der Chef | Chefs | начальник | boss
+der Kollege | Kollegen | коллега | colleague
+die Firma | Firmen | фирма | company
+die Erfahrung | Erfahrungen | опыт | experience
+anfangen | | начинать | to begin
+können | | мочь, уметь | can
+müssen | | быть должным | must
+Vollzeit | | полный рабочий день | full-time
+Teilzeit | | неполный рабочий день | part-time
+der Lohn | Löhne | зарплата | wages
+# l9
+der Kopf | Köpfe | голова | head
+der Bauch | Bäuche | живот | stomach
+der Rücken | Rücken | спина | back
+der Hals | Hälse | горло, шея | throat, neck
+das Auge | Augen | глаз | eye
+die Hand | Hände | рука, кисть | hand
+das Bein | Beine | нога | leg
+der Zahn | Zähne | зуб | tooth
+die Schmerzen | pl | боль | pain
+das Fieber | - | температура | fever
+der Husten | - | кашель | cough
+die Erkältung | Erkältungen | простуда | cold
+krank | | больной | ill
+gesund | | здоровый | healthy
+der Termin | Termine | приём, назначенное время | appointment
+das Rezept | Rezepte | рецепт | prescription
+die Tablette | Tabletten | таблетка | tablet
+die Apotheke | Apotheken | аптека | pharmacy
+sich ausruhen | | отдыхать | to rest
+# l10
+die Reise | Reisen | поездка | trip
+der Urlaub | Urlaube | отпуск | holiday
+das Wochenende | Wochenenden | выходные | weekend
+gestern | | вчера | yesterday
+letzte Woche | | на прошлой неделе | last week
+besuchen | | навещать, посещать | to visit
+reisen | | путешествовать | to travel
+bleiben | | оставаться | to stay
+sehen | | видеть | to see
+machen | | делать | to do, to make
+das Hotel | Hotels | отель | hotel
+der Strand | Strände | пляж | beach
+das Meer | Meere | море | sea
+das Foto | Fotos | фото | photo
+das Geschenk | Geschenke | подарок | present
+die Heimat | - | родина | home country
+geboren | | рождённый | born
+# l11
+die Kleidung | - | одежда | clothes
+die Hose | Hosen | брюки | trousers
+das Hemd | Hemden | рубашка | shirt
+das Kleid | Kleider | платье | dress
+die Jacke | Jacken | куртка | jacket
+der Schuh | Schuhe | ботинок, туфля | shoe
+die Größe | Größen | размер | size
+die Farbe | Farben | цвет | colour
+rot | | красный | red
+blau | | синий, голубой | blue
+schwarz | | чёрный | black
+weiß | | белый | white
+passen | | подходить (по размеру) | to fit
+anprobieren | | примерять | to try on
+gefallen | | нравиться | to like
+günstig | | выгодный, недорогой | cheap, good value
+bestellen | | заказывать | to order
+umtauschen | | обменивать | to exchange
+die Rechnung | Rechnungen | счёт, чек | bill
+# l12
+das Wetter | - | погода | weather
+die Sonne | - | солнце | sun
+der Regen | - | дождь | rain
+der Schnee | - | снег | snow
+der Wind | Winde | ветер | wind
+warm | | тёплый | warm
+kalt | | холодный | cold
+der Frühling | - | весна | spring
+der Sommer | Sommer | лето | summer
+der Herbst | - | осень | autumn
+der Winter | Winter | зима | winter
+der Geburtstag | Geburtstage | день рождения | birthday
+das Fest | Feste | праздник | celebration
+Weihnachten | | Рождество | Christmas
+die Party | Partys | вечеринка | party
+die Einladung | Einladungen | приглашение | invitation
+einladen | | приглашать | to invite
+feiern | | праздновать | to celebrate
+wollen | | хотеть | to want
+das Datum | Daten | дата | date

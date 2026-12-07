@@ -301,6 +301,7 @@
   "sync.status.done": "Sincronizado: {time}",
   "sync.status.waiting": "Conectado, esperando sincronización",
   "sync.status.needsTap": "Toca «Sincronizar ahora» para iniciar sesión en Google.",
+  "sync.popupHint": "El inicio de sesión de Google dura una hora. Para que se renueve después sin tocar, permite las ventanas emergentes para este sitio en los ajustes del navegador.",
   "sync.status.offline": "Sin conexión. Se sincronizará cuando vuelva la red.",
   "sync.status.error": "No se pudo sincronizar. Inténtalo más tarde.",
   "sync.status.denied": "Google no dio acceso a Drive. Inténtalo de nuevo y permite el acceso.",
@@ -414,5 +415,10 @@
   "lsn.type.gap_free": "Escribe la forma",
   "lsn.type.transform": "Transforma la frase",
   "lsn.type.match": "Relaciona",
-  "lsn.type.build": "Ordena la frase"
+  "lsn.type.build": "Ordena la frase",
+  "vocab.button": "Aprender las palabras en Büffel",
+  "vocab.count": "{n} palabras de esta lección",
+  "vocab.download": "1. Descargar la lista de palabras (CSV)",
+  "vocab.open": "2. Abrir Büffel",
+  "vocab.howto": "En Büffel: elige Importar y selecciona el archivo descargado."
 }
