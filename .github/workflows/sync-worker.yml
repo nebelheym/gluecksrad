@@ -1,0 +1,45 @@
+name: Sync worker
+
+# Cloudflare Worker flinki-sync (sync-worker/, docs/spec/sync.md SYNC-06).
+# Tests on every PR that touches it; deploy on push to main. Secrets: CLOUDFLARE_API_TOKEN,
+# CLOUDFLARE_ACCOUNT_ID, GOOGLE_CLIENT_SECRET (the last one is uploaded to the Worker, never to the site).
+on:
+  push:
+    branches: [main]
+    paths: ['sync-worker/**', '.github/workflows/sync-worker.yml']
+  pull_request:
+    paths: ['sync-worker/**', '.github/workflows/sync-worker.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sync-worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: sync-worker/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deploy
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$GOOGLE_CLIENT_SECRET" ]; then
+            echo "::warning::Secrets are missing: the worker is not deployed"
+            exit 0
+          fi
+          npx wrangler deploy
+          printf '%s' "$GOOGLE_CLIENT_SECRET" | npx wrangler secret put GOOGLE_CLIENT_SECRET
