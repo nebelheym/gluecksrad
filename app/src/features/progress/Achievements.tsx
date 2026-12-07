@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { db } from '../questions/db';
-import { type Achievement, type AchievementId, newlyDone } from './achievements';
+import { type Achievement, type AchievementId, newlyDone } from './achievementRules';
 import { achievementsOf } from './useAchievements';
 
 const ICON: Record<AchievementId, string> = {
