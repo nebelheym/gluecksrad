@@ -1,6 +1,8 @@
 /**
- * Google sign-in in the browser (Google Identity Services, token model), SYNC-02.
- * Only an access token for `drive.appdata` (1 hour). No email, no profile, no refresh token, no server.
+ * Google sign-in in the browser (Google Identity Services), SYNC-02 and SYNC-06.
+ * With the Worker `flinki-sync` (VITE_SYNC_URL): one sign-in, then new 1-hour tokens come from the Worker
+ * without any Google window; the device keeps only an encrypted `grant` that is useless without the Worker.
+ * Without it: token model, a short Google window once an hour. Always only `drive.appdata`, no email, no profile.
  */
 export const SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const GIS_SRC = 'https://accounts.google.com/gsi/client';
@@ -9,6 +11,10 @@ const GIS_SRC = 'https://accounts.google.com/gsi/client';
 export const CLIENT_ID: string =
   import.meta.env.VITE_GOOGLE_CLIENT_ID ??
   '780846233679-blod0r5qg3rqf9me5mldcs6bbh2sk6un.apps.googleusercontent.com';
+
+/** Worker flinki-sync (not a secret). Empty = token model only. */
+export const SYNC_URL: string = import.meta.env.VITE_SYNC_URL ?? '';
+export const GRANT_KEY = 'startklar_sync_grant';
 
 interface TokenResponse {
   access_token?: string;
@@ -27,6 +33,13 @@ interface Gis {
         callback: (r: TokenResponse) => void;
         error_callback?: (e: { type?: string }) => void;
       }): TokenClient;
+      initCodeClient(c: {
+        client_id: string;
+        scope: string;
+        ux_mode: 'popup';
+        callback: (r: { code?: string; scope?: string; error?: string }) => void;
+        error_callback?: (e: { type?: string }) => void;
+      }): { requestCode(): void };
       hasGrantedAllScopes(r: TokenResponse, scope: string): boolean;
       revoke(token: string, done?: () => void): void;
     };
@@ -108,6 +121,7 @@ export const dropToken = () => {
  * Without a tap Chrome usually blocks the Google window: then TokenError('blocked').
  */
 export async function requestToken(consent = false): Promise<string> {
+  if (SYNC_URL) return getGrant() ? refreshWithGrant() : signInWithGrant();
   const gis = await loadGis();
   return new Promise<string>((resolve, reject) => {
     const client = gis.accounts.oauth2.initTokenClient({
@@ -129,8 +143,100 @@ export async function requestToken(consent = false): Promise<string> {
   });
 }
 
+const getGrant = () => {
+  try {
+    return localStorage.getItem(GRANT_KEY) ?? '';
+  } catch {
+    return '';
+  }
+};
+const setGrant = (g: string) => {
+  try {
+    if (g) localStorage.setItem(GRANT_KEY, g);
+    else localStorage.removeItem(GRANT_KEY);
+  } catch {
+    // storage blocked: the sign-in lasts only this hour
+  }
+};
+export const hasGrant = () => !!getGrant();
+
+function setToken(t: string, expiresIn: number | undefined) {
+  token = t;
+  expires = Date.now() + (expiresIn ?? 3600) * 1000;
+  persist();
+  return token;
+}
+
+class NeedsConsent extends Error {}
+
+async function callWorker(path: string, body: object): Promise<Record<string, unknown>> {
+  let res: Response;
+  try {
+    res = await fetch(`${SYNC_URL}${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+  } catch {
+    throw new TokenError('offline');
+  }
+  const data = (await res.json().catch(() => ({}))) as Record<string, unknown>;
+  if (res.status === 401) {
+    // the access was withdrawn at Google (or the grant is not ours): sign in again
+    setGrant('');
+    throw new TokenError('denied');
+  }
+  if (res.status === 409) throw new NeedsConsent();
+  if (!res.ok)
+    throw new TokenError(res.status === 400 && data.error === 'scope' ? 'scope' : 'other');
+  return data;
+}
+
+/** SYNC-06: a new 1-hour token from the Worker, no Google window, no tap. */
+async function refreshWithGrant(): Promise<string> {
+  const r = await callWorker('/refresh', { grant: getGrant() });
+  if (typeof r.access_token !== 'string') throw new TokenError('other');
+  return setToken(r.access_token, r.expires_in as number | undefined);
+}
+
+/** SYNC-06: the one sign-in: Google window with consent, the code goes to the Worker, the grant stays here. */
+async function signInWithGrant(retry = true): Promise<string> {
+  const gis = await loadGis();
+  const code = await new Promise<string>((resolve, reject) => {
+    gis.accounts.oauth2
+      .initCodeClient({
+        client_id: CLIENT_ID,
+        scope: SCOPE,
+        ux_mode: 'popup',
+        callback: (r) => (r.code && !r.error ? resolve(r.code) : reject(new TokenError('denied'))),
+        error_callback: (e) =>
+          reject(new TokenError(e?.type === 'popup_failed_to_open' ? 'blocked' : 'denied')),
+      })
+      .requestCode();
+  });
+  let r: Record<string, unknown>;
+  try {
+    r = await callWorker('/exchange', { code });
+  } catch (e) {
+    // access granted earlier without a refresh token: the Worker withdrew it, ask once more with consent
+    if (e instanceof NeedsConsent && retry) return signInWithGrant(false);
+    throw e instanceof NeedsConsent ? new TokenError('other') : e;
+  }
+  if (typeof r.access_token !== 'string' || typeof r.grant !== 'string')
+    throw new TokenError('other');
+  setGrant(r.grant);
+  return setToken(r.access_token, r.expires_in as number | undefined);
+}
+
 /** Withdraws Flinki's access to the Drive (disconnect). */
 export async function revoke(): Promise<void> {
+  const grant = getGrant();
+  setGrant('');
+  if (SYNC_URL && grant) {
+    dropToken();
+    await callWorker('/revoke', { grant }).catch(() => undefined);
+    return;
+  }
   const t = token;
   dropToken();
   if (!t || !window.google) return;
