@@ -23,8 +23,8 @@ import {
   LANGS,
 } from './pipeline.ts';
 
-const GENERATOR = process.env.GEMINI_GENERATOR ?? 'gemini-4-neon-xhigh';
-const CHECKER = process.env.GEMINI_CHECKER ?? 'gemini-4-carbon-high';
+const GENERATOR = process.env.GEMINI_GENERATOR ?? 'gemini-4-neon-high';
+const CHECKER = process.env.GEMINI_CHECKER ?? 'gemini-4-carbon-medium';
 /** How many more candidates than needed we ask for, to survive rejection. */
 const SPARE = 1.4;
 const ROUNDS = 3;
