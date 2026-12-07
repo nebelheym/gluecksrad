@@ -374,5 +374,8 @@
   "levels.exam": "Экзамен DTZ (A2/B1)",
   "levels.provisional": "список тем предварительный",
   "levels.other": "Другие упражнения",
-  "levels.lesson": "Урок {n}"
+  "levels.lesson": "Урок {n}",
+  "update.available": "Доступна новая версия",
+  "update.reload": "Обновить",
+  "update.dismiss": "Закрыть"
 }

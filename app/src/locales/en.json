@@ -374,5 +374,8 @@
   "levels.exam": "DTZ exam (A2/B1)",
   "levels.provisional": "topic list is provisional",
   "levels.other": "More exercises",
-  "levels.lesson": "Lesson {n}"
+  "levels.lesson": "Lesson {n}",
+  "update.available": "A new version is available",
+  "update.reload": "Update",
+  "update.dismiss": "Close"
 }

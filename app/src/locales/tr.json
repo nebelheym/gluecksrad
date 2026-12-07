@@ -374,5 +374,8 @@
   "levels.exam": "DTZ sınavı (A2/B1)",
   "levels.provisional": "konu listesi geçici",
   "levels.other": "Diğer alıştırmalar",
-  "levels.lesson": "Ders {n}"
+  "levels.lesson": "Ders {n}",
+  "update.available": "Yeni sürüm mevcut",
+  "update.reload": "Güncelle",
+  "update.dismiss": "Kapat"
 }

@@ -374,5 +374,8 @@
   "levels.exam": "امتحان DTZ ‏(A2/B1)",
   "levels.provisional": "قائمة المواضيع مؤقتة",
   "levels.other": "تمارين أخرى",
-  "levels.lesson": "الدرس {n}"
+  "levels.lesson": "الدرس {n}",
+  "update.available": "يتوفر إصدار جديد",
+  "update.reload": "تحديث",
+  "update.dismiss": "إغلاق"
 }
