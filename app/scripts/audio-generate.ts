@@ -1,10 +1,10 @@
 // LH-04: `npm run audio:generate` — transcripts -> TTS -> genre processing + background -> mono MP3 in public/audio/hoeren.
-// Engines: `google` (Google Cloud Text-to-Speech, needs GOOGLE_TTS_API_KEY — the key lives only in the environment /
-// GitHub secret, never in the repo) or `piper` (offline fallback, python3 + `piper-tts`). Default: google if the key
+// Engines: `gemini` (Gemini TTS via a Google AI Studio key, needs GEMINI_API_KEY — the key lives only in the environment /
+// GitHub secret, never in the repo) or `piper` (offline fallback, python3 + `piper-tts`). Default: gemini if the key
 // is set, otherwise piper. Always needs ffmpeg. NOT part of the normal build (see .github/workflows/audio.yml).
 // Only tracks whose text/voices/params changed are regenerated (hash kept in manifest.json).
 // Flags: --force (regenerate all), --fake (silent placeholder audio, only to test plumbing; never commit),
-//        --engine=google|piper.
+//        --engine=gemini|piper.
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
@@ -28,10 +28,12 @@ const modelDir = process.env.PIPER_DATA_DIR ?? join(homedir(), '.cache/startklar
 const force = process.argv.includes('--force');
 const fake = process.argv.includes('--fake');
 const engineArg = process.argv.find((a) => a.startsWith('--engine='))?.slice(9);
-const apiKey = process.env.GOOGLE_TTS_API_KEY;
-const engine: 'google' | 'piper' =
-  engineArg === 'google' || engineArg === 'piper' ? engineArg : apiKey ? 'google' : 'piper';
-if (engine === 'google' && !apiKey && !fake) throw new Error('GOOGLE_TTS_API_KEY is not set');
+const apiKey = process.env.GEMINI_API_KEY;
+const ttsModel = process.env.GEMINI_TTS_MODEL ?? 'gemini-2.5-flash-preview-tts';
+const cacheDir = process.env.AUDIO_CACHE_DIR ?? join(tmpdir(), 'startklar-tts-cache');
+const engine: 'gemini' | 'piper' =
+  engineArg === 'gemini' || engineArg === 'piper' ? engineArg : apiKey ? 'gemini' : 'piper';
+if (engine === 'gemini' && !apiKey && !fake) throw new Error('GEMINI_API_KEY is not set');
 const ambienceDir = join(root, 'audio-assets/ambience');
 
 // Voice -> Piper model and extra processing. `thorsten2` is Thorsten with a higher pitch and a slightly different speed.
@@ -62,7 +64,7 @@ function hashOf(track: Track): string {
     PARAMS_VERSION,
     engine,
     track.lines.map((l) => [l.text, track.speakers[l.who]?.voice]),
-    engine === 'google' ? CLOUD_VOICES : MODELS,
+    engine === 'gemini' ? CLOUD_VOICES : MODELS,
     genre,
     track.genre ? GENRES[genre] : null,
     amb,
@@ -77,21 +79,74 @@ function ensureModel(model: string) {
   run('python3', ['-m', 'piper.download_voices', model, '--download-dir', modelDir]);
 }
 
-/** Google Cloud TTS (REST, API key in the header). Returns 24 kHz mono LINEAR16 -> wav. */
-async function synthGoogle(text: string, voice: Voice, wav: string) {
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** Gemini TTS (generateContent, API key in the header). One line per call; result is cached by text+voice+model,
+ * so an interrupted run (free-tier rate limits!) continues where it stopped. Output: 24 kHz mono s16le PCM -> wav. */
+async function synthGemini(text: string, voice: Voice, wav: string) {
   const v = CLOUD_VOICES[voice];
-  const res = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'X-Goog-Api-Key': apiKey ?? '' },
-    body: JSON.stringify({
-      input: { text },
-      voice: { languageCode: 'de-DE', name: v.name },
-      audioConfig: { audioEncoding: 'LINEAR16', sampleRateHertz: 24000, speakingRate: v.rate },
-    }),
-  });
-  if (!res.ok) throw new Error(`Google TTS ${res.status}: ${(await res.text()).slice(0, 300)}`);
-  const { audioContent } = (await res.json()) as { audioContent: string };
-  writeFileSync(wav, Buffer.from(audioContent, 'base64'));
+  const key = createHash('sha256')
+    .update(JSON.stringify([ttsModel, v, text]))
+    .digest('hex')
+    .slice(0, 24);
+  mkdirSync(cacheDir, { recursive: true });
+  const cached = join(cacheDir, `${key}.wav`);
+  if (existsSync(cached)) return void writeFileSync(wav, readFileSync(cached));
+  const prompt = `Sprich auf Deutsch wie ${v.style}. Lies nur den Text nach dem Doppelpunkt vor: ${text}`;
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${ttsModel}:generateContent`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey ?? '' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            responseModalities: ['AUDIO'],
+            speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: v.name } } },
+          },
+        }),
+      },
+    );
+    if (res.status === 429 || res.status >= 500) {
+      if (attempt >= 8) throw new Error(`Gemini TTS ${res.status} after ${attempt} attempts`);
+      const wait = Math.min(65000, 8000 * attempt);
+      console.warn(`    Gemini ${res.status}, повтор через ${wait / 1000} с`);
+      await sleep(wait);
+      continue;
+    }
+    if (!res.ok) throw new Error(`Gemini TTS ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    const json = (await res.json()) as {
+      candidates?: { content?: { parts?: { inlineData?: { data?: string } }[] } }[];
+    };
+    const b64 = json.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData
+      ?.data;
+    if (!b64) {
+      if (attempt >= 3) throw new Error('Gemini TTS: ответ без аудио');
+      await sleep(3000);
+      continue;
+    }
+    const pcm = join(tmpdir(), `startklar-${key}.pcm`);
+    writeFileSync(pcm, Buffer.from(b64, 'base64'));
+    run('ffmpeg', [
+      '-y',
+      '-loglevel',
+      'error',
+      '-f',
+      's16le',
+      '-ar',
+      '24000',
+      '-ac',
+      '1',
+      '-i',
+      pcm,
+      cached,
+    ]);
+    rmSync(pcm);
+    writeFileSync(wav, readFileSync(cached));
+    await sleep(Number(process.env.GEMINI_TTS_DELAY_MS ?? 0));
+    return;
+  }
 }
 
 function synth(text: string, voice: Voice, wav: string) {
@@ -195,7 +250,7 @@ async function buildTrack(track: Track) {
   for (const [i, line] of track.lines.entries()) {
     const wav = join(tmp, `${String(i).padStart(3, '0')}.wav`);
     const voice = track.speakers[line.who]?.voice ?? 'thorsten';
-    if (engine === 'google' && !fake) await synthGoogle(line.text, voice, wav);
+    if (engine === 'gemini' && !fake) await synthGemini(line.text, voice, wav);
     else synth(line.text, voice, wav);
     add(wav);
     if (i < track.lines.length - 1) {

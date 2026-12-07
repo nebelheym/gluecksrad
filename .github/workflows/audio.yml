@@ -10,10 +10,10 @@ on:
         type: boolean
         default: false
       engine:
-        description: 'TTS engine (google needs the GOOGLE_TTS_API_KEY secret)'
+        description: 'TTS engine (gemini needs the GEMINI_API_KEY secret)'
         type: choice
-        options: [google, piper]
-        default: google
+        options: [gemini, piper]
+        default: gemini
 permissions:
   contents: write
 jobs:
@@ -30,12 +30,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .tts-cache
+          key: tts-cache-${{ github.run_id }}
+          restore-keys: tts-cache-
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install piper-tts
         if: ${{ inputs.engine == 'piper' }}
       - run: node scripts/audio-generate.ts --engine=${{ inputs.engine }} ${{ inputs.force && '--force' || '' }}
         env:
-          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_DELAY_MS: '20000'
+          AUDIO_CACHE_DIR: ${{ github.workspace }}/.tts-cache
       - uses: actions/upload-artifact@v4
         with:
           name: hoeren-audio

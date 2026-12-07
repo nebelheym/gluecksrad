@@ -1,28 +1,35 @@
 // LH-04: voice profiles, genres and sound processing for `audio-generate.ts`.
-// Cloud voices are Google Cloud Text-to-Speech (de-DE). Names are config, not content: check them against
-// https://cloud.google.com/text-to-speech/docs/list-voices-and-types and change here if Google renames a voice.
+// Cloud voices are Gemini TTS (Google AI Studio API key, free tier; German is detected from the text).
+// Names are config, not content: the 30 prebuilt voice names are listed at
+// https://ai.google.dev/gemini-api/docs/speech-generation. Change here if a voice sounds wrong.
 import type { Genre, Voice } from '../src/content/hoeren/types.ts';
 
 export interface CloudVoice {
-  /** Google voice name, e.g. de-DE-Chirp3-HD-Aoede */
+  /** Gemini prebuilt voice name */
   name: string;
-  /** 1 = normal; <1 slower. Chirp 3 HD ignores pitch and SSML, so only the rate is used */
-  rate: number;
+  /** natural-language delivery hint put before the text ("Sprich ..."), keeps age/pace consistent between lines */
+  style: string;
 }
 
 export const CLOUD_VOICES: Record<Voice, CloudVoice> = {
-  'm-young': { name: 'de-DE-Chirp3-HD-Puck', rate: 1.0 },
-  'm-adult': { name: 'de-DE-Chirp3-HD-Charon', rate: 0.97 },
-  'm-senior': { name: 'de-DE-Chirp3-HD-Orus', rate: 0.88 },
-  'f-young': { name: 'de-DE-Chirp3-HD-Leda', rate: 1.0 },
-  'f-adult': { name: 'de-DE-Chirp3-HD-Aoede', rate: 0.97 },
-  'f-senior': { name: 'de-DE-Chirp3-HD-Vindemiatrix', rate: 0.88 },
-  'announcer-m': { name: 'de-DE-Chirp3-HD-Fenrir', rate: 0.9 },
-  'announcer-f': { name: 'de-DE-Chirp3-HD-Kore', rate: 0.9 },
-  // legacy names: closest cloud voice, so old transcripts still work with --engine google
-  thorsten: { name: 'de-DE-Chirp3-HD-Charon', rate: 0.97 },
-  thorsten2: { name: 'de-DE-Chirp3-HD-Puck', rate: 1.0 },
-  kerstin: { name: 'de-DE-Chirp3-HD-Aoede', rate: 0.97 },
+  'm-young': { name: 'Puck', style: 'ein junger Mann, locker und klar' },
+  'm-adult': { name: 'Orus', style: 'ein Mann mittleren Alters, ruhig und deutlich' },
+  'm-senior': { name: 'Rasalgethi', style: 'ein älterer Mann, etwas langsamer' },
+  'f-young': { name: 'Leda', style: 'eine junge Frau, freundlich und klar' },
+  'f-adult': { name: 'Aoede', style: 'eine Frau mittleren Alters, ruhig und deutlich' },
+  'f-senior': { name: 'Gacrux', style: 'eine ältere Frau, etwas langsamer' },
+  'announcer-m': {
+    name: 'Fenrir',
+    style: 'ein Sprecher bei einer Durchsage, sachlich, langsam und sehr deutlich',
+  },
+  'announcer-f': {
+    name: 'Kore',
+    style: 'eine Sprecherin bei einer Durchsage, sachlich, langsam und sehr deutlich',
+  },
+  // legacy names: closest cloud voice, so old transcripts still work with --engine=gemini
+  thorsten: { name: 'Orus', style: 'ein Mann mittleren Alters, ruhig und deutlich' },
+  thorsten2: { name: 'Puck', style: 'ein junger Mann, locker und klar' },
+  kerstin: { name: 'Aoede', style: 'eine Frau mittleren Alters, ruhig und deutlich' },
 };
 
 /** Piper fallback for the new profiles (offline, 0 EUR). */
