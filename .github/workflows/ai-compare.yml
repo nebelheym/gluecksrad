@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: ['worker/compare/**', 'worker/src/prompt.mjs', '.github/workflows/ai-compare.yml']
+    paths: ['worker/compare/**', 'worker/src/prompt-check.ts', '.github/workflows/ai-compare.yml']
 permissions:
   contents: write
 concurrency:
@@ -20,12 +20,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: node worker/compare/run.mjs
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          MODELS: '@cf/google/gemma-4-26b-a4b-it,@cf/zai-org/glm-4.7-flash,@cf/qwen/qwen3.8-27b'
+          MODELS: '@cf/mistralai/mistral-small-3.1-24b-instruct'
       - name: Push result to branch ai-compare-output
         if: ${{ always() }}
         run: |

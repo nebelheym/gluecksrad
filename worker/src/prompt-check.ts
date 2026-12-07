@@ -1,9 +1,37 @@
-// SCH-03: prompt and JSON schema for the DTZ Schreiben check.
-// Shared by the Worker and by compare/run.mjs. Criteria: Prüfungshandbuch DTZ §4.3 (R9: exact descriptors pending).
+// SCH-03: prompt and JSON schema for the DTZ Schreiben check (shared with compare/run.mjs).
+// Criteria: Prüfungshandbuch DTZ §4.3; exact A2/B1 descriptors are open question R9.
 
-export const LANG_NAMES = { de: 'Deutsch (einfach, A2)', en: 'English', ru: 'русский', tr: 'Türkçe', ar: 'العربية', es: 'español' };
+export type Level = 'below-a2' | 'a2' | 'b1';
+export const CHECK_KEYS = ['aufgabenerfuellung', 'kommunikation', 'korrektheit', 'wortschatz'] as const;
+export type CheckKey = (typeof CHECK_KEYS)[number];
 
-export const SCHEMA = {
+export interface CheckTask {
+  register: 'halbformell' | 'formell' | 'informell';
+  recipient: string;
+  situation: string;
+  leitpunkte: string[];
+}
+
+export interface CheckAnalysis {
+  leitpunkte: { point: string; status: 'yes' | 'partly' | 'no'; comment: string }[];
+  criteria: Record<CheckKey, { level: Level; comment: string }>;
+  errors: { original: string; correction: string; explanation: string }[];
+  tip: string;
+  overall: Level;
+}
+
+const LANG_NAMES: Record<string, string> = {
+  de: 'Deutsch (einfach, A2)',
+  en: 'English',
+  ru: 'русский',
+  tr: 'Türkçe',
+  ar: 'العربية',
+  es: 'español',
+};
+
+const LEVEL_ENUM = ['unter A2', 'A2', 'B1'];
+
+export const CHECK_SCHEMA = {
   type: 'object',
   additionalProperties: false,
   required: ['leitpunkte', 'criteria', 'errors', 'tip'],
@@ -24,15 +52,15 @@ export const SCHEMA = {
     criteria: {
       type: 'object',
       additionalProperties: false,
-      required: ['aufgabenerfuellung', 'kommunikation', 'korrektheit', 'wortschatz'],
+      required: [...CHECK_KEYS],
       properties: Object.fromEntries(
-        ['aufgabenerfuellung', 'kommunikation', 'korrektheit', 'wortschatz'].map((k) => [
+        CHECK_KEYS.map((k) => [
           k,
           {
             type: 'object',
             additionalProperties: false,
             required: ['level', 'comment'],
-            properties: { level: { type: 'string', enum: ['unter A2', 'A2', 'B1'] }, comment: { type: 'string' } },
+            properties: { level: { type: 'string', enum: LEVEL_ENUM }, comment: { type: 'string' } },
           },
         ]),
       ),
@@ -44,14 +72,18 @@ export const SCHEMA = {
         type: 'object',
         additionalProperties: false,
         required: ['original', 'correction', 'explanation'],
-        properties: { original: { type: 'string' }, correction: { type: 'string' }, explanation: { type: 'string' } },
+        properties: {
+          original: { type: 'string' },
+          correction: { type: 'string' },
+          explanation: { type: 'string' },
+        },
       },
     },
     tip: { type: 'string' },
   },
 };
 
-export function systemPrompt(lang) {
+export function systemPrompt(lang: string): string {
   const out = LANG_NAMES[lang] ?? LANG_NAMES.en;
   return `Du bist eine erfahrene, freundliche Prüferin für den Deutsch-Test für Zuwanderer (DTZ, Niveau A2/B1), Teil Schreiben.
 Du bewertest einen kurzen Brief oder eine E-Mail eines Lernenden. Die Bewertung ist eine Orientierung, kein offizielles Ergebnis.
@@ -66,14 +98,15 @@ Bewerte nach den vier DTZ-Kriterien, jeweils mit einem Niveau "unter A2", "A2" o
 
 Ist der Text nicht auf Deutsch, bewerte alle Kriterien mit "unter A2" und rate, auf Deutsch zu schreiben.
 Sei realistisch, nicht zu streng und nicht zu großzügig: ein gut gelöster, einfacher, aber korrekter Brief kann B1 sein; kurze Hauptsatzreihen sind eher A2.
+Lies den Text genau, bevor du sagst, dass ein Leitpunkt fehlt.
 
 Ausgabe: nur JSON nach dem Schema.
 - leitpunkte: genau vier Einträge in der Reihenfolge der Aufgabe; "point" = Leitpunkt wörtlich aus der Aufgabe.
-- errors: höchstens 8 wichtigste Fehler; "original" = Fragment wörtlich aus dem Text, "correction" = korrigiertes Fragment auf Deutsch.
+- errors: höchstens 8 wichtigste Fehler; "original" = Fragment wörtlich aus dem Text, "correction" = korrigiertes Fragment auf Deutsch; "explanation" nennt die Regel (z. B. Dativ nach "in", Verb auf Position 2).
 - Alle Felder "comment", "explanation" und "tip" schreibst du auf ${out}, kurz und einfach (je 1–2 Sätze). Deutsche Wörter und Beispiele bleiben auf Deutsch.`;
 }
 
-export function userPrompt(task, text) {
+export function userPrompt(task: CheckTask, text: string): string {
   return `AUFGABE (${task.register}, an: ${task.recipient})
 ${task.situation}
 Leitpunkte:
@@ -85,12 +118,10 @@ ${text}
 """`;
 }
 
-// DTZ rule (Prüfungshandbuch, ch. 1): B1 if B1 on the majority of criteria. Computed by code, not by the model.
-export function overallLevel(criteria) {
+/** DTZ rule (Prüfungshandbuch, ch. 1): B1 if B1 on the majority of criteria. Computed by code, not by the model (SCH-03.2). */
+export function overallLevel(criteria: Record<string, { level: Level }>): Level {
   const levels = Object.values(criteria).map((c) => c.level);
-  const b1 = levels.filter((l) => l === 'B1').length;
-  const a2plus = levels.filter((l) => l === 'A2' || l === 'B1').length;
-  if (b1 >= 3) return 'B1';
-  if (a2plus >= 3) return 'A2';
-  return 'unter A2';
+  if (levels.filter((l) => l === 'b1').length >= 3) return 'b1';
+  if (levels.filter((l) => l !== 'below-a2').length >= 3) return 'a2';
+  return 'below-a2';
 }

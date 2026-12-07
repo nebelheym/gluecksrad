@@ -11,4 +11,7 @@ export interface Env {
   NEURON_CAP?: string;
   SPEECH_MODEL?: string;
   TEXT_MODEL?: string;
+  CHECK_MODEL?: string;
+  CHECK_PER_DEVICE?: string;
+  CHECK_TOTAL?: string;
 }

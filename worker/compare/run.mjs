@@ -1,7 +1,16 @@
 // SCH-03 model comparison: runs compare/samples.json through several Workers AI models.
 // Env: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID. Output: compare/out/results.json + report.md
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { overallLevel, SCHEMA, systemPrompt, userPrompt } from '../src/prompt.mjs';
+import { CHECK_SCHEMA as SCHEMA, systemPrompt, userPrompt } from '../src/prompt-check.ts';
+
+const LV = { 'unter A2': 'below-a2', A2: 'a2', B1: 'b1' };
+const BACK = { 'below-a2': 'unter A2', a2: 'A2', b1: 'B1' };
+const overallLevel = (c) => {
+  const ls = Object.values(c).map((x) => LV[x.level] ?? 'below-a2');
+  const b1 = ls.filter((l) => l === 'b1').length;
+  const ok = ls.filter((l) => l !== 'below-a2').length;
+  return BACK[b1 >= 3 ? 'b1' : ok >= 3 ? 'a2' : 'below-a2'];
+};
 
 const { CLOUDFLARE_API_TOKEN: token, CLOUDFLARE_ACCOUNT_ID: account } = process.env;
 if (!token || !account) throw new Error('missing Cloudflare env');

@@ -30,3 +30,7 @@ SPEAK_TOTAL = "40"
 NEURON_CAP = "9000"
 SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
 TEXT_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+# Schreiben (SCH-03/04): model chosen by comparison 07.12.2026 (docs/references/schreiben-models.md)
+CHECK_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+CHECK_PER_DEVICE = "5"
+CHECK_TOTAL = "200"

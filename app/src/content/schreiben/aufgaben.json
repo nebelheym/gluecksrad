@@ -1,0 +1,130 @@
+[
+  {
+    "id": "sch-kurs-fehlen",
+    "title": "Im Kurs fehlen",
+    "register": "halbformell",
+    "recipient": "Ihre Kursleiterin, Frau Berger",
+    "situation": "Sie besuchen einen Deutschkurs. Nächste Woche können Sie nicht zum Kurs kommen. Schreiben Sie Ihrer Kursleiterin eine E-Mail.",
+    "leitpunkte": [
+      "Grund für Ihr Schreiben",
+      "Wie lange Sie fehlen",
+      "Bitte um Unterlagen",
+      "Wann Sie wieder kommen"
+    ],
+    "topic": "Kurs",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-heizung",
+    "title": "Heizung kaputt",
+    "register": "halbformell",
+    "recipient": "Ihr Vermieter, Herr Klein",
+    "situation": "In Ihrer Wohnung ist seit drei Tagen die Heizung kaputt. Schreiben Sie Ihrem Vermieter eine E-Mail.",
+    "leitpunkte": [
+      "Was ist kaputt",
+      "Seit wann",
+      "Welche Probleme Sie deshalb haben",
+      "Bitte um einen Termin für die Reparatur"
+    ],
+    "topic": "Wohnen",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-geburtstag",
+    "title": "Absage Geburtstag",
+    "register": "informell",
+    "recipient": "Ihr Freund Paul",
+    "situation": "Ihr Freund Paul hat Sie zu seinem Geburtstag am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Paul eine Nachricht.",
+    "leitpunkte": [
+      "Dank für die Einladung",
+      "Warum Sie nicht kommen können",
+      "Geschenk",
+      "Vorschlag für ein Treffen"
+    ],
+    "topic": "Freizeit",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-arzttermin",
+    "title": "Arzttermin verschieben",
+    "register": "halbformell",
+    "recipient": "Praxis Dr. Wagner",
+    "situation": "Sie haben am Donnerstag einen Termin beim Hausarzt. An diesem Tag müssen Sie arbeiten. Schreiben Sie eine E-Mail an die Praxis.",
+    "leitpunkte": [
+      "Ihr Termin",
+      "Warum Sie nicht kommen können",
+      "Neuer Termin: wann es Ihnen passt",
+      "Frage nach einem Rezept"
+    ],
+    "topic": "Gesundheit",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-kita",
+    "title": "Kind krank – Kita",
+    "register": "halbformell",
+    "recipient": "Frau Schulz, Erzieherin in der Kita",
+    "situation": "Ihr Sohn ist krank und kann diese Woche nicht in die Kita gehen. Schreiben Sie der Erzieherin eine Nachricht.",
+    "leitpunkte": [
+      "Was Ihr Kind hat",
+      "Wie lange es fehlt",
+      "Frage zum Ausflug am Freitag",
+      "Dank und Gruß an die Gruppe"
+    ],
+    "topic": "Kinder und Schule",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-paket",
+    "title": "Falsche Lieferung",
+    "register": "formell",
+    "recipient": "Kundenservice des Online-Shops „Haus & Mehr“",
+    "situation": "Sie haben im Internet einen Staubsauger bestellt. Heute ist das Paket gekommen, aber darin ist ein anderes Gerät. Schreiben Sie an den Kundenservice.",
+    "leitpunkte": [
+      "Was Sie bestellt haben",
+      "Was im Paket war",
+      "Was Sie jetzt möchten",
+      "Wie Sie das Paket zurückschicken"
+    ],
+    "topic": "Einkaufen",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-kollegin",
+    "title": "Schicht tauschen",
+    "register": "informell",
+    "recipient": "Ihre Kollegin Sandra",
+    "situation": "Sie arbeiten im Supermarkt. Am Montag haben Sie Frühschicht, aber Sie haben einen Termin beim Jobcenter. Schreiben Sie Ihrer Kollegin eine Nachricht.",
+    "leitpunkte": [
+      "Ihr Problem am Montag",
+      "Bitte um Tausch der Schicht",
+      "Welche Schicht Sie übernehmen",
+      "Dank"
+    ],
+    "topic": "Arbeit",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  },
+  {
+    "id": "sch-nachbar",
+    "title": "Party im Haus",
+    "register": "halbformell",
+    "recipient": "Ihre Nachbarn im Haus",
+    "situation": "Sie feiern am Samstagabend den Geburtstag Ihrer Tochter in Ihrer Wohnung. Schreiben Sie einen Zettel für Ihre Nachbarn.",
+    "leitpunkte": [
+      "Was Sie feiern",
+      "Wann die Feier ist",
+      "Entschuldigung für den Lärm",
+      "Einladung zu Kuchen"
+    ],
+    "topic": "Wohnen",
+    "source": "eigene Aufgabe, Claude 07.12.2026",
+    "reviewed": false
+  }
+]

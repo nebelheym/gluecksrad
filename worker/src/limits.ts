@@ -61,7 +61,7 @@ export type Gate =
   | { ok: true; remaining: number; deviceKey: string; totalKey: string; neuronKey: string }
   | { ok: false; reason: 'device' | 'total' | 'budget' };
 
-async function count(env: Env, key: string): Promise<number> {
+export async function count(env: Env, key: string): Promise<number> {
   return Number((await env.LIMITS.get(key)) ?? 0) || 0;
 }
 
@@ -80,7 +80,7 @@ export async function gate(env: Env, deviceId: string, now = new Date()): Promis
   return { ok: true, remaining: l.perDevice - used - 1, deviceKey, totalKey, neuronKey };
 }
 
-async function add(env: Env, key: string, n: number): Promise<void> {
+export async function add(env: Env, key: string, n: number): Promise<void> {
   await env.LIMITS.put(key, String(Math.max(0, (await count(env, key)) + n)), {
     expirationTtl: DAY_TTL,
   });
