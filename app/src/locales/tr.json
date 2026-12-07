@@ -362,6 +362,7 @@
   "hoeren.transcriptUnreviewed": "Transkript henüz bir kişi tarafından kontrol edilmedi.",
   "hoeren.audioUnreviewed": "Ses henüz bir kişi tarafından dinlenmedi.",
   "hoeren.loading": "Ses yükleniyor …",
+  "hoeren.newVoice": "Yeni ses (test) – lütfen dinle ve değerlendir",
   "hoeren.missing": "Ses henüz mevcut değil. Lesen yine de çalışır.",
   "hoeren.offlineMissing": "Çevrimdışısın ve ses indirilmemiş. Seti internet varken indir. Lesen her zaman çalışır.",
   "hoeren.play": "Oynat",

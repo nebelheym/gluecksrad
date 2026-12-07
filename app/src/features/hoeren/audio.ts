@@ -36,7 +36,9 @@ export interface SetStatus {
   totalBytes: number;
 }
 
-async function sizes(): Promise<Record<string, { bytes: number }>> {
+type ManifestEntry = { bytes: number; engine?: string };
+
+async function sizes(): Promise<Record<string, ManifestEntry>> {
   try {
     const r = await fetch(manifestUrl());
     if (r.ok && (r.headers.get('content-type') ?? '').includes('json')) return await r.json();
@@ -44,6 +46,11 @@ async function sizes(): Promise<Record<string, { bytes: number }>> {
     // no manifest: sizes unknown
   }
   return {};
+}
+
+/** true when the track was made with the new Gemini voices (trial audio, audioReviewed: false). */
+export async function isNewVoice(id: string): Promise<boolean> {
+  return (await sizes())[id]?.engine === 'gemini';
 }
 
 export async function setStatus(ids: string[]): Promise<SetStatus> {

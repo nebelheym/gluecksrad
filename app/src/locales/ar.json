@@ -362,6 +362,7 @@
   "hoeren.transcriptUnreviewed": "لم يراجع شخص هذا النص المكتوب بعد.",
   "hoeren.audioUnreviewed": "لم يستمع شخص إلى هذا الصوت بعد.",
   "hoeren.loading": "جارٍ تحميل الصوت …",
+  "hoeren.newVoice": "صوت جديد (تجريبي) – استمع وقيّم",
   "hoeren.missing": "الصوت غير متوفر بعد. القراءة (Lesen) تعمل مع ذلك.",
   "hoeren.offlineMissing": "أنت غير متصل بالإنترنت والصوت غير محمّل. حمّل المجموعة وأنت متصل. القراءة تعمل دائمًا.",
   "hoeren.play": "تشغيل",

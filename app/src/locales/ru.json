@@ -362,6 +362,7 @@
   "hoeren.transcriptUnreviewed": "Транскрипт ещё не проверен человеком.",
   "hoeren.audioUnreviewed": "Аудио ещё не прослушано человеком.",
   "hoeren.loading": "Загрузка аудио …",
+  "hoeren.newVoice": "Новая озвучка (тест) — послушай и оцени",
   "hoeren.missing": "Аудио пока нет. Lesen при этом работает.",
   "hoeren.offlineMissing": "Вы офлайн, а аудио не скачано. Скачайте набор, пока есть интернет. Lesen работает всегда.",
   "hoeren.play": "Слушать",
