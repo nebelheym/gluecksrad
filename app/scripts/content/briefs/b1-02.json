@@ -1,0 +1,28 @@
+{
+  "id": "b1-02",
+  "number": 2,
+  "level": "B1",
+  "slug": "wohnen-infinitiv-obwohl",
+  "title": "Wohnen: zu + Infinitiv, obwohl, Partikeln",
+  "description": "Infinitiv mit „zu“, Nebensätze mit „obwohl“ und Gradpartikeln wie ziemlich oder gar nicht. Einfach gut! B1.1, Lektion 2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! B1.1, Lektion 2",
+  "notes": "Thema der Lektion: Nachbarschaft, Wohnen und Miete (Hausordnung, Konflikte, Rechte von Mietern, Kündigung, formelle Schreiben). Nur Grammatik bis B1.1 Lektion 2: kein \"um … zu\", kein \"ohne … zu\", kein Futur I, kein Passiv.",
+  "topics": [
+    {
+      "name": "Infinitiv mit zu",
+      "count": 12,
+      "focus": "Nach versuchen, anfangen, vergessen, vorhaben, \"Es ist verboten …\", \"Ich habe keine Lust …\"; \"zu\" bei trennbaren Verben (auszuziehen); kein \"zu\" nach Modalverben."
+    },
+    {
+      "name": "obwohl",
+      "count": 12,
+      "focus": "Nebensätze mit \"obwohl\": Verb am Ende, Abgrenzung zu \"weil\", \"trotzdem\" und \"aber\", Satzstellung wenn der Nebensatz zuerst steht."
+    },
+    {
+      "name": "Partikeln",
+      "count": 6,
+      "focus": "wirklich, ziemlich, total, ganz, echt, gar nicht, nicht besonders, überhaupt nicht. Der Satz muss die Bedeutung (stark, mittel, gar nicht) so klar machen, dass nur eine Option passt."
+    }
+  ]
+}
