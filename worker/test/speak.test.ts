@@ -196,4 +196,19 @@ describe('SPA-04 /speak', () => {
     expect(r.status).toBe(422);
     expect(run).not.toHaveBeenCalled();
   });
+
+  it('answers 400 bad-request, not 502, when the body is not multipart', async () => {
+    const { env, run } = makeEnv();
+    const r = await worker.fetch(
+      new Request('https://x/speak', {
+        method: 'POST',
+        body: '{"a":1}',
+        headers: { origin: ORIGIN, 'content-type': 'application/json' },
+      }),
+      env,
+    );
+    expect(r.status).toBe(400);
+    expect(((await r.json()) as { error: string }).error).toBe('bad-request');
+    expect(run).not.toHaveBeenCalled();
+  });
 });

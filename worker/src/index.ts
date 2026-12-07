@@ -46,7 +46,10 @@ export default {
     if (len > 1_700_000) return json({ error: 'too-large' }, 413, h);
 
     try {
-      const form = await req.formData();
+      // a body that is not multipart (or is cut off) is a bad request, not an AI failure
+      const form = await req.formData().catch(() => {
+        throw new SpeakFail('bad-request');
+      });
       const file = form.get('audio');
       const metaRaw = form.get('meta');
       if (!(file instanceof Blob) || typeof metaRaw !== 'string')
