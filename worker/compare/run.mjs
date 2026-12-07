@@ -21,7 +21,7 @@ const samples = JSON.parse(readFileSync(new URL('./samples.json', import.meta.ur
 mkdirSync(new URL('./out/', import.meta.url), { recursive: true });
 
 async function listModels() {
-  const r = await fetch(`${base}/models/search?task=Text%20Generation&per_page=100`, { headers: H });
+  const r = await fetch(`${base}/models/search?task=Text%20Generation&per_page=100`, { headers: H, signal: AbortSignal.timeout(30000) });
   const j = await r.json();
   return (j.result ?? []).map((m) => m.name).sort();
 }
@@ -39,14 +39,15 @@ async function run(model, task, text, lang) {
   ];
   const body = { messages, max_tokens: 1800, temperature: 0.2, response_format: { type: 'json_schema', json_schema: SCHEMA } };
   const t0 = Date.now();
-  let r = await fetch(`${base}/run/${model}`, { method: 'POST', headers: H, body: JSON.stringify(body) });
+  let r = await fetch(`${base}/run/${model}`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(90000) }).catch((e) => ({ json: async () => ({ success: false, errors: [String(e)] }) }));
   let j = await r.json();
   if (!j.success) {
     // some models (gpt-oss) take Responses-style input
     r = await fetch(`${base}/run/${model}`, {
       method: 'POST', headers: H,
       body: JSON.stringify({ instructions: messages[0].content, input: messages[1].content, reasoning: { effort: 'low' } }),
-    });
+      signal: AbortSignal.timeout(90000),
+    }).catch((e) => ({ json: async () => ({ success: false, errors: [String(e)] }) }));
     j = await r.json();
   }
   const ms = Date.now() - t0;
