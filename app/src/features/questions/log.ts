@@ -16,6 +16,9 @@ export interface NewAttempt {
   /** Original (Blooket) position of the chosen answer, "1"–"4". */
   answer: string;
   correct: boolean;
+  lessonId?: string;
+  topicId?: string;
+  exType?: string;
 }
 
 /** Append one attempt. The log is never edited. */

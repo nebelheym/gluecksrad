@@ -81,4 +81,4 @@
 
 Набор QST сейчас — это вопросы с 4 вариантами (`spec/questions.md`). Остальные типы с проверяемым ответом требуют новых движков.
 
-**Умолчание:** до отдельного решения генерируем только то, что укладывается в 4 варианта (включая пропуски с выбором); следующий кандидат — `zuordnung`, он нужен и для DTZ Lesen и Hören.
+**Решено 07.12.2026** (`decisions.md`, «Üben: урок → темы → типы заданий»): первая волна движков — `multiple_choice` и `richtig_falsch`, `luecke_mit_vorgaben`, `luecke_frei`, `umformen`, `zuordnung`, `satzbau_reihenfolge_woerter` (`spec/lessons.md`, LSN-02). Вторая волна — `tabelle_notizen_ergaenzen`, `wortschatz_sammeln_ordnen`, `reihenfolge_text_dialog`, `ankreuzen_markieren_im_text`.

@@ -1,0 +1,84 @@
+{
+  "id": "b1-1-l02",
+  "level": "b1-1",
+  "lesson": 2,
+  "version": 1,
+  "title": "Nachbarschaft, Wohnen und Miete",
+  "source": "Einfach gut! B1.1, Lektion 2",
+  "topics": [
+    {
+      "id": "zu-infinitiv",
+      "title": "Infinitiv mit zu",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "zu-infinitiv-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": [
+              "b1-02-01",
+              "b1-02-04",
+              "b1-02-07",
+              "b1-02-10",
+              "b1-02-13",
+              "b1-02-16",
+              "b1-02-19",
+              "b1-02-21",
+              "b1-02-23",
+              "b1-02-25",
+              "b1-02-27",
+              "b1-02-29"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "partikeln",
+      "title": "Partikeln: wirklich, ziemlich, total …",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "partikeln-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": ["b1-02-03", "b1-02-06", "b1-02-09", "b1-02-12", "b1-02-15", "b1-02-18"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "obwohl",
+      "title": "Nebensätze mit obwohl",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "obwohl-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": [
+              "b1-02-02",
+              "b1-02-05",
+              "b1-02-08",
+              "b1-02-11",
+              "b1-02-14",
+              "b1-02-17",
+              "b1-02-20",
+              "b1-02-22",
+              "b1-02-24",
+              "b1-02-26",
+              "b1-02-28",
+              "b1-02-30"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

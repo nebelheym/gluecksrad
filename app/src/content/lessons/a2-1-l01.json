@@ -1,0 +1,36 @@
+{
+  "id": "a2-1-l01",
+  "level": "a2-1",
+  "lesson": 1,
+  "version": 1,
+  "title": "Internet, Kommunikation und Informationen",
+  "source": "Einfach gut! A2.1, Lektion 1",
+  "topics": [
+    {
+      "id": "personalpronomen",
+      "title": "Personalpronomen im Akkusativ und Dativ",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "personalpronomen-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-04",
+            "ids": [
+              "a2-04-01",
+              "a2-04-05",
+              "a2-04-08",
+              "a2-04-12",
+              "a2-04-14",
+              "a2-04-18",
+              "a2-04-21",
+              "a2-04-25",
+              "a2-04-28"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

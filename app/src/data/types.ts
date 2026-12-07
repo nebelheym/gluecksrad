@@ -60,4 +60,9 @@ export interface Attempt extends RecordBase {
   questionId: string;
   answer: string;
   correct: boolean;
+  /** LSN-02.6: where the answer was given (lesson practice); used for achievements later. */
+  lessonId?: string;
+  topicId?: string;
+  /** Exercise type, e.g. `gap_free` (LSN-02). */
+  exType?: string;
 }
