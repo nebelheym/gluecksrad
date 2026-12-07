@@ -51,7 +51,10 @@ test('TPR-01/03/04: opt-in joins a group, sends aggregates only, stopping delete
 
 test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   await page.route(`${API}/**`, async (route) => {
-    const h = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' };
+    const h = {
+      'access-control-allow-origin': '*',
+      'access-control-allow-headers': 'content-type',
+    };
     if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: h });
     await route.fulfill({
       status: 200,
