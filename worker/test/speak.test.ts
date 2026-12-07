@@ -1,0 +1,214 @@
+import { describe, expect, it, vi } from 'vitest';
+import type { Env } from '../src/env';
+import worker from '../src/index';
+import { berlinDay } from '../src/limits';
+import { MAX_AUDIO_BYTES } from '../src/speak';
+
+const ORIGIN = 'https://nebelheym.github.io';
+const task = {
+  teil: 1 as const,
+  points: ['name', 'wohnort'].map((id) => ({ id, text: id })),
+};
+const GOOD = {
+  points: [
+    { id: 'name', status: 'yes', note: 'ok' },
+    { id: 'wohnort', status: 'yes', note: 'ok' },
+  ],
+  criteria: Object.fromEntries(
+    ['task', 'vocabulary', 'correctness', 'fluency'].map((k) => [k, { level: 'b1', note: 'n' }]),
+  ),
+  errors: [],
+  tip: 'tip',
+};
+const WORDS = 'Ich heiße Anna und ich wohne seit zwei Jahren in Berlin mit meiner Familie';
+
+function makeEnv(over: Partial<Env> = {}, ai?: (m: string, i: unknown) => unknown) {
+  const store = new Map<string, string>();
+  const run = vi.fn(async (m: string, i: unknown) =>
+    ai ? ai(m, i) : m.includes('whisper') ? { text: WORDS } : { response: GOOD },
+  );
+  const env = {
+    AI: { run },
+    LIMITS: {
+      get: async (k: string) => store.get(k) ?? null,
+      put: async (k: string, v: string) => void store.set(k, v),
+    },
+    ALLOWED_ORIGINS: `${ORIGIN},http://localhost:5173`,
+    ...over,
+  } as Env;
+  return { env, store, run };
+}
+
+function req(
+  opts: { size?: number; dur?: number; device?: string; origin?: string; t?: unknown } = {},
+) {
+  const form = new FormData();
+  form.set(
+    'audio',
+    new Blob([new Uint8Array(opts.size ?? 1000)], { type: 'audio/webm' }),
+    'a.webm',
+  );
+  form.set(
+    'meta',
+    JSON.stringify({
+      deviceId: opts.device ?? 'dev-1',
+      lang: 'ru',
+      durationSec: opts.dur ?? 40,
+      task: opts.t ?? task,
+    }),
+  );
+  return new Request('https://x/speak', {
+    method: 'POST',
+    body: form,
+    headers: { origin: opts.origin ?? ORIGIN },
+  });
+}
+
+describe('SPA-04 /speak', () => {
+  it('returns transcript and analysis and stores only counters', async () => {
+    const { env, store } = makeEnv();
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(200);
+    const body = (await r.json()) as { transcript: string; remaining: number };
+    expect(body.transcript).toBe(WORDS);
+    expect(body.remaining).toBe(4);
+    for (const [k, v] of store) {
+      expect(k).toMatch(/^day:\d{4}-\d{2}-\d{2}:(spk:[0-9a-f]{64}|spk-total|neurons)$/);
+      expect(v).toMatch(/^\d+$/);
+      expect(k).not.toContain('dev-1');
+    }
+  });
+
+  it('refuses the 6th recording of a device without calling AI', async () => {
+    const { env, run } = makeEnv();
+    for (let i = 0; i < 5; i++) expect((await worker.fetch(req(), env)).status).toBe(200);
+    run.mockClear();
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(429);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-device');
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('refuses everyone at the project total', async () => {
+    const { env, store, run } = makeEnv();
+    store.set(`day:${berlinDay()}:spk-total`, '40');
+    const r = await worker.fetch(req({ device: 'new' }), env);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-total');
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('stops at the shared neuron budget', async () => {
+    const { env, store, run } = makeEnv();
+    store.set(`day:${berlinDay()}:neurons`, '8950');
+    const r = await worker.fetch(req(), env);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-budget');
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('rejects audio over 1.5 MB before any AI call', async () => {
+    const { env, run } = makeEnv();
+    const r = await worker.fetch(req({ size: MAX_AUDIO_BYTES + 1 }), env);
+    expect(r.status).toBe(413);
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('rejects a foreign Origin', async () => {
+    const { env, run } = makeEnv();
+    const r = await worker.fetch(req({ origin: 'https://evil.example' }), env);
+    expect(r.status).toBe(403);
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  const day = () => berlinDay();
+  const onlyNeurons = (store: Map<string, string>, n: number) => {
+    expect([...store.keys()]).toEqual([`day:${day()}:neurons`]);
+    expect(store.get(`day:${day()}:neurons`)).toBe(String(n));
+  };
+
+  it('does not charge the device when Whisper fails, but counts the neurons (SEC-07)', async () => {
+    const { env, store } = makeEnv({}, () => {
+      throw new Error('boom');
+    });
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(502);
+    onlyNeurons(store, 70);
+  });
+
+  it('does not call the text model or charge when almost nothing was said', async () => {
+    const { env, store, run } = makeEnv({}, () => ({ text: 'Äh' }));
+    const r = await worker.fetch(req(), env);
+    expect(((await r.json()) as { error: string }).error).toBe('no-speech');
+    expect(run).toHaveBeenCalledTimes(1);
+    onlyNeurons(store, 70);
+  });
+
+  it('retries once on a bad schema, then fails without charging', async () => {
+    const { env, store, run } = makeEnv({}, (m) =>
+      m.includes('whisper') ? { text: WORDS } : { response: '{"x":1}' },
+    );
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(502);
+    expect(run).toHaveBeenCalledTimes(3); // whisper + 2 tries
+    onlyNeurons(store, 130);
+  });
+
+  it('SEC-07: silent recordings cannot spend the quota past the neuron cap', async () => {
+    const { env, store, run } = makeEnv({}, () => ({ text: '' }));
+    store.set(`day:${day()}:neurons`, '8850');
+    for (let i = 0; i < 5; i++) await worker.fetch(req({ device: `bot-${i}` }), env);
+    expect(run).toHaveBeenCalledTimes(1); // 8850 -> 8920 after one silent call; the next one would pass 9000
+  });
+
+  it('SEC-07: rejects an oversized or malformed task before any AI call', async () => {
+    const { env, run } = makeEnv();
+    const long = { teil: 1, points: [{ id: 'x', text: 'a'.repeat(5000) }] };
+    const many = {
+      teil: 1,
+      points: Array.from({ length: 50 }, (_, i) => ({ id: `p${i}`, text: 't' })),
+    };
+    for (const t of [
+      long,
+      many,
+      { teil: 3, points: task.points },
+      { teil: 1, points: [{ id: 1 }] },
+    ]) {
+      expect((await worker.fetch(req({ t }), env)).status).toBe(400);
+    }
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('caps task level when two points are missing', async () => {
+    const bad = {
+      ...GOOD,
+      points: GOOD.points.map((p) => ({ ...p, status: 'no' })),
+    };
+    const { env } = makeEnv({}, (m) =>
+      m.includes('whisper') ? { text: WORDS } : { response: bad },
+    );
+    const r = await worker.fetch(req(), env);
+    const body = (await r.json()) as { analysis: { criteria: { task: { level: string } } } };
+    expect(body.analysis.criteria.task.level).toBe('below-a2');
+  });
+
+  it('rejects a recording shorter than 15 seconds', async () => {
+    const { env, run } = makeEnv();
+    const r = await worker.fetch(req({ dur: 5 }), env);
+    expect(r.status).toBe(422);
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('answers 400 bad-request, not 502, when the body is not multipart', async () => {
+    const { env, run } = makeEnv();
+    const r = await worker.fetch(
+      new Request('https://x/speak', {
+        method: 'POST',
+        body: '{"a":1}',
+        headers: { origin: ORIGIN, 'content-type': 'application/json' },
+      }),
+      env,
+    );
+    expect(r.status).toBe(400);
+    expect(((await r.json()) as { error: string }).error).toBe('bad-request');
+    expect(run).not.toHaveBeenCalled();
+  });
+});
