@@ -6,7 +6,7 @@ test.use({ serviceWorkers: 'block' });
 
 const GIS_STUB = `
 window.google = { accounts: { oauth2: {
-  initTokenClient: (c) => ({ requestAccessToken: () =>
+  initTokenClient: (c) => ({ requestAccessToken: () => (window.__tokens = (window.__tokens || 0) + 1) &&
     setTimeout(() => c.callback({ access_token: 'fake-token', expires_in: 3600 }), 10) }),
   hasGrantedAllScopes: () => true,
   revoke: (t, done) => done && done(),
@@ -132,7 +132,7 @@ test('SYNC-01…05: answers from the phone appear on the laptop through Google D
   // reload on the laptop: the saved token (valid 1 h) is used, Google is not asked again
   await l.reload();
   await expect(l.getByTestId('sync-status')).toContainText('Synchronisiert');
-  expect(await l.evaluate(() => 'google' in window)).toBe(false);
+  expect(await l.evaluate(() => (window as { __tokens?: number }).__tokens ?? 0)).toBe(0);
 
   // the token expired and Chrome blocks the Google window without a tap: one tap is asked for
   await l.evaluate(() => {
@@ -152,7 +152,8 @@ test('SYNC-01…05: answers from the phone appear on the laptop through Google D
   await l.reload();
   await expect(l.getByTestId('sync-status')).toContainText('Jetzt synchronisieren');
   await expect(l.getByTestId('sync-popup-hint')).toBeVisible();
-  await l.getByTestId('sync-now').click();
+  // a tap anywhere renews the sign-in: no sign-in button needed
+  await l.getByRole('heading', { level: 1 }).click();
   await expect(l.getByTestId('sync-status')).toContainText('Synchronisiert');
 
   // disconnect keeps the local data

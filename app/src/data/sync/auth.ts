@@ -95,8 +95,8 @@ function persist() {
 }
 
 export const currentToken = () => token;
-/** valid for at least one more minute */
-export const hasToken = () => !!token && Date.now() < expires - 60_000;
+/** valid for at least `marginMs` more (default one minute) */
+export const hasToken = (marginMs = 60_000) => !!token && Date.now() < expires - marginMs;
 export const dropToken = () => {
   token = '';
   expires = 0;
@@ -136,3 +136,10 @@ export async function revoke(): Promise<void> {
   if (!t || !window.google) return;
   await new Promise<void>((done) => window.google?.accounts.oauth2.revoke(t, done));
 }
+
+/** Loads the Google script ahead, so a renewal started by a tap opens its window while the tap still counts. */
+export const preloadGis = () =>
+  loadGis().then(
+    () => undefined,
+    () => undefined,
+  );
