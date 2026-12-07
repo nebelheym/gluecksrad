@@ -5,6 +5,8 @@ export type LevelId = 'a1-1' | 'a1-2' | 'a2-1' | 'a2-2' | 'b1-1' | 'b1-2' | 'dtz
 export interface Topic {
   /** Stable inside the level. */
   id: string;
+  /** Lesson number in the Einfach gut volume (1–12), if the topic is a lesson. */
+  lesson?: number;
   /** German learning content, not translated. */
   title: string;
   /** Short German hint: what is inside. */
@@ -19,7 +21,7 @@ export interface LevelConfig {
   label: string;
   /** `course` = Integrationskurs module, `exam` = DTZ. */
   kind: 'course' | 'exam';
-  /** true until the topic list is taken from the Einfach gut plan. */
+  /** true while the topic list is not taken from docs/curriculum-einfach-gut.md. */
   provisional: boolean;
   topics: Topic[];
 }

@@ -373,5 +373,6 @@
   "levels.course": "Niveau im Integrationskurs",
   "levels.exam": "Prüfung DTZ (A2/B1)",
   "levels.provisional": "Themenliste vorläufig",
-  "levels.other": "Weitere Übungen"
+  "levels.other": "Weitere Übungen",
+  "levels.lesson": "Lektion {n}"
 }

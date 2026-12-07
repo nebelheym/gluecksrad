@@ -373,5 +373,6 @@
   "levels.course": "Уровень курса интеграции",
   "levels.exam": "Экзамен DTZ (A2/B1)",
   "levels.provisional": "список тем предварительный",
-  "levels.other": "Другие упражнения"
+  "levels.other": "Другие упражнения",
+  "levels.lesson": "Урок {n}"
 }

@@ -373,5 +373,6 @@
   "levels.course": "مستوى دورة الاندماج",
   "levels.exam": "امتحان DTZ ‏(A2/B1)",
   "levels.provisional": "قائمة المواضيع مؤقتة",
-  "levels.other": "تمارين أخرى"
+  "levels.other": "تمارين أخرى",
+  "levels.lesson": "الدرس {n}"
 }

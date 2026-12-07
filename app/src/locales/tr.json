@@ -373,5 +373,6 @@
   "levels.course": "Entegrasyon kursu seviyesi",
   "levels.exam": "DTZ sınavı (A2/B1)",
   "levels.provisional": "konu listesi geçici",
-  "levels.other": "Diğer alıştırmalar"
+  "levels.other": "Diğer alıştırmalar",
+  "levels.lesson": "Ders {n}"
 }

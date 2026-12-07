@@ -2,51 +2,48 @@
   "id": "a2-2",
   "label": "A2.2",
   "kind": "course",
-  "provisional": true,
+  "provisional": false,
   "topics": [
     {
-      "id": "adjektive",
-      "title": "Adjektivdeklination und Possessivartikel",
+      "id": "l7",
+      "lesson": 7,
+      "title": "Einkaufsbummel",
+      "hint": "Demonstrativpronomen der/die/das, Adjektivdeklination (Nominativ, Akkusativ)",
       "sets": ["a2-01"]
     },
     {
-      "id": "konnektoren",
-      "title": "Konnektoren und Wortstellung",
-      "sets": ["a2-02"]
-    },
-    {
-      "id": "praepositionen",
-      "title": "Präpositionen",
-      "sets": ["a2-03"]
-    },
-    {
-      "id": "pronomen",
-      "title": "Pronomen",
-      "sets": ["a2-04"]
-    },
-    {
-      "id": "arbeit",
-      "title": "Arbeit und Beruf",
+      "id": "l8",
+      "lesson": 8,
+      "title": "Arbeitsalltag",
+      "hint": "dürfen, Imperativ, Possessivpronomen im Dativ, Konjunktiv II",
       "sets": []
     },
     {
-      "id": "nebensaetze-wenn-als",
-      "title": "Nebensätze: wenn, als, obwohl",
+      "id": "l9",
+      "lesson": 9,
+      "title": "Schule und Bildungssystem",
+      "hint": "dass-Sätze, jeder, Modalverben im Präteritum",
       "sets": []
     },
     {
-      "id": "reflexiv",
-      "title": "Reflexive Verben",
+      "id": "l10",
+      "lesson": 10,
+      "title": "Gesundheit und Selbstfürsorge",
+      "hint": "Possessivpronomen im Akkusativ, damit-Sätze, Verben mit Dativ",
       "sets": []
     },
     {
-      "id": "infinitiv-zu",
-      "title": "Infinitiv mit zu, um … zu",
+      "id": "l11",
+      "lesson": 11,
+      "title": "Bank und Bankgeschäfte",
+      "hint": "Relativpronomen, indirekte Fragen, Passiv Präsens",
       "sets": []
     },
     {
-      "id": "konjunktiv-hoeflich",
-      "title": "Konjunktiv II: höfliche Bitten",
+      "id": "l12",
+      "lesson": 12,
+      "title": "Freizeit und Unterhaltung",
+      "hint": "einer/welche, reflexive Verben, deshalb und trotzdem",
       "sets": []
     }
   ]

@@ -2,53 +2,48 @@
   "id": "a1-2",
   "label": "A1.2",
   "kind": "course",
-  "provisional": true,
+  "provisional": false,
   "topics": [
     {
-      "id": "alltag",
-      "title": "Tagesablauf und Zeit",
+      "id": "l7",
+      "lesson": 7,
+      "title": "Unterwegs in der Stadt",
+      "hint": "Präpositionen mit Dativ, lokale Präpositionen, Imperativ (Sie), fahren/nehmen",
       "sets": []
     },
     {
-      "id": "einkaufen",
-      "title": "Einkaufen und Preise",
+      "id": "l8",
+      "lesson": 8,
+      "title": "Beruf, Fähigkeiten und Arbeit",
+      "hint": "Modalverben können und müssen, anfangen",
       "sets": []
     },
     {
-      "id": "freizeit",
-      "title": "Freizeit und Hobbys",
+      "id": "l9",
+      "lesson": 9,
+      "title": "Beim Arzt und Gesundheit",
+      "hint": "Possessivpronomen, sollen und dürfen, Imperativ (ihr, du)",
       "sets": []
     },
     {
-      "id": "trennbare-verben",
-      "title": "Trennbare Verben",
+      "id": "l10",
+      "lesson": 10,
+      "title": "Vergangenes, Urlaub und Herkunft",
+      "hint": "Perfekt mit haben und sein, Partizip II, Präteritum von sein und haben",
       "sets": []
     },
     {
-      "id": "modalverben",
-      "title": "Modalverben",
-      "hint": "können, müssen, wollen, dürfen",
+      "id": "l11",
+      "lesson": 11,
+      "title": "Kleidung und Einkaufen",
+      "hint": "Dativ, Komparativ und Superlativ, welcher/dieser, Verben mit Akkusativ und Dativ",
       "sets": []
     },
     {
-      "id": "akkusativ",
-      "title": "Akkusativ",
-      "sets": []
-    },
-    {
-      "id": "possessiv",
-      "title": "Possessivartikel",
-      "sets": []
-    },
-    {
-      "id": "orte-wege",
-      "title": "Orte und Wegbeschreibung",
-      "hint": "lokale Präpositionen",
-      "sets": []
-    },
-    {
-      "id": "perfekt-einfuehrung",
-      "title": "Perfekt: Einführung",
+      "id": "l12",
+      "lesson": 12,
+      "title": "Wetter, Jahreszeiten und Feste",
+      "hint": "wollen, Komposita, temporale Präpositionen, Ordinalzahlen",
       "sets": []
     }
   ]
