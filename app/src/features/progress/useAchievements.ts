@@ -4,7 +4,7 @@ import { questionSets } from '../../content/questions';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
 import { db } from '../questions/db';
-import { type Achievement, type AchievementId, computeAchievements } from './achievements';
+import { type Achievement, type AchievementId, computeAchievements } from './achievementRules';
 
 export const achievementsOf = (attempts: Attempt[]) =>
   computeAchievements(attempts, lessons, questionSets);

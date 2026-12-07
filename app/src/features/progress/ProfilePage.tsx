@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { FLINKI_FURS, Flinki } from '../../components/mascot/Flinki';
 import { NICK_MAX, useProfile } from '../../data/profile';
 import { AchievementCard } from './Achievements';
-import { bestStreak } from './achievements';
+import { bestStreak } from './achievementRules';
 import { computeStats } from './stats';
 import { achievementsOf, useAttemptLog } from './useAchievements';
 

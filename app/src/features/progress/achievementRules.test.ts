@@ -3,7 +3,7 @@ import { lessons } from '../../content/lessons';
 import { questionSets } from '../../content/questions';
 import type { Attempt } from '../../data/types';
 import { topicSteps } from '../lessons/session';
-import { bestStreak, computeAchievements, newlyDone } from './achievements';
+import { bestStreak, computeAchievements, newlyDone } from './achievementRules';
 
 let n = 0;
 const at = (over: Partial<Attempt> = {}): Attempt => ({
