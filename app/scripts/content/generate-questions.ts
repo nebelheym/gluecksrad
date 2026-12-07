@@ -47,7 +47,10 @@ function askGemini<T>(model: string, prompt: string, schema: object): T {
       const result = JSON.parse(run.stdout) as { status: string; structured_output?: T };
       if (result.status === 'SUCCESS' && result.structured_output) return result.structured_output;
       last = run.stdout.slice(0, 500);
-    } catch {
+      // Retrying cannot help until the subscription quota resets.
+      if (/quota reached/i.test(run.stdout)) throw new Error(`Gemini quota is used up.\n${last}`);
+    } catch (error) {
+      if (error instanceof Error && error.message.startsWith('Gemini quota')) throw error;
       last = run.error?.message ?? `${run.stdout}${run.stderr}`.slice(0, 500);
     }
   }
@@ -96,6 +99,9 @@ Regeln:
 ${used.length ? `- Diese Sätze gibt es schon, nicht wiederholen:\n${used.join('\n')}` : ''}${passportVocabulary()}`;
 }
 
+/** Marks a candidate the second model has not seen yet. */
+const UNCHECKED = 'unchecked';
+
 /** Blind second pass: another model solves the questions without seeing the key. */
 function solve(candidates: Candidate[]) {
   const tasks = candidates.map((c) => ({ key: c.key, text: c.text, answers: c.answers }));
@@ -111,6 +117,7 @@ ${JSON.stringify(tasks)}`,
     }),
   );
   for (const c of candidates) {
+    c.problems = [];
     const verdict = out.items.find((v) => v.key === c.key);
     if (!verdict) c.problems.push('checker: no verdict');
     else if (verdict.acceptable.length !== 1 || verdict.acceptable[0] !== c.correct)
@@ -144,6 +151,15 @@ function generate(brief: Brief) {
   const seen = new Set(existingSets(brief.id).flatMap((s) => s.questions.map(fingerprint)));
   for (const c of candidates) seen.add(fingerprint(c));
 
+  const save = () => writeFileSync(draftPath, `${JSON.stringify(candidates, null, 2)}\n`);
+  const checkPending = () => {
+    const pending = candidates.filter((c) => c.problems.includes(UNCHECKED));
+    if (!pending.length) return;
+    solve(pending);
+    save();
+  };
+  checkPending();
+
   for (const topic of brief.topics) {
     const wanted = Math.ceil(topic.count * SPARE);
     for (let round = 0; round < ROUNDS; round++) {
@@ -173,10 +189,10 @@ function generate(brief: Brief) {
         seen.add(fingerprint(c));
         return c;
       });
-      const passed = batch.filter((c) => !c.problems.length);
-      if (passed.length) solve(passed);
+      for (const c of batch) if (!c.problems.length) c.problems = [UNCHECKED];
       candidates.push(...batch);
-      writeFileSync(draftPath, `${JSON.stringify(candidates, null, 2)}\n`);
+      save();
+      checkPending();
     }
   }
 
