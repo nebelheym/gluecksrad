@@ -1,6 +1,9 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Flinki } from '../../components/mascot/Flinki';
+import { Mascot as Buffel } from '../../styles/buffel/Mascot';
+
+const BUFFEL_URL = 'https://buffel.pages.dev/';
 
 export function HomePage() {
   const { t } = useTranslation();
@@ -47,6 +50,16 @@ export function HomePage() {
           <p className="text-muted">{t('home.ubenDesc')}</p>
         </Link>
       </div>
+      <a
+        href={BUFFEL_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="buffel-link"
+        className="mt-6 flex items-center gap-3 rounded-card bg-surface p-4 shadow-card hover:outline-2 hover:outline-accent"
+      >
+        <Buffel size={40} />
+        <span className="font-bold">{t('home.buffel')}</span>
+      </a>
     </main>
   );
 }

@@ -26,3 +26,10 @@ test('manifest says Flinki and keeps scope and start_url', async ({ request, bas
   expect(m.scope).toBe('./');
   expect(m.start_url).toBe('./');
 });
+
+test('home links to Büffel for vocabulary, opening in a new tab', async ({ page }) => {
+  await page.goto('./#/');
+  const a = page.getByTestId('buffel-link');
+  await expect(a).toHaveAttribute('href', 'https://buffel.pages.dev/');
+  await expect(a).toHaveAttribute('target', '_blank');
+});
