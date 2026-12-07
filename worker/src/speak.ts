@@ -1,6 +1,7 @@
 import type { Env } from './env';
 import { charge, gate, NEURONS_STT, NEURONS_TEXT, spend } from './limits';
 import {
+  type Level,
   SPEAK_SCHEMA,
   type SpeakAnalysis,
   type SpeakTask,
@@ -60,46 +61,119 @@ function toBase64(buf: ArrayBuffer): string {
   return btoa(bin);
 }
 
-const LEVELS = ['below-a2', 'a2', 'b1'];
 const KEYS = ['task', 'vocabulary', 'correctness', 'fluency'] as const;
 
-/** Hand-written check of the model reply against SPEAK_SCHEMA; returns null when it does not fit. */
-export function parseAnalysis(raw: unknown, pointIds: string[]): SpeakAnalysis | null {
-  let v = raw;
-  if (typeof v === 'string') {
+/** JSON out of a model reply: an object, a string, or a string with fences / chatter around the object. */
+function toObject(raw: unknown): Record<string, unknown> | null {
+  if (raw && typeof raw === 'object' && !Array.isArray(raw)) return raw as Record<string, unknown>;
+  if (Array.isArray(raw)) {
+    // content as a list of parts: [{type:'text', text:'...'}]
+    const text = raw
+      .map((x) => (typeof x === 'string' ? x : ((x as { text?: string })?.text ?? '')))
+      .join('');
+    return toObject(text);
+  }
+  if (typeof raw !== 'string') return null;
+  const tryParse = (t: string) => {
     try {
-      v = JSON.parse(v.replace(/^```(?:json)?|```$/g, '').trim());
+      const v = JSON.parse(t);
+      return v && typeof v === 'object' && !Array.isArray(v)
+        ? (v as Record<string, unknown>)
+        : null;
     } catch {
       return null;
     }
-  }
-  const o = v as Partial<SpeakAnalysis> | null;
-  if (!o || typeof o !== 'object' || !Array.isArray(o.points) || !Array.isArray(o.errors))
-    return null;
-  if (typeof o.tip !== 'string' || !o.criteria) return null;
+  };
+  const t = raw.replace(/```(?:json)?/gi, '').trim();
+  const whole = tryParse(t);
+  if (whole) return whole;
+  const i = t.indexOf('{');
+  const j = t.lastIndexOf('}');
+  return i >= 0 && j > i ? tryParse(t.slice(i, j + 1)) : null;
+}
+
+const str = (v: unknown) => (typeof v === 'string' ? v : v == null ? '' : String(v));
+
+function status(v: unknown): 'yes' | 'partly' | 'no' | null {
+  const t = str(v).toLowerCase().trim();
+  if (['yes', 'ja', 'да', 'true', 'covered', 'ok'].includes(t)) return 'yes';
+  if (/^(part|teil|частично)/.test(t)) return 'partly';
+  if (['no', 'nein', 'нет', 'false', 'missing'].includes(t)) return 'no';
+  return null;
+}
+
+function level(v: unknown): Level | null {
+  const t = str(v)
+    .toLowerCase()
+    .replace(/[\s_-]/g, '');
+  if (/^(b1|b2|c1|c2)/.test(t)) return 'b1';
+  if (/^a2/.test(t)) return 'a2';
+  if (/^(belowa2|untera2|<a2|a1|a0)/.test(t)) return 'below-a2';
+  return null;
+}
+
+/** Tolerant reading of the model reply (names, case, fences); returns null only when it is not usable. */
+export function parseAnalysis(raw: unknown, pointIds: string[]): SpeakAnalysis | null {
+  const o = toObject(raw);
+  if (!o) return null;
+  const crit = (o.criteria ?? o.criterias ?? {}) as Record<string, unknown>;
+  const criteria = {} as SpeakAnalysis['criteria'];
   for (const k of KEYS) {
-    const c = o.criteria[k];
-    if (!c || !LEVELS.includes(c.level) || typeof c.note !== 'string') return null;
+    const c = (crit[k] ?? crit[k.toLowerCase()]) as { level?: unknown; note?: unknown } | undefined;
+    const lv = level(c?.level);
+    if (!lv) return null;
+    criteria[k] = { level: lv, note: str(c?.note) };
   }
-  for (const id of pointIds) {
-    const p = o.points.find((x) => x.id === id);
-    if (!p || !['yes', 'partly', 'no'].includes(p.status)) return null;
-  }
-  const errors = o.errors
+  const given = Array.isArray(o.points) ? (o.points as Record<string, unknown>[]) : [];
+  const points = pointIds.map((id, i) => {
+    const p =
+      given.find((x) => str(x?.id).trim().toLowerCase() === id.toLowerCase()) ??
+      (given.length === pointIds.length ? given[i] : undefined);
+    return { id, status: status(p?.status) ?? 'no', note: str(p?.note) };
+  });
+  const errors = (Array.isArray(o.errors) ? (o.errors as Record<string, unknown>[]) : [])
     .filter((e) => e && typeof e.fragment === 'string' && typeof e.correction === 'string')
     .slice(0, 5)
     .map((e) => ({
-      fragment: e.fragment,
-      correction: e.correction,
-      explanation: String(e.explanation ?? ''),
+      fragment: str(e.fragment),
+      correction: str(e.correction),
+      explanation: str(e.explanation),
     }));
-  const missing = o.points.filter((p) => p.status === 'no').length;
-  const criteria = { ...o.criteria } as SpeakAnalysis['criteria'];
+  const missing = points.filter((p) => p.status === 'no').length;
   // Rule from the spec, enforced in code as well as in the prompt (SPA-03).
   if (missing >= 2) criteria.task = { ...criteria.task, level: 'below-a2' };
   else if (missing === 1 && criteria.task.level === 'b1')
     criteria.task = { ...criteria.task, level: 'a2' };
-  return { points: o.points, criteria, errors, tip: o.tip };
+  return { points, criteria, errors, tip: str(o.tip) };
+}
+
+/** What the reply looks like, never its text: keys, finish reason, lengths (for the `detail` field). */
+export function shapeOf(r: unknown): string {
+  const o = r as Record<string, unknown> | null;
+  if (!o || typeof o !== 'object') return `type=${typeof r}`;
+  const ch = (o.choices as Record<string, unknown>[] | undefined)?.[0];
+  const msg = (ch?.message ?? {}) as Record<string, unknown>;
+  const len = (v: unknown) =>
+    typeof v === 'string'
+      ? `str${v.length}`
+      : v == null
+        ? 'null'
+        : Array.isArray(v)
+          ? `arr${v.length}`
+          : typeof v;
+  const usage = o.usage as Record<string, unknown> | undefined;
+  return [
+    `keys=${Object.keys(o).join(',')}`,
+    ch && `choice=${Object.keys(ch).join(',')}`,
+    ch && `finish=${str(ch.finish_reason)}`,
+    ch && `msg=${Object.keys(msg).join(',')}`,
+    ch && `content=${len(msg.content)}`,
+    ch && `reasoning=${len(msg.reasoning_content ?? msg.reasoning)}`,
+    !ch && `response=${len(o.response)}`,
+    usage && `out=${str(usage.completion_tokens)}`,
+  ]
+    .filter(Boolean)
+    .join(' ');
 }
 
 /** Text of a model reply: Workers AI returns `{response}` for older models and OpenAI-style `choices` for newer ones. */
@@ -129,7 +203,7 @@ async function analyse(
   onAttempt: () => Promise<void>,
 ) {
   const ids = task.points.map((p) => p.id);
-  let last = 'reply does not match the schema';
+  const notes: string[] = [];
   for (const format of FORMATS) {
     await onAttempt();
     try {
@@ -139,15 +213,16 @@ async function analyse(
           { role: 'user', content: userPrompt(task, transcript) },
         ],
         ...format,
-        max_tokens: 1200,
+        max_tokens: 3000,
       });
       const a = parseAnalysis(reply(out), ids);
       if (a) return a;
+      notes.push(`#${notes.length + 1} unusable reply: ${shapeOf(out)}`);
     } catch (e) {
-      last = errText(e);
+      notes.push(`#${notes.length + 1} ${errText(e)}`);
     }
   }
-  throw new SpeakFail('ai-failed', `analysis: ${last}`);
+  throw new SpeakFail('ai-failed', `analysis: ${notes.join(' | ')}`.slice(0, 900));
 }
 
 const MAX_POINTS = 8;

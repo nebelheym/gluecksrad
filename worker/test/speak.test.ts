@@ -242,4 +242,83 @@ describe('SPA-04 /speak', () => {
     expect(b.error).toBe('ai-failed');
     expect(b.detail).toBe('speech: 3010: Invalid audio');
   });
+
+  it('accepts a chatty, differently-cased reply (fences, "Yes", "B1", wrapped in text)', async () => {
+    const fence = '`'.repeat(3);
+    const json = JSON.stringify({
+      points: [
+        { id: 'NAME', status: 'Yes', note: 'ok' },
+        { id: 'Wohnort', status: 'Teilweise', note: 'kurz' },
+      ],
+      criteria: {
+        task: { level: 'B1', note: 'n' },
+        vocabulary: { level: 'A2', note: 'n' },
+        correctness: { level: 'unter A2', note: 'n' },
+        fluency: { level: 'Below A2', note: 'n' },
+      },
+      errors: [{ fragment: 'ich bin wohne', correction: 'ich wohne', explanation: 'x' }],
+      tip: 'Sprich länger.',
+    });
+    const chatty = `Hier ist die Bewertung:\n${fence}json\n${json}\n${fence}\nViel Erfolg!`;
+    const { env } = makeEnv({}, (m) =>
+      m.includes('whisper') ? { text: WORDS } : { choices: [{ message: { content: chatty } }] },
+    );
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(200);
+    const b = (await r.json()) as {
+      analysis: {
+        points: { id: string; status: string }[];
+        criteria: Record<string, { level: string }>;
+      };
+    };
+    expect(b.analysis.points.map((p) => p.status)).toEqual(['yes', 'partly']);
+    expect(b.analysis.criteria.task?.level).toBe('b1');
+    expect(b.analysis.criteria.correctness?.level).toBe('below-a2');
+    expect(b.analysis.criteria.fluency?.level).toBe('below-a2');
+  });
+
+  it('accepts content as a list of text parts and matches points by position', async () => {
+    const body = JSON.stringify({
+      ...GOOD,
+      points: [
+        { id: 'p1', status: 'yes', note: '' },
+        { id: 'p2', status: 'yes', note: '' },
+      ],
+    });
+    const { env } = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : { choices: [{ message: { content: [{ type: 'text', text: body }] } }] },
+    );
+    expect((await worker.fetch(req(), env)).status).toBe(200);
+  });
+
+  it('describes the shape of an unusable reply in detail (reasoning model, cut off), without its text', async () => {
+    const { env } = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : {
+            id: 'x',
+            choices: [
+              {
+                finish_reason: 'length',
+                message: {
+                  role: 'assistant',
+                  content: null,
+                  reasoning_content: 'Let me think about Anna...',
+                },
+              },
+            ],
+            usage: { completion_tokens: 3000 },
+          },
+    );
+    const r = await worker.fetch(req(), env);
+    const b = (await r.json()) as { detail: string };
+    expect(r.status).toBe(502);
+    expect(b.detail).toContain('finish=length');
+    expect(b.detail).toContain('content=null');
+    expect(b.detail).toContain('reasoning=str');
+    expect(b.detail).not.toContain('Anna');
+    expect(b.detail.length).toBeLessThanOrEqual(900);
+  });
 });
