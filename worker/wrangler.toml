@@ -1,0 +1,32 @@
+name = "flinki-ai"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# No Workers Logs / traces: nothing about requests is kept by Cloudflare for us (SEC-09.1, audit SEC-07).
+[observability]
+enabled = false
+
+# Workers AI binding: no AI key anywhere (SEC-04).
+[ai]
+binding = "AI"
+
+# Only counters live here (day:<date>:...), TTL 48 h. No audio, no text (SEC-09).
+# No id: wrangler (>= 4.45) creates the namespace on the first deploy and writes it to the account.
+[[kv_namespaces]]
+binding = "LIMITS"
+
+# Per-IP rate limit, 10 requests/minute (SCH-04.5). The IP is not stored.
+[[unsafe.bindings]]
+name = "RATE"
+type = "ratelimit"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
+
+[vars]
+ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"
+SPEAK_PER_DEVICE = "5"
+SPEAK_TOTAL = "40"
+NEURON_CAP = "9000"
+SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
+TEXT_MODEL = "@cf/google/gemma-4-26b-a4b-it"
