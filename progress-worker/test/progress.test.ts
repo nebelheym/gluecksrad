@@ -206,6 +206,33 @@ describe('TPR-06.1 guessing is locked per group', () => {
   });
 });
 
+describe('TPR-06.1 limiter buckets', () => {
+  const lim = (ok: boolean, hits: string[], name: string) => ({
+    limit: async () => {
+      hits.push(name);
+      return { success: ok };
+    },
+  });
+  it('a class behind one IP: /join uses the roomy bucket, teacher routes the strict one, /push neither', async () => {
+    const hits: string[] = [];
+    env.JOIN_RATE = lim(true, hits, 'join');
+    env.LOGIN_RATE = lim(true, hits, 'login');
+    const g = await makeGroup();
+    hits.length = 0;
+    await call('/join', { groupCode: g.groupCode, nick: 'Anna', secret: S1 });
+    await call('/push', { groupCode: g.groupCode, nick: 'Anna', secret: S1, topics: [] });
+    await call('/teacher/view', { groupCode: g.groupCode, teacherCode: g.teacherCode });
+    expect(hits).toEqual(['join', 'login']);
+  });
+  it('an exhausted join bucket answers 429, the strict bucket does not touch /join', async () => {
+    const hits: string[] = [];
+    env.JOIN_RATE = lim(false, hits, 'join');
+    env.LOGIN_RATE = lim(false, hits, 'login');
+    expect((await call('/join', {})).status).toBe(429);
+    expect(hits).toEqual(['join']);
+  });
+});
+
 describe('TPR-05 retention', () => {
   const rows = (t: string) => (env.DB as any)._raw.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n;
   it('idle students go after 90 days, idle groups after 180', async () => {

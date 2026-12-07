@@ -34,12 +34,10 @@ export async function handle(req: Request, env: Env, now = new Date()): Promise<
 
   const ip = req.headers.get('cf-connecting-ip') ?? 'unknown';
   if (env.RATE && !(await env.RATE.limit({ key: ip })).success) return json({ error: 'rate' }, 429, h);
-  if (
-    TRIES_CODE.has(url.pathname) &&
-    url.pathname !== '/push' &&
-    env.LOGIN_RATE &&
-    !(await env.LOGIN_RATE.limit({ key: ip })).success
-  )
+  // /join: a whole class sits behind one school IP, so a roomy limit; guessing is stopped by the code
+  // length and the per-group lock (TPR-06.1). Teacher and creator codes keep the strict limit.
+  const bucket = url.pathname === '/join' ? env.JOIN_RATE : url.pathname === '/push' ? undefined : env.LOGIN_RATE;
+  if (TRIES_CODE.has(url.pathname) && bucket && !(await bucket.limit({ key: ip })).success)
     return json({ error: 'rate' }, 429, h);
 
   try {
