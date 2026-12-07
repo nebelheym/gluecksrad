@@ -1,9 +1,33 @@
 import { useRegisterSW } from 'virtual:pwa-register/react';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useLocation } from 'react-router-dom';
 
 const HOUR = 60 * 60 * 1000;
+
+/** PWA-02.4: no banner on exam routes, in projector mode or while a timer is counting. */
+export function shouldShowUpdate(
+  needRefresh: boolean,
+  pathname: string,
+  dataset: { scale?: string; timer?: string },
+): boolean {
+  return (
+    needRefresh && !isExamRoute(pathname) && dataset.scale !== 'projector' && dataset.timer !== 'on'
+  );
+}
+
+function useBusyFlags() {
+  const [, bump] = useState(0);
+  useEffect(() => {
+    const mo = new MutationObserver(() => bump((n) => n + 1));
+    mo.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['data-scale', 'data-timer'],
+    });
+    return () => mo.disconnect();
+  }, []);
+  return document.documentElement.dataset;
+}
 
 /** True while an exam run is on screen: an update banner must not interrupt it (PWA-02.4). */
 export function isExamRoute(pathname: string): boolean {
@@ -14,6 +38,7 @@ export function isExamRoute(pathname: string): boolean {
 export function UpdatePrompt() {
   const { t } = useTranslation();
   const { pathname } = useLocation();
+  const dataset = useBusyFlags();
   const {
     needRefresh: [needRefresh, setNeedRefresh],
     updateServiceWorker,
@@ -38,7 +63,7 @@ export function UpdatePrompt() {
     return () => clearInterval(id);
   }, [needRefresh, setNeedRefresh]);
 
-  if (!needRefresh || isExamRoute(pathname)) return null;
+  if (!shouldShowUpdate(needRefresh, pathname, dataset)) return null;
   return (
     <div
       role="status"
