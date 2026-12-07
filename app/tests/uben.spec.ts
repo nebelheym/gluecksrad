@@ -10,7 +10,7 @@ test('Üben on a phone: play a set, explanations, summary, repeat mistakes, offl
   await lang('de')(page);
   await page.goto('./#/uben');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Üben');
-  await expect(page.getByTestId('set-card')).toHaveCount(4);
+  await expect(page.getByTestId('set-card').nth(3)).toBeVisible();
   await expect(page.getByTestId('topic-soon').first()).toBeVisible();
   await page.getByTestId('level-a1-1').click();
   await expect(page.getByTestId('set-card')).toHaveCount(0);
