@@ -9,14 +9,14 @@
       "lesson": 1,
       "title": "Reisen, Urlaub und Verkehr",
       "hint": "Adjektive im Dativ, Doppelkonnektoren, wegen + Genitiv",
-      "sets": []
+      "sets": ["b1-01"]
     },
     {
       "id": "l2",
       "lesson": 2,
       "title": "Nachbarschaft, Wohnen und Miete",
       "hint": "Infinitiv mit zu, Partikeln, obwohl",
-      "sets": []
+      "sets": ["b1-02"]
     },
     {
       "id": "l3",

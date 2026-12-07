@@ -1,0 +1,28 @@
+{
+  "id": "b1-01",
+  "number": 1,
+  "level": "B1",
+  "slug": "reisen-adjektive-doppelkonnektoren",
+  "title": "Reisen: Adjektive im Dativ, entweder … oder",
+  "description": "Adjektive im Dativ, zweiteilige Konjunktionen und „wegen“ mit Genitiv. Einfach gut! B1.1, Lektion 1",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! B1.1, Lektion 1",
+  "notes": "Thema der Lektion: Reisen, Urlaub und Verkehr (Unterkunft, Buchung, Angebote, Flughafen, Verspätungen, Strand, Aktivurlaub, Beschwerden). Nur Grammatik bis B1.1 Lektion 1: kein Infinitiv mit zu, kein \"obwohl\", kein \"um … zu\", kein Passiv.",
+  "topics": [
+    {
+      "name": "Adjektive im Dativ",
+      "count": 10,
+      "focus": "Adjektivendungen im Dativ nach bestimmtem, unbestimmtem und ohne Artikel, nach Präpositionen wie mit, in, bei, von, zu."
+    },
+    {
+      "name": "Zweiteilige Konjunktionen",
+      "count": 10,
+      "focus": "entweder … oder, zwar …, aber, sowohl … als auch. Der Kontext muss genau eine Option richtig machen."
+    },
+    {
+      "name": "wegen + Genitiv",
+      "count": 10,
+      "focus": "\"wegen\" mit Genitiv (wegen des schlechten Wetters, wegen der Verspätung). Falsche Optionen nie mit der umgangssprachlichen Dativform (wegen dem), diese gilt nicht als eindeutig falsch."
+    }
+  ]
+}

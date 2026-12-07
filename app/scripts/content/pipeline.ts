@@ -13,6 +13,8 @@ export interface Brief {
   description: string;
   blooketMode: string;
   source: string;
+  /** Lesson theme and grammar limits, passed to the generator. */
+  notes?: string;
   topics: { name: string; count: number; focus: string }[];
 }
 

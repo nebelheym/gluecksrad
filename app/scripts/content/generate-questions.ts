@@ -23,8 +23,8 @@ import {
   LANGS,
 } from './pipeline.ts';
 
-const GENERATOR = process.env.GEMINI_GENERATOR ?? 'gemini-4-neon-xhigh';
-const CHECKER = process.env.GEMINI_CHECKER ?? 'gemini-4-carbon-high';
+const GENERATOR = process.env.GEMINI_GENERATOR ?? 'gemini-4-neon-high';
+const CHECKER = process.env.GEMINI_CHECKER ?? 'gemini-4-carbon-medium';
 /** How many more candidates than needed we ask for, to survive rejection. */
 const SPARE = 1.4;
 const ROUNDS = 3;
@@ -38,7 +38,7 @@ const readJson = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as 
 function askGemini<T>(model: string, prompt: string, schema: object): T {
   if (!model.startsWith('gemini-')) throw new Error(`Not a Gemini model: ${model}`);
   const args = ['-p', prompt, '--model', model, '--output-format', 'json'];
-  args.push('--json-schema', JSON.stringify(schema), '--sandbox', '--print-timeout', '10m');
+  args.push('--json-schema', JSON.stringify(schema), '--sandbox', '--print-timeout', '20m');
   let last = '';
   for (let attempt = 0; attempt < 2; attempt++) {
     const cwd = mkdtempSync(join(tmpdir(), 'agy-content-'));
@@ -47,7 +47,10 @@ function askGemini<T>(model: string, prompt: string, schema: object): T {
       const result = JSON.parse(run.stdout) as { status: string; structured_output?: T };
       if (result.status === 'SUCCESS' && result.structured_output) return result.structured_output;
       last = run.stdout.slice(0, 500);
-    } catch {
+      // Retrying cannot help until the subscription quota resets.
+      if (/quota reached/i.test(run.stdout)) throw new Error(`Gemini quota is used up.\n${last}`);
+    } catch (error) {
+      if (error instanceof Error && error.message.startsWith('Gemini quota')) throw error;
       last = run.error?.message ?? `${run.stdout}${run.stderr}`.slice(0, 500);
     }
   }
@@ -68,10 +71,22 @@ const list = (properties: Record<string, object>) => ({
 
 type Generated = Omit<Candidate, 'key' | 'topic' | 'problems'>;
 
+/** Themes and vocabulary from the DTZ style passport; the rest of it is about exam parts. */
+function passportVocabulary(): string {
+  const path = join(root, '../docs/dtz-style-passport.md');
+  if (!existsSync(path)) return '';
+  const section = readFileSync(path, 'utf8').match(/^## 6\.[\s\S]*?(?=^## )/m)?.[0];
+  return section
+    ? `\nThemen und Wortschatz zur Orientierung (kein Pflichtwortschatz):\n${section}`
+    : '';
+}
+
 function generationPrompt(brief: Brief, topic: Brief['topics'][number], n: number, used: string[]) {
   return `Du schreibst Multiple-Choice-Aufgaben zur deutschen Grammatik, Niveau ${brief.level}, für einen Integrationskurs (Vorbereitung auf den DTZ). Benutze keine Werkzeuge.
 
 Schreibe ${n} Aufgaben zum Thema "${topic.name}": ${topic.focus}
+
+${brief.notes ?? ''}
 
 Regeln:
 - Eigene Sätze aus dem Alltag (Arbeit, Wohnen, Behörde, Arzt, Familie, Einkaufen, Verkehr). Nichts aus Prüfungen, Modelltests oder Lehrbüchern kopieren.
@@ -81,8 +96,11 @@ Regeln:
 - Wortschatz nicht über ${brief.level}.
 - "explanation": 1-2 kurze Sätze, warum die Antwort richtig ist, in sechs Sprachen: de (einfaches Deutsch), en, ru, tr, ar, es. Deutsche Beispielwörter bleiben deutsch.
 - Keine zwei Aufgaben mit demselben Verb und Satzmuster.
-${used.length ? `- Diese Sätze gibt es schon, nicht wiederholen:\n${used.join('\n')}` : ''}`;
+${used.length ? `- Diese Sätze gibt es schon, nicht wiederholen:\n${used.join('\n')}` : ''}${passportVocabulary()}`;
 }
+
+/** Marks a candidate the second model has not seen yet. */
+const UNCHECKED = 'unchecked';
 
 /** Blind second pass: another model solves the questions without seeing the key. */
 function solve(candidates: Candidate[]) {
@@ -99,6 +117,7 @@ ${JSON.stringify(tasks)}`,
     }),
   );
   for (const c of candidates) {
+    c.problems = [];
     const verdict = out.items.find((v) => v.key === c.key);
     if (!verdict) c.problems.push('checker: no verdict');
     else if (verdict.acceptable.length !== 1 || verdict.acceptable[0] !== c.correct)
@@ -132,6 +151,15 @@ function generate(brief: Brief) {
   const seen = new Set(existingSets(brief.id).flatMap((s) => s.questions.map(fingerprint)));
   for (const c of candidates) seen.add(fingerprint(c));
 
+  const save = () => writeFileSync(draftPath, `${JSON.stringify(candidates, null, 2)}\n`);
+  const checkPending = () => {
+    const pending = candidates.filter((c) => c.problems.includes(UNCHECKED));
+    if (!pending.length) return;
+    solve(pending);
+    save();
+  };
+  checkPending();
+
   for (const topic of brief.topics) {
     const wanted = Math.ceil(topic.count * SPARE);
     for (let round = 0; round < ROUNDS; round++) {
@@ -161,10 +189,10 @@ function generate(brief: Brief) {
         seen.add(fingerprint(c));
         return c;
       });
-      const passed = batch.filter((c) => !c.problems.length);
-      if (passed.length) solve(passed);
+      for (const c of batch) if (!c.problems.length) c.problems = [UNCHECKED];
       candidates.push(...batch);
-      writeFileSync(draftPath, `${JSON.stringify(candidates, null, 2)}\n`);
+      save();
+      checkPending();
     }
   }
 
