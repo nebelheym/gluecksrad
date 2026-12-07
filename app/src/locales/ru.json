@@ -366,5 +366,7 @@
   "mascot.correct": "Верно",
   "mascot.error": "Ошибка",
   "mascot.waiting": "Ожидание",
-  "home.buffel": "Слова учим в Büffel"
+  "home.buffel": "Слова учим в Büffel",
+  "stats.streak": "Дней подряд: {n}",
+  "stats.xp": "Очки опыта: {n}, уровень {l}"
 }

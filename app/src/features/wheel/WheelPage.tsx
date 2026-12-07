@@ -73,7 +73,7 @@ export function WheelPage() {
           type="button"
           onClick={spin}
           disabled={spinning || eligible.length === 0}
-          className="w-full max-w-md rounded-card bg-accent px-6 py-4 text-xl font-extrabold text-white shadow-card disabled:opacity-50"
+          className="w-full max-w-md press rounded-2xl bg-accent px-6 py-4 text-xl font-black text-white disabled:opacity-50"
         >
           🎡 {t('wheel.spin')}
         </button>
@@ -103,7 +103,7 @@ export function WheelPage() {
                   s.setExcludeWheel(true);
                   s.markCalled(winner.id, true);
                 }}
-                className="rounded-button bg-accent px-4 py-2 font-bold text-white"
+                className="press rounded-2xl bg-accent px-4 py-2 font-black text-white"
               >
                 {t('winner.markCalled')}
               </button>

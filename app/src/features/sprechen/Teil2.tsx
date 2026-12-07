@@ -141,7 +141,7 @@ export function Teil2({ names, log, onLog, onClearLog }: Props) {
         <button
           type="button"
           onClick={drawTheme}
-          className="rounded-button bg-accent px-4 py-2 font-extrabold text-white"
+          className="press rounded-2xl bg-accent px-4 py-2 font-black text-white"
         >
           {t('sprechen.t2.draw')}
         </button>

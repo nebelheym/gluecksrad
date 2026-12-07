@@ -29,7 +29,7 @@ export function UbenHub() {
             <li key={s.id}>
               <Link
                 to={`/uben/${s.id}`}
-                className="block rounded-card bg-surface p-4 shadow-card hover:outline-2 hover:outline-accent"
+                className="block press-soft rounded-[1.25rem] border-2 border-field-border bg-surface p-4"
               >
                 <span className="font-bold text-accent">
                   {s.level} #{s.number}

@@ -86,3 +86,15 @@ test('"Delete all my data" clears the log and keeps gluecksrad_* keys', async ({
   await expect(page.getByTestId('attempt-count')).toHaveText('0 Antworten gespeichert');
   expect(await page.evaluate(() => localStorage.getItem('gluecksrad_v5'))).toBe('{"v":5}');
 });
+
+test('game look: XP and streak appear on the home screen after answering', async ({ page }) => {
+  await lang('de')(page);
+  await page.goto('./#/');
+  await expect(page.getByTestId('stat-pills')).toHaveCount(0);
+  await page.goto('./#/uben/a2-03');
+  await page.getByTestId('opt-0').click();
+  await expect(page.getByTestId('verdict')).toBeVisible();
+  await page.goto('./#/');
+  await expect(page.getByTestId('stat-pills')).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Tage in Folge: 1' })).toBeVisible();
+});

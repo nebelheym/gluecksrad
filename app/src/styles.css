@@ -12,6 +12,8 @@
 
 html {
   font-size: var(--root-font-size);
+  /* the same flat colour as theme-color: no tinted or blurred strip behind the status bar */
+  background-color: var(--color-bg);
 }
 
 :focus-visible {
@@ -45,4 +47,64 @@ html {
 }
 .wheel-tension {
   animation: tension 0.45s ease-in-out infinite;
+}
+
+/* Game look (direction B): chunky "pressable" surfaces with a solid bottom edge. */
+.press {
+  box-shadow: 0 0.3rem 0 rgb(0 0 0 / 0.2);
+  transition:
+    transform 0.08s ease-out,
+    box-shadow 0.08s ease-out;
+}
+.press:active:not(:disabled) {
+  transform: translateY(0.2rem);
+  box-shadow: 0 0.1rem 0 rgb(0 0 0 / 0.2);
+}
+.press-soft {
+  box-shadow: 0 0.25rem 0 var(--color-field-border);
+}
+.press-soft:active:not(:disabled) {
+  transform: translateY(0.15rem);
+  box-shadow: 0 0.1rem 0 var(--color-field-border);
+}
+@keyframes pop-in {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-0.3rem);
+  }
+  75% {
+    transform: translateX(0.3rem);
+  }
+}
+.pop-in {
+  animation: pop-in 0.35s ease-out both;
+}
+.wiggle {
+  animation: wiggle 0.3s ease-in-out 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pop-in,
+  .wiggle {
+    animation: none;
+  }
+  .press,
+  .press-soft {
+    transition: none;
+  }
 }

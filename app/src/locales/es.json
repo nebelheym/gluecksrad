@@ -366,5 +366,7 @@
   "mascot.correct": "Correcto",
   "mascot.error": "Error",
   "mascot.waiting": "Esperando",
-  "home.buffel": "Las palabras las aprendemos en Büffel"
+  "home.buffel": "Las palabras las aprendemos en Büffel",
+  "stats.streak": "Días seguidos: {n}",
+  "stats.xp": "Puntos de experiencia: {n}, nivel {l}"
 }
