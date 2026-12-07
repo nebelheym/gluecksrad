@@ -84,9 +84,9 @@ test('Hören download: whole set cached, then plays without network', async ({ p
   await expect(page.getByTestId('download-status')).toContainText('Alle Audios', {
     timeout: 20_000,
   });
-  // the network no longer serves audio; the cached copy plays
+  // offline: neither the audio nor manifest.json (the source of the ?v= hashes) can be fetched
   await page.unroute('**/audio/hoeren/*.mp3*');
-  await page.route('**/audio/hoeren/*.mp3*', (r) => r.abort());
+  await page.route('**/audio/hoeren/**', (r) => r.abort());
   await page.getByTestId('teil-1').click();
   await expect(page.getByTestId('player-hoeren-01-t1-1')).toBeVisible();
   await expect(page.getByTestId('audio-missing')).toHaveCount(0);

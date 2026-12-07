@@ -13,9 +13,10 @@ export type TrackSource = { url: string; fromCache: boolean } | null;
 
 /** A playable URL: the cached copy (as a blob, works offline) or the network URL. null = not available. */
 export async function trackSource(id: string): Promise<TrackSource> {
-  const url = versionedUrl(id, await sizes());
+  const m = await sizes();
+  const url = versionedUrl(id, m);
   if (hasCache()) {
-    const hit = await (await caches.open(AUDIO_CACHE)).match(url);
+    const hit = await cachedTrack(await caches.open(AUDIO_CACHE), id, m);
     if (hit) return { url: URL.createObjectURL(await hit.blob()), fromCache: true };
   }
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return null;
@@ -55,6 +56,11 @@ function versionedUrl(id: string, m: Record<string, ManifestEntry>): string {
   return h ? `${trackUrl(id)}?v=${h}` : trackUrl(id);
 }
 
+/** The stored copy of a track. Offline the manifest cannot be read, so any stored version counts. */
+function cachedTrack(cache: Cache, id: string, m: Record<string, ManifestEntry>) {
+  return cache.match(versionedUrl(id, m), { ignoreSearch: !m[id]?.hash });
+}
+
 /** true when the track was made with the new Gemini voices (trial audio, audioReviewed: false). */
 export async function isNewVoice(id: string): Promise<boolean> {
   return (await sizes())[id]?.engine === 'gemini';
@@ -66,7 +72,7 @@ export async function setStatus(ids: string[]): Promise<SetStatus> {
   let cached = 0;
   let bytes = 0;
   for (const id of ids) {
-    if (cache && (await cache.match(versionedUrl(id, sz)))) {
+    if (cache && (await cachedTrack(cache, id, sz))) {
       cached++;
       bytes += sz[id]?.bytes ?? 0;
     }
@@ -90,7 +96,7 @@ export async function downloadSet(
   let done = 0;
   for (const id of ids) {
     const url = versionedUrl(id, m);
-    if (!(await cache.match(url))) {
+    if (!(await cachedTrack(cache, id, m))) {
       const r = await fetch(url);
       if (!r.ok || !(r.headers.get('content-type') ?? '').startsWith('audio'))
         throw new Error(`missing:${id}`);
