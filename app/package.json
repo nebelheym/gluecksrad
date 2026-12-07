@@ -13,6 +13,7 @@
     "test": "vitest run",
     "e2e": "playwright test --trace off",
     "check:questions": "node scripts/check-questions.ts",
+    "content": "node scripts/content/generate-questions.ts",
     "audio:generate": "node scripts/audio-generate.ts"
   },
   "dependencies": {

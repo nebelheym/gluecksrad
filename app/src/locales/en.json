@@ -369,7 +369,16 @@
   "home.buffel": "We learn words in Büffel",
   "stats.streak": "Days in a row: {n}",
   "stats.xp": "Experience points: {n}, level {l}",
+<<<<<<< HEAD
   "update.available": "A new version is available",
   "update.reload": "Update",
   "update.dismiss": "Close"
+=======
+  "levels.pick": "Choose level",
+  "levels.course": "Integration course level",
+  "levels.exam": "DTZ exam (A2/B1)",
+  "levels.provisional": "topic list is provisional",
+  "levels.other": "More exercises",
+  "levels.lesson": "Lesson {n}"
+>>>>>>> origin/main
 }

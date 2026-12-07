@@ -369,7 +369,16 @@
   "home.buffel": "Kelimeleri Büffel'de öğreniyoruz",
   "stats.streak": "Üst üste gün: {n}",
   "stats.xp": "Deneyim puanı: {n}, seviye {l}",
+<<<<<<< HEAD
   "update.available": "Yeni sürüm mevcut",
   "update.reload": "Güncelle",
   "update.dismiss": "Kapat"
+=======
+  "levels.pick": "Seviye seç",
+  "levels.course": "Entegrasyon kursu seviyesi",
+  "levels.exam": "DTZ sınavı (A2/B1)",
+  "levels.provisional": "konu listesi geçici",
+  "levels.other": "Diğer alıştırmalar",
+  "levels.lesson": "Ders {n}"
+>>>>>>> origin/main
 }

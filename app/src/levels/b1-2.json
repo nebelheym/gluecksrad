@@ -1,0 +1,50 @@
+{
+  "id": "b1-2",
+  "label": "B1.2",
+  "kind": "course",
+  "provisional": false,
+  "topics": [
+    {
+      "id": "l7",
+      "lesson": 7,
+      "title": "Leben und Ankommen in Deutschland",
+      "hint": "als und wenn, lassen, indirekte Fragen",
+      "sets": []
+    },
+    {
+      "id": "l8",
+      "lesson": 8,
+      "title": "Arbeitssuche und Bewerbung",
+      "hint": "Verben mit Präpositionen, bevor/während/nachdem/seitdem, Konjunktiv II",
+      "sets": []
+    },
+    {
+      "id": "l9",
+      "lesson": 9,
+      "title": "Büroalltag",
+      "hint": "indem, irreale Bedingungssätze, brauchen + Infinitiv",
+      "sets": []
+    },
+    {
+      "id": "l10",
+      "lesson": 10,
+      "title": "Gesunde Ernährung",
+      "hint": "Konjunktiv II der Vergangenheit, Präpositionaladverbien, irgend-",
+      "sets": []
+    },
+    {
+      "id": "l11",
+      "lesson": 11,
+      "title": "Versicherungen und Unfälle",
+      "hint": "je … desto, Plusquamperfekt, Partizip II als Adjektiv",
+      "sets": []
+    },
+    {
+      "id": "l12",
+      "lesson": 12,
+      "title": "Vorbereitung auf die Prüfung",
+      "hint": "Prüfungsaufgaben und Prüfungsstrategien, keine neue Grammatik",
+      "sets": []
+    }
+  ]
+}
