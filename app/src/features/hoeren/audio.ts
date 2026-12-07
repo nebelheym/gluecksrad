@@ -1,6 +1,8 @@
 // LH-05: audio availability and the offline cache. The audio is not precached by the service worker
 // (it is big); a set is downloaded as a whole into this cache, by button or on first open.
 export const AUDIO_CACHE = 'startklar-audio-v1';
+// Cache keys and network URLs carry the track's hash from manifest.json (`?v=<hash>`): when a track is
+// regenerated (new voice), phones fetch the new file instead of replaying the old cached one.
 
 export const trackUrl = (id: string): string => `${import.meta.env.BASE_URL}audio/hoeren/${id}.mp3`;
 const manifestUrl = () => `${import.meta.env.BASE_URL}audio/hoeren/manifest.json`;
@@ -11,7 +13,7 @@ export type TrackSource = { url: string; fromCache: boolean } | null;
 
 /** A playable URL: the cached copy (as a blob, works offline) or the network URL. null = not available. */
 export async function trackSource(id: string): Promise<TrackSource> {
-  const url = trackUrl(id);
+  const url = versionedUrl(id, await sizes());
   if (hasCache()) {
     const hit = await (await caches.open(AUDIO_CACHE)).match(url);
     if (hit) return { url: URL.createObjectURL(await hit.blob()), fromCache: true };
@@ -36,16 +38,21 @@ export interface SetStatus {
   totalBytes: number;
 }
 
-type ManifestEntry = { bytes: number; engine?: string };
+type ManifestEntry = { bytes: number; engine?: string; hash?: string };
 
 async function sizes(): Promise<Record<string, ManifestEntry>> {
   try {
-    const r = await fetch(manifestUrl());
+    const r = await fetch(manifestUrl(), { cache: 'no-cache' });
     if (r.ok && (r.headers.get('content-type') ?? '').includes('json')) return await r.json();
   } catch {
     // no manifest: sizes unknown
   }
   return {};
+}
+
+function versionedUrl(id: string, m: Record<string, ManifestEntry>): string {
+  const h = m[id]?.hash;
+  return h ? `${trackUrl(id)}?v=${h}` : trackUrl(id);
 }
 
 /** true when the track was made with the new Gemini voices (trial audio, audioReviewed: false). */
@@ -59,7 +66,7 @@ export async function setStatus(ids: string[]): Promise<SetStatus> {
   let cached = 0;
   let bytes = 0;
   for (const id of ids) {
-    if (cache && (await cache.match(trackUrl(id)))) {
+    if (cache && (await cache.match(versionedUrl(id, sz)))) {
       cached++;
       bytes += sz[id]?.bytes ?? 0;
     }
@@ -79,14 +86,20 @@ export async function downloadSet(
 ): Promise<void> {
   if (!hasCache()) throw new Error('no-cache');
   const cache = await caches.open(AUDIO_CACHE);
+  const m = await sizes();
   let done = 0;
   for (const id of ids) {
-    const url = trackUrl(id);
+    const url = versionedUrl(id, m);
     if (!(await cache.match(url))) {
       const r = await fetch(url);
       if (!r.ok || !(r.headers.get('content-type') ?? '').startsWith('audio'))
         throw new Error(`missing:${id}`);
       await cache.put(url, r);
+      // drop older versions of this track
+      const base = trackUrl(id);
+      for (const k of await cache.keys())
+        if (k.url !== new URL(url, location.href).href && k.url.includes(base))
+          await cache.delete(k);
     }
     onProgress?.(++done);
   }

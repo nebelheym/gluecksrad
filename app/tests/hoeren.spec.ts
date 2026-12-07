@@ -9,7 +9,7 @@ const num = (id: string) => all.findIndex((i) => i.id === id) + 1;
 const MP3 = readFileSync('tests/silence.mp3');
 
 async function fakeAudio(page: Page) {
-  await page.route('**/audio/hoeren/*.mp3', (r) =>
+  await page.route('**/audio/hoeren/*.mp3*', (r) =>
     r.fulfill({ body: MP3, contentType: 'audio/mpeg' }),
   );
 }
@@ -68,7 +68,7 @@ test('Hören Prüfung: each text once, timer, score out of 20 with disclaimer', 
 
 test('Hören without audio: clear message', async ({ page }) => {
   await lang('de')(page);
-  await page.route('**/audio/hoeren/*.mp3', (r) => r.fulfill({ status: 404, body: 'x' }));
+  await page.route('**/audio/hoeren/*.mp3*', (r) => r.fulfill({ status: 404, body: 'x' }));
   await page.goto('./#/hoeren/hoeren-01/teil1');
   await expect(page.getByTestId('audio-missing').first()).toContainText('noch nicht verfügbar');
   // the tasks can still be answered
@@ -85,8 +85,8 @@ test('Hören download: whole set cached, then plays without network', async ({ p
     timeout: 20_000,
   });
   // the network no longer serves audio; the cached copy plays
-  await page.unroute('**/audio/hoeren/*.mp3');
-  await page.route('**/audio/hoeren/*.mp3', (r) => r.abort());
+  await page.unroute('**/audio/hoeren/*.mp3*');
+  await page.route('**/audio/hoeren/*.mp3*', (r) => r.abort());
   await page.getByTestId('teil-1').click();
   await expect(page.getByTestId('player-hoeren-01-t1-1')).toBeVisible();
   await expect(page.getByTestId('audio-missing')).toHaveCount(0);
