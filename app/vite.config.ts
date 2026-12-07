@@ -149,7 +149,13 @@ export default defineConfig({
         cacheId: 'startklar',
         cleanupOutdatedCaches: true,
         // The old Glücksrad site (/old/) and the /next/ redirect stub have their own pages and service workers.
-        navigateFallbackDenylist: [/\/old\//, /\/next\//, /\/privacy\.html/, /\/words\//],
+        navigateFallbackDenylist: [
+          /\/old\//,
+          /\/next\//,
+          /\/privacy\.html/,
+          /\/impressum\.html/,
+          /\/words\//,
+        ],
         // Removes the caches of the old site's service worker that this one replaced at the same URL.
         importScripts: ['legacy-cleanup.js'],
         // App shell, fonts and all language files are cached on first visit (works offline after).

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
+import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { startSync } from '../data/sync/engine';
 import { HoerenHub, HoerenMode, HoerenSetMenu } from '../features/hoeren/HoerenPage';
@@ -51,6 +52,7 @@ export function App() {
         <Route path="/uben/l/:lessonId/:part" element={<LessonRunRoute />} />
         <Route path="/uben/:setId" element={<UbenSet />} />
       </Routes>
+      <Footer />
     </HashRouter>
   );
 }

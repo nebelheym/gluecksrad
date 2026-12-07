@@ -184,6 +184,8 @@
   "toast.backupBad": "Diese Datei ist keine gültige Sicherung.",
   "toast.classDeleted": "Klasse gelöscht.",
   "footer.text": "Kostenlos & quelloffen (MIT) · keine Cookies, kein Tracking, funktioniert offline",
+  "footer.privacy": "Datenschutz",
+  "footer.imprint": "Impressum",
   "home.choose": "Was möchtest du tun?",
   "home.wheelDesc": "Fair zufällig an die Tafel rufen",
   "home.training": "Prüfungstraining",
