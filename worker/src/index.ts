@@ -63,7 +63,8 @@ export default {
       return json(await speak(env, await file.arrayBuffer(), meta), 200, h);
     } catch (e) {
       const code = e instanceof SpeakFail ? e.code : 'ai-failed';
-      return json({ error: code }, STATUS[code] ?? 500, h);
+      const detail = e instanceof SpeakFail ? e.detail : undefined;
+      return json({ error: code, ...(detail ? { detail } : {}) }, STATUS[code] ?? 500, h);
     }
   },
 };

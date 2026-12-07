@@ -142,14 +142,14 @@ describe('SPA-04 /speak', () => {
     onlyNeurons(store, 70);
   });
 
-  it('retries once on a bad schema, then fails without charging', async () => {
+  it('tries every JSON format on a bad reply, then fails without charging', async () => {
     const { env, store, run } = makeEnv({}, (m) =>
       m.includes('whisper') ? { text: WORDS } : { response: '{"x":1}' },
     );
     const r = await worker.fetch(req(), env);
     expect(r.status).toBe(502);
-    expect(run).toHaveBeenCalledTimes(3); // whisper + 2 tries
-    onlyNeurons(store, 130);
+    expect(run).toHaveBeenCalledTimes(4); // whisper + 3 formats
+    onlyNeurons(store, 160);
   });
 
   it('SEC-07: silent recordings cannot spend the quota past the neuron cap', async () => {
@@ -210,5 +210,36 @@ describe('SPA-04 /speak', () => {
     expect(r.status).toBe(400);
     expect(((await r.json()) as { error: string }).error).toBe('bad-request');
     expect(run).not.toHaveBeenCalled();
+  });
+
+  it('reads OpenAI-style `choices` replies (newer Workers AI models)', async () => {
+    const { env } = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : { choices: [{ message: { content: JSON.stringify(GOOD) } }] },
+    );
+    expect((await worker.fetch(req(), env)).status).toBe(200);
+  });
+
+  it('falls back to other JSON formats when the model rejects the schema parameter', async () => {
+    let tries = 0;
+    const { env } = makeEnv({}, (m, i) => {
+      if (m.includes('whisper')) return { text: WORDS };
+      tries++;
+      if ('response_format' in (i as object)) throw new Error('5006: bad response_format');
+      return { response: JSON.stringify(GOOD) };
+    });
+    expect((await worker.fetch(req(), env)).status).toBe(200);
+    expect(tries).toBe(3);
+  });
+
+  it('reports where it failed, without user content', async () => {
+    const { env } = makeEnv({}, () => {
+      throw new Error('3010: Invalid audio');
+    });
+    const r = await worker.fetch(req(), env);
+    const b = (await r.json()) as { error: string; detail: string };
+    expect(b.error).toBe('ai-failed');
+    expect(b.detail).toBe('speech: 3010: Invalid audio');
   });
 });

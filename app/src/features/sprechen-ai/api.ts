@@ -90,7 +90,11 @@ export type ApiErrorCode =
   | 'rate';
 
 export class ApiError extends Error {
-  constructor(public code: ApiErrorCode) {
+  constructor(
+    public code: ApiErrorCode,
+    /** technical hint from the server (stage and platform error), shown small for bug reports */
+    public detail?: string,
+  ) {
     super(code);
   }
 }
@@ -127,12 +131,18 @@ export async function submitSpeech(
   }
   if (res.ok) return (await res.json()) as SpeakResult;
   let code: string | undefined;
+  let detail: string | undefined;
   try {
-    code = ((await res.json()) as { error?: string }).error;
+    const body = (await res.json()) as { error?: string; detail?: string };
+    code = body.error;
+    detail = body.detail;
   } catch {
     // not JSON
   }
-  throw new ApiError(KNOWN.includes(code as ApiErrorCode) ? (code as ApiErrorCode) : 'ai-failed');
+  throw new ApiError(
+    KNOWN.includes(code as ApiErrorCode) ? (code as ApiErrorCode) : 'ai-failed',
+    detail ?? `HTTP ${res.status}`,
+  );
 }
 
 export interface HistoryEntry {
