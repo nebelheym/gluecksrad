@@ -368,5 +368,8 @@
   "mascot.waiting": "Ожидание",
   "home.buffel": "Слова учим в Büffel",
   "stats.streak": "Дней подряд: {n}",
-  "stats.xp": "Очки опыта: {n}, уровень {l}"
+  "stats.xp": "Очки опыта: {n}, уровень {l}",
+  "update.available": "Доступна новая версия",
+  "update.reload": "Обновить",
+  "update.dismiss": "Закрыть"
 }

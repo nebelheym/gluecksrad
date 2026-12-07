@@ -61,7 +61,7 @@ export default defineConfig({
     tailwindcss(),
     photos(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       filename: 'sw.js',
       manifestFilename: 'manifest.webmanifest',
       includeAssets: [

@@ -368,5 +368,8 @@
   "mascot.waiting": "Warten",
   "home.buffel": "Wörter lernen wir in Büffel",
   "stats.streak": "Tage in Folge: {n}",
-  "stats.xp": "Erfahrungspunkte: {n}, Level {l}"
+  "stats.xp": "Erfahrungspunkte: {n}, Level {l}",
+  "update.available": "Neue Version verfügbar",
+  "update.reload": "Aktualisieren",
+  "update.dismiss": "Schließen"
 }

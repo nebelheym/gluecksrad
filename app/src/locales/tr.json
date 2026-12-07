@@ -368,5 +368,8 @@
   "mascot.waiting": "Bekliyor",
   "home.buffel": "Kelimeleri Büffel'de öğreniyoruz",
   "stats.streak": "Üst üste gün: {n}",
-  "stats.xp": "Deneyim puanı: {n}, seviye {l}"
+  "stats.xp": "Deneyim puanı: {n}, seviye {l}",
+  "update.available": "Yeni sürüm mevcut",
+  "update.reload": "Güncelle",
+  "update.dismiss": "Kapat"
 }

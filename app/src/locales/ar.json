@@ -368,5 +368,8 @@
   "mascot.waiting": "انتظار",
   "home.buffel": "نتعلم الكلمات في Büffel",
   "stats.streak": "أيام متتالية: {n}",
-  "stats.xp": "نقاط الخبرة: {n}، المستوى {l}"
+  "stats.xp": "نقاط الخبرة: {n}، المستوى {l}",
+  "update.available": "يتوفر إصدار جديد",
+  "update.reload": "تحديث",
+  "update.dismiss": "إغلاق"
 }
