@@ -1,0 +1,50 @@
+{
+  "id": "b1-1",
+  "label": "B1.1",
+  "kind": "course",
+  "provisional": false,
+  "topics": [
+    {
+      "id": "l1",
+      "lesson": 1,
+      "title": "Reisen, Urlaub und Verkehr",
+      "hint": "Adjektive im Dativ, Doppelkonnektoren, wegen + Genitiv",
+      "sets": []
+    },
+    {
+      "id": "l2",
+      "lesson": 2,
+      "title": "Nachbarschaft, Wohnen und Miete",
+      "hint": "Infinitiv mit zu, Partikeln, obwohl",
+      "sets": []
+    },
+    {
+      "id": "l3",
+      "lesson": 3,
+      "title": "Schulprojekt und Umweltschutz",
+      "hint": "um … zu, ohne … zu, (an)statt … zu, da-Sätze, Futur I",
+      "sets": []
+    },
+    {
+      "id": "l4",
+      "lesson": 4,
+      "title": "Einkaufen im Internet",
+      "hint": "Dativ- und Akkusativergänzungen, falls, Passiv mit Modalverben",
+      "sets": []
+    },
+    {
+      "id": "l5",
+      "lesson": 5,
+      "title": "Fernsehen, Sport und Unterhaltung",
+      "hint": "weder … noch, nicht nur … sondern auch, damit, Relativsätze mit was",
+      "sets": []
+    },
+    {
+      "id": "l6",
+      "lesson": 6,
+      "title": "Erinnerungen, deutsche Geschichte und Migration",
+      "hint": "Präteritum, Passiv Präteritum",
+      "sets": []
+    }
+  ]
+}
