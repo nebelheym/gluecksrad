@@ -4,9 +4,54 @@
  */
 import type { ExplanationLang } from '../questions/types.ts';
 
-/** thorsten and kerstin are Piper voices; thorsten2 is Thorsten with shifted pitch and speed. */
-export type Voice = 'thorsten' | 'kerstin' | 'thorsten2';
-export const VOICES: readonly Voice[] = ['thorsten', 'kerstin', 'thorsten2'];
+/**
+ * Voice profiles. thorsten, kerstin and thorsten2 are the legacy Piper voices (offline fallback).
+ * The others are cloud profiles (Google Cloud TTS, see scripts/audio-profiles.ts): sex and age group in the name,
+ * so a transcript says "who" the speaker is and the script maps it to a concrete voice. Under Piper they fall back
+ * to the closest legacy voice.
+ */
+export type Voice =
+  | 'thorsten'
+  | 'kerstin'
+  | 'thorsten2'
+  | 'm-young'
+  | 'm-adult'
+  | 'm-senior'
+  | 'f-young'
+  | 'f-adult'
+  | 'f-senior'
+  | 'announcer-m'
+  | 'announcer-f';
+export const VOICES: readonly Voice[] = [
+  'thorsten',
+  'kerstin',
+  'thorsten2',
+  'm-young',
+  'm-adult',
+  'm-senior',
+  'f-young',
+  'f-adult',
+  'f-senior',
+  'announcer-m',
+  'announcer-f',
+];
+
+/** Kind of text; decides pacing, sound processing (phone, radio, PA hall) and default background. */
+export type Genre =
+  | 'dialogue'
+  | 'monologue'
+  | 'answering-machine'
+  | 'station-announcement'
+  | 'radio'
+  | 'shop-announcement';
+export const GENRES: readonly Genre[] = [
+  'dialogue',
+  'monologue',
+  'answering-machine',
+  'station-announcement',
+  'radio',
+  'shop-announcement',
+];
 
 export interface Line {
   /** key in the track's `speakers` */
@@ -20,6 +65,10 @@ export interface Track {
   title: string;
   speakers: Record<string, { name: string; voice: Voice }>;
   lines: Line[];
+  /** optional: without it the track is processed as plain speech (as before) */
+  genre?: Genre;
+  /** optional background name (file in audio-assets/ambience); default comes from the genre */
+  ambience?: string | null;
   /** false until a human has checked the German of the transcript */
   transcriptReviewed: boolean;
   /** false until a human has listened to the audio */
