@@ -343,7 +343,7 @@ describe('SPA-04 /speak', () => {
     );
   });
 
-  it('SEC-07: a reasoning model that burns the whole output budget is charged for it', async () => {
+  it('SEC-07: a model that uses the whole output budget is charged the full reserve', async () => {
     const usage = { prompt_tokens: 1000, completion_tokens: 3000 };
     const { env, store } = makeEnv({}, (m) =>
       m.includes('whisper')
