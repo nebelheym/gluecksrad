@@ -64,7 +64,12 @@ export default defineConfig({
       registerType: 'autoUpdate',
       filename: 'sw.js',
       manifestFilename: 'manifest.webmanifest',
-      includeAssets: ['flinki/icon-192.png', 'flinki/icon-512.png'],
+      includeAssets: [
+        'flinki/favicon.svg',
+        'flinki/icon-180.png',
+        'flinki/icon-192.png',
+        'flinki/icon-512.png',
+      ],
       manifest: {
         name: 'Flinki',
         short_name: 'Flinki',

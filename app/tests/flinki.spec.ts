@@ -33,3 +33,15 @@ test('home links to Büffel for vocabulary, opening in a new tab', async ({ page
   await expect(a).toHaveAttribute('href', 'https://buffel.pages.dev/');
   await expect(a).toHaveAttribute('target', '_blank');
 });
+
+test('site and app icons are the fox, not the buffalo', async ({ page, request }) => {
+  await page.goto('./');
+  const icon = await page.locator('link[rel="icon"]').getAttribute('href');
+  const touch = await page.locator('link[rel="apple-touch-icon"]').getAttribute('href');
+  expect(icon).toContain('flinki/favicon.svg');
+  expect(touch).toContain('flinki/icon-180.png');
+  for (const href of [icon, touch]) {
+    const r = await request.get(new URL(href as string, page.url()).toString());
+    expect(r.ok()).toBe(true);
+  }
+});
