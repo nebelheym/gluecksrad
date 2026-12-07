@@ -4,6 +4,7 @@ import { FLINKI_FURS, Flinki } from '../../components/mascot/Flinki';
 import { NICK_MAX, useProfile } from '../../data/profile';
 import { AchievementCard } from './Achievements';
 import { bestStreak } from './achievementRules';
+import { SharePanel } from './SharePanel';
 import { computeStats } from './stats';
 import { achievementsOf, useAttemptLog } from './useAchievements';
 
@@ -97,6 +98,7 @@ export function ProfilePage() {
             <AchievementCard key={a.id} a={a} />
           ))}
       </ul>
+      <SharePanel />
       <p className="mt-6 text-sm text-muted">{t('profile.privacy')}</p>
       <p className="mt-2">
         <Link to="/uben" className="font-bold text-accent">

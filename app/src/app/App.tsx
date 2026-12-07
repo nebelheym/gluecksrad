@@ -8,6 +8,8 @@ import { HomePage } from '../features/home/HomePage';
 import { LesenHub, LesenMode, LesenSetMenu } from '../features/lesen/LesenPage';
 import { LessonHome, LessonRunRoute } from '../features/lessons/LessonPage';
 import { ProfilePage } from '../features/progress/ProfilePage';
+import { TeacherPage } from '../features/progress/TeacherPage';
+import { useAutoPush } from '../features/progress/useAutoPush';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { SpeakAiHub } from '../features/sprechen-ai/SpeakAiPage';
@@ -21,6 +23,7 @@ export function App() {
   const [scale, setScale] = useState<Scale>(prefs.getScale);
 
   useEffect(startSync, []);
+  useAutoPush();
 
   useEffect(() => {
     document.documentElement.dataset.scale = scale;
@@ -46,6 +49,7 @@ export function App() {
         <Route path="/lesen/:setId" element={<LesenSetMenu />} />
         <Route path="/lesen/:setId/:mode" element={<LesenMode />} />
         <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/teacher" element={<TeacherPage />} />
         <Route path="/uben" element={<UbenHub />} />
         <Route path="/uben/l/:lessonId" element={<LessonHome />} />
         <Route path="/uben/l/:lessonId/:part" element={<LessonRunRoute />} />

@@ -1,0 +1,297 @@
+import { useCallback, useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
+import { Dialog } from '../../components/Dialog';
+import { questionSets } from '../../content/questions';
+import {
+  call,
+  loadTeacher,
+  saveTeacher,
+  type TeacherCreds,
+  type TeacherView,
+} from '../../data/tpr';
+import { errKey } from './SharePanel';
+
+const titleOf = new Map(questionSets.map((s) => [s.id, s.title]));
+const tone = (pct: number) =>
+  pct >= 80
+    ? 'border-good bg-good-bg text-good'
+    : pct >= 50
+      ? 'border-field-border bg-surface'
+      : 'border-again text-again';
+
+/** TPR-03.3: the teacher's view of a group: nicks and aggregates, nothing else. */
+export function TeacherPage() {
+  const { t, i18n } = useTranslation();
+  const [creds, setCreds] = useState<TeacherCreds | null>(() => loadTeacher());
+  const [form, setForm] = useState({ groupCode: '', teacherCode: '', remember: true });
+  const [view, setView] = useState<TeacherView | null>(null);
+  const [msg, setMsg] = useState('');
+  const [note, setNote] = useState('');
+  const [rm, setRm] = useState<string | null>(null);
+  const [delGroup, setDelGroup] = useState(false);
+  const [creator, setCreator] = useState('');
+
+  const run = useCallback(
+    async <T,>(fn: () => Promise<T>): Promise<T | null> => {
+      setMsg('');
+      try {
+        return await fn();
+      } catch (e) {
+        setMsg(t(errKey(e) as 'tpr.err.server'));
+        return null;
+      }
+    },
+    [t],
+  );
+
+  const load = useCallback(
+    async (c: TeacherCreds) => {
+      const v = await run(() => call<TeacherView>('/teacher/view', c));
+      if (v) setView(v);
+      else setView(null);
+    },
+    [run],
+  );
+  // biome-ignore lint/correctness/useExhaustiveDependencies: load once for the remembered codes
+  useEffect(() => {
+    if (creds) void load(creds);
+  }, [creds]);
+
+  const open = () => {
+    const c = {
+      groupCode: form.groupCode.trim().toUpperCase(),
+      teacherCode: form.teacherCode.trim().toUpperCase(),
+    };
+    if (form.remember) saveTeacher(c);
+    setCreds(c);
+  };
+  const forget = () => {
+    saveTeacher(null);
+    setCreds(null);
+    setView(null);
+    setNote('');
+  };
+  const field = 'mt-1 w-full rounded-2xl border-2 border-field-border bg-surface p-3 font-bold';
+  const btn = 'rounded-button border border-field-border bg-surface px-4 py-2 font-bold';
+  const day = (d: string) =>
+    new Intl.DateTimeFormat(i18n.language, { dateStyle: 'medium' }).format(
+      new Date(`${d}T12:00:00`),
+    );
+
+  const members = view
+    ? [...view.members].sort(
+        (a, b) => a.active.localeCompare(b.active) || a.nick.localeCompare(b.nick),
+      )
+    : [];
+
+  return (
+    <main className="mx-auto max-w-3xl p-6" data-testid="teacher-page">
+      <h1 className="mb-1 text-3xl font-extrabold">{t('tpr.t.title')}</h1>
+      <p className="mb-4 text-muted">{t('tpr.t.hint')}</p>
+
+      {!creds && (
+        <form
+          className="mb-6 rounded-card bg-surface p-4 shadow-card"
+          onSubmit={(e) => {
+            e.preventDefault();
+            open();
+          }}
+        >
+          <label className="block font-bold" htmlFor="t-group">
+            {t('tpr.codeLabel')}
+          </label>
+          <input
+            id="t-group"
+            className={field}
+            autoComplete="off"
+            maxLength={6}
+            value={form.groupCode}
+            onChange={(e) => setForm({ ...form, groupCode: e.target.value })}
+          />
+          <label className="mt-3 block font-bold" htmlFor="t-code">
+            {t('tpr.t.teacherCode')}
+          </label>
+          <input
+            id="t-code"
+            type="password"
+            className={field}
+            autoComplete="off"
+            maxLength={20}
+            value={form.teacherCode}
+            onChange={(e) => setForm({ ...form, teacherCode: e.target.value })}
+          />
+          <label className="mt-3 flex items-center gap-2">
+            <input
+              type="checkbox"
+              checked={form.remember}
+              onChange={(e) => setForm({ ...form, remember: e.target.checked })}
+            />
+            {t('tpr.t.remember')}
+          </label>
+          <button type="submit" className={`${btn} mt-3`}>
+            {t('tpr.t.open')}
+          </button>
+        </form>
+      )}
+
+      {msg && (
+        <p role="alert" className="mb-3 font-bold text-again">
+          {msg}
+        </p>
+      )}
+      {note && (
+        <p
+          role="status"
+          className="mb-3 rounded-card bg-accent-soft p-3 font-bold"
+          data-testid="tpr-note"
+        >
+          {note}
+        </p>
+      )}
+
+      {creds && (
+        <div className="mb-4 flex flex-wrap gap-2">
+          <button type="button" className={btn} onClick={() => void load(creds)}>
+            {t('tpr.t.reload')}
+          </button>
+          <button
+            type="button"
+            className={btn}
+            onClick={async () => {
+              const r = await run(() => call<{ teacherCode: string }>('/teacher/rotate', creds));
+              if (!r) return;
+              const next = { ...creds, teacherCode: r.teacherCode };
+              if (loadTeacher()) saveTeacher(next);
+              setCreds(next);
+              setNote(t('tpr.t.rotated', { code: r.teacherCode }));
+            }}
+          >
+            {t('tpr.t.rotate')}
+          </button>
+          <button type="button" className={`${btn} text-again`} onClick={() => setDelGroup(true)}>
+            {t('tpr.t.deleteGroup')}
+          </button>
+          <button type="button" className={btn} onClick={forget}>
+            {t('tpr.t.forget')}
+          </button>
+        </div>
+      )}
+
+      {view && (
+        <section aria-label={t('tpr.t.title')}>
+          <p className="mb-2 text-sm text-muted">
+            {t('tpr.t.group', { code: view.group.code })} · {t('tpr.t.caption')}
+          </p>
+          {members.length === 0 && <p>{t('tpr.t.empty')}</p>}
+          <ul className="grid gap-3">
+            {members.map((m) => (
+              <li
+                key={m.nick}
+                className="rounded-card bg-surface p-4 shadow-card"
+                data-testid="tpr-member"
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 className="text-lg font-extrabold">{m.nick}</h2>
+                  <span className="text-sm text-muted">
+                    {t('tpr.t.active', { day: day(m.active) })}
+                  </span>
+                </div>
+                {m.topics.length === 0 ? (
+                  <p className="text-sm text-muted">{t('tpr.t.noTopics')}</p>
+                ) : (
+                  <ul className="mt-2 flex flex-wrap gap-2">
+                    {m.topics.map((x) => (
+                      <li
+                        key={x.topicId}
+                        className={`rounded-full border-2 px-3 py-1 text-sm font-bold ${tone(x.best)}`}
+                        title={t('tpr.t.topicTip', {
+                          n: x.attempts,
+                          last: x.last,
+                          day: day(x.lastAt),
+                        })}
+                      >
+                        {titleOf.get(x.topicId) ?? x.topicId} · {x.best}%
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <button
+                  type="button"
+                  className="mt-2 text-sm font-bold text-again"
+                  onClick={() => setRm(m.nick)}
+                >
+                  {t('tpr.t.remove')}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="mt-8 rounded-card bg-surface p-4 shadow-card">
+        <h2 className="text-lg font-extrabold">{t('tpr.t.createTitle')}</h2>
+        <p className="text-sm text-muted">{t('tpr.t.createHint')}</p>
+        <input
+          type="password"
+          className={field}
+          autoComplete="off"
+          aria-label={t('tpr.t.creatorCode')}
+          placeholder={t('tpr.t.creatorCode')}
+          value={creator}
+          onChange={(e) => setCreator(e.target.value)}
+        />
+        <button
+          type="button"
+          className={`${btn} mt-2`}
+          onClick={async () => {
+            const r = await run(() =>
+              call<{ groupCode: string; teacherCode: string }>('/group/create', {
+                creatorCode: creator,
+              }),
+            );
+            if (r) {
+              setNote(t('tpr.t.created', { group: r.groupCode, code: r.teacherCode }));
+              setCreator('');
+            }
+          }}
+        >
+          {t('tpr.t.create')}
+        </button>
+      </section>
+
+      <p className="mt-6">
+        <Link to="/profile" className="font-bold text-accent">
+          {t('tpr.t.back')}
+        </Link>
+      </p>
+
+      <Dialog
+        open={rm !== null}
+        danger
+        title={t('tpr.t.removeTitle')}
+        hint={t('tpr.t.removeHint', { nick: rm ?? '' })}
+        okLabel={t('tpr.t.remove')}
+        onClose={() => setRm(null)}
+        onSubmit={async () => {
+          const nick = rm;
+          setRm(null);
+          if (creds && nick && (await run(() => call('/teacher/remove', { ...creds, nick }))))
+            void load(creds);
+        }}
+      />
+      <Dialog
+        open={delGroup}
+        danger
+        title={t('tpr.t.deleteTitle')}
+        hint={t('tpr.t.deleteHint')}
+        okLabel={t('tpr.t.deleteGroup')}
+        onClose={() => setDelGroup(false)}
+        onSubmit={async () => {
+          setDelGroup(false);
+          if (creds && (await run(() => call('/teacher/delete-group', creds)))) forget();
+        }}
+      />
+    </main>
+  );
+}
