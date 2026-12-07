@@ -1,9 +1,12 @@
 import type { Language } from '../i18n/languages';
 
 export type Scale = 'normal' | 'projector';
+/** Who is using the app: one student on their phone, or the teacher with the whole group. */
+export type UseMode = 'solo' | 'group';
 
 const LANG_KEY = 'startklar_lang';
 const SCALE_KEY = 'startklar_scale';
+const USE_KEY = 'startklar_use';
 const LEVEL_KEY = 'startklar_level';
 
 function read(key: string): string | null {
@@ -27,6 +30,8 @@ export const prefs = {
   setLang: (lang: Language) => write(LANG_KEY, lang),
   getScale: (): Scale => (read(SCALE_KEY) === 'projector' ? 'projector' : 'normal'),
   setScale: (scale: Scale) => write(SCALE_KEY, scale),
+  getUse: (): UseMode => (read(USE_KEY) === 'group' ? 'group' : 'solo'),
+  setUse: (m: UseMode) => write(USE_KEY, m),
   getLevel: () => read(LEVEL_KEY),
   setLevel: (id: string) => write(LEVEL_KEY, id),
 };
