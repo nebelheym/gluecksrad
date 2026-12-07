@@ -558,5 +558,8 @@
   "tpr.t.creatorCode": "Creation code",
   "tpr.t.create": "Create group",
   "tpr.t.created": "Group code: {group} · Teacher code: {code}. Write both down now, the teacher code is shown only once.",
-  "tpr.t.back": "Back to profile"
+  "tpr.t.back": "Back to profile",
+  "tpr.newCode": "Enter new group code",
+  "tpr.t.rotateGroup": "New group code",
+  "tpr.t.rotatedGroup": "New group code: {code}. The old one no longer works. Pass it on; everyone must enter it in their profile under “Enter new group code”."
 }

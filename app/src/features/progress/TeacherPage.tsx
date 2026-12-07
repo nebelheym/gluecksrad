@@ -169,6 +169,22 @@ export function TeacherPage() {
           >
             {t('tpr.t.rotate')}
           </button>
+          <button
+            type="button"
+            className={btn}
+            onClick={async () => {
+              const r = await run(() =>
+                call<{ groupCode: string }>('/teacher/rotate-group', creds),
+              );
+              if (!r) return;
+              const next = { ...creds, groupCode: r.groupCode };
+              if (loadTeacher()) saveTeacher(next);
+              setCreds(next);
+              setNote(t('tpr.t.rotatedGroup', { code: r.groupCode }));
+            }}
+          >
+            {t('tpr.t.rotateGroup')}
+          </button>
           <button type="button" className={`${btn} text-again`} onClick={() => setDelGroup(true)}>
             {t('tpr.t.deleteGroup')}
           </button>

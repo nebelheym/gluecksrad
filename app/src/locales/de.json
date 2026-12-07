@@ -558,5 +558,8 @@
   "tpr.t.creatorCode": "Erstellungscode",
   "tpr.t.create": "Gruppe anlegen",
   "tpr.t.created": "Gruppencode: {group} · Lehrercode: {code}. Notiere beide jetzt, der Lehrercode wird nur einmal gezeigt.",
-  "tpr.t.back": "Zurück zum Profil"
+  "tpr.t.back": "Zurück zum Profil",
+  "tpr.newCode": "Neuen Gruppencode eingeben",
+  "tpr.t.rotateGroup": "Neuer Gruppencode",
+  "tpr.t.rotatedGroup": "Neuer Gruppencode: {code}. Der alte funktioniert nicht mehr. Gib den neuen an die Gruppe weiter; alle müssen ihn im Profil unter „Neuen Gruppencode eingeben“ eintragen."
 }

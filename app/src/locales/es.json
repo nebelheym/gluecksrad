@@ -558,5 +558,8 @@
   "tpr.t.creatorCode": "Código de creación",
   "tpr.t.create": "Crear grupo",
   "tpr.t.created": "Código del grupo: {group} · Código del profesor: {code}. Anota ambos ahora, el del profesor solo se muestra una vez.",
-  "tpr.t.back": "Volver al perfil"
+  "tpr.t.back": "Volver al perfil",
+  "tpr.newCode": "Introducir nuevo código del grupo",
+  "tpr.t.rotateGroup": "Nuevo código del grupo",
+  "tpr.t.rotatedGroup": "Nuevo código del grupo: {code}. El anterior ya no funciona. Pásalo al grupo; cada uno debe introducirlo en su perfil con «Introducir nuevo código del grupo»."
 }
