@@ -362,6 +362,7 @@
   "hoeren.transcriptUnreviewed": "La transcripción aún no ha sido revisada por una persona.",
   "hoeren.audioUnreviewed": "El audio aún no ha sido escuchado por una persona.",
   "hoeren.loading": "Cargando audio …",
+  "hoeren.newVoice": "Voz nueva (prueba): escúchala y valórala",
   "hoeren.missing": "El audio aún no está disponible. Lesen funciona igualmente.",
   "hoeren.offlineMissing": "Estás sin conexión y el audio no está descargado. Descarga el set con internet. Lesen siempre funciona.",
   "hoeren.play": "Reproducir",

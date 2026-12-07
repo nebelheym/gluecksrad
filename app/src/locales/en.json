@@ -362,6 +362,7 @@
   "hoeren.transcriptUnreviewed": "The transcript has not been checked by a person yet.",
   "hoeren.audioUnreviewed": "The audio has not been listened to by a person yet.",
   "hoeren.loading": "Loading audio …",
+  "hoeren.newVoice": "New voice (test) – please listen and give feedback",
   "hoeren.missing": "The audio is not available yet. Reading still works.",
   "hoeren.offlineMissing": "You are offline and the audio is not downloaded. Download the set while online. Reading always works.",
   "hoeren.play": "Play",

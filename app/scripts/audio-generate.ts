@@ -4,7 +4,7 @@
 // is set, otherwise piper. Always needs ffmpeg. NOT part of the normal build (see .github/workflows/audio.yml).
 // Only tracks whose text/voices/params changed are regenerated (hash kept in manifest.json).
 // Flags: --force (regenerate all), --fake (silent placeholder audio, only to test plumbing; never commit),
-//        --engine=gemini|piper.
+//        --engine=gemini|piper, --partial (on a failure keep the built tracks and exit 0; the rest stays as it was).
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
@@ -48,7 +48,10 @@ const MODELS: Record<
 const BITRATE = '40k';
 const PARAMS_VERSION = 2; // bump to force regeneration after changing processing
 
-type Manifest = Record<string, { hash: string; bytes: number; seconds: number }>;
+type Manifest = Record<
+  string,
+  { hash: string; bytes: number; seconds: number; engine?: 'gemini' | 'piper' }
+>;
 const manifestPath = join(outDir, 'manifest.json');
 const manifest: Manifest = existsSync(manifestPath)
   ? JSON.parse(readFileSync(manifestPath, 'utf8'))
@@ -383,6 +386,7 @@ async function buildTrack(track: Track) {
     hash: hashOf(track),
     bytes: statSync(mp3).size,
     seconds: Math.round(dur * 10) / 10,
+    engine: fake ? undefined : engine,
   };
 }
 
@@ -408,9 +412,17 @@ if (!fake && engine === 'piper')
     ),
   ))
     ensureModel(v);
+const partial = process.argv.includes('--partial');
 for (const t of todo) {
   console.log(`  ${t.id}`);
-  await buildTrack(t);
+  try {
+    await buildTrack(t);
+  } catch (e) {
+    if (!partial) throw e;
+    // Free-tier quota ran out: keep what is built (the rest stays on the old audio), the next run continues.
+    console.warn(`Остановка на ${t.id}: ${(e as Error).message.slice(0, 200)}`);
+    break;
+  }
 }
 if (!fake) {
   // Drop manifest entries for tracks that no longer exist

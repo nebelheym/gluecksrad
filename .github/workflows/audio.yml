@@ -38,7 +38,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install piper-tts
         if: ${{ inputs.engine == 'piper' }}
-      - run: node scripts/audio-generate.ts --engine=${{ inputs.engine }} ${{ inputs.force && '--force' || '' }}
+      - run: node scripts/audio-generate.ts --engine=${{ inputs.engine }} --partial ${{ inputs.force && '--force' || '' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_DELAY_MS: '8000'
