@@ -148,6 +148,7 @@ app/src/
 | Выбранный уровень | localStorage | `startklar_level` | после E4 |
 | Журнал попыток (ответы QST, Üben) | IndexedDB (Dexie) | база `startklar`, таблица `attempts` | 2 |
 | Состояние синхронизации (включена, что уже прочитано) | localStorage | `startklar_sync` | 2 |
+| Токен доступа Google (1 ч, только `drive.appdata`) | localStorage | `startklar_sync_token` | 2 |
 | Учебный контент | репозиторий (`content/`), в кеше SW | — | 0 |
 
 Ключи нового приложения — только с префиксом `startklar_`. **Префикс `startklar_` и имя базы Dexie `startklar` — историческое имя (до переименования в Flinki), не менять:** пользователь их не видит, а миграция рискует журналами на телефонах. Номер версии в ключе (`_v1`) и версия схемы Dexie — для будущих миграций формата.
@@ -168,7 +169,7 @@ app/src/
 Safari удаляет данные сайта после 7 дней без посещения, если сайт не установлен на экран «Домой». Поэтому (SEC-08): подсказка об установке, `navigator.storage.persist()`, экспорт в файл; синхронизация с Google Диском (SYNC) — резервная копия.
 
 ### 6.6. Синхронизация через Google Диск (SYNC, `docs/spec/sync.md`)
-- Код — `app/src/data/sync/`: `auth.ts` (Google Identity Services, токен 1 ч в памяти, скоуп `drive.appdata`, Client ID — `VITE_GOOGLE_CLIENT_ID` или значение в коде), `remote.ts` (интерфейс `RemoteStore` и реализация Drive v3 через `fetch`; `memoryStore` для тестов), `sync.ts` (один раунд: прочитать чужие `attempts-<deviceId>.json` по `md5Checksum`, дописать по `id`, выгрузить свой файл), `engine.ts` (когда запускать, статус в Zustand), `useSyncTick.ts` (экраны перечитывают журнал после раунда).
+- Код — `app/src/data/sync/`: `auth.ts` (Google Identity Services, токен 1 ч — в `startklar_sync_token` до истечения, без refresh token, скоуп `drive.appdata`, Client ID — `VITE_GOOGLE_CLIENT_ID` или значение в коде), `remote.ts` (интерфейс `RemoteStore` и реализация Drive v3 через `fetch`; `memoryStore` для тестов), `sync.ts` (один раунд: прочитать чужие `attempts-<deviceId>.json` по `md5Checksum`, дописать по `id`, выгрузить свой файл), `engine.ts` (когда запускать, статус в Zustand), `useSyncTick.ts` (экраны перечитывают журнал после раунда).
 - Устройство пишет только свой файл, поэтому одновременная запись двух устройств ничего не ломает.
 - Экран — `features/questions/SyncPanel.tsx`; страница `public/privacy.html` (её адрес указан в Google Cloud, не переносить).
 - e2e (`tests/sync.spec.ts`) подменяет скрипт Google и Drive API; два контекста браузера — два устройства с общим Диском.
