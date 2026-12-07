@@ -14,7 +14,10 @@ const MODELS = {
   '@cf/openai/gpt-oss-120b': [31818, 68182],
   '@cf/mistralai/mistral-small-3.1-24b-instruct': [31876, 50488],
   '@cf/zai-org/glm-4.7-flash': [5500, 36400],
+  '@cf/qwen/qwen3.8-27b': [0, 0], // rate unknown: neurons column not valid for this row
 };
+const ONLY = process.env.MODELS ? process.env.MODELS.split(',') : null;
+for (const m of Object.keys(MODELS)) if (ONLY && !ONLY.includes(m)) delete MODELS[m];
 const LANGS = ['ru', 'ar']; // explanation language rotates over letters
 
 const samples = JSON.parse(readFileSync(new URL('./samples.json', import.meta.url)));
@@ -53,7 +56,8 @@ async function run(model, task, text, lang) {
   const ms = Date.now() - t0;
   if (!j.success) return { error: JSON.stringify(j.errors ?? j).slice(0, 300), ms };
   const res = j.result;
-  let raw = res.response ?? res.output_text ?? res.choices?.[0]?.message?.content;
+  const msg = res.choices?.[0]?.message;
+  let raw = res.response ?? res.output_text ?? msg?.content ?? msg?.reasoning_content;
   if (!raw && Array.isArray(res.output)) raw = res.output.flatMap((o) => o.content ?? []).map((c) => c.text ?? '').join('');
   const usage = res.usage ?? {};
   const [pin, pout] = MODELS[model];
@@ -62,7 +66,7 @@ async function run(model, task, text, lang) {
     const parsed = extractJson(raw);
     return { parsed, overall: overallLevel(parsed.criteria), usage, neurons: Math.round(neurons), ms };
   } catch (e) {
-    return { error: `bad JSON: ${String(raw).slice(0, 200)}`, usage, neurons: Math.round(neurons), ms };
+    return { error: `bad JSON: ${String(raw).slice(0, 200)} | keys: ${Object.keys(res).join(',')} | ${JSON.stringify(res).slice(0, 400)}`, usage, neurons: Math.round(neurons), ms };
   }
 }
 
