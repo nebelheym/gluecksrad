@@ -12,8 +12,9 @@ export const CLIENT_ID: string =
   import.meta.env.VITE_GOOGLE_CLIENT_ID ??
   '780846233679-blod0r5qg3rqf9me5mldcs6bbh2sk6un.apps.googleusercontent.com';
 
-/** Worker flinki-sync (not a secret). Empty = token model only. */
-export const SYNC_URL: string = import.meta.env.VITE_SYNC_URL ?? '';
+/** Worker flinki-sync (not a secret; checked live 07.12.2026). VITE_SYNC_URL overrides it (e2e uses a fake). */
+export const SYNC_URL: string =
+  import.meta.env.VITE_SYNC_URL || 'https://flinki-sync.flinki.workers.dev';
 export const GRANT_KEY = 'startklar_sync_grant';
 
 interface TokenResponse {
