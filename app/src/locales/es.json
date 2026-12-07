@@ -501,6 +501,7 @@
   "spa.err.too-large": "La grabación es demasiado grande.",
   "spa.err.limit-device": "Hoy no quedan más grabaciones. Las nuevas, después de medianoche.",
   "spa.err.limit-total": "Las revisiones de IA de hoy se han agotado para todos. Inténtalo mañana.",
+  "spa.err.limit-ip": "Hoy se enviaron demasiadas grabaciones desde esta red. Inténtalo mañana o desde otra red.",
   "spa.err.limit-budget": "Las revisiones de IA de hoy se han agotado para todos. Inténtalo mañana.",
   "spa.err.no-speech": "Casi no se reconoció nada. Habla en alemán, más fuerte y más cerca del micrófono.",
   "spa.err.ai-failed": "La revisión no está disponible ahora. Inténtalo más tarde. Tu grabación se queda aquí.",

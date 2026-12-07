@@ -25,6 +25,8 @@ export const textNeurons = (promptTokens: number, completionTokens: number) =>
 export const NEURONS_SPEAK = sttNeurons(95) + NEURONS_TEXT_RESERVE;
 
 export const DAY_TTL = 48 * 3600;
+/** IP counters and their salt live one day (SEC-09.9): shorter than the other counters. */
+export const IP_TTL = 25 * 3600;
 
 /** Date in Europe/Berlin as YYYY-MM-DD (SCH-04.3). */
 export function berlinDay(now: Date = new Date()): string {
@@ -50,23 +52,69 @@ export interface Limits {
   perDevice: number;
   total: number;
   neuronCap: number;
+  /** AI-starting requests per network and day (second barrier next to the device ID) */
+  perIp: number;
 }
 export const limitsOf = (env: Env): Limits => ({
   perDevice: num(env.SPEAK_PER_DEVICE, 5),
   total: num(env.SPEAK_TOTAL, 40),
   neuronCap: num(env.NEURON_CAP, 9000),
+  perIp: num(env.SPEAK_PER_IP, 30),
 });
 
 export type Gate =
-  | { ok: true; remaining: number; deviceKey: string; totalKey: string; neuronKey: string }
-  | { ok: false; reason: 'device' | 'total' | 'budget' };
+  | {
+      ok: true;
+      remaining: number;
+      deviceKey: string;
+      totalKey: string;
+      neuronKey: string;
+      /** null when the request carries no IP (local runs) */
+      ipKey: string | null;
+    }
+  | { ok: false; reason: 'device' | 'total' | 'budget' | 'ip' };
 
 async function count(env: Env, key: string): Promise<number> {
   return Number((await env.LIMITS.get(key)) ?? 0) || 0;
 }
 
-/** Checks all three limits before any AI call. Only counters are read. */
-export async function gate(env: Env, deviceId: string, now = new Date()): Promise<Gate> {
+/** IPv4 as is, IPv6 cut to its /64 (one household), so a change of the lower bits does not give a fresh quota. */
+export function networkOf(ip: string): string {
+  if (!ip.includes(':')) return ip;
+  return ip.split(':').slice(0, 4).join(':');
+}
+
+/**
+ * Pseudonym of the network for today only: HMAC with a random salt that is created on the first request of the day,
+ * lives 25 hours in KV and is never logged. After it is gone the key cannot be matched to an IP any more (SEC-09.9).
+ */
+export async function ipPseudonym(env: Env, ip: string, day: string): Promise<string> {
+  const saltKey = `salt:${day}`;
+  let salt = await env.LIMITS.get(saltKey);
+  if (!salt) {
+    salt = [...crypto.getRandomValues(new Uint8Array(16))]
+      .map((b) => b.toString(16).padStart(2, '0'))
+      .join('');
+    await env.LIMITS.put(saltKey, salt, { expirationTtl: IP_TTL });
+  }
+  const key = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(salt),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign'],
+  );
+  const mac = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(networkOf(ip)));
+  return [...new Uint8Array(mac).slice(0, 8)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/** Checks all limits before any AI call. Only counters are read. */
+export async function gate(
+  env: Env,
+  deviceId: string,
+  ip: string | null = null,
+  now = new Date(),
+): Promise<Gate> {
   const l = limitsOf(env);
   const day = berlinDay(now);
   const deviceKey = `day:${day}:spk:${await sha256Hex(deviceId)}`;
@@ -77,13 +125,21 @@ export async function gate(env: Env, deviceId: string, now = new Date()): Promis
   if ((await count(env, totalKey)) >= l.total) return { ok: false, reason: 'total' };
   const used = await count(env, deviceKey);
   if (used >= l.perDevice) return { ok: false, reason: 'device' };
-  return { ok: true, remaining: l.perDevice - used - 1, deviceKey, totalKey, neuronKey };
+  // The device ID can be thrown away at will, the network cannot: it stops one person from draining the group's quota.
+  const ipKey = ip ? `day:${day}:ip:${await ipPseudonym(env, ip, day)}` : null;
+  if (ipKey && (await count(env, ipKey)) >= l.perIp) return { ok: false, reason: 'ip' };
+  return { ok: true, remaining: l.perDevice - used - 1, deviceKey, totalKey, neuronKey, ipKey };
 }
 
-async function add(env: Env, key: string, n: number): Promise<void> {
+async function add(env: Env, key: string, n: number, ttl = DAY_TTL): Promise<void> {
   await env.LIMITS.put(key, String(Math.max(0, (await count(env, key)) + n)), {
-    expirationTtl: DAY_TTL,
+    expirationTtl: ttl,
   });
+}
+
+/** Counts a request that is about to start AI work, successful or not: failed calls also spend the quota. */
+export async function markIp(env: Env, g: Extract<Gate, { ok: true }>): Promise<void> {
+  if (g.ipKey) await add(env, g.ipKey, 1, IP_TTL);
 }
 
 /**
