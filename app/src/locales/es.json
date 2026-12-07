@@ -301,6 +301,7 @@
   "sync.status.done": "Sincronizado: {time}",
   "sync.status.waiting": "Conectado, esperando sincronización",
   "sync.status.needsTap": "Toca «Sincronizar ahora» para iniciar sesión en Google.",
+  "sync.popupHint": "El inicio de sesión de Google dura una hora. Para que se renueve después sin tocar, permite las ventanas emergentes para este sitio en los ajustes del navegador.",
   "sync.status.offline": "Sin conexión. Se sincronizará cuando vuelva la red.",
   "sync.status.error": "No se pudo sincronizar. Inténtalo más tarde.",
   "sync.status.denied": "Google no dio acceso a Drive. Inténtalo de nuevo y permite el acceso.",

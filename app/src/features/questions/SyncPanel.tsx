@@ -82,6 +82,11 @@ export function SyncPanel() {
           <p role="status" className="font-bold" data-testid="sync-status">
             {line}
           </p>
+          {s.status === 'needsTap' && (
+            <p className="text-muted" data-testid="sync-popup-hint">
+              {t('sync.popupHint')}
+            </p>
+          )}
           {s.status === 'idle' && s.added > 0 && (
             <p data-testid="sync-added">{t('sync.added', { n: s.added })}</p>
           )}

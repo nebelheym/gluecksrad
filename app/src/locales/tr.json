@@ -301,6 +301,7 @@
   "sync.status.done": "Eşitlendi: {time}",
   "sync.status.waiting": "Bağlandı, eşitleme bekleniyor",
   "sync.status.needsTap": "Google'a giriş yapmak için “Şimdi eşitle”ye dokun.",
+  "sync.popupHint": "Google girişi bir saat geçerlidir. Sonra dokunmadan yenilenmesi için tarayıcı ayarlarında bu site için açılır pencerelere izin ver.",
   "sync.status.offline": "İnternet yok. Bağlantı gelince eşitlenecek.",
   "sync.status.error": "Eşitleme olmadı. Daha sonra tekrar dene.",
   "sync.status.denied": "Google, Drive erişimi vermedi. Tekrar dene ve erişime izin ver.",
