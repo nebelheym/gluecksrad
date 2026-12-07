@@ -1,0 +1,113 @@
+# l1
+die Reise | Reisen | поездка | trip
+der Urlaub | Urlaube | отпуск | holiday
+das Reiseziel | Reiseziele | пункт назначения | destination
+die Unterkunft | Unterkünfte | жильё, размещение | accommodation
+die Buchung | Buchungen | бронирование | booking
+der Flug | Flüge | авиарейс | flight
+der Flughafen | Flughäfen | аэропорт | airport
+das Gepäck | - | багаж | luggage
+der Reisepass | Reisepässe | загранпаспорт | passport
+die Verspätung | Verspätungen | опоздание | delay
+der Stau | Staus | пробка | traffic jam
+die Baustelle | Baustellen | стройка, ремонт дороги | roadworks
+buchen | | бронировать | to book
+verreisen | | уезжать в поездку | to go away
+übernachten | | ночевать | to stay overnight
+verpassen | | пропускать, упускать | to miss
+die Sehenswürdigkeit | Sehenswürdigkeiten | достопримечательность | sight
+wegen | | из-за | because of
+# l2
+die Nachbarschaft | - | соседство | neighbourhood
+der Nachbar | Nachbarn | сосед | neighbour
+die Hausordnung | Hausordnungen | правила проживания в доме | house rules
+die Ruhezeit | Ruhezeiten | время тишины | quiet hours
+der Lärm | - | шум | noise
+der Müll | - | мусор | rubbish
+die Mülltrennung | - | сортировка мусора | waste separation
+die Heizung | Heizungen | отопление | heating
+der Mangel | Mängel | недостаток, дефект | defect
+die Kündigung | Kündigungen | расторжение договора | notice
+die Nebenkostenabrechnung | Nebenkostenabrechnungen | расчёт коммунальных платежей | utility bill statement
+die Kaution | Kautionen | залог | deposit
+sich beschweren | | жаловаться | to complain
+sich streiten | | ссориться | to argue
+ausziehen | | съезжать | to move out
+einziehen | | въезжать | to move in
+vermieten | | сдавать в аренду | to rent out
+obwohl | | хотя | although
+# l3
+die Umwelt | - | окружающая среда | environment
+der Umweltschutz | - | охрана окружающей среды | environmental protection
+das Klima | - | климат | climate
+die Energie | Energien | энергия | energy
+der Strom | - | электричество | electricity
+das Recycling | - | переработка | recycling
+die Verpackung | Verpackungen | упаковка | packaging
+das Plastik | - | пластик | plastic
+die Mülltonne | Mülltonnen | мусорный бак | bin
+das Projekt | Projekte | проект | project
+sparen | | экономить | to save
+verschwenden | | расточать | to waste
+verschmutzen | | загрязнять | to pollute
+schützen | | защищать | to protect
+vermeiden | | избегать | to avoid
+wiederverwenden | | использовать повторно | to reuse
+nachhaltig | | устойчивый | sustainable
+umweltfreundlich | | экологичный | eco-friendly
+# l4
+der Onlineshop | Onlineshops | интернет-магазин | online shop
+die Bestellung | Bestellungen | заказ | order
+die Lieferung | Lieferungen | доставка | delivery
+das Paket | Pakete | посылка | parcel
+die Versandkosten | pl | стоимость доставки | shipping costs
+die Rücksendung | Rücksendungen | возврат (посылки) | return
+das Widerrufsrecht | - | право отказа | right of withdrawal
+die Garantie | Garantien | гарантия | warranty
+der Kundenservice | - | служба поддержки | customer service
+die Bewertung | Bewertungen | отзыв, оценка | review
+der Warenkorb | Warenkörbe | корзина | basket
+die Zahlungsart | Zahlungsarten | способ оплаты | payment method
+liefern | | доставлять | to deliver
+zurückschicken | | отправлять обратно | to send back
+beschädigt | | повреждённый | damaged
+vergleichen | | сравнивать | to compare
+falls | | если, в случае если | in case
+# l5
+das Fernsehen | - | телевидение | television
+die Sendung | Sendungen | передача | programme
+die Serie | Serien | сериал | series
+der Sender | Sender | канал | channel
+die Werbung | - | реклама | advertising
+der Zuschauer | Zuschauer | зритель | viewer
+die Mannschaft | Mannschaften | команда | team
+das Spiel | Spiele | игра, матч | game
+der Wettkampf | Wettkämpfe | соревнование | competition
+das Fitnessstudio | Fitnessstudios | фитнес-клуб | gym
+der Sieg | Siege | победа | victory
+das Training | Trainings | тренировка | training
+gewinnen | | выигрывать | to win
+verlieren | | проигрывать | to lose
+übertragen | | транслировать | to broadcast
+unterhaltsam | | занимательный | entertaining
+spannend | | захватывающий | exciting
+weder … noch | | ни … ни | neither … nor
+# l6
+die Erinnerung | Erinnerungen | воспоминание | memory
+die Geschichte | Geschichten | история | history, story
+die Migration | - | миграция | migration
+der Krieg | Kriege | война | war
+der Frieden | - | мир | peace
+die Grenze | Grenzen | граница | border
+die Wiedervereinigung | - | воссоединение | reunification
+die Flucht | - | бегство | flight, escape
+der Flüchtling | Flüchtlinge | беженец | refugee
+der Einwanderer | Einwanderer | иммигрант | immigrant
+die Heimat | - | родина | homeland
+die Integration | - | интеграция | integration
+die Kindheit | - | детство | childhood
+die Generation | Generationen | поколение | generation
+auswandern | | эмигрировать | to emigrate
+einwandern | | иммигрировать | to immigrate
+sich erinnern | | вспоминать | to remember
+vergessen | | забывать | to forget

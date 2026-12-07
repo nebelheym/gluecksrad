@@ -1,0 +1,109 @@
+# l7
+der Einkaufsbummel | Einkaufsbummel | прогулка по магазинам | shopping trip
+das Geschäft | Geschäfte | магазин | shop
+das Kaufhaus | Kaufhäuser | универмаг | department store
+die Auswahl | - | выбор | choice
+das Angebot | Angebote | предложение, акция | offer
+der Rabatt | Rabatte | скидка | discount
+die Kasse | Kassen | касса | checkout
+der Kassenbon | Kassenbons | кассовый чек | receipt
+die Quittung | Quittungen | квитанция | receipt
+die Umkleidekabine | Umkleidekabinen | примерочная | fitting room
+bezahlen | | платить | to pay
+zurückgeben | | возвращать | to return
+reklamieren | | подавать рекламацию | to complain
+tragen | | носить | to wear
+modisch | | модный | fashionable
+bequem | | удобный | comfortable
+billig | | дешёвый | cheap
+# l8
+der Arbeitsalltag | - | рабочие будни | working day
+das Büro | Büros | офис | office
+die Pause | Pausen | перерыв | break
+die Besprechung | Besprechungen | совещание | meeting
+die Überstunden | pl | сверхурочные | overtime
+der Urlaub | Urlaube | отпуск | holiday
+die Kündigung | Kündigungen | увольнение | notice
+die Schicht | Schichten | смена | shift
+der Feierabend | Feierabende | конец рабочего дня | end of work
+die Erlaubnis | Erlaubnisse | разрешение | permission
+dürfen | | разрешено, можно | may
+bitten | | просить | to ask
+erlauben | | разрешать | to allow
+verbieten | | запрещать | to forbid
+pünktlich | | вовремя | punctual
+der Vorgesetzte | Vorgesetzte | начальник | superior
+krankmelden | | сообщить о болезни | to report sick
+# l9
+die Schule | Schulen | школа | school
+die Grundschule | Grundschulen | начальная школа | primary school
+die Realschule | Realschulen | реальное училище | secondary school
+das Gymnasium | Gymnasien | гимназия | grammar school
+die Klasse | Klassen | класс | class
+die Note | Noten | оценка | grade
+die Hausaufgabe | Hausaufgaben | домашнее задание | homework
+der Elternabend | Elternabende | родительское собрание | parents' evening
+das Schuljahr | Schuljahre | учебный год | school year
+der Unterricht | - | урок, занятия | lessons
+das Fach | Fächer | предмет | subject
+die Prüfung | Prüfungen | экзамен | exam
+das Zeugnis | Zeugnisse | табель, аттестат | report card
+unterrichten | | преподавать | to teach
+versetzt werden | | перейти в следующий класс | to move up
+der Kindergarten | Kindergärten | детский сад | kindergarten
+die Pflicht | Pflichten | обязанность | duty
+# l10
+die Gesundheit | - | здоровье | health
+die Ernährung | - | питание | nutrition
+die Bewegung | Bewegungen | движение | exercise
+der Stress | - | стресс | stress
+der Schlaf | - | сон | sleep
+die Entspannung | - | расслабление | relaxation
+der Sport | - | спорт | sport
+das Training | Trainings | тренировка | training
+gesund | | здоровый | healthy
+ungesund | | вредный | unhealthy
+sich erholen | | отдыхать, восстанавливаться | to recover
+sich entspannen | | расслабляться | to relax
+helfen | | помогать | to help
+wehtun | | болеть | to hurt
+empfehlen | | рекомендовать | to recommend
+die Krankenkasse | Krankenkassen | больничная касса | health insurance
+die Praxis | Praxen | врачебная практика | doctor's practice
+# l11
+die Bank | Banken | банк | bank
+das Konto | Konten | счёт | account
+die Überweisung | Überweisungen | перевод | transfer
+der Kontoauszug | Kontoauszüge | выписка со счёта | statement
+die Geldkarte | Geldkarten | банковская карта | bank card
+die EC-Karte | EC-Karten | дебетовая карта | debit card
+der Geldautomat | Geldautomaten | банкомат | cash machine
+die PIN | PINs | ПИН-код | PIN
+das Bargeld | - | наличные | cash
+der Dauerauftrag | Daueraufträge | постоянное поручение | standing order
+die Gebühr | Gebühren | комиссия | fee
+abheben | | снимать (деньги) | to withdraw
+einzahlen | | вносить | to pay in
+überweisen | | переводить | to transfer
+eröffnen | | открывать | to open
+kündigen | | расторгать | to cancel
+der Kredit | Kredite | кредит | loan
+# l12
+die Freizeit | - | свободное время | free time
+das Hobby | Hobbys | хобби | hobby
+der Verein | Vereine | клуб, общество | club
+das Konzert | Konzerte | концерт | concert
+das Kino | Kinos | кинотеатр | cinema
+der Film | Filme | фильм | film
+das Theater | Theater | театр | theatre
+die Veranstaltung | Veranstaltungen | мероприятие | event
+das Museum | Museen | музей | museum
+der Ausflug | Ausflüge | экскурсия | trip
+spazieren gehen | | гулять | to go for a walk
+sich treffen | | встречаться | to meet
+sich langweilen | | скучать | to be bored
+sich freuen | | радоваться | to be pleased
+spielen | | играть | to play
+wandern | | ходить в поход | to hike
+trotzdem | | всё же | nevertheless
+deshalb | | поэтому | therefore

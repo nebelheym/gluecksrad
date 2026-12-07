@@ -397,5 +397,10 @@
   "levels.lesson": "الدرس {n}",
   "update.available": "يتوفر إصدار جديد",
   "update.reload": "تحديث",
-  "update.dismiss": "إغلاق"
+  "update.dismiss": "إغلاق",
+  "vocab.button": "تعلّم الكلمات في Büffel",
+  "vocab.count": "{n} كلمة لهذا الدرس",
+  "vocab.download": "1. نزّل قائمة الكلمات (CSV)",
+  "vocab.open": "2. افتح Büffel",
+  "vocab.howto": "في Büffel: اختر «استيراد» ثم الملف الذي نزّلته."
 }

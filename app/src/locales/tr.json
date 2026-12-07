@@ -397,5 +397,10 @@
   "levels.lesson": "Ders {n}",
   "update.available": "Yeni sürüm mevcut",
   "update.reload": "Güncelle",
-  "update.dismiss": "Kapat"
+  "update.dismiss": "Kapat",
+  "vocab.button": "Kelimeleri Büffel'de öğren",
+  "vocab.count": "Bu ders için {n} kelime",
+  "vocab.download": "1. Kelime listesini indir (CSV)",
+  "vocab.open": "2. Büffel'i aç",
+  "vocab.howto": "Büffel'de: İçe aktar'ı seç ve indirdiğin dosyayı göster."
 }

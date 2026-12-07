@@ -397,5 +397,10 @@
   "levels.lesson": "Урок {n}",
   "update.available": "Доступна новая версия",
   "update.reload": "Обновить",
-  "update.dismiss": "Закрыть"
+  "update.dismiss": "Закрыть",
+  "vocab.button": "Учить слова в Büffel",
+  "vocab.count": "{n} слов к этому уроку",
+  "vocab.download": "1. Скачать список слов (CSV)",
+  "vocab.open": "2. Открыть Büffel",
+  "vocab.howto": "В Büffel: выбери «Импорт» и укажи скачанный файл."
 }
