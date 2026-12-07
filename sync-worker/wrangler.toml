@@ -1,0 +1,13 @@
+# Cloudflare Worker flinki-sync: keeps the Google Drive sign-in alive (docs/spec/sync.md SYNC-06).
+# Stateless: no KV, no database. Secret GOOGLE_CLIENT_SECRET is set from GitHub Actions (sync-worker.yml).
+name = "flinki-sync"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[observability]
+enabled = false
+
+[vars]
+GOOGLE_CLIENT_ID = "780846233679-blod0r5qg3rqf9me5mldcs6bbh2sk6un.apps.googleusercontent.com"
+ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"

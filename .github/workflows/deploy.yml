@@ -39,6 +39,8 @@ jobs:
       - run: npm run build
         env:
           BASE: /gluecksrad/
+          # Worker flinki-sync (SYNC-06), a repository variable, not a secret; empty = Google token model only
+          VITE_SYNC_URL: ${{ vars.SYNC_WORKER_URL }}
       - uses: actions/upload-artifact@v4
         with:
           name: app

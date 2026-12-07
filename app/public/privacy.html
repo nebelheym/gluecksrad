@@ -22,10 +22,11 @@
 
 <h2>Synchronisierung mit Google Drive (freiwillig)</h2>
 <ul>
-  <li>Du meldest dich direkt bei Google an (Google Identity Services). Flinki erhält nur einen Zugriffsschlüssel für den versteckten App-Ordner in deinem Drive (Berechtigung <code>drive.appdata</code>), gültig eine Stunde, nur im Speicher des Browsers.</li>
+  <li>Du meldest dich direkt bei Google an (Google Identity Services). Flinki erhält nur einen Zugriffsschlüssel für den versteckten App-Ordner in deinem Drive (Berechtigung <code>drive.appdata</code>), gültig eine Stunde und auf deinem Gerät gespeichert.</li>
+  <li>Damit du dich nur einmal anmelden musst, tauscht unser Dienst <code>flinki-sync</code> (Cloudflare Workers) die Anmeldung bei Google gegen Zugriffsschlüssel. Er speichert nichts: Den langfristigen Schlüssel gibt er verschlüsselt an dein Gerät zurück; nur zusammen mit dem Dienst ist er nutzbar. Cloudflare verarbeitet dabei technisch notwendige Daten wie die IP-Adresse (<a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>).</li>
   <li>Flinki sieht weder deine Dateien noch deine E-Mail-Adresse oder dein Profil.</li>
   <li>Synchronisiert werden nur deine Antworten (siehe oben) mit der zufälligen Geräte-ID und dein Profil (Spitzname und Fuchs-Bild). Klassenlisten mit Namen werden nicht synchronisiert.</li>
-  <li>Die Daten liegen bei Google in deinem eigenen Konto. Es gelten die <a href="https://policies.google.com/privacy">Datenschutzbestimmungen von Google</a>.</li>
+  <li>Die Antworten liegen bei Google in deinem eigenen Konto. Es gelten die <a href="https://policies.google.com/privacy">Datenschutzbestimmungen von Google</a>.</li>
   <li>Beenden: in Flinki „Trennen“ oder „Kopie in Google Drive löschen“. Den Zugriff kannst du auch im Google-Konto unter „Sicherheit → Drittanbieter-Apps“ entziehen.</li>
 </ul>
 <p>Die Nutzung der von Google erhaltenen Daten durch Flinki entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
@@ -40,7 +41,7 @@
 <p>Fragen zum Datenschutz: <a href="https://github.com/nebelheym/gluecksrad/issues">github.com/nebelheym/gluecksrad/issues</a>.</p>
 
 <h2 id="en">English summary</h2>
-<p>Flinki has no accounts; your progress stays on your device. Optional Google Drive sync stores a copy of your answers and your profile (nickname and fox picture) in the hidden app folder of your own Google Drive (scope <code>drive.appdata</code>); Flinki cannot see your files, email or profile, and our server receives nothing. Teacher class lists with names are never synced. Turn it off with “Disconnect” or “Delete the copy in Google Drive”, or revoke access in your Google Account. Flinki's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<p>Flinki has no accounts; your progress stays on your device. Optional Google Drive sync stores a copy of your answers and your profile (nickname and fox picture) in the hidden app folder of your own Google Drive (scope <code>drive.appdata</code>); Flinki cannot see your files, email or profile, and our server receives nothing. Teacher class lists with names are never synced. To keep you signed in, our stateless service flinki-sync (Cloudflare Workers) exchanges the Google sign-in for access tokens and returns the long-lived key to your device encrypted; it stores nothing. Turn it off with “Disconnect” or “Delete the copy in Google Drive”, or revoke access in your Google Account. Flinki's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
 <p>Speaking with AI (optional, only after your consent): the voice recording, the task, the interface language and a random device ID are sent to Cloudflare Workers AI. No name or email is sent. The recording is not stored or logged by us or, according to Cloudflare, retained after processing, and is not used to train models. Only daily counters (hash of the device ID, 48 hours) are kept on the server. The transcript and feedback stay on your device. You can withdraw consent at any time.</p>
 </body>
 </html>

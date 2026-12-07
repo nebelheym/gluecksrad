@@ -11,6 +11,8 @@
        ├─ устройство — главный источник данных, всегда:
        │    localStorage — настройки, классы учителя;  IndexedDB (Dexie) — журнал попыток
        ├─ Google Диск человека (добровольно, SYNC): скрытая папка приложения, журнал попыток; без нашего сервера
+       ├─ Cloudflare Worker `flinki-sync` (SYNC-06): один вход в Google Диск — меняет код на токены,
+       │    refresh token отдаёт устройству зашифрованным, сам ничего не хранит
        ├─ Cloudflare Worker `flinki-ai` (этап 3, решение 07.12.2026): ИИ-проверка писем через Workers AI
        │    (ключа ИИ нет), лимит на устройство и общий потолок — счётчики в Workers KV (SCH-04)
        └─ Supabase — отложено (U6): аккаунт — просмотр прогресса учителем
@@ -79,6 +81,7 @@ app/                      ← НОВОЕ приложение Flinki
     lib/                  ← random.ts (crypto), storage.ts, utils
   scripts/                ← проверка наборов QST (QST-02), запускается и в CI
   tests/                  ← Playwright
+sync-worker/              ← Cloudflare Worker `flinki-sync` (src/index.ts, wrangler.toml, тесты) — SYNC-06, деплой `sync-worker.yml`
 worker/                   ← с этапа 3: Cloudflare Worker `flinki-ai` (src/, prompt.ts, wrangler.toml, тесты) — SCH-04
 supabase/                 ← только если вернётся аккаунт (U6): migrations/ (схема + RLS)
 .github/workflows/        ← deploy.yml (§7)
@@ -171,6 +174,7 @@ Safari удаляет данные сайта после 7 дней без по�
 ### 6.6. Синхронизация через Google Диск (SYNC, `docs/spec/sync.md`)
 - Код — `app/src/data/sync/`: `auth.ts` (Google Identity Services, токен 1 ч — в `startklar_sync_token` до истечения, без refresh token, скоуп `drive.appdata`, Client ID — `VITE_GOOGLE_CLIENT_ID` или значение в коде), `remote.ts` (интерфейс `RemoteStore` и реализация Drive v3 через `fetch`; `memoryStore` для тестов), `sync.ts` (один раунд: прочитать чужие `attempts-<deviceId>.json` по `md5Checksum`, дописать по `id`, выгрузить свой файл), `engine.ts` (когда запускать, статус в Zustand), `useSyncTick.ts` (экраны перечитывают журнал после раунда).
 - Устройство пишет только свой файл, поэтому одновременная запись двух устройств ничего не ломает.
+- С Worker `flinki-sync` (`VITE_SYNC_URL`): вход — GIS code client, код → `/exchange`; на устройстве `startklar_sync_grant` (зашифрованный refresh token); истёкший токен → `/refresh` без окна; отключение → `/revoke`. Без `VITE_SYNC_URL` — токен на час и продление касанием.
 - Экран — `features/questions/SyncPanel.tsx`; страница `public/privacy.html` (её адрес указан в Google Cloud, не переносить).
 - e2e (`tests/sync.spec.ts`) подменяет скрипт Google и Drive API; два контекста браузера — два устройства с общим Диском.
 
