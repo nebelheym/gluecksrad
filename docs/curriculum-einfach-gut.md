@@ -10,6 +10,8 @@
 - Промежуточный тест после каждых трёх уроков, в конце тома пробный экзамен. B1.2, урок 12 — подготовка к DTZ, без новой грамматики.
 - Для наборов Üben: набор относится к одному уроку и берёт грамматику **не дальше этого урока**; лексику — из урока и пройденного.
 
+Типы заданий в таблицах под уроками описаны в `task-types.md`; для A2.2 они ещё не собраны.
+
 «GA» — номера разделов «Grammatik aktiv». Соответствие подобрано по названиям разделов, содержимое разделов построчно не сверялось.
 
 ## A1.1 (`a1-1`)
@@ -23,6 +25,17 @@
 | 5 | Распорядок дня и время | Satzstellung temporaler Adverbien (immer, oft, manchmal, nie); Trennbare Verben (anrufen, einkaufen, aufstehen, fernsehen) | Повседневные дела, Время суток и часы, Планы на день и встречи | Описывать распорядок дня, Спрашивать и называть время, Рассказывать о планах на день, Договариваться о встрече, Принимать и отклонять предложения о встрече | 7, 11, 12 |
 | 6 | Поиск жилья и обстановка | Personalpronomen (3. Person Singular und Plural); Possessivartikel (mein(-e), dein(-e), ihr(-e), Ihr(-e)) | Поиск квартиры и объявления о жилье, Сокращения в объявлениях о недвижимости, Комнаты и жилые помещения, Мебель и предметы интерьера | Обсуждать варианты поиска жилья, Понимать сведения и сокращения в объявлениях о жилье, Выражать удовлетворение и недовольство, Описывать комнаты и предметы обстановки | 1, 18 |
 
+### A1.1: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 1 | luecke_frei 9, zuordnung 5, luecke_mit_vorgaben 4, dialog_nach_muster 3 |
+| 2 | multiple_choice 11, luecke_frei 7, luecke_mit_vorgaben 6, aussprache_nachsprechen 6 |
+| 3 | luecke_mit_vorgaben 9, luecke_frei 5, umformen 4, zuordnung 4, wortschatz_sammeln_ordnen 4 |
+| 4 | tabelle_notizen_ergaenzen 8, wortschatz_sammeln_ordnen 8, zuordnung 6, luecke_frei 6, ankreuzen_markieren_im_text 5 |
+| 5 | multiple_choice 5, freies_schreiben 5, luecke_mit_vorgaben 4, zuordnung 4, partner_interview 3 |
+| 6 | luecke_frei 7, zuordnung 6, tabelle_notizen_ergaenzen 5, multiple_choice 5, freies_schreiben 4 |
+
 ## A1.2 (`a1-2`)
 
 | Урок | Тема | Грамматика (порядок как в уроке) | Лексика | Речевые действия | GA |
@@ -34,6 +47,17 @@
 | 11 | Покупка одежды и шопинг | Unbestimmter Artikel im Dativ; Personalpronomen im Dativ; Komparativ und Superlativ von Adjektiven; Frage- und Demonstrativpronomen welcher und dieser (Nominativ und Akkusativ); Verben mit Akkusativ und Verben mit Dativ | одежда и предметы гардероба, размеры и цвета, покупки в магазине и онлайн-заказы, предпочтения и рекламация | просить продавца о помощи и информации, обсуждать размеры и цвета одежды, искать варианты заказа в интернете, выражать предпочтения и неприязнь, предъявлять претензию и оформлять рекламацию | 17, 20, 21, 22, 38, 39, 19 |
 | 12 | Погода, времена года и праздники | Modalverb wollen; Wortbildung: Komposita; Temporale Präpositionen mit Dativ; Ordinalzahlen | погода и погодные явления, времена года и даты, праздники и вечеринки, приглашения | говорить о погоде и временах года, называть и понимать даты, составлять, принимать и отклонять приглашения | 6, 45, 30 (Ordinalzahlen в GA нет) |
 
+### A1.2: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 7 | luecke_frei 11, zuordnung 5, fragen_frei_beantworten 4, luecke_mit_vorgaben 4 |
+| 8 | zuordnung 11, luecke_mit_vorgaben 8, multiple_choice 6, luecke_frei 3 |
+| 9 | zuordnung 8, luecke_mit_vorgaben 8, multiple_choice 7, umformen 5, freies_schreiben 2 |
+| 10 | tabelle_notizen_ergaenzen 9, umformen 7, multiple_choice 5, fragen_frei_beantworten 4, satzbau_reihenfolge_woerter 4 |
+| 11 | luecke_frei 7, tabelle_notizen_ergaenzen 6, zuordnung 5, luecke_mit_vorgaben 5, dialog_nach_muster 4 |
+| 12 | luecke_mit_vorgaben 8, fragen_frei_beantworten 7, wortschatz_sammeln_ordnen 6, richtig_falsch 5, luecke_frei 5 |
+
 ## A2.1 (`a2-1`)
 
 | Урок | Тема | Грамматика (порядок как в уроке) | Лексика | Речевые действия | GA |
@@ -44,6 +68,17 @@
 | 4 | Обращение в государственные ведомства | Genitiv bei Namen; Indefinitpronomen (alles, etwas, nichts); Nebensätze mit wenn | ведомства и учреждения, семья и родственники, формуляры, справки и заявления | узнавать, какое ведомство отвечает за нужный вопрос, запрашивать и предоставлять сведения в учреждениях, рассказывать о составе семьи и родственниках, заполнять формуляры и подавать заявления | 63, 42 (Indefinitpronomen в GA нет) |
 | 5 | Обучение и повышение квалификации | Präpositionen mit Dativ (seit, vor, nach); Perfekt der trennbaren Verben; Perfekt ohne ge- | школьное образование, профессиональное обучение, повышение квалификации, биография и образовательный путь | узнавать о системе профессионального обучения и повышения квалификации, описывать собственный образовательный и жизненный путь, обсуждать различия с системой образования родной страны | 30, 78, 26, 25, 52 |
 | 6 | Поиск работы и резюме | Reflexive Verben; Sätze mit denn und weil; Zeitangaben mit Präpositionen (bis, ab, für) | поиск работы и вакансии, трудоустройство и резюме, профессиональный опыт, карьерное консультирование | узнавать о возможностях трудоустройства, участвовать в консультационных беседах, рассказывать о собственном опыте работы, составлять резюме в табличной форме | 29, 40, 42, 30 |
+
+### A2.1: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 1 | luecke_mit_vorgaben 8, multiple_choice 5, umformen 4, zuordnung 3, luecke_frei 3 |
+| 2 | luecke_mit_vorgaben 8, multiple_choice 5, zuordnung 5, fragen_frei_beantworten 4, umformen 4 |
+| 3 | luecke_frei 10, luecke_mit_vorgaben 5, zuordnung 4, nachricht_brief_schreiben 4, richtig_falsch 3 |
+| 4 | luecke_mit_vorgaben 9, zuordnung 6, multiple_choice 3, richtig_falsch 3, luecke_frei 3 |
+| 5 | luecke_mit_vorgaben 11, zuordnung 5, freies_schreiben 5, luecke_frei 4 |
+| 6 | multiple_choice 7, zuordnung 6, luecke_mit_vorgaben 6, fragen_frei_beantworten 4, umformen 3 |
 
 ## A2.2 (`a2-2`)
 
@@ -67,6 +102,17 @@
 | 5 | Телевидение, спорт и развлечения | Zweiteilige Konjunktionen (zwar ..., aber; weder ... noch; nicht nur ..., sondern auch); Nebensätze mit damit; Relativsätze mit was | телевидение и жанры фильмов, медиа и развлечения, футбол и спортивные события, изучение языка с помощью медиа, межкультурные привычки и поведение | рассказывать о медиапривычках и телевидении, обсуждать изучение немецкого с помощью ТВ, вести светскую беседу о спорте, сравнивать привычки в Германии и на родине | 75, 74, 70 |
 | 6 | Воспоминания, история Германии и миграция | Präteritum von regelmäßigen, unregelmäßigen und Mischverben; Passiv Präteritum | детство и личные воспоминания, новейшая история и объединение Германии, миграция и адаптация в новой стране | понимать и пересказывать сложные события, рассказывать о прошлом и воспоминаниях, делиться опытом миграции | 49, 58 |
 
+### B1.1: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 1 | zuordnung 7, multiple_choice 7, luecke_mit_vorgaben 5, richtig_falsch 4, fragen_frei_beantworten 4 |
+| 2 | luecke_mit_vorgaben 9, fragen_frei_beantworten 4, zuordnung 4, wortschatz_sammeln_ordnen 4, umformen 4 |
+| 3 | umformen 8, luecke_mit_vorgaben 6, zuordnung 5, dialog_nach_muster 5, luecke_frei 5 |
+| 4 | zuordnung 6, fragen_frei_beantworten 5, luecke_frei 5, umformen 4, satzbau_reihenfolge_woerter 4 |
+| 5 | zuordnung 9, freies_schreiben 4, luecke_mit_vorgaben 4, luecke_frei 4, wortschatz_sammeln_ordnen 3 |
+| 6 | zuordnung 8, freies_schreiben 7, luecke_mit_vorgaben 7, tabelle_notizen_ergaenzen 5, umformen 4 |
+
 ## B1.2 (`b1-2`)
 
 | Урок | Тема | Грамматика (порядок как в уроке) | Лексика | Речевые действия | GA |
@@ -77,6 +123,16 @@
 | 10 | Здоровое питание и здоровье | Konjunktiv II der Vergangenheit; Präpositionaladverbien; Indefinitpronomen (irgend-, jemand, niemand) | здоровье и правильное питание, экологически чистые продукты и вкус, исследования и статистика | говорить о здоровье и питании, давать рекомендации по здоровому питанию, понимать данные исследований и статистики | 55, 56, 54 (irgend-, jemand, niemand в GA нет) |
 | 11 | Страхование и несчастные случаи | Zweiteilige Konjunktion je ... desto/umso; Plusquamperfekt; Partizip II als Adjektiv | виды страхования и полисы, аварии и возмещение ущерба | понимать основную информацию о страховках, сообщать необходимые сведения сотрудникам страховой, заявлять о происшествии и ущербе | 76, 50, 79 (Partizip II как прилагательное в GA нет) |
 | 12 | Подготовка к языковому экзамену | — (экзаменационные задания) | экзаменационные части и задания, экзаменационные речевые клише и советы | знакомиться с ситуацией экзамена, осваивать форматы экзаменационных заданий, использовать речевые средства для экзамена, применять советы по подготовке к экзамену | — |
+
+### B1.2: какие задания встречаются в уроках
+
+| Урок | Частые типы заданий (сколько раз в Kursbuch + Arbeitsbuch) |
+|---|---|
+| 7 | luecke_mit_vorgaben 11, freies_schreiben 7, multiple_choice 5, umformen 5, zuordnung 4 |
+| 8 | luecke_frei 8, tabelle_notizen_ergaenzen 6, luecke_mit_vorgaben 5, multiple_choice 4, freies_schreiben 4 |
+| 9 | luecke_mit_vorgaben 9, zuordnung 6, umformen 6, multiple_choice 5, tabelle_notizen_ergaenzen 3 |
+| 10 | luecke_mit_vorgaben 12, zuordnung 4, freies_schreiben 4, multiple_choice 3, fragen_frei_beantworten 2 |
+| 11 | luecke_mit_vorgaben 11, zuordnung 5, luecke_frei 5, multiple_choice 4, umformen 3 |
 
 ## Разделы «Grammatik aktiv», на которые ссылается план
 
