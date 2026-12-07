@@ -89,7 +89,9 @@ async function requireStudent(
   const nick = cleanNick(body.nick);
   const secret = str(body, 'secret');
   if (!nick || !SECRET.test(secret)) throw denied();
-  await checkLocked(env, group, now);
+  // No per-group lock here: the secret has 256 bits, so it cannot be guessed, and counting
+  // a stale secret (a removed student's device keeps pushing) would lock the whole group,
+  // teacher included, for an hour (SEC-07 audit 07.12.2026).
   const key = nickKey(nick);
   const row = await env.DB.prepare(
     'SELECT secret_hash FROM members WHERE group_code = ? AND nick_key = ?',
@@ -97,10 +99,7 @@ async function requireStudent(
     .bind(group, key)
     .first<{ secret_hash: string }>();
   const hash = await sha256Hex(`device:${secret}`);
-  if (!row || !safeEqual(row.secret_hash, hash)) {
-    await recordFail(env, group, now);
-    throw denied();
-  }
+  if (!row || !safeEqual(row.secret_hash, hash)) throw denied();
   return { group, key };
 }
 
@@ -132,7 +131,7 @@ export const handlers: Record<string, Handler> = {
     const nick = cleanNick(body.nick);
     const secret = str(body, 'secret');
     if (!nick || !SECRET.test(secret)) throw new Fail('bad-request', 400);
-    await checkLocked(env, group, now);
+    // The per-group lock guards the teacher code only; guessing group codes is limited per IP.
     const exists = await env.DB.prepare('SELECT 1 AS x FROM groups WHERE code = ?')
       .bind(group)
       .first();
@@ -282,7 +281,7 @@ export async function cleanup(env: Env, now = new Date()) {
   await ensureSchema(env);
   const today = berlinDay(now);
   const hardEnd = env.HARD_END ?? '2027-07-31';
-  if (today > hardEnd) {
+  if (today >= hardEnd) {
     const all = await env.DB.prepare('SELECT code FROM groups').all<{ code: string }>();
     await deleteGroups(env, all.results.map((r) => r.code));
     await env.DB.prepare('DELETE FROM fails').run();

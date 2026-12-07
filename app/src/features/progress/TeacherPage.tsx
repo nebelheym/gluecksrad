@@ -24,7 +24,7 @@ const tone = (pct: number) =>
 export function TeacherPage() {
   const { t, i18n } = useTranslation();
   const [creds, setCreds] = useState<TeacherCreds | null>(() => loadTeacher());
-  const [form, setForm] = useState({ groupCode: '', teacherCode: '', remember: true });
+  const [form, setForm] = useState({ groupCode: '', teacherCode: '', remember: false });
   const [view, setView] = useState<TeacherView | null>(null);
   const [msg, setMsg] = useState('');
   const [note, setNote] = useState('');

@@ -1,5 +1,14 @@
-import { describe, expect, it } from 'vitest';
-import { aggregate, call, cleanNick, loadTpr, saveTpr, TprError } from './tpr';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import {
+  aggregate,
+  call,
+  cleanNick,
+  leaveGroup,
+  loadTpr,
+  pushProgress,
+  saveTpr,
+  TprError,
+} from './tpr';
 import type { Attempt } from './types';
 
 const at = (setId: string, iso: string, correct: boolean): Attempt => ({
@@ -78,5 +87,44 @@ describe('TPR client', () => {
     expect(loadTpr(st)?.groupCode).toBe('ABCDEF');
     saveTpr(null, st);
     expect(loadTpr(st)).toBeNull();
+  });
+});
+
+describe('SEC-07 audit: a membership the server no longer knows', () => {
+  const answer = (status: number, body: unknown) =>
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify(body), { status }));
+  const member = () => {
+    const mem = new Map<string, string>();
+    vi.stubGlobal('localStorage', {
+      getItem: (k: string) => mem.get(k) ?? null,
+      setItem: (k: string, v: string) => void mem.set(k, v),
+      removeItem: (k: string) => void mem.delete(k),
+    });
+    saveTpr({
+      groupCode: 'ABCDEF',
+      nick: 'Anna',
+      secret: 'a'.repeat(64),
+      joinedAt: '',
+      lastPush: '',
+    });
+  };
+  afterEach(() => vi.unstubAllGlobals());
+  it('push refused as denied stops sharing (no endless retries)', async () => {
+    member();
+    answer(403, { error: 'denied' });
+    await expect(pushProgress([])).rejects.toMatchObject({ code: 'denied' });
+    expect(loadTpr()).toBeNull();
+  });
+  it('push that fails for other reasons keeps the membership', async () => {
+    member();
+    answer(429, { error: 'rate' });
+    await expect(pushProgress([])).rejects.toMatchObject({ code: 'rate' });
+    expect(loadTpr()).not.toBeNull();
+  });
+  it('leaving a group that is already gone on the server still turns sharing off', async () => {
+    member();
+    answer(403, { error: 'denied' });
+    await leaveGroup();
+    expect(loadTpr()).toBeNull();
   });
 });

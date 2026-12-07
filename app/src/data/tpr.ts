@@ -144,10 +144,19 @@ export async function joinGroup(groupCode: string, nick: string): Promise<TprSta
   return state;
 }
 
+/** `denied` for a student = the server no longer knows this membership (removed by the teacher, expired, group gone). */
+const gone = (e: unknown) => e instanceof TprError && e.code === 'denied';
+
 export async function pushProgress(log: Attempt[]): Promise<void> {
   const s = loadTpr();
   if (!s) return;
-  await call('/push', { ...cred(s), topics: aggregate(log) });
+  try {
+    await call('/push', { ...cred(s), topics: aggregate(log) });
+  } catch (e) {
+    // stop sending for a membership that is gone, instead of retrying it forever (SEC-07 audit)
+    if (gone(e)) saveTpr(null);
+    throw e;
+  }
   saveTpr({ ...s, lastPush: new Date().toISOString() });
 }
 
@@ -155,7 +164,11 @@ export async function pushProgress(log: Attempt[]): Promise<void> {
 export async function leaveGroup(): Promise<void> {
   const s = loadTpr();
   if (!s) return;
-  await call('/me/delete', cred(s));
+  try {
+    await call('/me/delete', cred(s));
+  } catch (e) {
+    if (!gone(e)) throw e; // already gone on the server: nothing left to delete
+  }
   saveTpr(null);
 }
 

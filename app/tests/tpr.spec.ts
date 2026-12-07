@@ -40,6 +40,8 @@ test('TPR-01/03/04: opt-in joins a group, sends aggregates only, stopping delete
   const join = calls.find((c) => c.path === '/join');
   expect(join?.body).toMatchObject({ groupCode: 'ABC234', nick: 'Anna' });
   expect(String(join?.body.secret)).toMatch(/^[0-9a-f]{64}$/);
+  // the first push follows the join asynchronously: wait for it instead of racing it
+  await expect.poll(() => calls.some((c) => c.path === '/push')).toBe(true);
   const push = calls.find((c) => c.path === '/push');
   expect(Object.keys(push?.body ?? {}).sort()).toEqual(['groupCode', 'nick', 'secret', 'topics']);
 
@@ -51,7 +53,10 @@ test('TPR-01/03/04: opt-in joins a group, sends aggregates only, stopping delete
 
 test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   await page.route(`${API}/**`, async (route) => {
-    const h = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' };
+    const h = {
+      'access-control-allow-origin': '*',
+      'access-control-allow-headers': 'content-type',
+    };
     if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: h });
     await route.fulfill({
       status: 200,

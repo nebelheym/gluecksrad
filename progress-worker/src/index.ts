@@ -1,6 +1,7 @@
 import { Fail, cleanup, handlers } from './app';
 import { ensureSchema } from './db';
 import type { Env } from './env';
+import { berlinDay } from './util';
 
 const MAX_BODY = 32_768;
 /** Routes that try a code get the strict per-IP limit (TPR-06.1). */
@@ -42,6 +43,9 @@ export async function handle(req: Request, env: Env, now = new Date()): Promise<
     return json({ error: 'rate' }, 429, h);
 
   try {
+    // TPR-05: from the hard end on, the service is closed; the cron deletes everything.
+    if (berlinDay(now) >= (env.HARD_END ?? '2027-07-31')) throw new Fail('denied', 403);
+    if (Number(req.headers.get('content-length') ?? 0) > MAX_BODY) throw new Fail('too-large', 413);
     const text = await req.text();
     if (text.length > MAX_BODY) throw new Fail('too-large', 413);
     let body: unknown;

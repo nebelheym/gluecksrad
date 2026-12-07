@@ -178,6 +178,28 @@ describe('TPR-06.1 guessing is locked per group', () => {
     now = new Date('2026-12-08T11:30:00Z'); // next hour
     expect((await call('/teacher/view', { groupCode: g.groupCode, teacherCode: g.teacherCode })).status).toBe(200);
   });
+  it('SEC-07 a removed student who keeps pushing does not lock the group', async () => {
+    const g = await makeGroup();
+    const base = { groupCode: g.groupCode, nick: 'Anna', secret: S1 };
+    await call('/join', base);
+    await call('/teacher/remove', { groupCode: g.groupCode, teacherCode: g.teacherCode, nick: 'Anna' });
+    for (let i = 0; i < 25; i++) expect((await call('/push', { ...base, topics: [] })).status).toBe(403);
+    expect((await call('/teacher/view', { groupCode: g.groupCode, teacherCode: g.teacherCode })).status).toBe(200);
+    expect((await call('/join', { groupCode: g.groupCode, nick: 'Ben', secret: S2 })).status).toBe(200);
+  });
+  it('SEC-07 wrong secrets for another nick do not lock the group', async () => {
+    const g = await makeGroup();
+    await call('/join', { groupCode: g.groupCode, nick: 'Anna', secret: S1 });
+    for (let i = 0; i < 25; i++)
+      await call('/push', { groupCode: g.groupCode, nick: 'Anna', secret: S2, topics: [] });
+    expect((await call('/push', { groupCode: g.groupCode, nick: 'Anna', secret: S1, topics: [] })).status).toBe(200);
+  });
+  it('a teacher-code lock does not stop students from joining or pushing', async () => {
+    const g = await makeGroup();
+    for (let i = 0; i < 20; i++)
+      await call('/teacher/view', { groupCode: g.groupCode, teacherCode: 'A'.repeat(20) });
+    expect((await call('/join', { groupCode: g.groupCode, nick: 'Anna', secret: S1 })).status).toBe(200);
+  });
   it('per-IP limiter answers 429', async () => {
     env.RATE = { limit: async () => ({ success: false }) };
     expect((await call('/join', {})).status).toBe(429);
@@ -211,8 +233,14 @@ describe('TPR-05 retention', () => {
     await call('/join', { groupCode: g.groupCode, nick: 'Anna', secret: S1 });
     env.STUDENT_TTL_DAYS = '9999';
     env.GROUP_TTL_DAYS = '9999';
-    await cleanup(env, new Date('2027-08-01T10:00:00Z'));
+    await cleanup(env, new Date('2027-07-31T03:17:00Z'));
     expect(rows('groups')).toBe(0);
     expect(rows('members')).toBe(0);
+  });
+  it('TPR-05 from the hard end on, nothing is accepted', async () => {
+    const g = await makeGroup();
+    now = new Date('2027-07-31T08:00:00Z');
+    expect((await call('/join', { groupCode: g.groupCode, nick: 'Anna', secret: S1 })).status).toBe(403);
+    expect((await call('/group/create', { creatorCode: 'owner' })).status).toBe(403);
   });
 });
