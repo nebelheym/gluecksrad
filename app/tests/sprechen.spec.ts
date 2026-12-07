@@ -1,3 +1,6 @@
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 
 const OLD = JSON.stringify({
@@ -261,7 +264,14 @@ test('Teil 2 own pictures: load, appear as a theme, survive reload, can be remov
   await page.getByRole('button', { name: /RAD DREHEN/ }).click();
   await expect(page.getByText('Dran sind:')).toBeVisible({ timeout: 15000 });
   await page.getByText('Eigene Bilder laden').first().click();
-  await page.getByTestId('own-files').setInputFiles(['/tmp/own/a.png', '/tmp/own/b.png']);
+  // B4: the pictures are made by the test (the test used to need files prepared by hand)
+  const dir = mkdtempSync(join(tmpdir(), 'own-'));
+  const png = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
+    'base64',
+  );
+  for (const f of ['a.png', 'b.png']) writeFileSync(join(dir, f), png);
+  await page.getByTestId('own-files').setInputFiles([join(dir, 'a.png'), join(dir, 'b.png')]);
   await expect(page.getByText('2 Bild(er) in 1 Thema/Themen geladen.')).toBeVisible();
   await expect(page.locator('select option', { hasText: 'Eigene Bilder' })).toHaveCount(1);
   await page.reload();
