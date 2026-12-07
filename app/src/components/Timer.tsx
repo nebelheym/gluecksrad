@@ -205,7 +205,7 @@ export function Timer({ part, onStop, resetKey }: Props) {
         <button
           type="button"
           onClick={main}
-          className="rounded-button bg-accent px-5 py-2.5 font-extrabold text-white"
+          className="press rounded-2xl bg-accent px-5 py-2.5 font-black text-white"
         >
           {mainLabel}
         </button>

@@ -65,7 +65,7 @@ export function Teil3Pair({ names }: { names: string[] }) {
         <button
           type="button"
           onClick={draw}
-          className="rounded-button bg-accent px-4 py-2 font-extrabold text-white"
+          className="press rounded-2xl bg-accent px-4 py-2 font-black text-white"
         >
           {t('sprechen.t3.newSituation')}
         </button>
@@ -153,7 +153,7 @@ export function Teil3Group({ students }: { students: { id: string; name: string 
         <button
           type="button"
           onClick={split}
-          className="rounded-button bg-accent px-4 py-2 font-extrabold text-white"
+          className="press rounded-2xl bg-accent px-4 py-2 font-black text-white"
         >
           {t('sprechen.t3.shuffle')}
         </button>

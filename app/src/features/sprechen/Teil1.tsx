@@ -57,7 +57,7 @@ export function Teil1({ names }: Props) {
         <button
           type="button"
           onClick={drawExtra}
-          className="rounded-button bg-accent px-5 py-2.5 font-extrabold text-white"
+          className="press rounded-2xl bg-accent px-5 py-2.5 font-black text-white"
         >
           {t('sprechen.t1.extra')}
         </button>

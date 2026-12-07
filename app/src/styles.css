@@ -12,6 +12,8 @@
 
 html {
   font-size: var(--root-font-size);
+  /* the same flat colour as theme-color: no tinted or blurred strip behind the status bar */
+  background-color: var(--color-bg);
 }
 
 :focus-visible {

@@ -150,7 +150,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
           {mistakes.length > 0 ? (
             <button
               type="button"
-              className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+              className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
               onClick={() => navigate(`/lesen/${set.id}/fehler`)}
             >
               {t('lesen.repeat', { n: mistakes.length })}
@@ -275,7 +275,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
               setView('tasks');
               window.scrollTo(0, 0);
             }}
-            className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+            className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
           >
             {t('lesen.next', { n: parts[pos + 1]?.teil })} →
           </button>
@@ -284,7 +284,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
             type="button"
             data-testid="finish"
             onClick={() => finish()}
-            className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+            className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
           >
             {mode === 'pruefung' ? t('lesen.submit') : t('lesen.finish')}
           </button>
