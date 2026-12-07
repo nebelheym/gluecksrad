@@ -1,0 +1,27 @@
+{
+  "id": "a2-07",
+  "number": 7,
+  "level": "A2",
+  "slug": "komparativ-superlativ",
+  "title": "Komparativ, Superlativ, Adjektivendungen",
+  "description": "Komparativ und Superlativ, „als“ und „wie“, Adjektivendungen beim Vergleichen. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "topics": [
+    {
+      "name": "Komparativ",
+      "count": 10,
+      "focus": "Komparativ mit -er und Umlaut, unregelmäßige Formen (gut, viel, gern, hoch), Vergleich mit „als“ und „so … wie“."
+    },
+    {
+      "name": "Superlativ",
+      "count": 10,
+      "focus": "„am …-sten“ und „der/die/das …-ste“, unregelmäßige Formen, -esten nach d, t, s, z."
+    },
+    {
+      "name": "Adjektivdeklination",
+      "count": 10,
+      "focus": "Adjektivendungen nach der/ein im Nominativ, Akkusativ und Dativ, auch mit Komparativ und Superlativ (eine größere Wohnung)."
+    }
+  ]
+}

@@ -68,6 +68,16 @@ const list = (properties: Record<string, object>) => ({
 
 type Generated = Omit<Candidate, 'key' | 'topic' | 'problems'>;
 
+/** Themes and vocabulary from the DTZ style passport; the rest of it is about exam parts. */
+function passportVocabulary(): string {
+  const path = join(root, '../docs/dtz-style-passport.md');
+  if (!existsSync(path)) return '';
+  const section = readFileSync(path, 'utf8').match(/^## 6\.[\s\S]*?(?=^## )/m)?.[0];
+  return section
+    ? `\nThemen und Wortschatz zur Orientierung (kein Pflichtwortschatz):\n${section}`
+    : '';
+}
+
 function generationPrompt(brief: Brief, topic: Brief['topics'][number], n: number, used: string[]) {
   return `Du schreibst Multiple-Choice-Aufgaben zur deutschen Grammatik, Niveau ${brief.level}, für einen Integrationskurs (Vorbereitung auf den DTZ). Benutze keine Werkzeuge.
 
@@ -81,7 +91,7 @@ Regeln:
 - Wortschatz nicht über ${brief.level}.
 - "explanation": 1-2 kurze Sätze, warum die Antwort richtig ist, in sechs Sprachen: de (einfaches Deutsch), en, ru, tr, ar, es. Deutsche Beispielwörter bleiben deutsch.
 - Keine zwei Aufgaben mit demselben Verb und Satzmuster.
-${used.length ? `- Diese Sätze gibt es schon, nicht wiederholen:\n${used.join('\n')}` : ''}`;
+${used.length ? `- Diese Sätze gibt es schon, nicht wiederholen:\n${used.join('\n')}` : ''}${passportVocabulary()}`;
 }
 
 /** Blind second pass: another model solves the questions without seeing the key. */

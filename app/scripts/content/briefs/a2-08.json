@@ -1,0 +1,27 @@
+{
+  "id": "a2-08",
+  "number": 8,
+  "level": "A2",
+  "slug": "infinitiv-um-zu-hoeflichkeit",
+  "title": "zu + Infinitiv, um … zu, höfliche Bitten",
+  "description": "Infinitiv mit „zu“, „um … zu“ für den Zweck und höfliche Bitten mit Konjunktiv II. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "topics": [
+    {
+      "name": "zu + Infinitiv",
+      "count": 10,
+      "focus": "Nach versuchen, anfangen, vergessen, „Es ist wichtig …“, „Ich habe Lust/Zeit …“; „zu“ bei trennbaren Verben (anzurufen); kein „zu“ nach Modalverben."
+    },
+    {
+      "name": "um … zu",
+      "count": 10,
+      "focus": "Zweck mit „um … zu“ bei gleichem Subjekt, Abgrenzung zu „weil“, „für“ und „damit“, Wortstellung."
+    },
+    {
+      "name": "Höfliche Bitten",
+      "count": 10,
+      "focus": "Konjunktiv II: könnte, würde, hätte gern, wäre, dürfte in höflichen Bitten und Fragen (du, ihr, Sie)."
+    }
+  ]
+}
