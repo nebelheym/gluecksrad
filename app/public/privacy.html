@@ -18,13 +18,13 @@
 <p>Flinki ist eine Lernseite zur Vorbereitung auf den DTZ. Es gibt keine Konten. Dein Fortschritt bleibt auf deinem Gerät. Wenn du die Synchronisierung mit Google Drive einschaltest, liegt eine Kopie deiner Antworten in deinem eigenen Google Drive. Unser Server bekommt davon nichts.</p>
 
 <h2>Daten auf deinem Gerät</h2>
-<p>Flinki speichert im Browser (localStorage und IndexedDB): deine Antworten in den Übungen (Aufgabe, Antwort, richtig/falsch, Zeit), Einstellungen, eine zufällige Geräte-ID und – nur bei Lehrkräften – Klassenlisten mit Vornamen. Diese Daten verlassen das Gerät nicht, außer du exportierst sie selbst als Datei oder schaltest die Synchronisierung ein. Unter „Üben → Daten auf diesem Gerät“ kannst du alles löschen.</p>
+<p>Flinki speichert im Browser (localStorage und IndexedDB): deine Antworten in den Übungen (Aufgabe, Antwort, richtig/falsch, Zeit), dein Profil (ein selbst gewählter Spitzname und ein Fuchs-Bild – bitte nicht deinen echten Namen), Einstellungen, eine zufällige Geräte-ID und – nur bei Lehrkräften – Klassenlisten mit Vornamen. Diese Daten verlassen das Gerät nicht, außer du exportierst sie selbst als Datei oder schaltest die Synchronisierung ein. Unter „Üben → Daten auf diesem Gerät“ kannst du alles löschen.</p>
 
 <h2>Synchronisierung mit Google Drive (freiwillig)</h2>
 <ul>
   <li>Du meldest dich direkt bei Google an (Google Identity Services). Flinki erhält nur einen Zugriffsschlüssel für den versteckten App-Ordner in deinem Drive (Berechtigung <code>drive.appdata</code>), gültig eine Stunde, nur im Speicher des Browsers.</li>
   <li>Flinki sieht weder deine Dateien noch deine E-Mail-Adresse oder dein Profil.</li>
-  <li>Synchronisiert werden nur deine Antworten (siehe oben) mit der zufälligen Geräte-ID. Klassenlisten mit Namen werden nicht synchronisiert.</li>
+  <li>Synchronisiert werden nur deine Antworten (siehe oben) mit der zufälligen Geräte-ID und dein Profil (Spitzname und Fuchs-Bild). Klassenlisten mit Namen werden nicht synchronisiert.</li>
   <li>Die Daten liegen bei Google in deinem eigenen Konto. Es gelten die <a href="https://policies.google.com/privacy">Datenschutzbestimmungen von Google</a>.</li>
   <li>Beenden: in Flinki „Trennen“ oder „Kopie in Google Drive löschen“. Den Zugriff kannst du auch im Google-Konto unter „Sicherheit → Drittanbieter-Apps“ entziehen.</li>
 </ul>
@@ -37,6 +37,6 @@
 <p>Fragen zum Datenschutz: <a href="https://github.com/nebelheym/gluecksrad/issues">github.com/nebelheym/gluecksrad/issues</a>.</p>
 
 <h2 id="en">English summary</h2>
-<p>Flinki has no accounts; your progress stays on your device. Optional Google Drive sync stores a copy of your answers in the hidden app folder of your own Google Drive (scope <code>drive.appdata</code>); Flinki cannot see your files, email or profile, and our server receives nothing. Teacher class lists with names are never synced. Turn it off with “Disconnect” or “Delete the copy in Google Drive”, or revoke access in your Google Account. Flinki's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<p>Flinki has no accounts; your progress stays on your device. Optional Google Drive sync stores a copy of your answers and your profile (nickname and fox picture) in the hidden app folder of your own Google Drive (scope <code>drive.appdata</code>); Flinki cannot see your files, email or profile, and our server receives nothing. Teacher class lists with names are never synced. Turn it off with “Disconnect” or “Delete the copy in Google Drive”, or revoke access in your Google Account. Flinki's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
 </body>
 </html>

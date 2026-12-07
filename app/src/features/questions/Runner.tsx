@@ -4,7 +4,9 @@ import { Link } from 'react-router-dom';
 import { Flinki } from '../../components/mascot/Flinki';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
+import { NewAchievements } from '../progress/Achievements';
 import { XP_PER_CORRECT } from '../progress/stats';
+import { useDoneAtStart } from '../progress/useAchievements';
 import { HomeScreenHint, requestPersistence } from './DataPanel';
 import { ExplanationBox } from './ExplanationBox';
 import { attemptsFor, recordAttempt, wrongQuestionIds } from './log';
@@ -20,6 +22,7 @@ interface Props {
 export function Runner({ set, only, onRestart }: Props) {
   const { t, i18n } = useTranslation();
   const deviceId = useStore((s) => s.deviceId);
+  const doneAtStart = useDoneAtStart();
   const items = useMemo(() => buildSession(set, only), [set, only]);
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -74,6 +77,7 @@ export function Runner({ set, only, onRestart }: Props) {
             </p>
           )}
         </div>
+        {wrong && <NewAchievements before={doneAtStart} />}
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           {mistakes.length > 0 ? (
             <button

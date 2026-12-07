@@ -2,8 +2,9 @@ import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { openDb } from '../../features/questions/db';
 import { recordAttempt } from '../../features/questions/log';
+import { defaultProfile, type Profile } from '../profile';
 import { memoryStore } from './remote';
-import { emptyMemo, ownName, removeAll, syncOnce } from './sync';
+import { emptyMemo, ownName, PROFILE_FILE, removeAll, syncOnce } from './sync';
 
 let n = 0;
 const fresh = () => openDb(`sync-test-${++n}`);
@@ -86,5 +87,32 @@ describe('SYNC-03 merging through the Drive app folder', () => {
     const r = await syncOnce(drive, 'A', memo, a);
     expect(r.uploaded).toBe(true);
     expect(drive.files.size).toBe(1);
+  });
+});
+
+describe('PRF-04 profile through the Drive app folder', () => {
+  const io = (p: Profile) => {
+    const box = { p };
+    return { box, io: { get: () => box.p, set: (x: Profile) => (box.p = x) } };
+  };
+  it('PRF-04: nick changed on the phone shows up on the laptop; the newer change wins', async () => {
+    const drive = memoryStore();
+    const phone = io({ nick: 'Fuchs', avatar: 3, updatedAt: '2026-12-07T10:00:00Z' });
+    const laptop = io({ nick: '', avatar: 0, updatedAt: '' });
+    await syncOnce(drive, 'phone', emptyMemo(), fresh(), phone.io);
+    await syncOnce(drive, 'laptop', emptyMemo(), fresh(), laptop.io);
+    expect(laptop.box.p).toEqual({ nick: 'Fuchs', avatar: 3, updatedAt: '2026-12-07T10:00:00Z' });
+
+    laptop.box.p = { nick: 'Wolf', avatar: 5, updatedAt: '2026-12-07T11:00:00Z' };
+    await syncOnce(drive, 'laptop', emptyMemo(), fresh(), laptop.io);
+    await syncOnce(drive, 'phone', emptyMemo(), fresh(), phone.io);
+    expect(phone.box.p.nick).toBe('Wolf');
+    expect((await drive.list()).filter((f) => f.name === PROFILE_FILE)).toHaveLength(1);
+  });
+
+  it('PRF-04: an untouched default profile is not uploaded', async () => {
+    const drive = memoryStore();
+    await syncOnce(drive, 'phone', emptyMemo(), fresh(), io(defaultProfile()).io);
+    expect((await drive.list()).some((f) => f.name === PROFILE_FILE)).toBe(false);
   });
 });

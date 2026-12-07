@@ -1,6 +1,7 @@
 import { db as defaultDb, type StartklarDb } from '../../features/questions/db';
 import { EXPORT_FORMAT, mergeAttempts } from '../../features/questions/log';
 import { nowIso } from '../ids';
+import { cleanProfile, PROFILE_FORMAT, type Profile } from '../profile';
 import type { RemoteStore } from './remote';
 
 /**
@@ -29,13 +30,49 @@ export interface SyncResult {
   memo: SyncMemo;
 }
 
+/** PRF-04: how a sync round reads and replaces the device's profile. */
+export interface ProfileIO {
+  get: () => Profile;
+  set: (p: Profile) => void;
+}
+
+export const PROFILE_FILE = 'profile.json';
+
+/** PRF-04: the newer `updatedAt` wins; an untouched default profile always takes the Drive copy. */
+async function syncProfile(
+  remote: RemoteStore,
+  files: Awaited<ReturnType<RemoteStore['list']>>,
+  io: ProfileIO,
+) {
+  const local = io.get();
+  const file = files.find((f) => f.name === PROFILE_FILE);
+  let theirs: Profile | null = null;
+  if (file) {
+    try {
+      const data = JSON.parse(await remote.read(file.id)) as { format?: string };
+      if (data?.format === PROFILE_FORMAT) theirs = cleanProfile(data);
+    } catch (e) {
+      if (!(e instanceof SyntaxError)) throw e;
+    }
+  }
+  if (theirs && theirs.updatedAt > local.updatedAt) io.set(theirs);
+  else if (local.updatedAt && (!theirs || local.updatedAt > theirs.updatedAt))
+    await remote.write(
+      PROFILE_FILE,
+      JSON.stringify({ format: PROFILE_FORMAT, ...local }),
+      file?.id,
+    );
+}
+
 export async function syncOnce(
   remote: RemoteStore,
   deviceId: string,
   memo: SyncMemo,
   db: StartklarDb = defaultDb,
+  profile?: ProfileIO,
 ): Promise<SyncResult> {
   const files = await remote.list();
+  if (profile) await syncProfile(remote, files, profile);
   const mine = ownName(deviceId);
   const seen: Record<string, string> = {};
   let added = 0;

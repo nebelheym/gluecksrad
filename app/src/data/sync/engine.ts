@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { db } from '../../features/questions/db';
+import { type Profile, useProfile } from '../profile';
 import { useStore } from '../store';
 import {
   CLIENT_ID,
@@ -61,6 +62,11 @@ async function ensureToken(interactive: boolean, consent = false) {
   await requestToken(consent && interactive);
 }
 
+const profileIO = {
+  get: () => useProfile.getState().profile,
+  set: (p: Profile) => useProfile.getState().replace(p),
+};
+
 /** One round; `interactive` = started by a tap, so the Google window may open. */
 export function syncNow(interactive = false): Promise<void> {
   if (!syncAvailable() || !load().on) return Promise.resolve();
@@ -72,13 +78,13 @@ export function syncNow(interactive = false): Promise<void> {
       const saved = load();
       let r: Awaited<ReturnType<typeof syncOnce>>;
       try {
-        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+        r = await syncOnce(remote, useStore.getState().deviceId, saved, undefined, profileIO);
       } catch (e) {
         if (!(e instanceof AuthError)) throw e;
         // token expired or revoked: one fresh try
         dropToken();
         await ensureToken(interactive);
-        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+        r = await syncOnce(remote, useStore.getState().deviceId, saved, undefined, profileIO);
       }
       save({ ...r.memo, on: load().on });
       useSync.setState({ status: 'idle', lastSync: r.memo.lastSync, added: r.added });

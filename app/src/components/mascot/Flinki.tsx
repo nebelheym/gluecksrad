@@ -5,6 +5,18 @@ export const FLINKI_POSES: readonly FlinkiPose[] = ['greeting', 'correct', 'erro
 
 const ORANGE = '#E8590C';
 const ORANGE_DARK = '#B8430A';
+
+/** PRF-01: fur colours of the profile avatar, [fur, dark]. 0 = the classic orange Flinki. */
+export const FLINKI_FURS: readonly (readonly [string, string])[] = [
+  [ORANGE, ORANGE_DARK],
+  ['#C0392B', '#8E2A1F'],
+  ['#D4A017', '#9C7610'],
+  ['#8D6E63', '#5D4037'],
+  ['#90A4AE', '#607D8B'],
+  ['#5C6BC0', '#3949AB'],
+  ['#26A69A', '#00796B'],
+  ['#AB47BC', '#7B1FA2'],
+];
 const CREAM = '#FFF4E8';
 const INK = '#2B2118';
 
@@ -52,26 +64,18 @@ function Mouth({ pose }: { pose: FlinkiPose }) {
 }
 
 /** Extra pieces around the head that carry the pose: waving paw, sparkles, tear, thinking dots. */
-function Extras({ pose }: { pose: FlinkiPose }) {
+function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: string }) {
   if (pose === 'greeting')
     return (
       <g>
         <g transform="rotate(-18 55 44)">
-          <ellipse
-            cx="55"
-            cy="44"
-            rx="5"
-            ry="7"
-            fill={ORANGE}
-            stroke={ORANGE_DARK}
-            strokeWidth="1"
-          />
+          <ellipse cx="55" cy="44" rx="5" ry="7" fill={fur} stroke={dark} strokeWidth="1" />
           <ellipse cx="55" cy="46" rx="2.6" ry="3" fill={CREAM} />
         </g>
         <path
           d="M60 31Q63 34 62 38M58 28Q63 30 64 35"
           fill="none"
-          stroke={ORANGE_DARK}
+          stroke={dark}
           strokeWidth="1.4"
           strokeLinecap="round"
         />
@@ -94,7 +98,7 @@ function Extras({ pose }: { pose: FlinkiPose }) {
       />
     );
   return (
-    <g fill={ORANGE_DARK}>
+    <g fill={dark}>
       <circle cx="49" cy="12" r="1.8" />
       <circle cx="54" cy="8.5" r="2.3" />
       <circle cx="60" cy="5" r="2.8" />
@@ -106,12 +110,16 @@ export function Flinki({
   pose = 'greeting',
   size = 64,
   title,
+  fur: furIndex = 0,
 }: {
   pose?: FlinkiPose;
   size?: number;
+  /** index into FLINKI_FURS (profile avatar) */
+  fur?: number;
   /** accessible name; without it the picture is decorative */
   title?: string;
 }) {
+  const [fur, dark] = FLINKI_FURS[furIndex] ?? [ORANGE, ORANGE_DARK];
   return (
     <svg
       width={size}
@@ -123,13 +131,13 @@ export function Flinki({
       aria-hidden={title ? undefined : true}
       data-pose={pose}
     >
-      <path d="M8 6L28 20L10 31Z" fill={ORANGE} />
-      <path d="M56 6L36 20L54 31Z" fill={ORANGE} />
+      <path d="M8 6L28 20L10 31Z" fill={fur} />
+      <path d="M56 6L36 20L54 31Z" fill={fur} />
       <path d="M12 12L22 19L13 25Z" fill={INK} opacity={pose === 'error' ? 0.55 : 0.8} />
       <path d="M52 12L42 19L51 25Z" fill={INK} opacity={pose === 'error' ? 0.55 : 0.8} />
       <path
         d="M5 33C5 21 17 15 32 15C47 15 59 21 59 33C59 47 47 57 32 57C17 57 5 47 5 33Z"
-        fill={ORANGE}
+        fill={fur}
       />
       <path
         d="M12 39C19 33 26 41 32 41C38 41 45 33 52 39C50 49 42 55 32 55C22 55 14 49 12 39Z"
@@ -138,7 +146,7 @@ export function Flinki({
       <ellipse cx="32" cy="43" rx="3.4" ry="2.4" fill={INK} />
       <Eyes pose={pose} />
       <Mouth pose={pose} />
-      <Extras pose={pose} />
+      <Extras pose={pose} fur={fur} dark={dark} />
     </svg>
   );
 }
