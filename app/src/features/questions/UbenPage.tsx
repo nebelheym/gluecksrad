@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { type QuestionSet, questionSets } from '../../content/questions';
+import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
 import { DEFAULT_LEVEL, FALLBACK_LEVEL, getLevel, type LevelId, levels } from '../../levels';
 import { prefs } from '../../lib/prefs';
@@ -9,6 +10,7 @@ import { DataPanel } from './DataPanel';
 import { db } from './db';
 import { summarize } from './log';
 import { Runner } from './Runner';
+import { SyncPanel } from './SyncPanel';
 
 /** Latest version of every set (older versions stay for old Blooket reports, QST-06). */
 const latest = (): QuestionSet[] =>
@@ -59,9 +61,11 @@ export function UbenHub() {
   const [levelId, setLevelId] = useState<LevelId>(
     () => getLevel(prefs.getLevel() ?? '')?.id ?? DEFAULT_LEVEL,
   );
+  const tick = useSyncTick();
+  // biome-ignore lint/correctness/useExhaustiveDependencies: reload after sync brought answers
   useEffect(() => {
     void db.attempts.toArray().then(setAttempts);
-  }, []);
+  }, [tick]);
   const level = getLevel(levelId);
   const { rows, rest } = topicsFor(levelId, latest());
   const pick = (id: LevelId) => {
@@ -139,6 +143,7 @@ export function UbenHub() {
           </section>
         )}
       </div>
+      <SyncPanel />
       <DataPanel />
     </main>
   );

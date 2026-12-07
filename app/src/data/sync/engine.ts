@@ -1,0 +1,162 @@
+import { create } from 'zustand';
+import { db } from '../../features/questions/db';
+import { useStore } from '../store';
+import {
+  CLIENT_ID,
+  currentToken,
+  dropToken,
+  hasToken,
+  requestToken,
+  revoke,
+  TokenError,
+} from './auth';
+import { AuthError, driveStore } from './remote';
+import { emptyMemo, removeAll, SYNC_KEY, type SyncMemo, syncOnce } from './sync';
+
+/**
+ * When sync runs (SYNC-04): after connecting, when the app opens or comes back, ~30 s after a new answer
+ * (only while the token is valid, so the Google window never pops up during practice), and on the button.
+ */
+export type SyncStatus = 'off' | 'idle' | 'syncing' | 'needsTap' | 'error';
+
+interface Saved extends SyncMemo {
+  on: boolean;
+}
+
+interface SyncState {
+  status: SyncStatus;
+  lastSync?: string;
+  /** answers that came from other devices in the last round */
+  added: number;
+  error?: 'offline' | 'denied' | 'other';
+}
+
+export const useSync = create<SyncState>(() => ({ status: 'off', added: 0 }));
+
+export const syncAvailable = () => !!CLIENT_ID;
+
+function load(): Saved {
+  try {
+    const raw = localStorage.getItem(SYNC_KEY);
+    if (raw) return { ...emptyMemo(), on: false, ...JSON.parse(raw) };
+  } catch {
+    // ignore: sync just looks disconnected
+  }
+  return { ...emptyMemo(), on: false };
+}
+function save(s: Saved) {
+  try {
+    localStorage.setItem(SYNC_KEY, JSON.stringify(s));
+  } catch {
+    // storage blocked
+  }
+}
+
+const remote = driveStore(currentToken);
+let running: Promise<void> | null = null;
+let timer: ReturnType<typeof setTimeout> | undefined;
+
+async function ensureToken(interactive: boolean, consent = false) {
+  if (hasToken()) return;
+  await requestToken(consent && interactive);
+}
+
+/** One round; `interactive` = started by a tap, so the Google window may open. */
+export function syncNow(interactive = false): Promise<void> {
+  if (!syncAvailable() || !load().on) return Promise.resolve();
+  running ??= (async () => {
+    useSync.setState({ status: 'syncing', error: undefined });
+    try {
+      if (!navigator.onLine) throw new TokenError('offline');
+      await ensureToken(interactive);
+      const saved = load();
+      let r: Awaited<ReturnType<typeof syncOnce>>;
+      try {
+        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+      } catch (e) {
+        if (!(e instanceof AuthError)) throw e;
+        // token expired or revoked: one fresh try
+        dropToken();
+        await ensureToken(interactive);
+        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+      }
+      save({ ...r.memo, on: load().on });
+      useSync.setState({ status: 'idle', lastSync: r.memo.lastSync, added: r.added });
+      if (r.added) window.dispatchEvent(new Event('startklar-sync'));
+    } catch (e) {
+      if (e instanceof TokenError && e.kind === 'blocked') useSync.setState({ status: 'needsTap' });
+      else if (e instanceof TokenError && (e.kind === 'denied' || e.kind === 'scope'))
+        useSync.setState({ status: interactive ? 'error' : 'needsTap', error: 'denied' });
+      else
+        useSync.setState({
+          status: 'error',
+          error: e instanceof TokenError && e.kind === 'offline' ? 'offline' : 'other',
+        });
+    } finally {
+      running = null;
+    }
+  })();
+  return running;
+}
+
+/** First connect: account chooser + consent, then the first round. */
+export async function connect(): Promise<void> {
+  try {
+    await requestToken(true);
+  } catch (e) {
+    useSync.setState({
+      status: 'off',
+      error: e instanceof TokenError && e.kind === 'offline' ? 'offline' : 'denied',
+    });
+    return;
+  }
+  save({ ...emptyMemo(), on: true });
+  await syncNow(true);
+}
+
+/** SYNC-05: stop syncing; the data on this device stays. */
+export async function disconnect(): Promise<void> {
+  save({ ...emptyMemo(), on: false });
+  await revoke();
+  useSync.setState({ status: 'off', lastSync: undefined, added: 0, error: undefined });
+}
+
+/** SYNC-05: delete Flinki's files from the Drive, then disconnect. Returns false when it failed. */
+export async function deleteRemote(): Promise<boolean> {
+  try {
+    await ensureToken(true);
+    await removeAll(remote);
+  } catch {
+    useSync.setState({ status: 'error', error: 'other' });
+    return false;
+  }
+  await disconnect();
+  return true;
+}
+
+function schedule() {
+  clearTimeout(timer);
+  timer = setTimeout(() => {
+    if (hasToken()) void syncNow();
+  }, 30_000);
+}
+
+let started = false;
+/** Called once at start-up. */
+export function startSync() {
+  if (started || !syncAvailable()) return;
+  started = true;
+  const saved = load();
+  if (!saved.on) return;
+  useSync.setState({ status: 'idle', lastSync: saved.lastSync });
+  void syncNow();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !load().on) return;
+    const last = useSync.getState().lastSync;
+    if (!last || Date.now() - Date.parse(last) > 60_000) void syncNow();
+  });
+  window.addEventListener('online', () => void syncNow());
+  db.attempts.hook('creating', () => {
+    if (load().on) schedule();
+  });
+}
