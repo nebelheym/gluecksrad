@@ -119,13 +119,19 @@ describe('SPA-04 /speak', () => {
     expect(run).not.toHaveBeenCalled();
   });
 
-  it('does not charge when Whisper fails', async () => {
+  const day = () => berlinDay();
+  const onlyNeurons = (store: Map<string, string>, n: number) => {
+    expect([...store.keys()]).toEqual([`day:${day()}:neurons`]);
+    expect(store.get(`day:${day()}:neurons`)).toBe(String(n));
+  };
+
+  it('does not charge the device when Whisper fails, but counts the neurons (SEC-07)', async () => {
     const { env, store } = makeEnv({}, () => {
       throw new Error('boom');
     });
     const r = await worker.fetch(req(), env);
     expect(r.status).toBe(502);
-    expect(store.size).toBe(0);
+    onlyNeurons(store, 70);
   });
 
   it('does not call the text model or charge when almost nothing was said', async () => {
@@ -133,7 +139,7 @@ describe('SPA-04 /speak', () => {
     const r = await worker.fetch(req(), env);
     expect(((await r.json()) as { error: string }).error).toBe('no-speech');
     expect(run).toHaveBeenCalledTimes(1);
-    expect(store.size).toBe(0);
+    onlyNeurons(store, 70);
   });
 
   it('retries once on a bad schema, then fails without charging', async () => {
@@ -143,7 +149,32 @@ describe('SPA-04 /speak', () => {
     const r = await worker.fetch(req(), env);
     expect(r.status).toBe(502);
     expect(run).toHaveBeenCalledTimes(3); // whisper + 2 tries
-    expect(store.size).toBe(0);
+    onlyNeurons(store, 130);
+  });
+
+  it('SEC-07: silent recordings cannot spend the quota past the neuron cap', async () => {
+    const { env, store, run } = makeEnv({}, () => ({ text: '' }));
+    store.set(`day:${day()}:neurons`, '8850');
+    for (let i = 0; i < 5; i++) await worker.fetch(req({ device: `bot-${i}` }), env);
+    expect(run).toHaveBeenCalledTimes(1); // 8850 -> 8920 after one silent call; the next one would pass 9000
+  });
+
+  it('SEC-07: rejects an oversized or malformed task before any AI call', async () => {
+    const { env, run } = makeEnv();
+    const long = { teil: 1, points: [{ id: 'x', text: 'a'.repeat(5000) }] };
+    const many = {
+      teil: 1,
+      points: Array.from({ length: 50 }, (_, i) => ({ id: `p${i}`, text: 't' })),
+    };
+    for (const t of [
+      long,
+      many,
+      { teil: 3, points: task.points },
+      { teil: 1, points: [{ id: 1 }] },
+    ]) {
+      expect((await worker.fetch(req({ t }), env)).status).toBe(400);
+    }
+    expect(run).not.toHaveBeenCalled();
   });
 
   it('caps task level when two points are missing', async () => {

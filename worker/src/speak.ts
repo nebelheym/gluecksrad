@@ -1,5 +1,5 @@
 import type { Env } from './env';
-import { charge, gate } from './limits';
+import { charge, gate, NEURONS_STT, NEURONS_TEXT, spend } from './limits';
 import {
   SPEAK_SCHEMA,
   type SpeakAnalysis,
@@ -101,9 +101,16 @@ function reply(r: unknown): unknown {
   return o?.response ?? o?.result ?? r;
 }
 
-async function analyse(env: Env, lang: string, task: SpeakTask, transcript: string) {
+async function analyse(
+  env: Env,
+  lang: string,
+  task: SpeakTask,
+  transcript: string,
+  onAttempt: () => Promise<void>,
+) {
   const ids = task.points.map((p) => p.id);
   for (let attempt = 0; attempt < 2; attempt++) {
+    await onAttempt();
     try {
       const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', {
         messages: [
@@ -122,9 +129,25 @@ async function analyse(env: Env, lang: string, task: SpeakTask, transcript: stri
   throw new SpeakFail('ai-failed');
 }
 
+const MAX_POINTS = 8;
+const MAX_TEXT = 200;
+const shortStr = (v: unknown, max: number) =>
+  typeof v === 'string' && v.length > 0 && v.length <= max;
+
+/** The task comes from the client and goes into the prompt: keep it small and well-formed (audit SEC-07). */
+export function validTask(t: unknown): t is SpeakTask {
+  const o = t as Partial<SpeakTask> | null;
+  if (!o || typeof o !== 'object' || (o.teil !== 1 && o.teil !== 2)) return false;
+  if (!Array.isArray(o.points) || o.points.length === 0 || o.points.length > MAX_POINTS)
+    return false;
+  if (o.topic !== undefined && !shortStr(o.topic, MAX_TEXT)) return false;
+  return o.points.every((p) => p && shortStr(p.id, 32) && shortStr(p.text, MAX_TEXT));
+}
+
 /** The whole /speak flow. Audio lives only in this function's memory (SEC-09.1). */
 export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Promise<SpeakResult> {
-  if (!meta.deviceId || !meta.task?.points?.length) throw new SpeakFail('bad-request');
+  if (!meta || !shortStr(meta.deviceId, 64) || !validTask(meta.task))
+    throw new SpeakFail('bad-request');
   if (audio.byteLength > MAX_AUDIO_BYTES) throw new SpeakFail('too-large');
   if (audio.byteLength === 0) throw new SpeakFail('bad-request');
   if (!(meta.durationSec >= MIN_SECONDS)) throw new SpeakFail('too-short');
@@ -141,6 +164,7 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
     );
 
   let transcript = '';
+  await spend(env, g, NEURONS_STT);
   try {
     const stt = (await env.AI.run(env.SPEECH_MODEL ?? '@cf/openai/whisper-large-v3-turbo', {
       audio: toBase64(audio),
@@ -152,7 +176,9 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
   }
   if (wordCount(transcript) < MIN_WORDS) throw new SpeakFail('no-speech');
 
-  const analysis = await analyse(env, meta.lang, meta.task, transcript);
+  const analysis = await analyse(env, meta.lang, meta.task, transcript, () =>
+    spend(env, g, NEURONS_TEXT),
+  );
   await charge(env, g);
   return {
     transcript,

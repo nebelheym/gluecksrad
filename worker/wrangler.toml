@@ -3,6 +3,10 @@ main = "src/index.ts"
 compatibility_date = "2026-12-01"
 workers_dev = true
 
+# No Workers Logs / traces: nothing about requests is kept by Cloudflare for us (SEC-09.1, audit SEC-07).
+[observability]
+enabled = false
+
 # Workers AI binding: no AI key anywhere (SEC-04).
 [ai]
 binding = "AI"

@@ -2,6 +2,10 @@ import type { Env } from './env';
 
 /** Estimated neurons per call, shared free quota is 10 000/day (SPA-04.3). */
 export const NEURONS_SPEAK = 100;
+/** Whisper part of NEURONS_SPEAK: spent whenever Whisper runs, even if nothing useful came out. */
+export const NEURONS_STT = 70;
+/** One text-model attempt (a schema retry is a second attempt). */
+export const NEURONS_TEXT = 30;
 
 export const DAY_TTL = 48 * 3600;
 
@@ -59,13 +63,20 @@ export async function gate(env: Env, deviceId: string, now = new Date()): Promis
   return { ok: true, remaining: l.perDevice - used - 1, deviceKey, totalKey, neuronKey };
 }
 
-/** Called only after a successful analysis (SPA-04.2). */
+async function add(env: Env, key: string, n: number): Promise<void> {
+  await env.LIMITS.put(key, String((await count(env, key)) + n), { expirationTtl: DAY_TTL });
+}
+
+/**
+ * The neuron guard counts every model call, failed or not: otherwise silent or broken audio would
+ * spend the shared quota without ever reaching the cap (SPA-04.3, audit SEC-07).
+ */
+export async function spend(env: Env, g: Extract<Gate, { ok: true }>, neurons: number) {
+  await add(env, g.neuronKey, neurons);
+}
+
+/** Device and project counters: only after a successful analysis (SPA-04.2). */
 export async function charge(env: Env, g: Extract<Gate, { ok: true }>): Promise<void> {
-  for (const [key, add] of [
-    [g.deviceKey, 1],
-    [g.totalKey, 1],
-    [g.neuronKey, NEURONS_SPEAK],
-  ] as const) {
-    await env.LIMITS.put(key, String((await count(env, key)) + add), { expirationTtl: DAY_TTL });
-  }
+  await add(env, g.deviceKey, 1);
+  await add(env, g.totalKey, 1);
 }
