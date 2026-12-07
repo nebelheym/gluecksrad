@@ -368,5 +368,10 @@
   "mascot.waiting": "Bekliyor",
   "home.buffel": "Kelimeleri Büffel'de öğreniyoruz",
   "stats.streak": "Üst üste gün: {n}",
-  "stats.xp": "Deneyim puanı: {n}, seviye {l}"
+  "stats.xp": "Deneyim puanı: {n}, seviye {l}",
+  "levels.pick": "Seviye seç",
+  "levels.course": "Entegrasyon kursu seviyesi",
+  "levels.exam": "DTZ sınavı (A2/B1)",
+  "levels.provisional": "konu listesi geçici",
+  "levels.other": "Diğer alıştırmalar"
 }

@@ -1,0 +1,55 @@
+{
+  "id": "a1-1",
+  "label": "A1.1",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "begruessung",
+      "title": "Begrüßen und sich vorstellen",
+      "hint": "Name, Herkunft, Sprachen",
+      "sets": []
+    },
+    {
+      "id": "zahlen-zeit",
+      "title": "Zahlen, Uhrzeit, Wochentage",
+      "sets": []
+    },
+    {
+      "id": "familie",
+      "title": "Familie und Personen",
+      "sets": []
+    },
+    {
+      "id": "essen",
+      "title": "Essen und Trinken",
+      "sets": []
+    },
+    {
+      "id": "wohnen",
+      "title": "Wohnen: Zimmer und Möbel",
+      "sets": []
+    },
+    {
+      "id": "verben-praesens",
+      "title": "Verben im Präsens",
+      "hint": "sein, haben, regelmäßige Verben",
+      "sets": []
+    },
+    {
+      "id": "artikel-nomen",
+      "title": "Nomen, Artikel und Plural",
+      "sets": []
+    },
+    {
+      "id": "negation",
+      "title": "Negation: nicht und kein",
+      "sets": []
+    },
+    {
+      "id": "fragen",
+      "title": "W-Fragen und Satzstellung",
+      "sets": []
+    }
+  ]
+}

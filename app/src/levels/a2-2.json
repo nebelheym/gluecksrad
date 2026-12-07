@@ -1,0 +1,53 @@
+{
+  "id": "a2-2",
+  "label": "A2.2",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "adjektive",
+      "title": "Adjektivdeklination und Possessivartikel",
+      "sets": ["a2-01"]
+    },
+    {
+      "id": "konnektoren",
+      "title": "Konnektoren und Wortstellung",
+      "sets": ["a2-02"]
+    },
+    {
+      "id": "praepositionen",
+      "title": "Präpositionen",
+      "sets": ["a2-03"]
+    },
+    {
+      "id": "pronomen",
+      "title": "Pronomen",
+      "sets": ["a2-04"]
+    },
+    {
+      "id": "arbeit",
+      "title": "Arbeit und Beruf",
+      "sets": []
+    },
+    {
+      "id": "nebensaetze-wenn-als",
+      "title": "Nebensätze: wenn, als, obwohl",
+      "sets": []
+    },
+    {
+      "id": "reflexiv",
+      "title": "Reflexive Verben",
+      "sets": []
+    },
+    {
+      "id": "infinitiv-zu",
+      "title": "Infinitiv mit zu, um … zu",
+      "sets": []
+    },
+    {
+      "id": "konjunktiv-hoeflich",
+      "title": "Konjunktiv II: höfliche Bitten",
+      "sets": []
+    }
+  ]
+}

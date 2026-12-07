@@ -1,0 +1,43 @@
+{
+  "id": "b1-1",
+  "label": "B1.1",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "plusquamperfekt",
+      "title": "Vergangenheit: Plusquamperfekt und Erzählen",
+      "sets": []
+    },
+    {
+      "id": "passiv",
+      "title": "Passiv",
+      "sets": []
+    },
+    {
+      "id": "relativsaetze",
+      "title": "Relativsätze",
+      "sets": []
+    },
+    {
+      "id": "nebensaetze-b1",
+      "title": "Nebensätze: damit, während, bevor, nachdem",
+      "sets": []
+    },
+    {
+      "id": "konjunktiv2",
+      "title": "Konjunktiv II: Wünsche und Ratschläge",
+      "sets": []
+    },
+    {
+      "id": "meinung",
+      "title": "Meinung äußern und begründen",
+      "sets": []
+    },
+    {
+      "id": "medien",
+      "title": "Medien und Alltag",
+      "sets": []
+    }
+  ]
+}

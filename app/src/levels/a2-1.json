@@ -1,0 +1,53 @@
+{
+  "id": "a2-1",
+  "label": "A2.1",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "perfekt-praeteritum",
+      "title": "Perfekt und Präteritum",
+      "sets": []
+    },
+    {
+      "id": "dativ",
+      "title": "Dativ und Personalpronomen",
+      "sets": []
+    },
+    {
+      "id": "wechselpraep",
+      "title": "Wechselpräpositionen",
+      "sets": []
+    },
+    {
+      "id": "nebensaetze-weil-dass",
+      "title": "Nebensätze: weil, dass",
+      "sets": []
+    },
+    {
+      "id": "gesundheit",
+      "title": "Gesundheit und Körper",
+      "sets": []
+    },
+    {
+      "id": "reisen",
+      "title": "Reisen und Verkehr",
+      "sets": []
+    },
+    {
+      "id": "wohnungssuche",
+      "title": "Wohnungssuche",
+      "sets": []
+    },
+    {
+      "id": "vergleich",
+      "title": "Komparativ und Superlativ",
+      "sets": []
+    },
+    {
+      "id": "modal-imperativ",
+      "title": "Modalverben, Imperativ, trennbare Verben",
+      "sets": []
+    }
+  ]
+}

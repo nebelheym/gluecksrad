@@ -1,0 +1,43 @@
+{
+  "id": "b1-2",
+  "label": "B1.2",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "verben-praep",
+      "title": "Verben mit Präpositionen",
+      "sets": []
+    },
+    {
+      "id": "indirekte-rede",
+      "title": "Indirekte Rede",
+      "sets": []
+    },
+    {
+      "id": "partizipien",
+      "title": "Partizipien als Adjektive",
+      "sets": []
+    },
+    {
+      "id": "nominalisierung",
+      "title": "Nominalisierung",
+      "sets": []
+    },
+    {
+      "id": "bewerbung",
+      "title": "Bewerbung und Arbeitswelt",
+      "sets": []
+    },
+    {
+      "id": "gesellschaft",
+      "title": "Gesellschaft und Umwelt",
+      "sets": []
+    },
+    {
+      "id": "briefe",
+      "title": "Briefe und E-Mails schreiben",
+      "sets": []
+    }
+  ]
+}

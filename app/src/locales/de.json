@@ -368,5 +368,10 @@
   "mascot.waiting": "Warten",
   "home.buffel": "Wörter lernen wir in Büffel",
   "stats.streak": "Tage in Folge: {n}",
-  "stats.xp": "Erfahrungspunkte: {n}, Level {l}"
+  "stats.xp": "Erfahrungspunkte: {n}, Level {l}",
+  "levels.pick": "Niveau wählen",
+  "levels.course": "Niveau im Integrationskurs",
+  "levels.exam": "Prüfung DTZ (A2/B1)",
+  "levels.provisional": "Themenliste vorläufig",
+  "levels.other": "Weitere Übungen"
 }

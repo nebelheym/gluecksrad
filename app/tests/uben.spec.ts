@@ -10,10 +10,15 @@ test('Üben on a phone: play a set, explanations, summary, repeat mistakes, offl
   await lang('de')(page);
   await page.goto('./#/uben');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Üben');
-  await expect(page.locator('main li')).toHaveCount(4);
+  await expect(page.getByTestId('set-card')).toHaveCount(4);
+  await expect(page.getByTestId('topic-soon').first()).toBeVisible();
+  await page.getByTestId('level-a1-1').click();
+  await expect(page.getByTestId('set-card')).toHaveCount(0);
+  await expect(page.getByTestId('topic-soon').first()).toHaveText('Kommt bald');
+  await page.getByTestId('level-a2-2').click();
   await page.evaluate(() => navigator.serviceWorker.ready);
 
-  await page.locator('main li a').first().click();
+  await page.getByTestId('set-card').getByRole('link').first().click();
   for (let i = 0; i < 30; i++) {
     await page.getByTestId('opt-0').click();
     await expect(page.getByTestId('verdict')).toBeVisible();
@@ -33,12 +38,12 @@ test('Üben on a phone: play a set, explanations, summary, repeat mistakes, offl
   await page.goto('./#/uben');
   await page.reload();
   await expect(page.getByTestId('attempt-count')).toHaveText('30 Antworten gespeichert');
-  await expect(page.locator('main li').first()).toContainText('von 30 richtig');
+  await expect(page.getByTestId('set-card').first()).toContainText('von 30 richtig');
 
   // offline after the first visit
   await context.setOffline(true);
   await page.reload();
-  await page.locator('main li a').nth(1).click();
+  await page.getByTestId('set-card').getByRole('link').nth(1).click();
   await page.getByTestId('opt-1').click();
   await expect(page.getByTestId('explanation')).toBeVisible();
   await context.setOffline(false);

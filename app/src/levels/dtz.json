@@ -1,0 +1,48 @@
+{
+  "id": "dtz",
+  "label": "DTZ",
+  "kind": "exam",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "behoerden",
+      "title": "Behörden und Ämter",
+      "sets": []
+    },
+    {
+      "id": "arbeit",
+      "title": "Arbeit und Beruf",
+      "sets": []
+    },
+    {
+      "id": "wohnen",
+      "title": "Wohnen",
+      "sets": []
+    },
+    {
+      "id": "gesundheit",
+      "title": "Gesundheit und Arzt",
+      "sets": []
+    },
+    {
+      "id": "schule-kinder",
+      "title": "Schule und Kinder",
+      "sets": []
+    },
+    {
+      "id": "dienstleistungen",
+      "title": "Einkaufen und Dienstleistungen",
+      "sets": []
+    },
+    {
+      "id": "verkehr",
+      "title": "Verkehr und Reisen",
+      "sets": []
+    },
+    {
+      "id": "alltag-medien",
+      "title": "Medien und Freizeit",
+      "sets": []
+    }
+  ]
+}

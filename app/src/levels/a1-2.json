@@ -1,0 +1,55 @@
+{
+  "id": "a1-2",
+  "label": "A1.2",
+  "kind": "course",
+  "provisional": true,
+  "topics": [
+    {
+      "id": "alltag",
+      "title": "Tagesablauf und Zeit",
+      "sets": []
+    },
+    {
+      "id": "einkaufen",
+      "title": "Einkaufen und Preise",
+      "sets": []
+    },
+    {
+      "id": "freizeit",
+      "title": "Freizeit und Hobbys",
+      "sets": []
+    },
+    {
+      "id": "trennbare-verben",
+      "title": "Trennbare Verben",
+      "sets": []
+    },
+    {
+      "id": "modalverben",
+      "title": "Modalverben",
+      "hint": "können, müssen, wollen, dürfen",
+      "sets": []
+    },
+    {
+      "id": "akkusativ",
+      "title": "Akkusativ",
+      "sets": []
+    },
+    {
+      "id": "possessiv",
+      "title": "Possessivartikel",
+      "sets": []
+    },
+    {
+      "id": "orte-wege",
+      "title": "Orte und Wegbeschreibung",
+      "hint": "lokale Präpositionen",
+      "sets": []
+    },
+    {
+      "id": "perfekt-einfuehrung",
+      "title": "Perfekt: Einführung",
+      "sets": []
+    }
+  ]
+}
