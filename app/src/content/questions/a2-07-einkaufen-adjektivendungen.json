@@ -1,0 +1,553 @@
+{
+  "id": "a2-07",
+  "number": 7,
+  "level": "A2",
+  "version": 1,
+  "title": "Einkaufen: der/die/das, Adjektivendungen",
+  "description": "Demonstrativpronomen der, die, das und Adjektivendungen nach bestimmtem und unbestimmtem Artikel (Nominativ, Akkusativ). Einfach gut! A2.2, Lektion 7",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.2, Lektion 7",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "a2-07-01",
+      "text": "Der Drucker dort ist modern. – ___ druckt sehr schnell.",
+      "answers": ["Das", "Den", "Die", "Der"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨der Drucker⁩\" مذكر. هنا الضمير هو الفاعل في حالة الرفع (⁨Nominativ⁩)، لذلك نستخدم \"⁨Der⁩\".",
+        "de": "\"der Drucker\" ist maskulin. Hier ist das Pronomen das Subjekt im Nominativ, deshalb heißt es \"Der\".",
+        "en": "\"der Drucker\" is masculine. Here the pronoun is the subject in the nominative case, so it is \"Der\".",
+        "es": "\"der Drucker\" es masculino. Aquí el pronombre es el sujeto en nominativo, por eso se usa \"Der\".",
+        "ru": "\"der Drucker\" — мужского рода. Здесь местоимение является подлежащим в именительном падеже (Nominativ), поэтому нужно \"Der\".",
+        "tr": "\"der Drucker\" eril (maskulin) bir isimdir. Burada zamir yalın hâlde (Nominativ) özne olduğu için \"Der\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-02",
+      "text": "Der ___ Mantel passt mir leider nicht.",
+      "answers": ["brauner", "braunes", "braunen", "braune"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Mantel⁩ مذكر في حالة الرفع (⁨Nominativ⁩) بعد أداة التعريف ⁨der⁩. لذلك تأخذ الصفة النهاية ⁨-e⁩: ⁨der braune Mantel⁩.",
+        "de": "„Mantel“ ist maskulin im Nominativ. Nach dem bestimmten Artikel „der“ hat das Adjektiv die Endung -e: „der braune Mantel“.",
+        "en": "\"Mantel\" is masculine in the nominative case. After the definite article \"der\", the adjective takes the ending -e: \"der braune Mantel\".",
+        "es": "«Mantel» es masculino en nominativo. Después del artículo definido «der», el adjetivo lleva la terminación -e: «der braune Mantel».",
+        "ru": "Слово «Mantel» мужского рода в именительном падеже (Nominativ). После определённого артикля «der» прилагательное получает окончание -e: «der braune Mantel».",
+        "tr": "\"Mantel\" eril ve yalın hâldedir (Nominativ). Belirli artikel \"der\" sonrasında sıfat -e ekini alır: \"der braune Mantel\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-03",
+      "text": "Ich suche für den Winter einen ___ Mantel.",
+      "answers": ["warmer", "warmes", "warme", "warmen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨der Mantel⁩\" مذكر وتأتي هنا في حالة النصب (⁨Akkusativ⁩) بعد الفعل \"⁨suchen⁩\". بعد \"⁨einen⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨einen warmen Mantel⁩\".",
+        "de": "„der Mantel“ ist maskulin und steht nach „suchen“ im Akkusativ. Nach „einen“ hat das Adjektiv die Endung „-en“: „einen warmen Mantel“.",
+        "en": "\"der Mantel\" is masculine and in the accusative case after \"suchen\". After \"einen\", the adjective takes the ending \"-en\": \"einen warmen Mantel\".",
+        "es": "\"der Mantel\" es masculino y está en acusativo después de \"suchen\". Tras \"einen\", el adjetivo lleva la terminación \"-en\": \"einen warmen Mantel\".",
+        "ru": "Слово «der Mantel» мужского рода и стоит в винительном падеже (Akkusativ) после «suchen». После «einen» прилагательное получает окончание «-en»: «einen warmen Mantel».",
+        "tr": "\"der Mantel\" eril bir isimdir ve \"suchen\" fiilinden sonra Akkusativ hâlindedir. \"einen\" artikeli sonrası sıfat \"-en\" eki alır: \"einen warmen Mantel\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-04",
+      "text": "Kennst du den Verkäufer dort? – Ja, ___ berät immer gut.",
+      "answers": ["der", "den", "die", "das"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨der Verkäufer⁩\" مذكر. رغم وجود \"⁨den⁩\" في السؤال، نحتاج هنا إلى الفاعل في حالة الرفع (⁨Nominativ⁩)، لذلك الجواب الصحيح هو \"⁨der⁩\".",
+        "de": "\"der Verkäufer\" ist maskulin. In der Antwort ist das Pronomen das Subjekt im Nominativ, deshalb braucht man \"der\".",
+        "en": "\"der Verkäufer\" is masculine. In the answer, the pronoun is the subject in the nominative case, so you need \"der\".",
+        "es": "\"der Verkäufer\" es masculino. En la respuesta, el pronombre es el sujeto en nominativo, por eso se necesita \"der\".",
+        "ru": "\"der Verkäufer\" — мужского рода. В ответе местоимение выступает подлежащим в Nominativ, поэтому используется \"der\".",
+        "tr": "\"der Verkäufer\" eril bir isimdir. Cevapta zamir yalın hâlde (Nominativ) özne olduğu için \"der\" gerekir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-05",
+      "text": "Wie viel kostet der ___ Kühlschrank dort?",
+      "answers": ["große", "großer", "großes", "großen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Kühlschrank⁩ مذكر في حالة الرفع (⁨Nominativ⁩) بعد ⁨der⁩. لذلك تنتهي الصفة بـ ⁨-e⁩: ⁨der große Kühlschrank⁩.",
+        "de": "„Kühlschrank“ ist maskulin im Nominativ. Nach „der“ bekommt das Adjektiv die Endung -e: „der große Kühlschrank“.",
+        "en": "\"Kühlschrank\" is masculine in the nominative case. After \"der\", the adjective takes the ending -e: \"der große Kühlschrank\".",
+        "es": "«Kühlschrank» es masculino en nominativo. Después de «der», el adjetivo lleva la terminación -e: «der große Kühlschrank».",
+        "ru": "Слово «Kühlschrank» мужского рода в именительном падеже (Nominativ). После «der» прилагательное имеет окончание -e: «der große Kühlschrank».",
+        "tr": "\"Kühlschrank\" eril ve yalın hâldedir (Nominativ). \"der\" artikelinden sonra sıfat -e ekini alır: \"der große Kühlschrank\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-06",
+      "text": "Passt zu dem Bett eine ___ Lampe?",
+      "answers": ["heller", "helles", "helle", "hellen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨die Lampe⁩\" مؤنث وهي الفاعل هنا، لذا تأتي في حالة الرفع (⁨Nominativ⁩). بعد \"⁨eine⁩\" تأخذ الصفة النهاية \"⁨-e⁩\": \"⁨eine helle Lampe⁩\".",
+        "de": "„die Lampe“ ist feminin und das Subjekt im Satz (Nominativ). Nach „eine“ hat das Adjektiv die Endung „-e“: „eine helle Lampe“.",
+        "en": "\"die Lampe\" is feminine and the subject of the sentence (nominative). After \"eine\", the adjective takes the ending \"-e\": \"eine helle Lampe\".",
+        "es": "\"die Lampe\" es femenino y es el sujeto de la oración (nominativo). Después de \"eine\", el adjetivo lleva la terminación \"-e\": \"eine helle Lampe\".",
+        "ru": "Слово «die Lampe» женского рода и является подлежащим (Nominativ). После «eine» прилагательное получает окончание «-e»: «eine helle Lampe».",
+        "tr": "\"die Lampe\" dişil bir isimdir ve cümlenin öznesidir (Nominativ). \"eine\" artikeli sonrası sıfat \"-e\" eki alır: \"eine helle Lampe\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-07",
+      "text": "Der Pullover dort gefällt mir. – ___ probiere ich gleich an.",
+      "answers": ["Der", "Den", "Die", "Das"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨der Pullover⁩\" مذكر. الفعل \"⁨anprobieren⁩\" يحتاج إلى حالة النصب (⁨Akkusativ⁩)، لذلك نستخدم \"⁨Den⁩\".",
+        "de": "\"der Pullover\" ist maskulin. Das Verb \"anprobieren\" braucht den Akkusativ, deshalb ist \"Den\" richtig.",
+        "en": "\"der Pullover\" is masculine. The verb \"anprobieren\" takes the accusative case, so \"Den\" is correct.",
+        "es": "\"der Pullover\" es masculino. El verbo \"anprobieren\" requiere acusativo, por eso \"Den\" es correcto.",
+        "ru": "\"der Pullover\" — мужского рода. Глагол \"anprobieren\" требует Akkusativ, поэтому правильно \"Den\".",
+        "tr": "\"der Pullover\" eril bir isimdir. \"anprobieren\" fiili Akkusativ (-i hâli) istediği için \"Den\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-08",
+      "text": "Heute ist die ___ Jacke im Angebot.",
+      "answers": ["warmen", "warme", "warmer", "warmes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Jacke⁩ مؤنث مفرد في حالة الرفع (⁨Nominativ⁩) بعد ⁨die⁩. لذلك تأخذ الصفة النهاية ⁨-e⁩: ⁨die warme Jacke⁩.",
+        "de": "„Jacke“ ist feminin im Singular und steht im Nominativ. Nach „die“ hat das Adjektiv die Endung -e: „die warme Jacke“.",
+        "en": "\"Jacke\" is feminine singular in the nominative case. After \"die\", the adjective takes the ending -e: \"die warme Jacke\".",
+        "es": "«Jacke» es femenino singular en nominativo. Después de «die», el adjetivo lleva la terminación -e: «die warme Jacke».",
+        "ru": "Слово «Jacke» женского рода в единственном числе в Nominativ. После «die» прилагательное получает окончание -e: «die warme Jacke».",
+        "tr": "\"Jacke\" tekil dişil ve yalın hâldedir (Nominativ). \"die\" artikelinden sonra sıfat -e ekini alır: \"die warme Jacke\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-09",
+      "text": "Uns fehlt noch ein ___ Regal für die Bücher.",
+      "answers": ["große", "großer", "großes", "großen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨das Regal⁩\" محايد وهي الفاعل هنا مع الفعل \"⁨fehlen⁩\" (⁨Nominativ⁩). بعد \"⁨ein⁩\" للمحايد تأخذ الصفة النهاية \"⁨-es⁩\": \"⁨ein großes Regal⁩\".",
+        "de": "„das Regal“ ist neutral und das Subjekt bei „fehlen“ (Nominativ). Nach „ein“ im Neutrum hat das Adjektiv die Endung „-es“: „ein großes Regal“.",
+        "en": "\"das Regal\" is neuter and the subject with \"fehlen\" (nominative). After \"ein\" in the neuter, the adjective takes the ending \"-es\": \"ein großes Regal\".",
+        "es": "\"das Regal\" es neutro y es el sujeto con \"fehlen\" (nominativo). Tras \"ein\" en neutro, el adjetivo lleva la terminación \"-es\": \"ein großes Regal\".",
+        "ru": "Слово «das Regal» среднего рода и стоит в именительном падеже (Nominativ) с глаголом «fehlen». После «ein» в среднем роде прилагательное получает окончание «-es»: «ein großes Regal».",
+        "tr": "\"das Regal\" nötr bir isimdir ve \"fehlen\" fiiliyle öznedir (Nominativ). Nötr isimde \"ein\" sonrasında sıfat \"-es\" eki alır: \"ein großes Regal\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-10",
+      "text": "Der Fernseher ist kaputt. – Ich möchte ___ gern umtauschen.",
+      "answers": ["der", "die", "den", "das"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨der Fernseher⁩\" مذكر. الفعل \"⁨umtauschen⁩\" يحتاج إلى حالة النصب (⁨Akkusativ⁩)، لذلك نستخدم \"⁨den⁩\".",
+        "de": "\"der Fernseher\" ist maskulin. Das Verb \"umtauschen\" braucht den Akkusativ, deshalb ist \"den\" richtig.",
+        "en": "\"der Fernseher\" is masculine. The verb \"umtauschen\" requires the accusative case, so \"den\" is correct.",
+        "es": "\"der Fernseher\" es masculino. El verbo \"umtauschen\" lleva acusativo, por eso \"den\" es correcto.",
+        "ru": "\"der Fernseher\" — мужского рода. Глагол \"umtauschen\" требует Akkusativ, поэтому правильный ответ — \"den\".",
+        "tr": "\"der Fernseher\" eril bir isimdir. \"umtauschen\" fiili Akkusativ gerektirdiği için \"den\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-11",
+      "text": "Gefällt dir das ___ Sofa im Schaufenster?",
+      "answers": ["helle", "helles", "hellen", "heller"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Sofa⁩ محايد في حالة الرفع (⁨Nominativ⁩) بعد ⁨das⁩. لذلك تأخذ الصفة النهاية ⁨-e⁩ وليس ⁨-es⁩: ⁨das helle Sofa⁩.",
+        "de": "„Sofa“ ist neutrum im Nominativ. Nach dem bestimmten Artikel „das“ hat das Adjektiv die Endung -e: „das helle Sofa“.",
+        "en": "\"Sofa\" is neuter in the nominative case. After the definite article \"das\", the adjective takes the ending -e (not -es): \"das helle Sofa\".",
+        "es": "«Sofa» es neutro en nominativo. Después del artículo definido «das», el adjetivo lleva la terminación -e: «das helle Sofa».",
+        "ru": "Слово «Sofa» среднего рода в именительном падеже (Nominativ). После определённого артикля «das» прилагательное получает окончание -e: «das helle Sofa».",
+        "tr": "\"Sofa\" nötr ve yalın hâldedir (Nominativ). Belirli artikel \"das\" sonrasında sıfat -e ekini alır: \"das helle Sofa\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-12",
+      "text": "Frau Demir will keine ___ Schuhe kaufen.",
+      "answers": ["teuren", "teurer", "teures", "teure"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨die Schuhe⁩\" جمع وتأتي في حالة النصب (⁨Akkusativ⁩) بعد الفعل \"⁨kaufen⁩\". بعد \"⁨keine⁩\" في الجمع تأخذ الصفة دائمًا النهاية \"⁨-en⁩\": \"⁨keine teuren Schuhe⁩\".",
+        "de": "„die Schuhe“ ist Plural und steht nach „kaufen“ im Akkusativ. Nach „keine“ im Plural hat das Adjektiv immer die Endung „-en“: „keine teuren Schuhe“.",
+        "en": "\"die Schuhe\" is plural and in the accusative case after \"kaufen\". After \"keine\" in the plural, the adjective always takes the ending \"-en\": \"keine teuren Schuhe\".",
+        "es": "\"die Schuhe\" es plural y está en acusativo tras \"kaufen\". Después de \"keine\" en plural, el adjetivo siempre lleva la terminación \"-en\": \"keine teuren Schuhe\".",
+        "ru": "Слово «die Schuhe» стоит во множественном числе в винительном падеже (Akkusativ) после «kaufen». После «keine» во множественном числе прилагательное всегда получает окончание «-en»: «keine teuren Schuhe».",
+        "tr": "\"die Schuhe\" çoğuldur ve \"kaufen\" fiilinden sonra Akkusativ hâlindedir. Çoğulda \"keine\" sonrasında sıfat her zaman \"-en\" eki alır: \"keine teuren Schuhe\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-13",
+      "text": "Die Kaffeemaschine ist neu. – ___ macht sehr guten Kaffee.",
+      "answers": ["Das", "Der", "Die", "Den"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨die Kaffeemaschine⁩\" مؤنث. الضمير هنا هو الفاعل في حالة الرفع (⁨Nominativ⁩)، لذلك نستخدم \"⁨Die⁩\".",
+        "de": "\"die Kaffeemaschine\" ist feminin. Hier ist das Pronomen das Subjekt im Nominativ, deshalb heißt es \"Die\".",
+        "en": "\"die Kaffeemaschine\" is feminine. Here the pronoun is the subject in the nominative case, so it is \"Die\".",
+        "es": "\"die Kaffeemaschine\" es femenino. Aquí el pronombre es el sujeto en nominativo, por eso se usa \"Die\".",
+        "ru": "\"die Kaffeemaschine\" — женского рода. Здесь местоимение является подлежащим в Nominativ, поэтому нужно \"Die\".",
+        "tr": "\"die Kaffeemaschine\" dişil (feminin) bir isimdir. Burada zamir Nominativ özne olduğu için \"Die\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-14",
+      "text": "Das ___ Kleid sieht wirklich schön aus.",
+      "answers": ["roten", "rotes", "rote", "roter"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Kleid⁩ محايد في حالة الرفع (⁨Nominativ⁩) بعد أداة التعريف ⁨das⁩. لذلك تنتهي الصفة بـ ⁨-e⁩: ⁨Das rote Kleid⁩.",
+        "de": "„Kleid“ ist neutrum im Nominativ. Nach „das“ bekommt das Adjektiv die Endung -e: „Das rote Kleid“.",
+        "en": "\"Kleid\" is neuter in the nominative case. After \"das\", the adjective takes the ending -e: \"Das rote Kleid\".",
+        "es": "«Kleid» es neutro en nominativo. Después de «das», el adjetivo lleva la terminación -e: «Das rote Kleid».",
+        "ru": "Слово «Kleid» среднего рода в именительном падеже (Nominativ). После «das» прилагательное имеет окончание -e: «Das rote Kleid».",
+        "tr": "\"Kleid\" nötr ve yalın hâldedir (Nominativ). \"das\" artikelinden sonra sıfat -e ekini alır: \"Das rote Kleid\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-15",
+      "text": "Im Schaufenster steht ein ___ Schrank aus Holz.",
+      "answers": ["modernen", "moderner", "modernes", "moderne"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨der Schrank⁩\" مذكر وهي الفاعل هنا مع الفعل \"⁨stehen⁩\" (⁨Nominativ⁩). بعد \"⁨ein⁩\" للمذكر في حالة الرفع تأخذ الصفة النهاية \"⁨-er⁩\": \"⁨ein moderner Schrank⁩\".",
+        "de": "„der Schrank“ ist maskulin und das Subjekt im Satz (Nominativ). Nach „ein“ im Maskulin Nominativ hat das Adjektiv die Endung „-er“: „ein moderner Schrank“.",
+        "en": "\"der Schrank\" is masculine and the subject of the sentence (nominative). After \"ein\" in the masculine nominative, the adjective takes the ending \"-er\": \"ein moderner Schrank\".",
+        "es": "\"der Schrank\" es masculino y es el sujeto de la oración (nominativo). Tras \"ein\" en masculino nominativo, el adjetivo lleva \"-er\": \"ein moderner Schrank\".",
+        "ru": "Слово «der Schrank» мужского рода и является подлежащим (Nominativ). После «ein» в мужском роде в Nominativ прилагательное получает окончание «-er»: «ein moderner Schrank».",
+        "tr": "\"der Schrank\" eril bir isimdir ve cümlenin öznesidir (Nominativ). Eril Nominativ'de \"ein\" sonrası sıfat \"-er\" eki alır: \"ein moderner Schrank\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-16",
+      "text": "Die Lampe im Schaufenster ist toll. – ___ kaufe ich heute!",
+      "answers": ["Der", "Die", "Den", "Das"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨die Lampe⁩\" مؤنث. الفعل \"⁨kaufen⁩\" يحتاج إلى حالة النصب (⁨Akkusativ⁩)، وفي المؤنث تبقى الأداة \"⁨Die⁩\".",
+        "de": "\"die Lampe\" ist feminin. \"kaufen\" braucht den Akkusativ, und im Akkusativ feminin heißt es \"Die\".",
+        "en": "\"die Lampe\" is feminine. \"kaufen\" takes the accusative case, and the feminine accusative form is \"Die\".",
+        "es": "\"die Lampe\" es femenino. \"kaufen\" requiere acusativo, y en femenino acusativo la forma es \"Die\".",
+        "ru": "\"die Lampe\" — женского рода. Глагол \"kaufen\" требует Akkusativ, а в женском роде эта форма — \"Die\".",
+        "tr": "\"die Lampe\" dişil bir isimdir. \"kaufen\" fiili Akkusativ ister ve dişil Akkusativ biçimi \"Die\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-17",
+      "text": "Am Freitag kommen die ___ Stühle endlich an.",
+      "answers": ["bequeme", "bequemen", "bequemer", "bequemes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Stühle⁩ جمع في حالة الرفع (⁨Nominativ⁩). بعد أداة التعريف ⁨die⁩ في الجمع تنتهي الصفة بـ ⁨-en⁩: ⁨die bequemen Stühle⁩.",
+        "de": "„Stühle“ ist Plural im Nominativ. Nach „die“ im Plural bekommt das Adjektiv die Endung -en: „die bequemen Stühle“.",
+        "en": "\"Stühle\" is plural in the nominative case. After \"die\" in the plural, the adjective takes the ending -en: \"die bequemen Stühle\".",
+        "es": "«Stühle» es plural en nominativo. Después de «die» en plural, el adjetivo lleva la terminación -en: «die bequemen Stühle».",
+        "ru": "Слово «Stühle» стоит во множественном числе в Nominativ. После «die» во множественном числе прилагательное получает окончание -en: «die bequemen Stühle».",
+        "tr": "\"Stühle\" çoğul ve yalın hâldedir (Nominativ). Çoğulda \"die\" artikelinden sonra sıfat -en ekini alır: \"die bequemen Stühle\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-18",
+      "text": "Für das Wohnzimmer brauchen wir ___ Sofa.",
+      "answers": ["ein bequemes", "einen bequemen", "ein bequemer", "eine bequeme"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨das Sofa⁩\" محايد وتأتي في حالة النصب (⁨Akkusativ⁩) بعد الفعل \"⁨brauchen⁩\". للمحايد نستخدم \"⁨ein⁩\" وتأخذ الصفة النهاية \"⁨-es⁩\": \"⁨ein bequemes Sofa⁩\".",
+        "de": "„das Sofa“ ist neutral und steht nach „brauchen“ im Akkusativ. Im Neutrum benutzt man „ein“ und die Adjektivendung „-es“: „ein bequemes Sofa“.",
+        "en": "\"das Sofa\" is neuter and in the accusative case after \"brauchen\". For neuter nouns, we use \"ein\" and the adjective ending \"-es\": \"ein bequemes Sofa\".",
+        "es": "\"das Sofa\" es neutro y está en acusativo tras \"brauchen\". En neutro se usa \"ein\" y la terminación \"-es\": \"ein bequemes Sofa\".",
+        "ru": "Слово «das Sofa» среднего рода и стоит в винительном падеже (Akkusativ) после «brauchen». Для среднего рода используются «ein» и окончание «-es»: «ein bequemes Sofa».",
+        "tr": "\"das Sofa\" nötr bir isimdir ve \"brauchen\" fiilinden sonra Akkusativ hâlindedir. Nötr isimde \"ein\" ve \"-es\" eki kullanılır: \"ein bequemes Sofa\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-19",
+      "text": "Siehst du das Sofa dort? – ___ ist wirklich sehr bequem.",
+      "answers": ["Den", "Der", "Die", "Das"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨das Sofa⁩\" محايد. هنا الضمير هو الفاعل في حالة الرفع (⁨Nominativ⁩)، لذلك نستخدم \"⁨Das⁩\".",
+        "de": "\"das Sofa\" ist neutral. Hier ist das Pronomen das Subjekt im Nominativ, deshalb heißt es \"Das\".",
+        "en": "\"das Sofa\" is neuter. Here the pronoun is the subject in the nominative case, so it is \"Das\".",
+        "es": "\"das Sofa\" es neutro. Aquí el pronombre es el sujeto en nominativo, por eso se usa \"Das\".",
+        "ru": "\"das Sofa\" — среднего рода. Здесь местоимение является подлежащим в Nominativ, поэтому нужно \"Das\".",
+        "tr": "\"das Sofa\" nötr bir isimdir. Burada zamir Nominativ özne olduğu için \"Das\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-20",
+      "text": "Wir haben gestern den ___ Tisch gekauft.",
+      "answers": ["runde", "runden", "runder", "rundes"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "الفعل ⁨kaufen⁩ يتطلب حالة النصب (⁨Akkusativ⁩)، وكلمة ⁨Tisch⁩ مذكر. بعد أداة التعريف ⁨den⁩ تأخذ الصفة النهاية ⁨-en⁩: ⁨den runden Tisch⁩.",
+        "de": "„kaufen“ steht mit Akkusativ, und „Tisch“ ist maskulin. Nach „den“ bekommt das Adjektiv die Endung -en: „den runden Tisch“.",
+        "en": "\"kaufen\" takes the accusative case, and \"Tisch\" is masculine. After \"den\", the adjective takes the ending -en: \"den runden Tisch\".",
+        "es": "«kaufen» rige acusativo y «Tisch» es masculino. Después de «den», el adjetivo lleva la terminación -en: «den runden Tisch».",
+        "ru": "Глагол «kaufen» требует винительного падежа (Akkusativ), а «Tisch» мужского рода. После «den» прилагательное получает окончание -en: «den runden Tisch».",
+        "tr": "\"kaufen\" fiili belirtme hâli (Akkusativ) ister ve \"Tisch\" erildir. \"den\" artikelinden sonra sıfat -en ekini alır: \"den runden Tisch\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-21",
+      "text": "Der Laden hat leider ___ Fernseher mehr.",
+      "answers": ["kein günstiger", "keinen günstigen", "kein günstiges", "keine günstige"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨der Fernseher⁩\" مذكر وتأتي في حالة النصب (⁨Akkusativ⁩) بعد الفعل \"⁨haben⁩\". لذلك نستخدم \"⁨keinen⁩\" وتأخذ الصفة النهاية \"⁨-en⁩\": \"⁨keinen günstigen Fernseher⁩\".",
+        "de": "„der Fernseher“ ist maskulin und steht nach „haben“ im Akkusativ. Deshalb braucht man „keinen“ und die Endung „-en“: „keinen günstigen Fernseher“.",
+        "en": "\"der Fernseher\" is masculine and in the accusative case after \"haben\". Therefore, you need \"keinen\" and the ending \"-en\": \"keinen günstigen Fernseher\".",
+        "es": "\"der Fernseher\" es masculino y está en acusativo después de \"haben\". Por eso se necesita \"keinen\" y la terminación \"-en\": \"keinen günstigen Fernseher\".",
+        "ru": "Слово «der Fernseher» мужского рода и стоит в винительном падеже (Akkusativ) после «haben». Поэтому нужны «keinen» и окончание «-en»: «keinen günstigen Fernseher».",
+        "tr": "\"der Fernseher\" eril bir isimdir ve \"haben\" fiilinden sonra Akkusativ hâlindedir. Bu yüzden \"keinen\" ve \"-en\" eki gerekir: \"keinen günstigen Fernseher\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-22",
+      "text": "Das Hemd ist im Angebot. – ___ schenke ich meinem Bruder.",
+      "answers": ["Der", "Den", "Die", "Das"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨das Hemd⁩\" محايد. مع الفعل \"⁨schenken⁩\" يكون الشيء في حالة النصب (⁨Akkusativ⁩)، وفي المحايد تبقى \"⁨Das⁩\".",
+        "de": "\"das Hemd\" ist neutral. Bei \"schenken\" steht die Sache im Akkusativ, deshalb ist \"Das\" richtig.",
+        "en": "\"das Hemd\" is neuter. With \"schenken\", the gift is in the accusative case, so \"Das\" is correct.",
+        "es": "\"das Hemd\" es neutro. Con \"schenken\", el objeto regalado va en acusativo, por eso \"Das\" es correcto.",
+        "ru": "\"das Hemd\" — среднего рода. С глаголом \"schenken\" предмет стоит в Akkusativ, поэтому правильно \"Das\".",
+        "tr": "\"das Hemd\" nötr bir isimdir. \"schenken\" fiiliyle hediye edilen şey Akkusativ olduğu için \"Das\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-23",
+      "text": "Ich möchte den ___ Drucker gern umtauschen.",
+      "answers": ["kaputten", "kaputte", "kaputter", "kaputtes"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "الفعل ⁨umtauschen⁩ يأتي مع حالة النصب (⁨Akkusativ⁩)، وكلمة ⁨Drucker⁩ مذكر. بعد ⁨den⁩ تنتهي الصفة بـ ⁨-en⁩: ⁨den kaputten Drucker⁩.",
+        "de": "„umtauschen“ braucht den Akkusativ, und „Drucker“ ist maskulin. Nach „den“ hat das Adjektiv die Endung -en: „den kaputten Drucker“.",
+        "en": "\"umtauschen\" takes the accusative case, and \"Drucker\" is masculine. After \"den\", the adjective takes the ending -en: \"den kaputten Drucker\".",
+        "es": "«umtauschen» requiere acusativo y «Drucker» es masculino. Después de «den», el adjetivo lleva la terminación -en: «den kaputten Drucker».",
+        "ru": "Глагол «umtauschen» требует Akkusativ, а «Drucker» мужского рода. После «den» прилагательное получает окончание -en: «den kaputten Drucker».",
+        "tr": "\"umtauschen\" fiili Akkusativ alır ve \"Drucker\" erildir. \"den\" artikelinden sonra sıfat -en ekini alır: \"den kaputten Drucker\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-24",
+      "text": "Es gibt im Kaufhaus keine ___ Kaffeemaschine.",
+      "answers": ["schwarzes", "schwarzer", "schwarze", "schwarzen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨die Kaffeemaschine⁩\" مؤنث وتأتي في حالة النصب (⁨Akkusativ⁩) بعد \"⁨es gibt⁩\". بعد \"⁨keine⁩\" للمؤنث المفرد تأخذ الصفة النهاية \"⁨-e⁩\": \"⁨keine schwarze Kaffeemaschine⁩\".",
+        "de": "„die Kaffeemaschine“ ist feminin (Singular) und steht nach „es gibt“ im Akkusativ. Nach „keine“ im Feminin hat das Adjektiv die Endung „-e“: „keine schwarze Kaffeemaschine“.",
+        "en": "\"die Kaffeemaschine\" is feminine singular and in the accusative after \"es gibt\". After \"keine\" in the feminine, the adjective takes \"-e\": \"keine schwarze Kaffeemaschine\".",
+        "es": "\"die Kaffeemaschine\" es femenino singular y está en acusativo tras \"es gibt\". Después de \"keine\" en femenino, el adjetivo lleva \"-e\": \"keine schwarze Kaffeemaschine\".",
+        "ru": "Слово «die Kaffeemaschine» женского рода (единственное число) и стоит в Akkusativ после «es gibt». После «keine» в женском роде прилагательное получает окончание «-e»: «keine schwarze Kaffeemaschine».",
+        "tr": "\"die Kaffeemaschine\" tekil dişil bir isimdir ve \"es gibt\" ifadesinden sonra Akkusativ hâlindedir. Dişilde \"keine\" sonrası sıfat \"-e\" eki alır: \"keine schwarze Kaffeemaschine\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-25",
+      "text": "Schau mal, die Schuhe hier! – ___ kosten nur 30 Euro.",
+      "answers": ["Der", "Die", "Den", "Das"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨die Schuhe⁩\" جمع. الضمير هنا هو الفاعل في حالة الرفع (⁨Nominativ⁩) للجمع، لذلك نستخدم \"⁨Die⁩\".",
+        "de": "\"die Schuhe\" ist Plural. Das Pronomen ist das Subjekt im Nominativ Plural, deshalb heißt es \"Die\".",
+        "en": "\"die Schuhe\" is plural. The pronoun is the subject in the nominative plural, so it is \"Die\".",
+        "es": "\"die Schuhe\" es plural. El pronombre es el sujeto en nominativo plural, por eso se usa \"Die\".",
+        "ru": "\"die Schuhe\" — множественное число. Местоимение здесь является подлежащим в Nominativ множественного числа, поэтому нужно \"Die\".",
+        "tr": "\"die Schuhe\" çoğuldur. Zamir çoğul Nominativ özne olduğu için \"Die\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-26",
+      "text": "Vielen Dank, ich nehme das ___ Handy.",
+      "answers": ["günstiges", "günstigen", "günstige", "günstiger"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "الفعل ⁨nehmen⁩ يتطلب حالة النصب (⁨Akkusativ⁩)، وكلمة ⁨Handy⁩ محايد. بعد أداة التعريف ⁨das⁩ تأخذ الصفة النهاية ⁨-e⁩: ⁨das günstige Handy⁩.",
+        "de": "„nehmen“ braucht den Akkusativ, und „Handy“ ist neutrum. Nach dem bestimmten Artikel „das“ bekommt das Adjektiv die Endung -e: „das günstige Handy“.",
+        "en": "\"nehmen\" takes the accusative case, and \"Handy\" is neuter. After the definite article \"das\", the adjective takes the ending -e: \"das günstige Handy\".",
+        "es": "«nehmen» rige acusativo y «Handy» es neutro. Después del artículo definido «das», el adjetivo lleva la terminación -e: «das günstige Handy».",
+        "ru": "Глагол «nehmen» требует Akkusativ, а «Handy» среднего рода. После определённого артикля «das» прилагательное получает окончание -e: «das günstige Handy».",
+        "tr": "\"nehmen\" fiili Akkusativ alır ve \"Handy\" nötrdür. Belirli artikel \"das\" sonrasında sıfat -e ekini alır: \"das günstige Handy\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-27",
+      "text": "200 Euro für diese Tasche? Das ist ___ Preis!",
+      "answers": ["keinen guten", "keine gute", "kein gutes", "kein guter"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨der Preis⁩\" مذكر وتأتي في حالة الرفع (⁨Nominativ⁩) بعد الفعل \"⁨sein⁩\". لذلك نستخدم \"⁨kein⁩\" وتأخذ الصفة النهاية \"⁨-er⁩\": \"⁨kein guter Preis⁩\".",
+        "de": "„der Preis“ ist maskulin und steht nach „sein“ (ist) im Nominativ. Deshalb heißt es „kein guter Preis“ mit der Endung „-er“.",
+        "en": "\"der Preis\" is masculine and in the nominative case after \"sein\" (ist). Therefore, it is \"kein guter Preis\" with the ending \"-er\".",
+        "es": "\"der Preis\" es masculino y está en nominativo después de \"sein\" (ist). Por eso se dice \"kein guter Preis\" con la terminación \"-er\".",
+        "ru": "Слово «der Preis» мужского рода и стоит в именительном падеже (Nominativ) после глагола «sein» (ist). Поэтому правильно «kein guter Preis» с окончанием «-er».",
+        "tr": "\"der Preis\" eril bir isimdir ve \"sein\" (ist) fiilinden sonra Nominativ hâlindedir. Bu yüzden \"-er\" ekiyle \"kein guter Preis\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-28",
+      "text": "Nimmst du die Handschuhe? – Ja, ___ passen mir perfekt!",
+      "answers": ["die", "der", "das", "den"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Demonstrativpronomen",
+      "explanation": {
+        "ar": "كلمة \"⁨die Handschuhe⁩\" جمع. هنا الضمير هو الفاعل في حالة الرفع (⁨Nominativ⁩) مع الفعل \"⁨passen⁩\"، لذلك الجواب الصحيح هو \"⁨die⁩\".",
+        "de": "\"die Handschuhe\" ist Plural. Hier ist das Pronomen das Subjekt im Nominativ Plural, deshalb ist \"die\" richtig.",
+        "en": "\"die Handschuhe\" is plural. Here the pronoun is the subject in the nominative plural, so \"die\" is correct.",
+        "es": "\"die Handschuhe\" es plural. Aquí el pronombre es el sujeto en nominativo plural, por eso \"die\" es correcto.",
+        "ru": "\"die Handschuhe\" — множественное число. Здесь местоимение выступает подлежащим в Nominativ множественного числа, поэтому правильно \"die\".",
+        "tr": "\"die Handschuhe\" çoğuldur. Burada zamir çoğul Nominativ özne olduğu için \"die\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-29",
+      "text": "Der Verkäufer zeigt mir die ___ Schuhe.",
+      "answers": ["teure", "teures", "teurer", "teuren"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach der/die/das",
+      "explanation": {
+        "ar": "كلمة ⁨Schuhe⁩ جمع في حالة النصب (⁨Akkusativ⁩) مع الفعل ⁨zeigen⁩. بعد أداة التعريف ⁨die⁩ في الجمع تأخذ الصفة النهاية ⁨-en⁩: ⁨die teuren Schuhe⁩.",
+        "de": "„Schuhe“ steht im Plural im Akkusativ nach „zeigen“. Nach „die“ im Plural hat das Adjektiv die Endung -en: „die teuren Schuhe“.",
+        "en": "\"Schuhe\" is plural in the accusative case after \"zeigen\". After \"die\" in the plural, the adjective takes the ending -en: \"die teuren Schuhe\".",
+        "es": "«Schuhe» está en plural en acusativo con «zeigen». Después de «die» en plural, el adjetivo lleva la terminación -en: «die teuren Schuhe».",
+        "ru": "Слово «Schuhe» стоит во множественном числе в Akkusativ после «zeigen». После «die» во множественном числе прилагательное имеет окончание -en: «die teuren Schuhe».",
+        "tr": "\"Schuhe\", \"zeigen\" fiiliyle çoğul ve Akkusativ hâldedir. Çoğulda \"die\" artikelinden sonra sıfat -en ekini alır: \"die teuren Schuhe\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-07-30",
+      "text": "Leider liegen dort keine ___ T-Shirts mehr.",
+      "answers": ["weißen", "weißer", "weißes", "weiße"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektiv nach ein/eine",
+      "explanation": {
+        "ar": "كلمة \"⁨die T-Shirts⁩\" جمع وهي الفاعل هنا (⁨Nominativ⁩). بعد \"⁨keine⁩\" في الجمع تأخذ الصفة دائمًا النهاية \"⁨-en⁩\": \"⁨keine weißen T-Shirts⁩\".",
+        "de": "„die T-Shirts“ ist Plural und das Subjekt im Satz (Nominativ). Nach „keine“ im Plural hat das Adjektiv immer die Endung „-en“: „keine weißen T-Shirts“.",
+        "en": "\"die T-Shirts\" is plural and the subject of the sentence (nominative). After \"keine\" in the plural, the adjective always takes the ending \"-en\": \"keine weißen T-Shirts\".",
+        "es": "\"die T-Shirts\" es plural y es el sujeto de la oración (nominativo). Después de \"keine\" en plural, el adjetivo siempre lleva \"-en\": \"keine weißen T-Shirts\".",
+        "ru": "Слово «die T-Shirts» стоит во множественном числе и является подлежащим (Nominativ). После «keine» во множественном числе прилагательное всегда получает окончание «-en»: «keine weißen T-Shirts».",
+        "tr": "\"die T-Shirts\" çoğuldur ve cümlenin öznesidir (Nominativ). Çoğulda \"keine\" sonrası sıfat her zaman \"-en\" eki alır: \"keine weißen T-Shirts\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}

@@ -9,14 +9,14 @@
       "lesson": 7,
       "title": "Einkaufsbummel",
       "hint": "Demonstrativpronomen der/die/das, Adjektivdeklination (Nominativ, Akkusativ)",
-      "sets": ["a2-01"]
+      "sets": ["a2-01", "a2-07"]
     },
     {
       "id": "l8",
       "lesson": 8,
       "title": "Arbeitsalltag",
       "hint": "dürfen, Imperativ, Possessivpronomen im Dativ, Konjunktiv II",
-      "sets": []
+      "sets": ["a2-08"]
     },
     {
       "id": "l9",

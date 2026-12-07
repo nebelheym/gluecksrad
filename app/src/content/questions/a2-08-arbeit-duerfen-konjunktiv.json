@@ -1,0 +1,553 @@
+{
+  "id": "a2-08",
+  "number": 8,
+  "level": "A2",
+  "version": 1,
+  "title": "Arbeit: dürfen, höfliche Bitten, Dativ",
+  "description": "„dürfen“ mit Verneinung, Konjunktiv II für höfliche Bitten, Wünsche und Ratschläge, Possessivpronomen und Verben mit Dativ. Einfach gut! A2.2, Lektion 8",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.2, Lektion 8",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "a2-08-01",
+      "text": "Frau Klein, ___ ich am Freitag einen Tag Urlaub nehmen?",
+      "answers": ["darfst", "darf", "dürft", "dürfen"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "مع الضمير „⁨ich⁩“ تكون صيغة الفعل „⁨dürfen⁩“ هي „⁨darf⁩“ بدون نهاية. هنا نسأل عن إذن.",
+        "de": "Bei „ich“ heißt das Modalverb „dürfen“ immer „darf“ (ohne Endung). Hier fragt man nach einer Erlaubnis.",
+        "en": "With „ich“, the modal verb „dürfen“ is „darf“ (with a vowel change and no ending). Here it asks for permission.",
+        "es": "Con „ich“, el verbo modal „dürfen“ se conjuga „darf“ (sin terminación). Aquí se pide permiso.",
+        "ru": "С местоимением „ich“ глагол „dürfen“ имеет форму „darf“ (без окончания). Здесь спрашивают разрешение.",
+        "tr": "„ich“ öznesiyle „dürfen“ fiili „darf“ şeklinde (eksiz) çekimlenir. Burada izin isteniyor."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-02",
+      "text": "Herr Klein, ___ Sie mir bitte kurz am Computer helfen?",
+      "answers": ["könnte", "könntet", "könntest", "könnten"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "نستخدم \"⁨könnten⁩\" لطلب مهذب بصيغة الاحترام \"⁨Sie⁩\". يأتي الفعل في المصدر (\"⁨helfen⁩\") في نهاية الجملة.",
+        "de": "Für eine höfliche Bitte mit \"Sie\" benutzt man die Form \"könnten\". Am Satzende steht der Infinitiv \"helfen\".",
+        "en": "For a polite request with formal \"Sie\", we use the form \"könnten\". The infinitive \"helfen\" goes at the end of the sentence.",
+        "es": "Para una petición cortés con el trato formal \"Sie\", usamos la forma \"könnten\". El infinitivo \"helfen\" va al final de la oración.",
+        "ru": "Для вежливой просьбы с формой \"Sie\" используется \"könnten\". Инфинитив \"helfen\" стоит в конце предложения.",
+        "tr": "Resmi \"Sie\" ile kibar bir rica için \"könnten\" biçimi kullanılır. Mastar fiil \"helfen\" cümlenin sonunda yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-03",
+      "text": "Nach der Pause helfe ich ___ Chef im Lager.",
+      "answers": ["mein", "meinen", "meiner", "meinem"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨helfen⁩\" يتطلب حالة الجر (⁨Dativ⁩). كلمة \"⁨der Chef⁩\" مذكر، لذلك نستخدم \"⁨meinem Chef⁩\".",
+        "de": "Das Verb „helfen“ braucht den Dativ. „der Chef“ ist maskulin, deshalb heißt es „meinem Chef“.",
+        "en": "The verb \"helfen\" takes the dative case. \"der Chef\" is masculine, so it becomes \"meinem Chef\".",
+        "es": "El verbo «helfen» exige dativo. «der Chef» es masculino, por eso se dice «meinem Chef».",
+        "ru": "Глагол «helfen» требует дательного падежа (Dativ). «der Chef» — мужского рода, поэтому правильно «meinem Chef».",
+        "tr": "„helfen“ fiili Dativ alır. „der Chef“ eril olduğu için „meinem Chef“ kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-04",
+      "text": "Du ___ bei der Arbeit nicht privat telefonieren.",
+      "answers": ["dürft", "darf", "dürfst", "darfst"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "مع „⁨du⁩“ يتغير الحرف „⁨ü⁩“ إلى „⁨a⁩“ في الفعل „⁨dürfen⁩“: „⁨du darfst⁩“. وتعبير „⁨nicht dürfen⁩“ يعني المنع.",
+        "de": "Bei „du“ wechselt „dürfen“ von „ü“ zu „a“ und bekommt „-st“: „du darfst“. Mit „nicht“ drückt es ein Verbot aus.",
+        "en": "With „du“, „dürfen“ changes „ü“ to „a“ and adds „-st“: „du darfst“. With „nicht“, it expresses a prohibition.",
+        "es": "Con „du“, „dürfen“ cambia la „ü“ por „a“ y añade „-st“: „du darfst“. Con „nicht“ expresa una prohibición.",
+        "ru": "С „du“ в глаголе „dürfen“ гласная „ü“ меняется на „a“ и добавляется „-st“: „du darfst“. С „nicht“ это выражает запрет.",
+        "tr": "„du“ ile „dürfen“ fiilinde „ü“ harfi „a“ olur ve „-st“ eki gelir: „du darfst“. „nicht“ ile yasak bildirir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-05",
+      "text": "Ich ___ gern nächste Woche zwei Tage Urlaub.",
+      "answers": ["würde", "wäre", "hätte", "könnte"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "للتعبير عن أمنية مع اسم (\"⁨Urlaub⁩\") نستخدم \"⁨hätte gern⁩\". الأفعال \"⁨würde⁩\" و\"⁨könnte⁩\" تحتاج إلى فعل ثانٍ في المصدر، و\"⁨wäre⁩\" لا يناسب هنا.",
+        "de": "Für einen Wunsch mit einem Nomen (\"Urlaub\") benutzt man \"hätte gern\". Mit \"würde\" oder \"könnte\" fehlt ein zweites Verb im Infinitiv.",
+        "en": "To express a wish with a noun (\"Urlaub\"), we use \"hätte gern\". \"würde\" and \"könnte\" would require a second verb in the infinitive.",
+        "es": "Para expresar un deseo con un sustantivo (\"Urlaub\"), usamos \"hätte gern\". \"würde\" y \"könnte\" necesitarían un segundo verbo en infinitivo.",
+        "ru": "Для выражения желания с существительным (\"Urlaub\") используют \"hätte gern\". После \"würde\" и \"könnte\" нужен второй глагол в инфинитиве.",
+        "tr": "Bir isimle (\"Urlaub\") istek belirtmek için \"hätte gern\" kullanılır. \"würde\" ve \"könnte\" ile cümlede ikinci bir mastar fiil gerekir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-06",
+      "text": "Wann antwortest du ___ Chefin auf die E-Mail?",
+      "answers": ["deinen", "deine", "deiner", "deinem"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨antworten⁩\" يتطلب حالة الجر (⁨Dativ⁩). كلمة \"⁨die Chefin⁩\" مؤنث، لذلك نستخدم \"⁨deiner Chefin⁩\".",
+        "de": "Nach dem Verb „antworten“ steht der Dativ. „die Chefin“ ist feminin, deshalb heißt es „deiner Chefin“.",
+        "en": "The verb \"antworten\" takes the dative case. \"die Chefin\" is feminine, so it becomes \"deiner Chefin\".",
+        "es": "Después del verbo «antworten» se usa dativo. «die Chefin» es femenino, por eso se dice «deiner Chefin».",
+        "ru": "После глагола «antworten» используется Dativ. «die Chefin» — женского рода, поэтому правильно «deiner Chefin».",
+        "tr": "„antworten“ fiili Dativ ile kullanılır. „die Chefin“ dişil olduğu için „deiner Chefin“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-07",
+      "text": "Auf dem Firmenparkplatz ___ ihr kostenlos parken.",
+      "answers": ["darf", "dürfen", "darfst", "dürft"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "في صيغة الجمع „⁨ihr⁩“ يبقى الحرف „⁨ü⁩“ في الفعل „⁨dürfen⁩“ وتكون الصيغة „⁨ihr dürft⁩“.",
+        "de": "Im Plural bleibt das „ü“ bei „dürfen“ erhalten. Deshalb heißt es bei „ihr“ richtig „ihr dürft“.",
+        "en": "In the plural, „dürfen“ keeps the „ü“. Therefore, the correct form for „ihr“ is „ihr dürft“.",
+        "es": "En plural, „dürfen“ mantiene la „ü“. Por eso, la forma correcta para „ihr“ es „ihr dürft“.",
+        "ru": "Во множественном числе у „dürfen“ сохраняется „ü“. Поэтому с „ihr“ правильно писать „ihr dürft“.",
+        "tr": "Çoğul çekimde „dürfen“ fiilinde „ü“ harfi korunur. Bu yüzden „ihr“ ile doğru biçim „ihr dürft“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-08",
+      "text": "Ich würde am Samstag lieber nicht ___.",
+      "answers": ["arbeiten", "gearbeitet", "arbeitete", "arbeite"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "بعد الفعل المساعد \"⁨würde⁩\" يأتي الفعل الثاني دائماً في صيغة المصدر في نهاية الجملة. لذلك الإجابة الصحيحة هي \"⁨arbeiten⁩\".",
+        "de": "Nach \"würde\" steht das zweite Verb immer im Infinitiv am Satzende. Deshalb ist \"arbeiten\" richtig.",
+        "en": "After \"würde\", the second verb always stands in the infinitive at the end of the sentence. Therefore, \"arbeiten\" is correct.",
+        "es": "Después de \"würde\", el segundo verbo siempre va en infinitivo al final de la oración. Por eso \"arbeiten\" es correcto.",
+        "ru": "После \"würde\" второй глагол всегда стоит в инфинитиве в конце предложения. Поэтому правильно \"arbeiten\".",
+        "tr": "\"würde\" fiilinden sonra ikinci fiil her zaman cümlenin sonunda mastar halinde bulunur. Bu yüzden \"arbeiten\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-09",
+      "text": "Wir danken ___ Kolleginnen für die gute Hilfe.",
+      "answers": ["unserer", "unserem", "unseren", "unsere"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨danken⁩\" يتطلب حالة الجر (⁨Dativ⁩). كلمة \"⁨die Kolleginnen⁩\" في صيغة الجمع، لذلك نستخدم \"⁨unseren Kolleginnen⁩\".",
+        "de": "Das Verb „danken“ braucht den Dativ. „die Kolleginnen“ steht im Plural, deshalb heißt es „unseren Kolleginnen“.",
+        "en": "The verb \"danken\" takes the dative case. \"die Kolleginnen\" is plural, so it becomes \"unseren Kolleginnen\".",
+        "es": "El verbo «danken» requiere dativo. «die Kolleginnen» está en plural, por eso se usa «unseren Kolleginnen».",
+        "ru": "Глагол «danken» требует Dativ. «die Kolleginnen» стоит во множественном числе, поэтому правильно «unseren Kolleginnen».",
+        "tr": "„danken“ fiili Dativ gerektirir. „die Kolleginnen“ çoğul olduğu için „unseren Kolleginnen“ kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-10",
+      "text": "Wer ___ den Schlüssel für das Lager benutzen?",
+      "answers": ["darf", "dürft", "darfst", "dürfen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "تأخذ أداة الاستفهام „⁨Wer⁩“ دائمًا صيغة المفرد الغائب، لذلك نقول „⁨wer darf⁩“.",
+        "de": "Das Fragewort „wer“ steht immer in der 3. Person Singular. Deshalb ist „darf“ richtig.",
+        "en": "The question word „wer“ always takes the 3rd person singular. Therefore, „darf“ is correct.",
+        "es": "La palabra interrogativa „wer“ siempre va en 3.ª persona del singular. Por eso „darf“ es correcto.",
+        "ru": "Вопросительное слово „wer“ всегда требует форму 3-го лица единственного числа. Поэтому правильно „darf“.",
+        "tr": "„wer“ soru sözcüğü her zaman 3. tekil şahısla kullanılır. Bu yüzden „darf“ doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-11",
+      "text": "Du bist sehr müde. Du ___ jetzt eine kurze Pause machen.",
+      "answers": ["solltest", "sollte", "solltet", "sollten"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "نستخدم \"⁨solltest⁩\" لإعطاء نصيحة للضمير \"⁨du⁩\". صيغتا \"⁨sollte⁩\" و\"⁨solltet⁩\" و\"⁨sollten⁩\" لا تتوافق مع الفاعل \"⁨du⁩\".",
+        "de": "Für einen Ratschlag an \"du\" benutzt man die Form \"solltest\". Die anderen Formen passen nicht zu \"du\".",
+        "en": "To give advice to \"du\", we use the form \"solltest\". The other verb forms do not match the subject \"du\".",
+        "es": "Para dar un consejo a \"du\", usamos la forma \"solltest\". Las otras formas no concuerdan con \"du\".",
+        "ru": "Для совета с местоимением \"du\" используется форма \"solltest\". Остальные формы не согласуются с \"du\".",
+        "tr": "\"du\" öznesine tavsiye verirken \"solltest\" biçimi kullanılır. Diğer biçimler \"du\" ile uyumlu değildir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-12",
+      "text": "Mein Kollege hat einen neuen Job. Die Arbeit gefällt ___ gut.",
+      "answers": ["ihn", "ihm", "er", "ihr"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨gefallen⁩\" يتطلب حالة الجر (⁨Dativ⁩). ضمير الجر لـ \"⁨er⁩\" (\"⁨mein Kollege⁩\") هو \"⁨ihm⁩\".",
+        "de": "Das Verb „gefallen“ braucht den Dativ. Das Pronomen für „er“ („mein Kollege“) ist im Dativ „ihm“.",
+        "en": "The verb \"gefallen\" takes the dative case. The dative pronoun for \"er\" (\"mein Kollege\") is \"ihm\".",
+        "es": "El verbo «gefallen» exige dativo. El pronombre en dativo para «er» («mein Kollege») es «ihm».",
+        "ru": "Глагол «gefallen» требует Dativ. Личное местоимение «er» («mein Kollege») в Dativ имеет форму «ihm».",
+        "tr": "„gefallen“ fiili Dativ alır. „er“ („mein Kollege“) zamirinin Dativ hali „ihm“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-13",
+      "text": "Im Lager ist Feuer gefährlich. Man ___ rauchen.",
+      "answers": ["darf", "darf nicht", "muss", "muss nicht"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "بسبب خطر الحريق يوجد منع هنا. للتعبير عن المنع نستخدم „⁨nicht dürfen⁩“، لذا الصواب „⁨darf nicht⁩“.",
+        "de": "Wegen der Gefahr gibt es hier ein Verbot. Ein Verbot drückt man mit „nicht dürfen“ aus: „Man darf nicht rauchen.“",
+        "en": "Because of the danger, smoking is forbidden here. A prohibition is expressed with „nicht dürfen“: „Man darf nicht rauchen.“",
+        "es": "Por el peligro, aquí hay una prohibición. Una prohibición se expresa con „nicht dürfen“: „Man darf nicht rauchen.“",
+        "ru": "Из-за опасности здесь действует запрет. Запрет выражается с помощью „nicht dürfen“: „Man darf nicht rauchen.“",
+        "tr": "Tehlike nedeniyle burada bir yasak vardır. Yasak „nicht dürfen“ ile ifade edilir: „Man darf nicht rauchen.“"
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-14",
+      "text": "___ ich bitte kurz mit der Chefin sprechen?",
+      "answers": ["Könnte", "Wäre", "Hätte", "Würde"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "للسؤال بأدب وطلب الإذن مع \"⁨ich⁩\" والفعل في المصدر \"⁨sprechen⁩\" نستخدم \"⁨Könnte⁩\". الأفعال \"⁨Hätte⁩\" و\"⁨Wäre⁩\" لا تأتي مع المصدر هنا.",
+        "de": "Für eine höfliche Frage mit \"ich\" und dem Infinitiv \"sprechen\" benutzt man \"Könnte\". \"Hätte\" und \"Wäre\" passen nicht zum Infinitiv.",
+        "en": "For a polite request asking permission with \"ich\" and the infinitive \"sprechen\", we use \"Könnte\". \"Hätte\" and \"Wäre\" cannot be used with the infinitive here.",
+        "es": "Para pedir permiso con cortesía con \"ich\" y el infinitivo \"sprechen\", usamos \"Könnte\". \"Hätte\" y \"Wäre\" no funcionan con el infinitivo aquí.",
+        "ru": "Для вежливой просьбы о разрешении с \"ich\" и инфинитивом \"sprechen\" используют \"Könnte\". \"Hätte\" и \"Wäre\" здесь грамматически не подходят.",
+        "tr": "\"ich\" ve mastar \"sprechen\" ile kibar bir izin sorusu için \"Könnte\" kullanılır. \"Hätte\" ve \"Wäre\" burada mastar fiille kullanılamaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-15",
+      "text": "Die Spätschicht ___ mir gut, weil ich morgens Zeit brauche.",
+      "answers": ["antwortet", "gehört", "passt", "dankt"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "نستخدم الفعل \"⁨passen⁩\" مع حالة الجر (⁨Dativ⁩) عندما يكون الوقت أو الوردية مناسباً لشخص ما (\"⁨passt mir gut⁩\").",
+        "de": "„passen“ mit Dativ benutzt man, wenn eine Zeit oder Schicht gut für jemanden ist („passt mir gut“).",
+        "en": "You use \"passen\" with the dative when a time or shift suits someone (\"passt mir gut\").",
+        "es": "Se usa «passen» con dativo cuando un horario o turno le viene bien a alguien («passt mir gut»).",
+        "ru": "Глагол «passen» с Dativ используется, когда время или смена кому-то подходит («passt mir gut»).",
+        "tr": "Bir zaman veya vardiya birine uygunsa Dativ ile „passen“ fiili kullanılır („passt mir gut“)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-16",
+      "text": "Die Chefin erlaubt es heute: Wir ___ früher gehen.",
+      "answers": ["dürfen", "dürfen nicht", "müssen", "müssen nicht"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "المديرة تسمح بذلك، وهذا يعني وجود إذن. للتعبير عن الإذن نستخدم „⁨dürfen⁩“.",
+        "de": "Die Chefin gibt eine Erlaubnis. Für eine Erlaubnis benutzt man „dürfen“ ohne Verneinung.",
+        "en": "The boss gives permission. To express permission, you use „dürfen“ without negation.",
+        "es": "La jefa da permiso. Para expresar permiso se usa „dürfen“ sin negación.",
+        "ru": "Начальница даёт разрешение. Для разрешения используется глагол „dürfen“ без отрицания.",
+        "tr": "Müdür izin veriyor. İzin bildirmek için olumsuzluk olmadan „dürfen“ kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-17",
+      "text": "Ich bin krank. ___ ich sofort meine Chefin anrufen?",
+      "answers": ["Solltest", "Sollte", "Wäre", "Hätte"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "لطلب النصيحة مع الضمير \"⁨ich⁩\" والفعل في المصدر \"⁨anrufen⁩\" نستخدم \"⁨Sollte⁩\". أما \"⁨Wäre⁩\" و\"⁨Hätte⁩\" فلا تستخدمان مع المصدر، و\"⁨Solltest⁩\" للضمير \"⁨du⁩\".",
+        "de": "Wenn man um einen Ratschlag fragt, benutzt man mit \"ich\" und dem Infinitiv \"anrufen\" die Form \"Sollte\". \"Wäre\" und \"Hätte\" passen nicht zum Infinitiv.",
+        "en": "To ask for advice with \"ich\" and the infinitive \"anrufen\", we use \"Sollte\". \"Solltest\" is for \"du\", and \"Wäre\" or \"Hätte\" cannot pair with the infinitive.",
+        "es": "Para pedir consejo con \"ich\" y el infinitivo \"anrufen\", usamos \"Sollte\". \"Solltest\" es para \"du\", y \"Wäre\" o \"Hätte\" no van con el infinitivo.",
+        "ru": "Чтобы попросить совета с \"ich\" и инфинитивом \"anrufen\", используют \"Sollte\". \"Solltest\" относится к \"du\", а \"Wäre\" и \"Hätte\" не сочетаются с инфинитивом.",
+        "tr": "\"ich\" ve mastar \"anrufen\" ile tavsiye isterken \"Sollte\" kullanılır. \"Solltest\" yalnızca \"du\" içindir, \"Wäre\" ve \"Hätte\" ise mastarla kullanılmaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-18",
+      "text": "Kannst du ___ bitte kurz beim Dienstplan helfen?",
+      "answers": ["mich", "mein", "ich", "mir"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨helfen⁩\" يتطلب دائماً حالة الجر (⁨Dativ⁩). ضمير الجر لـ \"⁨ich⁩\" هو \"⁨mir⁩\".",
+        "de": "Das Verb „helfen“ braucht immer den Dativ. „ich“ heißt im Dativ „mir“.",
+        "en": "The verb \"helfen\" always takes the dative case. The dative form of \"ich\" is \"mir\".",
+        "es": "El verbo «helfen» siempre lleva dativo. La forma de dativo de «ich» es «mir».",
+        "ru": "Глагол «helfen» всегда требует Dativ. Местоимение «ich» в Dativ — это «mir».",
+        "tr": "„helfen“ fiili her zaman Dativ alır. „ich“ zamirinin Dativ hali „mir“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-19",
+      "text": "Die Kollegin hat schon aufgeräumt. Ich ___ das nicht mehr machen.",
+      "answers": ["darf", "muss", "musst", "darfst"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "العمل قد أُنجز بالفعل، لذا لا يوجد واجب بعد الآن („⁨nicht müssen⁩“). مع „⁨ich⁩“ نقول „⁨muss⁩“.",
+        "de": "Die Arbeit ist schon fertig, es gibt also keine Pflicht mehr. Keine Pflicht drückt man mit „nicht müssen“ aus: „ich muss ... nicht mehr“.",
+        "en": "The work is already done, so there is no obligation anymore. Lack of obligation is expressed with „nicht müssen“: „ich muss ... nicht mehr“.",
+        "es": "El trabajo ya está hecho, así que ya no hay obligación. La falta de obligación se expresa con „nicht müssen“: „ich muss ... nicht mehr“.",
+        "ru": "Работа уже сделана, значит обязанности больше нет. Отсутствие обязанности выражается через „nicht müssen“: „ich muss ... nicht mehr“.",
+        "tr": "İş zaten yapılmış, yani artık bir zorunluluk yok. Zorunluluk olmadığını „nicht müssen“ ile ifade ederiz: „ich muss ... nicht mehr“."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-20",
+      "text": "Die Kollegen ___ sehr froh über eine Kaffeemaschine im Büro.",
+      "answers": ["wäre", "wärst", "wären", "wärt"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "الفاعل \"⁨Die Kollegen⁩\" في صيغة الجمع، لذلك نستخدم \"⁨wären⁩\" كصيغة \"⁨Konjunktiv II⁩\" من الفعل \"⁨sein⁩\".",
+        "de": "\"Die Kollegen\" steht im Plural. Deshalb braucht man für das Verb \"sein\" im Konjunktiv II die Pluralform \"wären\".",
+        "en": "\"Die Kollegen\" is plural. Therefore, we need the plural Konjunktiv II form \"wären\" of the verb \"sein\".",
+        "es": "\"Die Kollegen\" está en plural. Por eso necesitamos la forma plural \"wären\" del verbo \"sein\" en Konjunktiv II.",
+        "ru": "\"Die Kollegen\" стоит во множественном числе. Поэтому для глагола \"sein\" в Konjunktiv II нужна форма \"wären\".",
+        "tr": "\"Die Kollegen\" çoğuldur. Bu nedenle \"sein\" fiilinin Konjunktiv II çoğul biçimi olan \"wären\" gerekir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-21",
+      "text": "Die neuen Arbeitsschuhe passen ___ Mitarbeitern sehr gut.",
+      "answers": ["die", "der", "den", "dem"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨passen⁩\" يتطلب حالة الجر (⁨Dativ⁩). كلمة \"⁨Mitarbeitern⁩\" جمع في حالة الجر، لذلك أداة التعريف هي \"⁨den⁩\".",
+        "de": "Nach „passen“ steht der Dativ. „Mitarbeitern“ ist Plural im Dativ, deshalb ist der Artikel „den“.",
+        "en": "The verb \"passen\" takes the dative case. \"Mitarbeitern\" is dative plural, so the article is \"den\".",
+        "es": "Después de «passen» se usa dativo. «Mitarbeitern» es dativo plural, por eso el artículo es «den».",
+        "ru": "После «passen» используется Dativ. «Mitarbeitern» стоит во множественном числе в Dativ, поэтому нужен артикль «den».",
+        "tr": "„passen“ fiili Dativ alır. „Mitarbeitern“ Dativ çoğul olduğu için artikel „den“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-22",
+      "text": "Im Büro ___ wir keinen Anzug tragen, auch T-Shirts sind erlaubt.",
+      "answers": ["dürfen", "dürft", "müsst", "müssen"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "لا يوجد إلزام بارتداء بدلة لأن القمصان مسموحة أيضًا. لعدم وجود إلزام نستخدم „⁨müssen⁩“ مع „⁨kein⁩“، ومع „⁨wir⁩“ نقول „⁨müssen⁩“.",
+        "de": "Ein Anzug ist keine Pflicht, weil auch T-Shirts erlaubt sind. Keine Pflicht drückt man mit „müssen“ + „kein“ aus: „wir müssen keinen Anzug tragen“.",
+        "en": "Wearing a suit is not mandatory because T-shirts are also allowed. Lack of obligation uses „müssen“ + „kein“: „wir müssen keinen Anzug tragen“.",
+        "es": "Llevar traje no es obligatorio porque también se permiten camisetas. La falta de obligación se expresa con „müssen“ + „kein“: „wir müssen keinen Anzug tragen“.",
+        "ru": "Костюм не обязателен, потому что футболки тоже разрешены. Отсутствие обязанности передаётся через „müssen“ + „kein“: „wir müssen keinen Anzug tragen“.",
+        "tr": "Tişörtlere de izin verildiği için takım elbise zorunlu değildir. Zorunluluk olmadığı „müssen“ + „kein“ ile anlatılır: „wir müssen keinen Anzug tragen“."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-23",
+      "text": "Wann ___ du morgens lieber anfangen, um 7 oder um 9 Uhr?",
+      "answers": ["wärst", "hättest", "würdest", "würde"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "مع الضمير \"⁨du⁩\" والفعل في المصدر \"⁨anfangen⁩\" نستخدم \"⁨würdest⁩\" للسؤال عن رغبة. لا يمكن استخدام \"⁨wärst⁩\" أو \"⁨hättest⁩\" مع المصدر هنا.",
+        "de": "Mit \"du\" und dem Infinitiv \"anfangen\" benutzt man \"würdest\" für eine Frage nach einem Wunsch. \"wärst\" und \"hättest\" passen nicht zum Infinitiv.",
+        "en": "With \"du\" and the infinitive \"anfangen\", we use \"würdest\" to ask about a wish or preference. \"wärst\" and \"hättest\" cannot be used with the infinitive here.",
+        "es": "Con \"du\" y el infinitivo \"anfangen\", usamos \"würdest\" para preguntar por una preferencia. \"wärst\" y \"hättest\" no sirven con el infinitivo aquí.",
+        "ru": "С \"du\" и инфинитивом \"anfangen\" используют \"würdest\", чтобы спросить о желании. \"wärst\" и \"hättest\" не сочетаются с инфинитивом.",
+        "tr": "\"du\" ve mastar \"anfangen\" ile bir isteği sormak için \"würdest\" kullanılır. \"wärst\" ve \"hättest\" burada mastar fiille kullanılamaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-24",
+      "text": "Herr Klein, ich ___ Ihnen für die schnelle Antwort.",
+      "answers": ["helfe", "danke", "passe", "gehöre"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "للشكر على شيء ما نستخدم الفعل \"⁨danken⁩\" مع حالة الجر وحرف الجر \"⁨für⁩\" (\"⁨ich danke Ihnen für⁩\").",
+        "de": "Wenn man sich bedankt, benutzt man „danken“ mit Dativ und „für“ („ich danke Ihnen für“).",
+        "en": "To thank someone for something, you use \"danken\" with the dative and \"für\" (\"ich danke Ihnen für\").",
+        "es": "Para agradecer algo se usa «danken» con dativo y «für» («ich danke Ihnen für»).",
+        "ru": "Чтобы поблагодарить за что-либо, используют глагол «danken» с Dativ и «für» («ich danke Ihnen für»).",
+        "tr": "Bir şey için teşekkür ederken Dativ ve „für“ ile „danken“ fiili kullanılır („ich danke Ihnen für“)."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-25",
+      "text": "Ohne Führerschein ___ man das Firmenauto nicht fahren.",
+      "answers": ["darf", "muss", "musst", "darfst"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "القيادة بدون رخصة ممنوعة وليست اختيارية فقط. نستخدم „⁨nicht dürfen⁩“ للمنع، ومع „⁨man⁩“ تكون الصيغة „⁨darf⁩“.",
+        "de": "Ohne Führerschein ist das Fahren streng verboten, nicht nur freiwillig. Ein Verbot steht mit „nicht dürfen“: „man darf ... nicht“.",
+        "en": "Driving without a license is strictly forbidden, not merely optional. A prohibition uses „nicht dürfen“: „man darf ... nicht“.",
+        "es": "Conducir sin carné está prohibido, no es solo opcional. Una prohibición se expresa con „nicht dürfen“: „man darf ... nicht“.",
+        "ru": "Водить без прав строго запрещено, а не просто необязательно. Запрет выражается через „nicht dürfen“: „man darf ... nicht“.",
+        "tr": "Ehliyetsiz araba kullanmak sadece isteğe bağlı değil, kesinlikle yasaktır. Yasak için „nicht dürfen“ kullanılır: „man darf ... nicht“."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-26",
+      "text": "Frau Berg, ___ ein Termin am Freitag für Sie möglich?",
+      "answers": ["wäre", "hätte", "würde", "könnte"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "مع الصفة \"⁨möglich⁩\" نستخدم الفعل \"⁨sein⁩\" (\"⁨wäre ... möglich⁩?\"). أما \"⁨würde⁩\" و\"⁨könnte⁩\" فتحتاجان إلى مصدر، و\"⁨hätte⁩\" لا يتناسب مع \"⁨möglich⁩\".",
+        "de": "Mit dem Adjektiv \"möglich\" benutzt man das Verb \"sein\", im Konjunktiv II \"wäre\" (\"wäre ... möglich?\"). Für \"würde\" und \"könnte\" fehlt ein Infinitiv.",
+        "en": "With the adjective \"möglich\", we use the verb \"sein\", which is \"wäre\" in Konjunktiv II (\"wäre ... möglich?\"). \"würde\" and \"könnte\" would require an infinitive.",
+        "es": "Con el adjetivo \"möglich\" usamos el verbo \"sein\", que en Konjunktiv II es \"wäre\" (\"wäre ... möglich?\"). \"würde\" y \"könnte\" necesitarían un infinitivo.",
+        "ru": "С прилагательным \"möglich\" используется глагол \"sein\", в Konjunktiv II — \"wäre\" (\"wäre ... möglich?\"). Для \"würde\" и \"könnte\" нужен инфинитив.",
+        "tr": "\"möglich\" sıfatıyla \"sein\" fiili kullanılır; Konjunktiv II biçimi \"wäre\" olur (\"wäre ... möglich?\"). \"würde\" ve \"könnte\" için mastar fiil gerekir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-27",
+      "text": "Sara bekommt von ___ Arbeitgeber heute den Vertrag.",
+      "answers": ["ihren", "ihrem", "ihrer", "ihr"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "بعد حرف الجر \"⁨von⁩\" تأتي دائماً حالة الجر (⁨Dativ⁩). كلمة \"⁨der Arbeitgeber⁩\" مذكر، لذلك نستخدم \"⁨ihrem Arbeitgeber⁩\".",
+        "de": "Nach der Präposition „von“ steht immer der Dativ. „der Arbeitgeber“ ist maskulin, deshalb heißt es „ihrem Arbeitgeber“.",
+        "en": "The preposition \"von\" always takes the dative case. \"der Arbeitgeber\" is masculine, so it becomes \"ihrem Arbeitgeber\".",
+        "es": "Después de la preposición «von» siempre se usa dativo. «der Arbeitgeber» es masculino, por eso es «ihrem Arbeitgeber».",
+        "ru": "После предлога «von» всегда употребляется Dativ. «der Arbeitgeber» — мужского рода, поэтому правильно «ihrem Arbeitgeber».",
+        "tr": "„von“ edatından sonra her zaman Dativ gelir. „der Arbeitgeber“ eril olduğu için „ihrem Arbeitgeber“ kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-28",
+      "text": "Im Vertrag steht, dass man bei der Arbeit keinen Alkohol ___.",
+      "answers": ["darf trinken", "trinkt darf", "darf trinkt", "trinken darf"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "dürfen und Verbote",
+      "explanation": {
+        "ar": "في الجملة الجانبية مع „⁨dass⁩“ يأتي الفعل المصرف „⁨darf⁩“ في النهاية تمامًا بعد المصدر „⁨trinken⁩“: „⁨trinken darf⁩“.",
+        "de": "Im Nebensatz mit „dass“ steht das konjugierte Modalverb ganz am Ende nach dem Infinitiv. Deshalb ist „trinken darf“ richtig.",
+        "en": "In a subordinate clause with „dass“, the conjugated modal verb goes at the very end after the infinitive. So „trinken darf“ is correct.",
+        "es": "En una oración subordinada con „dass“, el verbo modal conjugado va al final después del infinitivo. Por eso „trinken darf“ es correcto.",
+        "ru": "В придаточном предложении с „dass“ спрягаемый модальный глагол стоит в самом конце после инфинитива. Поэтому правильно „trinken darf“.",
+        "tr": "„dass“ ile kurulan yan cümlede çekimli yardımcı fiil, mastar fiilden sonra en sonda yer alır. Bu yüzden „trinken darf“ doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-29",
+      "text": "Du ___ der neuen Kollegin heute die Kantine zeigen.",
+      "answers": ["könntest", "könntet", "könnte", "könnten"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Konjunktiv II",
+      "explanation": {
+        "ar": "نستخدم \"⁨könntest⁩\" لتقديم اقتراح مهذب للضمير \"⁨du⁩\". باقي الصيغ لا تتوافق مع الفاعل \"⁨du⁩\".",
+        "de": "Für einen freundlichen Vorschlag mit \"du\" benutzt man die Form \"könntest\". Die anderen Formen passen nicht zu \"du\".",
+        "en": "For a friendly suggestion with \"du\", we use the form \"könntest\". The other verb forms do not match the subject \"du\".",
+        "es": "Para hacer una sugerencia amable con \"du\", usamos la forma \"könntest\". Las otras formas no concuerdan con \"du\".",
+        "ru": "Для дружеского предложения с местоимением \"du\" используется форма \"könntest\". Другие формы не подходят к \"du\".",
+        "tr": "\"du\" ile nazik bir öneri yapmak için \"könntest\" biçimi kullanılır. Diğer biçimler \"du\" öznesiyle uyumlu değildir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-08-30",
+      "text": "Hat ___ die neue Regel für die Mittagspause gefallen?",
+      "answers": ["du", "dir", "dein", "dich"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Dativ",
+      "explanation": {
+        "ar": "الفعل \"⁨gefallen⁩\" يتطلب أيضاً في صيغة الماضي (⁨Perfekt⁩) حالة الجر (⁨Dativ⁩). ضمير الجر لـ \"⁨du⁩\" هو \"⁨dir⁩\".",
+        "de": "Das Verb „gefallen“ braucht auch im Perfekt den Dativ. „du“ heißt im Dativ „dir“.",
+        "en": "The verb \"gefallen\" also takes the dative case in the Perfekt tense. The dative form of \"du\" is \"dir\".",
+        "es": "El verbo «gefallen» también exige dativo en Perfekt. La forma de dativo de «du» es «dir».",
+        "ru": "Глагол «gefallen» требует Dativ и в Perfekt. Местоимение «du» в Dativ имеет форму «dir».",
+        "tr": "„gefallen“ fiili Perfekt zamanında da Dativ alır. „du“ zamirinin Dativ hali „dir“ olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}
