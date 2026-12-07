@@ -38,7 +38,7 @@ const readJson = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as 
 function askGemini<T>(model: string, prompt: string, schema: object): T {
   if (!model.startsWith('gemini-')) throw new Error(`Not a Gemini model: ${model}`);
   const args = ['-p', prompt, '--model', model, '--output-format', 'json'];
-  args.push('--json-schema', JSON.stringify(schema), '--sandbox', '--print-timeout', '10m');
+  args.push('--json-schema', JSON.stringify(schema), '--sandbox', '--print-timeout', '20m');
   let last = '';
   for (let attempt = 0; attempt < 2; attempt++) {
     const cwd = mkdtempSync(join(tmpdir(), 'agy-content-'));
@@ -82,6 +82,8 @@ function generationPrompt(brief: Brief, topic: Brief['topics'][number], n: numbe
   return `Du schreibst Multiple-Choice-Aufgaben zur deutschen Grammatik, Niveau ${brief.level}, für einen Integrationskurs (Vorbereitung auf den DTZ). Benutze keine Werkzeuge.
 
 Schreibe ${n} Aufgaben zum Thema "${topic.name}": ${topic.focus}
+
+${brief.notes ?? ''}
 
 Regeln:
 - Eigene Sätze aus dem Alltag (Arbeit, Wohnen, Behörde, Arzt, Familie, Einkaufen, Verkehr). Nichts aus Prüfungen, Modelltests oder Lehrbüchern kopieren.

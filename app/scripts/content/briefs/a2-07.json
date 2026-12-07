@@ -2,26 +2,27 @@
   "id": "a2-07",
   "number": 7,
   "level": "A2",
-  "slug": "komparativ-superlativ",
-  "title": "Komparativ, Superlativ, Adjektivendungen",
-  "description": "Komparativ und Superlativ, „als“ und „wie“, Adjektivendungen beim Vergleichen. Einfach gut! A2.1–A2.2",
+  "slug": "einkaufen-adjektivendungen",
+  "title": "Einkaufen: der/die/das, Adjektivendungen",
+  "description": "Demonstrativpronomen der, die, das und Adjektivendungen nach bestimmtem und unbestimmtem Artikel (Nominativ, Akkusativ). Einfach gut! A2.2, Lektion 7",
   "blooketMode": "Gold Quest",
-  "source": "Einfach gut! A2.1–A2.2",
+  "source": "Einfach gut! A2.2, Lektion 7",
+  "notes": "Thema der Lektion: Einkaufen (Geschäft, Kleidung, Möbel, Geräte, Preise, Beratung, Umtausch). Nur Grammatik bis Niveau A2.2 Lektion 7: kein Genitiv, keine Relativsätze, kein Passiv, keine Adjektive im Dativ.",
   "topics": [
     {
-      "name": "Komparativ",
+      "name": "Demonstrativpronomen",
       "count": 10,
-      "focus": "Komparativ mit -er und Umlaut, unregelmäßige Formen (gut, viel, gern, hoch), Vergleich mit „als“ und „so … wie“."
+      "focus": "der, die, das, die (Plural) als Demonstrativpronomen im Nominativ und Akkusativ, z. B. in Gesprächen beim Einkaufen (\"Wie findest du den Mantel? – Den finde ich gut.\")."
     },
     {
-      "name": "Superlativ",
+      "name": "Adjektiv nach der/die/das",
       "count": 10,
-      "focus": "„am …-sten“ und „der/die/das …-ste“, unregelmäßige Formen, -esten nach d, t, s, z."
+      "focus": "Adjektivendungen nach bestimmtem Artikel im Nominativ und Akkusativ, alle Genera und Plural."
     },
     {
-      "name": "Adjektivdeklination",
+      "name": "Adjektiv nach ein/eine",
       "count": 10,
-      "focus": "Adjektivendungen nach der/ein im Nominativ, Akkusativ und Dativ, auch mit Komparativ und Superlativ (eine größere Wohnung)."
+      "focus": "Adjektivendungen nach unbestimmtem Artikel und kein im Nominativ und Akkusativ, alle Genera."
     }
   ]
 }
