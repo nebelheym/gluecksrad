@@ -397,5 +397,22 @@
   "levels.lesson": "Lesson {n}",
   "update.available": "A new version is available",
   "update.reload": "Update",
-  "update.dismiss": "Close"
+  "update.dismiss": "Close",
+  "lsn.topics": "Lesson: {n} topics",
+  "lsn.points": "{n} tasks",
+  "lsn.final": "Lesson test",
+  "lsn.finalHint": "A big test on all topics of the lesson",
+  "lsn.byTopic": "Topics of the lesson",
+  "lsn.backToLesson": "Back to the lesson",
+  "lsn.again": "Once more",
+  "lsn.check": "Check",
+  "lsn.gap": "Gap {i}",
+  "lsn.yourSentence": "Your sentence",
+  "lsn.spelling": "Counted as correct. It is written:",
+  "lsn.type.choice": "Multiple choice",
+  "lsn.type.gap_bank": "Words from the box",
+  "lsn.type.gap_free": "Write the form",
+  "lsn.type.transform": "Rewrite the sentence",
+  "lsn.type.match": "Match the pairs",
+  "lsn.type.build": "Build the sentence"
 }

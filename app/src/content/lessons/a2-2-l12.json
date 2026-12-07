@@ -1,0 +1,59 @@
+{
+  "id": "a2-2-l12",
+  "level": "a2-2",
+  "lesson": 12,
+  "version": 1,
+  "title": "Freizeit und Unterhaltung",
+  "source": "Einfach gut! A2.2, Lektion 12",
+  "topics": [
+    {
+      "id": "einer-welche",
+      "title": "einer, keiner, welche",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "einer-welche-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-04",
+            "ids": [
+              "a2-04-02",
+              "a2-04-07",
+              "a2-04-11",
+              "a2-04-15",
+              "a2-04-20",
+              "a2-04-24",
+              "a2-04-27"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "deshalb-trotzdem",
+      "title": "deshalb und trotzdem",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "deshalb-trotzdem-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": [
+              "a2-02-02",
+              "a2-02-05",
+              "a2-02-19",
+              "a2-02-20",
+              "a2-02-01",
+              "a2-02-08",
+              "a2-02-26",
+              "a2-02-30"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

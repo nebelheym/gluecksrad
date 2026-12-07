@@ -1,0 +1,26 @@
+{
+  "id": "a2-2-l10",
+  "level": "a2-2",
+  "lesson": 10,
+  "version": 1,
+  "title": "Gesundheit und Selbstfürsorge",
+  "source": "Einfach gut! A2.2, Lektion 10",
+  "topics": [
+    {
+      "id": "damit",
+      "title": "Nebensätze mit damit",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "damit-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": ["a2-02-07", "a2-02-12", "a2-02-28", "a2-02-29"]
+          }
+        }
+      ]
+    }
+  ]
+}

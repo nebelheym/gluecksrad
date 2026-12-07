@@ -397,5 +397,22 @@
   "levels.lesson": "الدرس {n}",
   "update.available": "يتوفر إصدار جديد",
   "update.reload": "تحديث",
-  "update.dismiss": "إغلاق"
+  "update.dismiss": "إغلاق",
+  "lsn.topics": "الدرس: {n} مواضيع",
+  "lsn.points": "{n} مهام",
+  "lsn.final": "اختبار الدرس",
+  "lsn.finalHint": "اختبار كبير في كل مواضيع الدرس",
+  "lsn.byTopic": "مواضيع الدرس",
+  "lsn.backToLesson": "العودة إلى الدرس",
+  "lsn.again": "مرة أخرى",
+  "lsn.check": "تحقّق",
+  "lsn.gap": "الفراغ {i}",
+  "lsn.yourSentence": "جملتك",
+  "lsn.spelling": "احتُسبت صحيحة. تُكتب هكذا:",
+  "lsn.type.choice": "اختيار من متعدد",
+  "lsn.type.gap_bank": "كلمات من الإطار",
+  "lsn.type.gap_free": "اكتب الصيغة",
+  "lsn.type.transform": "أعد صياغة الجملة",
+  "lsn.type.match": "صِل الأزواج",
+  "lsn.type.build": "كوّن الجملة"
 }

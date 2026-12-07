@@ -1,0 +1,42 @@
+{
+  "id": "a2-1-l04",
+  "level": "a2-1",
+  "lesson": 4,
+  "version": 1,
+  "title": "Auf dem Amt",
+  "source": "Einfach gut! A2.1, Lektion 4",
+  "topics": [
+    {
+      "id": "indefinit",
+      "title": "alles, etwas, nichts, jemand, niemand",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "indefinit-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-04",
+            "ids": ["a2-04-04", "a2-04-10", "a2-04-17", "a2-04-23", "a2-04-30"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wenn",
+      "title": "Nebensätze mit wenn",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "wenn-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": ["a2-02-15", "a2-02-17", "a2-02-21"]
+          }
+        }
+      ]
+    }
+  ]
+}

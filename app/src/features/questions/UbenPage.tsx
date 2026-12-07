@@ -1,32 +1,18 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { type QuestionSet, questionSets } from '../../content/questions';
+import type { QuestionSet } from '../../content/questions';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
-import { DEFAULT_LEVEL, FALLBACK_LEVEL, getLevel, type LevelId, levels } from '../../levels';
+import { DEFAULT_LEVEL, getLevel, type LevelId, levels } from '../../levels';
 import { prefs } from '../../lib/prefs';
+import { LessonCard } from '../lessons/LessonPage';
 import { DataPanel } from './DataPanel';
 import { db } from './db';
+import { latest, topicsFor } from './hub';
 import { summarize } from './log';
 import { Runner } from './Runner';
 import { SyncPanel } from './SyncPanel';
-
-/** Latest version of every set (older versions stay for old Blooket reports, QST-06). */
-const latest = (): QuestionSet[] =>
-  questionSets.filter((s) => !questionSets.some((o) => o.id === s.id && o.version > s.version));
-
-/** Sets of a level per topic; sets that no topic lists yet go to "other" of the fallback level. */
-function topicsFor(levelId: LevelId, sets: QuestionSet[]) {
-  const listed = new Set(levels.flatMap((l) => l.topics.flatMap((x) => x.sets)));
-  const level = getLevel(levelId);
-  const rows = (level?.topics ?? []).map((tp) => ({
-    topic: tp,
-    sets: tp.sets.map((id) => sets.find((s) => s.id === id)).filter((s): s is QuestionSet => !!s),
-  }));
-  const rest = levelId === FALLBACK_LEVEL ? sets.filter((s) => !listed.has(s.id)) : [];
-  return { rows, rest };
-}
 
 function SetLink({ s, attempts }: { s: QuestionSet; attempts: Attempt[] }) {
   const { t } = useTranslation();
@@ -99,7 +85,7 @@ export function UbenHub() {
         {level?.provisional ? ` · ${t('levels.provisional')}` : ''}
       </p>
       <div className="grid gap-5">
-        {rows.map(({ topic, sets }) => (
+        {rows.map(({ topic, lesson, sets }) => (
           <section key={topic.id} data-testid="topic" aria-labelledby={`tp-${topic.id}`}>
             <h2
               id={`tp-${topic.id}`}
@@ -114,8 +100,9 @@ export function UbenHub() {
                 {topic.hint}
               </p>
             )}
-            {sets.length > 0 ? (
+            {lesson || sets.length > 0 ? (
               <ul className="mt-2 grid gap-3">
+                {lesson && <LessonCard lesson={lesson} attempts={attempts} />}
                 {sets.map((s) => (
                   <SetLink key={s.id} s={s} attempts={attempts} />
                 ))}

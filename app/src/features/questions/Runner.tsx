@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Flinki } from '../../components/mascot/Flinki';
@@ -6,7 +6,7 @@ import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { XP_PER_CORRECT } from '../progress/stats';
 import { HomeScreenHint, requestPersistence } from './DataPanel';
-import { pickExplanation, splitGerman } from './explain';
+import { ExplanationBox } from './ExplanationBox';
 import { attemptsFor, recordAttempt, wrongQuestionIds } from './log';
 import { buildSession, correctPosition, judge } from './session';
 
@@ -102,7 +102,6 @@ export function Runner({ set, only, onRestart }: Props) {
   }
 
   const q = item.question;
-  const ex = picked !== null ? pickExplanation(q, i18n.language) : null;
   const right = correctPosition(item);
   const wasRight = picked === right;
 
@@ -178,38 +177,7 @@ export function Runner({ set, only, onRestart }: Props) {
               </b>
             </p>
           )}
-          {ex && (
-            <div className="rounded-card bg-surface p-4 shadow-card" data-testid="explanation">
-              <h2 className="mb-1 text-sm font-bold uppercase text-muted">
-                {t('uben.explanation')}
-              </h2>
-              <p
-                lang={ex.lang}
-                dir={ex.lang === 'ar' ? 'rtl' : 'ltr'}
-                className="text-start text-lg"
-              >
-                {ex.lang === 'de'
-                  ? ex.text
-                  : splitGerman(ex.text).map((s, i) =>
-                      s.german ? (
-                        // biome-ignore lint/suspicious/noArrayIndexKey: static segments
-                        <span key={i} lang="de" dir="ltr">
-                          {s.text}
-                        </span>
-                      ) : (
-                        // biome-ignore lint/suspicious/noArrayIndexKey: static segments
-                        <Fragment key={i}>{s.text}</Fragment>
-                      ),
-                    )}
-              </p>
-              {ex.fallback && <p className="mt-2 text-sm text-muted">{t('uben.fallback')}</p>}
-              {ex.unverified && (
-                <p className="mt-2 text-sm text-muted" data-testid="unverified">
-                  {t('uben.unverified')}
-                </p>
-              )}
-            </div>
-          )}
+          <ExplanationBox q={q} />
           <button
             type="button"
             className="press w-full rounded-2xl bg-accent px-5 py-3.5 text-lg font-black text-white sm:w-auto sm:self-start"

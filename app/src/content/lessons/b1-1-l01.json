@@ -1,0 +1,654 @@
+{
+  "id": "b1-1-l01",
+  "level": "b1-1",
+  "lesson": 1,
+  "version": 1,
+  "title": "Reisen, Urlaub und Verkehr",
+  "source": "Einfach gut! B1.1, Lektion 1",
+  "topics": [
+    {
+      "id": "adj-dativ",
+      "title": "Adjektive im Dativ",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "adj-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-01",
+            "topic": "Adjektive im Dativ"
+          }
+        },
+        {
+          "id": "adj-2",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie die Endungen.",
+          "example": "Wir wohnen in einem klein_en_ Hotel.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Wir fahren mit dem neu___ Zug nach Hamburg.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "mit + Dativ: dem neuen Zug. Nach dem Artikel im Dativ endet das Adjektiv auf -en.",
+                "ru": "mit + Dativ: dem neuen Zug. После артикля в Dativ прилагательное оканчивается на -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Das Zimmer mit der schön___ Aussicht ist teurer.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "mit + Dativ: der schönen Aussicht (feminin). Endung -en.",
+                "ru": "mit + Dativ: der schönen Aussicht (женский род). Окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wir übernachten bei einer nett___ Familie.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "bei + Dativ: einer netten Familie. Auch nach ein-/eine- im Dativ: -en.",
+                "ru": "bei + Dativ: einer netten Familie. После ein-/eine- в Dativ тоже -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "In den klein___ Dörfern gibt es keinen Bahnhof.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "in + Dativ Plural: den kleinen Dörfern. Im Plural Dativ: -en.",
+                "ru": "in + Dativ, мн. ч.: den kleinen Dörfern. Во мн. ч. Dativ: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Ich reise gern mit meinem alt___ Rucksack.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "mit + Dativ: meinem alten Rucksack. Nach mein- im Dativ: -en.",
+                "ru": "mit + Dativ: meinem alten Rucksack. После mein- в Dativ: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Mit welchem günstig___ Angebot fliegen wir?",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "mit + Dativ: welchem günstigen Angebot. Endung -en.",
+                "ru": "mit + Dativ: welchem günstigen Angebot. Окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "adj-3",
+          "type": "transform",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Das Hotel ist ruhig. Wir wohnen in dem Hotel. → Wir wohnen in dem ruhigen Hotel.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Der Strand ist sauber. Wir liegen an dem Strand.",
+              "cue": "an dem … Strand",
+              "answers": ["Wir liegen an dem sauberen Strand.", "Wir liegen am sauberen Strand."],
+              "explanation": {
+                "de": "an + Dativ (wo?): an dem sauberen Strand. Das Adjektiv bekommt -en.",
+                "ru": "an + Dativ (где?): an dem sauberen Strand. Прилагательное получает -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Die Pension ist billig. Wir übernachten in der Pension.",
+              "cue": "in der … Pension",
+              "answers": ["Wir übernachten in der billigen Pension."],
+              "explanation": {
+                "de": "in + Dativ (wo?): in der billigen Pension. Endung -en.",
+                "ru": "in + Dativ (где?): in der billigen Pension. Окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Das Auto ist groß. Wir fahren mit dem Auto.",
+              "cue": "mit dem … Auto",
+              "answers": ["Wir fahren mit dem großen Auto."],
+              "explanation": {
+                "de": "mit + Dativ: mit dem großen Auto. Endung -en.",
+                "ru": "mit + Dativ: mit dem großen Auto. Окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Die Kollegen sind freundlich. Ich spreche mit den Kollegen.",
+              "cue": "mit den … Kollegen",
+              "answers": ["Ich spreche mit den freundlichen Kollegen."],
+              "explanation": {
+                "de": "mit + Dativ Plural: mit den freundlichen Kollegen. Endung -en.",
+                "ru": "mit + Dativ, мн. ч.: mit den freundlichen Kollegen. Окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doppel",
+      "title": "Zweiteilige Konjunktionen",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "dk-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-01",
+            "topic": "Zweiteilige Konjunktionen"
+          }
+        },
+        {
+          "id": "dk-2",
+          "type": "match",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "pairs": [
+            {
+              "id": "1",
+              "prompt": "Entweder fahren wir ans Meer",
+              "answer": "oder wir wandern in den Bergen.",
+              "explanation": {
+                "de": "entweder … oder: eine von zwei Möglichkeiten.",
+                "ru": "entweder … oder: одна из двух возможностей («или … или»)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "prompt": "Das Hotel ist zwar teuer,",
+              "answer": "aber es liegt direkt am Strand.",
+              "explanation": {
+                "de": "zwar …, aber: etwas ist negativ, aber es gibt auch etwas Positives.",
+                "ru": "zwar …, aber: «хотя и …, но»: есть минус, но есть и плюс."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "prompt": "Sowohl meine Frau",
+              "answer": "als auch meine Kinder lieben das Meer.",
+              "explanation": {
+                "de": "sowohl … als auch: beides, A und B.",
+                "ru": "sowohl … als auch: и то и другое («как …, так и»)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ],
+          "extra": ["denn das Wetter ist schlecht."]
+        },
+        {
+          "id": "dk-3",
+          "type": "build",
+          "instruction": "Bilden Sie Sätze.",
+          "items": [
+            {
+              "id": "1",
+              "chunks": ["Wir", "fahren", "entweder", "mit dem Zug", "oder", "mit dem Auto"],
+              "answers": ["Entweder fahren wir mit dem Zug oder mit dem Auto"],
+              "explanation": {
+                "de": "entweder … oder verbindet zwei Möglichkeiten. Das Verb steht an Position 2.",
+                "ru": "entweder … oder связывает две возможности. Глагол стоит на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "chunks": ["Das Zimmer", "ist", "zwar", "klein,", "aber", "sehr sauber"],
+              "explanation": {
+                "de": "zwar steht im ersten Teil, aber am Anfang vom zweiten Teil.",
+                "ru": "zwar стоит в первой части, aber — в начале второй."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "chunks": ["Sowohl", "der Flug", "als auch", "das Hotel", "waren", "günstig"],
+              "explanation": {
+                "de": "sowohl A als auch B ist das Subjekt: zwei Dinge, deshalb Plural: waren.",
+                "ru": "sowohl A als auch B — подлежащее из двух частей, поэтому мн. ч.: waren."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "chunks": ["Ich", "möchte", "entweder", "am Strand liegen", "oder", "wandern"],
+              "answers": ["Entweder möchte ich am Strand liegen oder wandern"],
+              "explanation": {
+                "de": "Modalverb an Position 2, der Infinitiv am Ende: entweder … oder trennt die Möglichkeiten.",
+                "ru": "Модальный глагол на 2-м месте, инфинитив в конце; entweder … oder разделяет варианты."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "dk-4",
+          "type": "transform",
+          "instruction": "Verbinden Sie die Sätze mit zwar …, aber.",
+          "example": "Der Flug ist lang. Er ist bequem. → Der Flug ist zwar lang, aber er ist bequem.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Das Hotel ist teuer. Es ist sehr schön.",
+              "cue": "zwar …, aber",
+              "answers": [
+                "Das Hotel ist zwar teuer, aber es ist sehr schön.",
+                "Das Hotel ist zwar teuer, aber sehr schön.",
+                "Zwar ist das Hotel teuer, aber es ist sehr schön."
+              ],
+              "explanation": {
+                "de": "zwar steht nach dem Verb im ersten Satz; aber beginnt den zweiten Satz, danach normale Wortstellung.",
+                "ru": "zwar стоит после глагола в первом предложении; aber начинает второе, дальше обычный порядок слов."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Die Reise war kurz. Sie war sehr schön.",
+              "cue": "zwar …, aber",
+              "answers": [
+                "Die Reise war zwar kurz, aber sie war sehr schön.",
+                "Die Reise war zwar kurz, aber sehr schön.",
+                "Zwar war die Reise kurz, aber sie war sehr schön."
+              ],
+              "explanation": {
+                "de": "zwar kurz, aber schön: ein Nachteil und ein Vorteil.",
+                "ru": "zwar kurz, aber schön: недостаток и достоинство."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Der Zug ist langsam. Er ist billig.",
+              "cue": "zwar …, aber",
+              "answers": [
+                "Der Zug ist zwar langsam, aber er ist billig.",
+                "Der Zug ist zwar langsam, aber billig.",
+                "Zwar ist der Zug langsam, aber er ist billig."
+              ],
+              "explanation": {
+                "de": "Nach aber: Subjekt, dann Verb (aber er ist …). aber zählt nicht als Position 1.",
+                "ru": "После aber: подлежащее, потом глагол (aber er ist …). aber не занимает 1-е место."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wegen",
+      "title": "wegen + Genitiv",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "wg-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-01",
+            "topic": "wegen + Genitiv"
+          }
+        },
+        {
+          "id": "wg-2",
+          "type": "gap_bank",
+          "instruction": "Ergänzen Sie den Artikel im Genitiv.",
+          "bank": ["des", "der", "eines", "einer", "dem", "den"],
+          "items": [
+            {
+              "id": "1",
+              "text": "Wegen ___ Streiks fällt unser Flug aus.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "der Streik (maskulin) → Genitiv: des/eines Streiks.",
+                "ru": "der Streik (м. р.) → Genitiv: des/eines Streiks."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wegen ___ Regens bleiben wir im Hotel.",
+              "answers": [["des"]],
+              "explanation": {
+                "de": "der Regen (maskulin) → Genitiv: des Regens.",
+                "ru": "der Regen (м. р.) → Genitiv: des Regens."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wegen ___ Verspätung verpassen wir den Anschluss.",
+              "answers": [["der", "einer"]],
+              "explanation": {
+                "de": "die Verspätung (feminin) → Genitiv: der/einer Verspätung.",
+                "ru": "die Verspätung (ж. р.) → Genitiv: der/einer Verspätung."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Wegen ___ Feiertags ist das Museum geschlossen.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "der Feiertag (maskulin) → Genitiv: des Feiertags.",
+                "ru": "der Feiertag (м. р.) → Genitiv: des Feiertags."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Wegen ___ Baustelle nehmen wir einen Umweg.",
+              "answers": [["der", "einer"]],
+              "explanation": {
+                "de": "die Baustelle (feminin) → Genitiv: der Baustelle.",
+                "ru": "die Baustelle (ж. р.) → Genitiv: der Baustelle."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Wegen ___ Gewitters landet das Flugzeug später.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "das Gewitter (neutral) → Genitiv: des Gewitters.",
+                "ru": "das Gewitter (ср. р.) → Genitiv: des Gewitters."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-3",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie die Endung im Genitiv.",
+          "example": "Wegen des Regen_s_ bleiben wir zu Hause.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Wegen des Nebel___ fährt die Fähre heute nicht.",
+              "answers": [["s"]],
+              "explanation": {
+                "de": "Maskulin und neutral im Genitiv: Nomen + -s: des Nebels.",
+                "ru": "М. и ср. р. в Genitiv: существительное + -s: des Nebels."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wegen des Sturm___ ist der Strand gesperrt.",
+              "answers": [["s", "es"]],
+              "explanation": {
+                "de": "des Sturms oder des Sturmes: beides ist richtig.",
+                "ru": "des Sturms или des Sturmes: правильно оба варианта."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wegen des Verkehr___ kommen wir zu spät.",
+              "answers": [["s"]],
+              "explanation": {
+                "de": "der Verkehr → des Verkehrs.",
+                "ru": "der Verkehr → des Verkehrs."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Wegen des schlecht___ Wetters bleiben wir drinnen.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "Adjektiv nach des im Genitiv: -en (des schlechten Wetters).",
+                "ru": "Прилагательное после des в Genitiv: -en (des schlechten Wetters)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-4",
+          "type": "transform",
+          "instruction": "Schreiben Sie Sätze mit wegen.",
+          "example": "Wir kommen später, weil es einen Stau gibt. → Wegen eines Staus kommen wir später.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Wir bleiben zu Hause, weil das Wetter schlecht ist.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen des schlechten Wetters bleiben wir zu Hause.",
+                "Wir bleiben wegen des schlechten Wetters zu Hause."
+              ],
+              "explanation": {
+                "de": "weil + Nebensatz → wegen + Genitiv: wegen des schlechten Wetters. Danach Verb auf Position 2.",
+                "ru": "weil + придаточное → wegen + Genitiv: wegen des schlechten Wetters. Потом глагол на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Der Flug fällt aus, weil es einen Streik gibt.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen eines Streiks fällt der Flug aus.",
+                "Der Flug fällt wegen eines Streiks aus.",
+                "Wegen eines Streikes fällt der Flug aus.",
+                "Der Flug fällt wegen eines Streikes aus.",
+                "Wegen des Streiks fällt der Flug aus.",
+                "Der Flug fällt wegen des Streiks aus."
+              ],
+              "explanation": {
+                "de": "einen Streik → wegen eines Streiks (Genitiv).",
+                "ru": "einen Streik → wegen eines Streiks (Genitiv)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Das Museum ist geschlossen, weil es einen Feiertag gibt.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen eines Feiertags ist das Museum geschlossen.",
+                "Das Museum ist wegen eines Feiertags geschlossen.",
+                "Wegen eines Feiertages ist das Museum geschlossen.",
+                "Das Museum ist wegen eines Feiertages geschlossen.",
+                "Wegen des Feiertags ist das Museum geschlossen.",
+                "Das Museum ist wegen des Feiertags geschlossen."
+              ],
+              "explanation": {
+                "de": "einen Feiertag → wegen eines Feiertags.",
+                "ru": "einen Feiertag → wegen eines Feiertags."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wortschatz",
+      "title": "Wortschatz: Reisen",
+      "kind": "vocab",
+      "exercises": [
+        {
+          "id": "ws-1",
+          "type": "match",
+          "instruction": "Was passt? Ordnen Sie zu.",
+          "pairs": [
+            {
+              "id": "1",
+              "prompt": "die Unterkunft",
+              "answer": "Hotel, Pension oder Ferienwohnung",
+              "explanation": {
+                "de": "die Unterkunft = der Ort, wo man im Urlaub schläft.",
+                "ru": "die Unterkunft — место, где ночуешь в поездке (жильё)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "prompt": "die Verspätung",
+              "answer": "Der Zug kommt 20 Minuten zu spät.",
+              "explanation": {
+                "de": "die Verspätung: etwas kommt später als geplant.",
+                "ru": "die Verspätung — опоздание."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "prompt": "die Halbpension",
+              "answer": "Frühstück und Abendessen",
+              "explanation": {
+                "de": "Halbpension: Frühstück und Abendessen sind im Preis.",
+                "ru": "Halbpension — завтрак и ужин включены в цену."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "prompt": "das Gepäck",
+              "answer": "Koffer und Taschen",
+              "explanation": {
+                "de": "das Gepäck = alle Koffer und Taschen.",
+                "ru": "das Gepäck — багаж."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "prompt": "die Buchung",
+              "answer": "Man reserviert ein Zimmer oder einen Flug.",
+              "explanation": {
+                "de": "buchen = reservieren; die Buchung.",
+                "ru": "buchen = бронировать; die Buchung — бронирование."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ],
+          "extra": ["eine kurze Fahrt an einem Tag"]
+        },
+        {
+          "id": "ws-2",
+          "type": "gap_bank",
+          "instruction": "Ergänzen Sie.",
+          "bank": ["Flug", "Strand", "Koffer", "Rezeption", "Ausflug", "Buchung", "Bahnhof"],
+          "items": [
+            {
+              "id": "1",
+              "text": "Unser ___ nach Mallorca hat zwei Stunden Verspätung.",
+              "answers": [["Flug"]],
+              "explanation": {
+                "de": "der Flug: man reist mit dem Flugzeug.",
+                "ru": "der Flug — перелёт, рейс."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Ich packe heute Abend meinen ___.",
+              "answers": [["Koffer"]],
+              "explanation": {
+                "de": "Man packt den Koffer vor der Reise.",
+                "ru": "Чемодан (der Koffer) собирают перед поездкой."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Den Zimmerschlüssel bekommen Sie an der ___.",
+              "answers": [["Rezeption"]],
+              "explanation": {
+                "de": "die Rezeption: der Empfang im Hotel.",
+                "ru": "die Rezeption — стойка регистрации в отеле."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Morgen machen wir einen ___ in die Berge.",
+              "answers": [["Ausflug"]],
+              "explanation": {
+                "de": "einen Ausflug machen: eine kurze Fahrt, meistens an einem Tag.",
+                "ru": "einen Ausflug machen — съездить на экскурсию, обычно на день."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Die Kinder spielen den ganzen Tag am ___.",
+              "answers": [["Strand"]],
+              "explanation": {
+                "de": "am Strand: am Meer, im Sand.",
+                "ru": "am Strand — на пляже."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
