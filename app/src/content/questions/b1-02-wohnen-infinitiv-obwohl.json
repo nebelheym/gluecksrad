@@ -1,0 +1,578 @@
+{
+  "id": "b1-02",
+  "number": 2,
+  "level": "B1",
+  "version": 1,
+  "title": "Wohnen: zu + Infinitiv, obwohl, Partikeln",
+  "description": "Infinitiv mit „zu“, Nebensätze mit „obwohl“ und Gradpartikeln wie ziemlich oder gar nicht. Einfach gut! B1.1, Lektion 2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! B1.1, Lektion 2",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "b1-02-01",
+      "text": "Wir versuchen, den Konflikt im Haus ruhig ___.",
+      "answers": ["lösen", "zu löst", "gelöst", "zu lösen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨versuchen⁩\" نستخدم المصدر مع \"⁨zu⁩\". لذلك \"⁨zu lösen⁩\" هي الإجابة الصحيحة.",
+        "de": "Nach \"versuchen\" steht der Infinitiv mit \"zu\". Deshalb ist \"zu lösen\" richtig.",
+        "en": "After \"versuchen\", we use the infinitive with \"zu\". Therefore, \"zu lösen\" is correct.",
+        "es": "Después de \"versuchen\" se usa el infinitivo con \"zu\". Por eso \"zu lösen\" es correcto.",
+        "ru": "После глагола \"versuchen\" используется инфинитив с \"zu\". Поэтому правильно \"zu lösen\".",
+        "tr": "\"versuchen\" fiilinden sonra \"zu\" ile mastar kullanılır. Bu yüzden \"zu lösen\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-02",
+      "text": "Er mietet die Wohnung, ___ die Miete sehr hoch ist.",
+      "answers": ["trotzdem", "weil", "obwohl", "aber"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "\"⁨obwohl⁩\" تعبّر عن التناقض وتضع الفعل (\"⁨ist⁩\") في نهاية الجملة الفرعية. أما \"⁨aber⁩\" و\"⁨trotzdem⁩\" فلا يضعان الفعل في النهاية، و\"⁨weil⁩\" تعطي سبباً.",
+        "de": "\"obwohl\" zeigt einen Gegensatz, und das Verb (\"ist\") steht am Ende. \"weil\" nennt einen Grund, und nach \"aber\" oder \"trotzdem\" steht das Verb nicht am Ende.",
+        "en": "\"obwohl\" expresses a contrast and sends the verb (\"ist\") to the end of the clause. \"weil\" gives a reason, and neither \"aber\" nor \"trotzdem\" puts the verb at the end.",
+        "es": "\"obwohl\" expresa un contraste y coloca el verbo (\"ist\") al final de la oración. \"weil\" indica una causa, y \"aber\" o \"trotzdem\" no llevan el verbo al final.",
+        "ru": "Союз \"obwohl\" выражает противоречие и ставит глагол (\"ist\") в конец придаточного предложения. \"weil\" указывает на причину, а после \"aber\" и \"trotzdem\" глагол не уходит в конец.",
+        "tr": "\"obwohl\" bir zıtlık bildirir ve fiili (\"ist\") yan cümlenin sonuna gönderir. \"weil\" neden bildirir, \"aber\" ve \"trotzdem\" ise fiili sona atmaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-03",
+      "text": "Oh nein, ich habe die Miete für März ___ vergessen!",
+      "answers": ["ziemlich", "gar nicht", "nicht besonders", "total"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "كلمة \"⁨total⁩\" تعبّر هنا عن درجة قوية وتعني «تمامًا»: مع \"⁨vergessen⁩\" تناسب \"⁨total vergessen⁩\". أما \"⁨ziemlich⁩\" و\"⁨nicht besonders⁩\" فلا تستخدمان مع \"⁨vergessen⁩\"، و\"⁨gar nicht⁩\" تناقض عبارة \"⁨Oh nein⁩!\".",
+        "de": "\"total\" drückt eine sehr starke Bedeutung (völlig) aus und passt fest zu \"vergessen\". \"ziemlich\" und \"nicht besonders\" funktionieren hier nicht, und \"gar nicht\" passt nicht zu \"Oh nein!\".",
+        "en": "\"total\" expresses a very strong degree (\"completely\") and collocates naturally with \"vergessen\". \"ziemlich\" and \"nicht besonders\" cannot modify \"vergessen\", and \"gar nicht\" contradicts \"Oh nein!\".",
+        "es": "\"total\" expresa un grado muy fuerte (\"completamente\") y combina bien con \"vergessen\". \"ziemlich\" y \"nicht besonders\" no se usan con \"vergessen\", y \"gar nicht\" contradice \"Oh nein!\".",
+        "ru": "\"total\" выражает очень сильную степень («совсем/полностью») и хорошо сочетается с \"vergessen\". \"ziemlich\" и \"nicht besonders\" здесь не подходят, а \"gar nicht\" противоречит восклицанию \"Oh nein!\".",
+        "tr": "\"total\" çok güçlü bir derece (\"tamamen\") ifade eder ve \"vergessen\" ile doğal kullanılır. \"ziemlich\" ve \"nicht besonders\" bu fiille kullanılmaz, \"gar nicht\" ise \"Oh nein!\" ifadesiyle çelişir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-04",
+      "text": "Am Samstag fangen wir an, das Wohnzimmer ___.",
+      "answers": ["streichen", "gestrichen", "zu streicht", "zu streichen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨anfangen⁩\" يأتي المصدر مع \"⁨zu⁩\". لذلك نكتب \"⁨zu streichen⁩\".",
+        "de": "Nach \"anfangen\" braucht man den Infinitiv mit \"zu\". Deshalb heißt es \"zu streichen\".",
+        "en": "After \"anfangen\", you need the infinitive with \"zu\". That is why \"zu streichen\" is correct.",
+        "es": "Después de \"anfangen\" se necesita el infinitivo con \"zu\". Por eso se dice \"zu streichen\".",
+        "ru": "После глагола \"anfangen\" нужен инфинитив с \"zu\". Поэтому правильно \"zu streichen\".",
+        "tr": "\"anfangen\" fiilinden sonra \"zu\" ile mastar gerekir. Bu yüzden \"zu streichen\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-05",
+      "text": "Ich schreibe dem Vermieter, ___ meine Heizung kaputt ist.",
+      "answers": ["weil", "trotzdem", "aber", "obwohl"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "\"⁨weil⁩\" تذكر السبب وتضع الفعل (\"⁨ist⁩\") في نهاية الجملة الفرعية. أما \"⁨obwohl⁩\" فتعبّر عن التناقض، وهذا لا يناسب المعنى هنا.",
+        "de": "\"weil\" nennt den Grund, und das Verb (\"ist\") steht am Ende. \"obwohl\" zeigt einen Gegensatz und passt hier nicht zum Sinn.",
+        "en": "\"weil\" gives the reason and puts the verb (\"ist\") at the end of the clause. \"obwohl\" shows a contrast, which does not fit the meaning here.",
+        "es": "\"weil\" indica el motivo y coloca el verbo (\"ist\") al final de la oración. \"obwohl\" expresa un contraste y no encaja con el sentido aquí.",
+        "ru": "Союз \"weil\" называет причину и ставит глагол (\"ist\") в конец предложения. \"obwohl\" выражает противоречие и не подходит здесь по смыслу.",
+        "tr": "\"weil\" nedeni bildirir ve fiili (\"ist\") cümlenin sonuna getirir. \"obwohl\" zıtlık ifade eder ve buradaki anlama uymaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-06",
+      "text": "Die Miete steigt ___ stark, aber zum Glück nicht extrem.",
+      "answers": ["ziemlich", "gar nicht", "total", "nicht besonders"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "تعبّر \"⁨ziemlich⁩\" عن درجة متوسطة إلى مرتفعة تناسب عبارة \"⁨aber zum Glück nicht extrem⁩\". بينما تناقض \"⁨total⁩\" عبارة \"⁨nicht extrem⁩\"، ولا تناسب \"⁨gar nicht⁩\" و\"⁨nicht besonders⁩\" التباين مع \"⁨aber⁩\".",
+        "de": "\"ziemlich\" zeigt eine mittlere bis hohe Stärke und passt genau zu \"aber zum Glück nicht extrem\". \"total\" widerspricht \"nicht extrem\", und die negativen Optionen passen nicht zu \"aber\".",
+        "en": "\"ziemlich\" expresses a moderate-to-high degree (\"quite\"), matching \"aber zum Glück nicht extrem\". \"total\" contradicts \"nicht extrem\", and the negative options do not fit the contrast with \"aber\".",
+        "es": "\"ziemlich\" indica un grado medio-alto (\"bastante\") y encaja con \"aber zum Glück nicht extrem\". \"total\" contradice \"nicht extrem\" y las opciones negativas no tienen sentido con \"aber\".",
+        "ru": "\"ziemlich\" обозначает среднюю или довольно высокую степень и точно подходит к \"aber zum Glück nicht extrem\". \"total\" противоречит \"nicht extrem\", а отрицания не сочетаются с противопоставлением \"aber\".",
+        "tr": "\"ziemlich\" orta-yüksek bir derece (\"oldukça\") bildirir ve \"aber zum Glück nicht extrem\" ile uyumludur. \"total\" ifadesi \"nicht extrem\" ile çelişir; olumsuz seçenekler ise \"aber\" zıtlığına uymaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-07",
+      "text": "Bitte vergiss nicht, abends die Haustür ___.",
+      "answers": ["abzuschließen", "zu abschließen", "abschließen", "abgeschlossen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨vergessen⁩\" نستخدم المصدر مع \"⁨zu⁩\". في الفعل المنفصل \"⁨abschließen⁩\" تأتي \"⁨zu⁩\" في الوسط: \"⁨abzuschließen⁩\".",
+        "de": "Nach \"vergessen\" steht der Infinitiv mit \"zu\". Bei dem trennbaren Verb \"abschließen\" steht \"zu\" in der Mitte: \"abzuschließen\".",
+        "en": "After \"vergessen\", we use the infinitive with \"zu\". With the separable verb \"abschließen\", \"zu\" goes in the middle: \"abzuschließen\".",
+        "es": "Después de \"vergessen\" se usa el infinitivo con \"zu\". En el verbo separable \"abschließen\", \"zu\" va en medio: \"abzuschließen\".",
+        "ru": "После \"vergessen\" используется инфинитив с \"zu\". У отделяемого глагола \"abschließen\" частица \"zu\" ставится в середину: \"abzuschließen\".",
+        "tr": "\"vergessen\" fiilinden sonra \"zu\" ile mastar kullanılır. Ayrılabilen \"abschließen\" fiilinde \"zu\" ortaya gelir: \"abzuschließen\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-08",
+      "text": "Der Nachbar macht oft Lärm. ___ spreche ich ruhig mit ihm.",
+      "answers": ["Trotzdem", "Obwohl", "Aber", "Weil"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "\"⁨Trotzdem⁩\" تعبّر عن التناقض وتقف في الموقع الأول، ثم يأتي الفعل (\"⁨spreche⁩\") مباشرة في الموقع الثاني. أما \"⁨Obwohl⁩\" و\"⁨Weil⁩\" فتضعان الفعل في النهاية، و\"⁨Aber⁩\" يتبعها الفاعل.",
+        "de": "\"Trotzdem\" zeigt einen Gegensatz auf Position 1, danach kommt sofort das Verb (\"spreche\") auf Position 2. Nach \"Obwohl\" und \"Weil\" steht das Verb am Ende, nach \"Aber\" kommt zuerst das Subjekt.",
+        "en": "\"Trotzdem\" shows a contrast in position 1, followed directly by the verb (\"spreche\") in position 2. \"Obwohl\" and \"Weil\" send the verb to the end, and \"Aber\" is followed by the subject.",
+        "es": "\"Trotzdem\" indica contraste en la posición 1 y va seguido directamente por el verbo (\"spreche\") en la posición 2. \"Obwohl\" y \"Weil\" envían el verbo al final, y tras \"Aber\" va primero el sujeto.",
+        "ru": "\"Trotzdem\" выражает противоречие на 1-м месте, и сразу за ним на 2-м месте стоит глагол (\"spreche\"). После \"Obwohl\" и \"Weil\" глагол уходит в конец, а после \"Aber\" сначала идёт подлежащее.",
+        "tr": "\"Trotzdem\" 1. sırada zıtlık bildirir ve hemen ardından 2. sırada fiil (\"spreche\") gelir. \"Obwohl\" ve \"Weil\" fiili sona gönderir, \"Aber\" sonrasında ise önce özne gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-09",
+      "text": "Die neue Wohnung gefällt mir ein bisschen, aber ___.",
+      "answers": ["ganz", "überhaupt nicht", "ziemlich", "nicht besonders"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "تعبّر \"⁨nicht besonders⁩\" عن درجة قليلة («ليس كثيرًا») وتناسب \"⁨ein bisschen, aber⁩ ...\". أما \"⁨überhaupt nicht⁩\" فتناقض \"⁨ein bisschen⁩\"، كما أن \"⁨ziemlich⁩\" و\"⁨ganz⁩\" لا تقفان وحدهما دون صفة.",
+        "de": "\"nicht besonders\" bedeutet „wenig / nicht sehr“ und passt genau zu \"ein bisschen, aber ...\". \"überhaupt nicht\" widerspricht \"ein bisschen\", und \"ziemlich\" sowie \"ganz\" brauchen ein Adjektiv.",
+        "en": "\"nicht besonders\" means \"not very much\" and fits \"ein bisschen, aber ...\". \"überhaupt nicht\" contradicts \"ein bisschen\", while \"ziemlich\" and \"ganz\" cannot stand alone without an adjective.",
+        "es": "\"nicht besonders\" significa «no mucho» y encaja con \"ein bisschen, aber ...\". \"überhaupt nicht\" contradice \"ein bisschen\", y \"ziemlich\" o \"ganz\" necesitan un adjetivo.",
+        "ru": "\"nicht besonders\" означает «не особенно» и логично продолжает \"ein bisschen, aber ...\". \"überhaupt nicht\" противоречит \"ein bisschen\", а \"ziemlich\" и \"ganz\" не употребляются без прилагательного.",
+        "tr": "\"nicht besonders\" \"pek değil\" anlamına gelir ve \"ein bisschen, aber ...\" yapısına uyar. \"überhaupt nicht\" \"ein bisschen\" ile çelişir; \"ziemlich\" ve \"ganz\" ise tek başına sıfat olmadan kullanılamaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-10",
+      "text": "Es ist verboten, Fahrräder im Flur ___.",
+      "answers": ["abstellen", "abzustellen", "zu abstellen", "abgestellt"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد العبارة \"⁨Es ist verboten⁩\" نستخدم المصدر مع \"⁨zu⁩\". في الفعل المنفصل \"⁨abstellen⁩\" تأتي \"⁨zu⁩\" بعد البادئة: \"⁨abzustellen⁩\".",
+        "de": "Nach \"Es ist verboten\" steht der Infinitiv mit \"zu\". Bei dem trennbaren Verb \"abstellen\" steht \"zu\" nach der Vorsilbe: \"abzustellen\".",
+        "en": "After \"Es ist verboten\", we use the infinitive with \"zu\". With the separable verb \"abstellen\", \"zu\" goes after the prefix: \"abzustellen\".",
+        "es": "Después de \"Es ist verboten\" se usa el infinitivo con \"zu\". Con el verbo separable \"abstellen\", \"zu\" va después del prefijo: \"abzustellen\".",
+        "ru": "После \"Es ist verboten\" стоит инфинитив с \"zu\". У отделяемого глагола \"abstellen\" частица \"zu\" ставится после приставки: \"abzustellen\".",
+        "tr": "\"Es ist verboten\" ifadesinden sonra \"zu\" ile mastar kullanılır. Ayrılabilen \"abstellen\" fiilinde \"zu\" önekten sonra gelir: \"abzustellen\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-11",
+      "text": "___ die Hausordnung es verbietet, grillt er auf dem Balkon.",
+      "answers": ["Weil", "Obwohl", "Trotzdem", "Aber"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "\"⁨Obwohl⁩\" تبدأ جملة فرعية للتناقض مع الفعل (\"⁨verbietet⁩\") في النهاية. أما \"⁨Weil⁩\" فلا تناسب المعنى، و\"⁨Trotzdem⁩\" و\"⁨Aber⁩\" لا تبدآن جملة فرعية.",
+        "de": "\"Obwohl\" leitet einen Nebensatz mit Gegensatz ein, deshalb steht das Verb (\"verbietet\") am Ende. \"Weil\" passt vom Sinn her nicht, und \"Trotzdem\" oder \"Aber\" bilden keinen Nebensatz.",
+        "en": "\"Obwohl\" introduces a subordinate clause of contrast, so the verb (\"verbietet\") goes to the end. \"Weil\" does not fit the meaning, and \"Trotzdem\" and \"Aber\" do not form subordinate clauses.",
+        "es": "\"Obwohl\" introduce una oración subordinada de contraste, por eso el verbo (\"verbietet\") va al final. \"Weil\" no encaja por sentido, y \"Trotzdem\" o \"Aber\" no forman subordinadas.",
+        "ru": "\"Obwohl\" вводит придаточное предложение уступки, поэтому глагол (\"verbietet\") стоит в конце. \"Weil\" не подходит по смыслу, а \"Trotzdem\" и \"Aber\" не образуют придаточное предложение.",
+        "tr": "\"Obwohl\" zıtlık bildiren bir yan cümle başlatır, bu yüzden fiil (\"verbietet\") sonda durur. \"Weil\" anlama uymaz, \"Trotzdem\" ve \"Aber\" ise yan cümle kurmaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-12",
+      "text": "Die Heizung im Bad bleibt kalt und funktioniert ___.",
+      "answers": ["ziemlich", "echt", "nicht besonders", "überhaupt nicht"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "تدل عبارة \"⁨bleibt kalt⁩\" على أن التدفئة لا تعمل إطلاقًا، لذلك تناسبها \"⁨überhaupt nicht⁩\" (صفر بالمئة). أما \"⁨ziemlich⁩\" و\"⁨echt⁩\" فلا تستخدمان وحدهما مع \"⁨funktionieren⁩\"، و\"⁨nicht besonders⁩\" تعني أنها تعمل قليلًا.",
+        "de": "\"bleibt kalt\" zeigt, dass die Heizung gar keine Wärme gibt – deshalb passt \"überhaupt nicht\" (0 %). \"ziemlich\" und \"echt\" passen hier grammatisch nicht, und \"nicht besonders\" wäre zu schwach.",
+        "en": "\"bleibt kalt\" shows that the heater produces no heat at all, so \"überhaupt nicht\" (0%) is correct. \"ziemlich\" and \"echt\" cannot modify \"funktionieren\" alone, and \"nicht besonders\" implies partial function.",
+        "es": "\"bleibt kalt\" indica que la calefacción no calienta nada, por eso corresponde \"überhaupt nicht\" (0 %). \"ziemlich\" y \"echt\" no pueden ir solos con \"funktionieren\", y \"nicht besonders\" sería demasiado débil.",
+        "ru": "\"bleibt kalt\" показывает, что отопление не греет совсем, поэтому нужно \"überhaupt nicht\" (0 %). \"ziemlich\" и \"echt\" не сочетаются с \"funktionieren\" без наречия, а \"nicht besonders\" слишком слабо.",
+        "tr": "\"bleibt kalt\" kaloriferin hiç ısıtmadığını gösterir, bu yüzden \"überhaupt nicht\" (%0) doğrudur. \"ziemlich\" ve \"echt\" tek başına \"funktionieren\" ile kullanılmaz, \"nicht besonders\" ise çok zayıf kalır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-13",
+      "text": "Ich habe keine Lust, immer mit dem Nachbarn ___.",
+      "answers": ["streiten", "zu streiten", "gestritten", "zu streite"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد العبارة \"⁨Ich habe keine Lust⁩\" نستخدم المصدر مع \"⁨zu⁩\". لذلك الإجابة الصحيحة هي \"⁨zu streiten⁩\".",
+        "de": "Nach \"Ich habe keine Lust\" braucht man den Infinitiv mit \"zu\". Deshalb ist \"zu streiten\" richtig.",
+        "en": "After \"Ich habe keine Lust\", you need the infinitive with \"zu\". Therefore, \"zu streiten\" is correct.",
+        "es": "Después de \"Ich habe keine Lust\" se usa el infinitivo con \"zu\". Por eso \"zu streiten\" es correcto.",
+        "ru": "После выражения \"Ich habe keine Lust\" нужен инфинитив с \"zu\". Поэтому правильно \"zu streiten\".",
+        "tr": "\"Ich habe keine Lust\" ifadesinden sonra \"zu\" ile mastar kullanılır. Bu yüzden \"zu streiten\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-14",
+      "text": "Frau Klein kennt kaum Nachbarn, obwohl ___.",
+      "answers": [
+        "sie wohnt schon lange hier",
+        "sie schon lange hier wohnt",
+        "wohnt sie schon lange hier",
+        "sie schon lange wohnt hier"
+      ],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "في الجملة الفرعية مع \"⁨obwohl⁩\" يأتي الفعل المصرف (\"⁨wohnt⁩\") دائماً في النهاية، بينما يأتي الفاعل (\"⁨sie⁩\") مباشرة بعد \"⁨obwohl⁩\".",
+        "de": "Im Nebensatz mit \"obwohl\" steht das konjugierte Verb (\"wohnt\") immer ganz am Ende. Das Subjekt (\"sie\") steht direkt nach \"obwohl\".",
+        "en": "In a subordinate clause with \"obwohl\", the conjugated verb (\"wohnt\") always goes to the very end. The subject (\"sie\") comes right after \"obwohl\".",
+        "es": "En una oración subordinada con \"obwohl\", el verbo conjugado (\"wohnt\") va siempre al final. El sujeto (\"sie\") se coloca justo después de \"obwohl\".",
+        "ru": "В придаточном предложении с \"obwohl\" спрягаемый глагол (\"wohnt\") всегда стоит в самом конце. Подлежащее (\"sie\") ставится сразу после \"obwohl\".",
+        "tr": "\"obwohl\" ile kurulan yan cümlede çekimli fiil (\"wohnt\") her zaman en sonda yer alır. Özne (\"sie\") ise doğrudan \"obwohl\" kelimesinden sonra gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-15",
+      "text": "Ich habe endlich eine tolle Wohnung gefunden und freue mich ___!",
+      "answers": ["ganz", "überhaupt nicht", "nicht besonders", "wirklich"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "تعبّر \"⁨wirklich⁩\" هنا عن فرحة قوية وصادقة تناسب \"⁨endlich eine tolle Wohnung⁩\". أما \"⁨ganz⁩\" فلا تُستخدم وحدها مع \"⁨sich freuen⁩\"، و\"⁨überhaupt nicht⁩\" و\"⁨nicht besonders⁩\" تناقضان المعنى الإيجابي.",
+        "de": "\"wirklich\" zeigt hier starke Freude und passt gut zu \"endlich eine tolle Wohnung\". \"ganz\" funktioniert allein bei \"sich freuen\" nicht, und die negativen Optionen widersprechen dem Satz.",
+        "en": "\"wirklich\" expresses strong, genuine joy and fits \"endlich eine tolle Wohnung\". \"ganz\" is ungrammatical alone with \"sich freuen\", and the negative options contradict the positive context.",
+        "es": "\"wirklich\" expresa una alegría fuerte y sincera que encaja con \"endlich eine tolle Wohnung\". \"ganz\" no funciona solo con \"sich freuen\", y las opciones negativas contradicen el sentido positivo.",
+        "ru": "\"wirklich\" выражает сильную, искреннюю радость и подходит к \"endlich eine tolle Wohnung\". \"ganz\" нельзя использовать отдельно с \"sich freuen\", а отрицания противоречат смыслу.",
+        "tr": "\"wirklich\" güçlü ve içten bir sevinci gösterir ve \"endlich eine tolle Wohnung\" ile uyumludur. \"ganz\" tek başına \"sich freuen\" ile kullanılmaz, olumsuz seçenekler ise anlamla çelişir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-16",
+      "text": "Man muss die Kündigung schriftlich ___.",
+      "answers": ["abzugeben", "abgeben", "zu abgeben", "abgegeben"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل الناقص \"⁨müssen⁩\" لا نستخدم \"⁨zu⁩\" حتى مع الأفعال المنفصلة. لذلك نكتب \"⁨abgeben⁩\".",
+        "de": "Nach dem Modalverb \"müssen\" steht kein \"zu\", auch nicht bei trennbaren Verben. Deshalb ist \"abgeben\" richtig.",
+        "en": "After the modal verb \"müssen\", we do not use \"zu\", not even with separable verbs. Therefore, \"abgeben\" is correct.",
+        "es": "Después del verbo modal \"müssen\" no se usa \"zu\", tampoco con verbos separables. Por eso \"abgeben\" es correcto.",
+        "ru": "После модального глагола \"müssen\" частица \"zu\" не ставится, даже с отделяемыми глаголами. Поэтому правильно \"abgeben\".",
+        "tr": "\"müssen\" modal fiilinden sonra ayrılabilen fiillerde bile \"zu\" kullanılmaz. Bu yüzden \"abgeben\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-17",
+      "text": "Die Vermieterin schimpft, obwohl Herr Ali ___.",
+      "answers": [
+        "immer den Keller aufräumt",
+        "immer den Keller räumt auf",
+        "räumt immer den Keller auf",
+        "aufräumt immer den Keller"
+      ],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "في الجملة الفرعية مع \"⁨obwohl⁩\" لا ينفصل الفعل المنفصل (\"⁨aufräumen⁩\")، بل يبقى متصلاً في النهاية: \"⁨aufräumt⁩\".",
+        "de": "Im Nebensatz mit \"obwohl\" wird das trennbare Verb (\"aufräumen\") nicht getrennt. Es steht zusammen am Ende: \"aufräumt\".",
+        "en": "In a subordinate clause with \"obwohl\", the separable verb (\"aufräumen\") is not split. It stays together at the end: \"aufräumt\".",
+        "es": "En una subordinada con \"obwohl\", el verbo separable (\"aufräumen\") no se separa. Se coloca unido al final: \"aufräumt\".",
+        "ru": "В придаточном предложении с \"obwohl\" глагол с отделяемой приставкой (\"aufräumen\") не разделяется и стоит слитно в конце: \"aufräumt\".",
+        "tr": "\"obwohl\" ile kurulan yan cümlede ayrılabilen fiil (\"aufräumen\") ayrılmaz. Birleşik olarak cümlenin sonunda yer alır: \"aufräumt\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-18",
+      "text": "Ich habe keine Mitbewohner und zahle die Miete ___ allein.",
+      "answers": ["ziemlich", "ganz", "nicht besonders", "überhaupt nicht"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Partikeln",
+      "explanation": {
+        "ar": "تأتي \"⁨ganz⁩\" بمعنى «تمامًا/كليًا» في التعبير الثابت \"⁨ganz allein⁩\" وتناسب \"⁨keine Mitbewohner⁩\". أما \"⁨ziemlich⁩\" و\"⁨nicht besonders⁩\" فلا تناسبان \"⁨allein⁩\"، و\"⁨überhaupt nicht⁩\" تناقض عدم وجود شركاء سكن.",
+        "de": "\"ganz\" bedeutet hier „völlig“ und bildet den festen Ausdruck \"ganz allein\", der zu \"keine Mitbewohner\" passt. \"ziemlich\" und \"nicht besonders\" passen nicht zu \"allein\", und \"überhaupt nicht\" widerspricht dem Satz.",
+        "en": "\"ganz\" means \"completely\" here and forms the fixed expression \"ganz allein\", matching \"keine Mitbewohner\". \"ziemlich\" and \"nicht besonders\" do not collocate with \"allein\", and \"überhaupt nicht\" contradicts the first clause.",
+        "es": "\"ganz\" significa aquí «completamente» y forma la expresión fija \"ganz allein\", acorde con \"keine Mitbewohner\". \"ziemlich\" y \"nicht besonders\" no van con \"allein\", y \"überhaupt nicht\" contradice la frase.",
+        "ru": "\"ganz\" здесь означает «полностью» и образует устойчивое выражение \"ganz allein\", подходящее к \"keine Mitbewohner\". \"ziemlich\" и \"nicht besonders\" не сочетаются с \"allein\", а \"überhaupt nicht\" противоречит контексту.",
+        "tr": "\"ganz\" burada \"tamamen\" anlamındadır ve \"keine Mitbewohner\" ile uyumlu \"ganz allein\" kalıbını oluşturur. \"ziemlich\" ve \"nicht besonders\" \"allein\" ile kullanılmaz, \"überhaupt nicht\" ise cümleyle çelişir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-19",
+      "text": "Bei Problemen ___ Mieter den Hausmeister informieren.",
+      "answers": ["versuchen", "können", "planen", "hoffen"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "في نهاية الجملة يوجد المصدر \"⁨informieren⁩\" بدون \"⁨zu⁩\". فقط الفعل الناقص \"⁨können⁩\" يأتي مع المصدر بدون \"⁨zu⁩\".",
+        "de": "Am Satzende steht \"informieren\" ohne \"zu\". Nur das Modalverb \"können\" steht mit dem Infinitiv ohne \"zu\".",
+        "en": "At the end of the sentence, \"informieren\" has no \"zu\". Only the modal verb \"können\" takes an infinitive without \"zu\".",
+        "es": "Al final de la frase está \"informieren\" sin \"zu\". Solo el verbo modal \"können\" va con el infinitivo sin \"zu\".",
+        "ru": "В конце предложения стоит \"informieren\" без \"zu\". Только модальный глагол \"können\" используется с инфинитивом без \"zu\".",
+        "tr": "Cümle sonunda \"informieren\" fiili \"zu\" olmadan kullanılmıştır. Sadece \"können\" modal fiili \"zu\" olmadan mastar alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-20",
+      "text": "Im Haus ist es laut, obwohl man ab 22 Uhr leise ___.",
+      "answers": ["muss sein", "ist muss", "sein muss", "müssen ist"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "في جملة \"⁨obwohl⁩\" مع فعل ناقص يأتي الفعل الناقص المصرف (\"⁨muss⁩\") في النهاية، وقبله المصدر (\"⁨sein⁩\").",
+        "de": "Im \"obwohl\"-Nebensatz mit Modalverb steht das konjugierte Modalverb (\"muss\") ganz am Ende. Der Infinitiv (\"sein\") steht direkt davor.",
+        "en": "In an \"obwohl\" clause with a modal verb, the conjugated modal verb (\"muss\") goes to the very end, with the infinitive (\"sein\") directly before it.",
+        "es": "En una subordinada con \"obwohl\" y verbo modal, el verbo modal conjugado (\"muss\") va al final, y el infinitivo (\"sein\") justo delante.",
+        "ru": "В придаточном с \"obwohl\" и модальным глаголом спрягаемый модальный глагол (\"muss\") стоит в самом конце, а инфинитив (\"sein\") — прямо перед ним.",
+        "tr": "Modal fiilli \"obwohl\" yan cümlesinde çekimli modal fiil (\"muss\") en sonda, mastar (\"sein\") ise hemen ondan önce gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-21",
+      "text": "Ich schaffe es heute nicht, den Keller ___.",
+      "answers": ["aufräumen", "zu aufräumen", "aufzuräumen", "aufgeräumt"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨schaffen⁩\" نستخدم المصدر مع \"⁨zu⁩\". الفعل \"⁨aufräumen⁩\" منفصل، لذلك تصبح الصيغة الصحيحة \"⁨aufzuräumen⁩\".",
+        "de": "Nach \"schaffen\" steht der Infinitiv mit \"zu\". Da \"aufräumen\" trennbar ist, heißt die richtige Form \"aufzuräumen\".",
+        "en": "After \"schaffen\", we use the infinitive with \"zu\". Since \"aufräumen\" is separable, the correct form is \"aufzuräumen\".",
+        "es": "Después de \"schaffen\" se usa el infinitivo con \"zu\". Como \"aufräumen\" es separable, la forma correcta es \"aufzuräumen\".",
+        "ru": "После \"schaffen\" нужен инфинитив с \"zu\". Поскольку \"aufräumen\" — отделяемый глагол, правильная форма — \"aufzuräumen\".",
+        "tr": "\"schaffen\" fiilinden sonra \"zu\" ile mastar kullanılır. \"aufräumen\" ayrılabilen bir fiil olduğu için doğru biçim \"aufzuräumen\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-22",
+      "text": "Der Nachbar bleibt unfreundlich, obwohl Tom ___.",
+      "answers": [
+        "sich bei ihm entschuldigt",
+        "entschuldigt sich bei ihm",
+        "bei ihm entschuldigt sich",
+        "sich bei ihm entschuldigen"
+      ],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "في الجملة الفرعية مع \"⁨obwohl⁩\" يبقى الضمير الانعكاسي (\"⁨sich⁩\") بعد الفاعل (\"⁨Tom⁩\")، ويأتي الفعل المصرف (\"⁨entschuldigt⁩\") في النهاية.",
+        "de": "Im Nebensatz mit \"obwohl\" steht das Reflexivpronomen (\"sich\") nach dem Subjekt (\"Tom\"). Das konjugierte Verb (\"entschuldigt\") steht ganz am Ende.",
+        "en": "In an \"obwohl\" clause, the reflexive pronoun (\"sich\") follows the subject (\"Tom\"), and the conjugated verb (\"entschuldigt\") goes to the very end.",
+        "es": "En la subordinada con \"obwohl\", el pronombre reflexivo (\"sich\") va después del sujeto (\"Tom\") y el verbo conjugado (\"entschuldigt\") va al final.",
+        "ru": "В придаточном с \"obwohl\" возвратное местоимение (\"sich\") стоит после подлежащего (\"Tom\"), а спрягаемый глагол (\"entschuldigt\") — в самом конце.",
+        "tr": "\"obwohl\" yan cümlesinde dönüşlülük zamiri (\"sich\") özneden (\"Tom\") sonra gelir, çekimli fiil (\"entschuldigt\") ise en sonda yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-23",
+      "text": "Ich bitte Sie, die Miete pünktlich ___.",
+      "answers": ["bezahlen", "zu bezahlen", "bezahlt", "zu bezahlt"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨bitten⁩\" نستخدم المصدر مع \"⁨zu⁩\". الفعل \"⁨bezahlen⁩\" غير منفصل، لذلك نكتب \"⁨zu bezahlen⁩\".",
+        "de": "Nach \"bitten\" steht der Infinitiv mit \"zu\". \"bezahlen\" ist nicht trennbar, also heißt es \"zu bezahlen\".",
+        "en": "After \"bitten\", we use the infinitive with \"zu\". \"bezahlen\" is not separable, so the correct form is \"zu bezahlen\".",
+        "es": "Después de \"bitten\" se usa el infinitivo con \"zu\". \"bezahlen\" no es separable, así que es \"zu bezahlen\".",
+        "ru": "После \"bitten\" используется инфинитив с \"zu\". Глагол \"bezahlen\" неотделяемый, поэтому правильно \"zu bezahlen\".",
+        "tr": "\"bitten\" fiilinden sonra \"zu\" ile mastar kullanılır. \"bezahlen\" ayrılmayan bir fiildir, bu yüzden \"zu bezahlen\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-24",
+      "text": "Wir haben den Vertrag unterschrieben, obwohl das Bad ___.",
+      "answers": ["klein war sehr", "war sehr klein", "sehr war klein", "sehr klein war"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "في جملة \"⁨obwohl⁩\" يأتي الفعل المصرف في الماضي (\"⁨war⁩\") أيضاً في نهاية الجملة الفرعية.",
+        "de": "Auch im Präteritum steht das konjugierte Verb (\"war\") im \"obwohl\"-Nebensatz ganz am Ende.",
+        "en": "Even in the past tense, the conjugated verb (\"war\") goes to the very end of an \"obwohl\" subordinate clause.",
+        "es": "También en pasado, el verbo conjugado (\"war\") va al final de la oración subordinada con \"obwohl\".",
+        "ru": "В прошедшем времени спрягаемый глагол (\"war\") в придаточном предложении с \"obwohl\" также стоит в самом конце.",
+        "tr": "Geçmiş zamanda da çekimli fiil (\"war\") \"obwohl\" yan cümlesinin en sonunda yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-25",
+      "text": "Die Vermieterin ___, im Juli die Miete zu erhöhen.",
+      "answers": ["darf", "will", "plant", "kann"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "في نهاية الجملة توجد \"⁨zu erhöhen⁩\". الأفعال الناقصة \"⁨will⁩\" و\"⁨darf⁩\" و\"⁨kann⁩\" لا تأخذ \"⁨zu⁩\"، لذلك فقط \"⁨plant⁩\" صحيح.",
+        "de": "Am Satzende steht \"zu erhöhen\". Die Modalverben \"will\", \"darf\" und \"kann\" stehen ohne \"zu\", also ist nur \"plant\" richtig.",
+        "en": "The sentence ends with \"zu erhöhen\". The modal verbs \"will\", \"darf\", and \"kann\" do not take \"zu\", so only \"plant\" is correct.",
+        "es": "La frase termina con \"zu erhöhen\". Los verbos modales \"will\", \"darf\" y \"kann\" van sin \"zu\", así que solo \"plant\" es correcto.",
+        "ru": "В конце предложения стоит \"zu erhöhen\". Модальные глаголы \"will\", \"darf\" и \"kann\" употребляются без \"zu\", поэтому подходит только \"plant\".",
+        "tr": "Cümle \"zu erhöhen\" ile bitiyor. \"will\", \"darf\" ve \"kann\" modal fiilleri \"zu\" almaz, bu yüzden sadece \"plant\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-26",
+      "text": "Obwohl ich alles geputzt habe, ___ die Kaution behalten.",
+      "answers": [
+        "ist der Vermieter",
+        "der Vermieter hat",
+        "hat der Vermieter",
+        "haben der Vermieter"
+      ],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "عندما تأتي جملة \"⁨Obwohl⁩\" أولاً، يأتي الفعل المساعد المصرف (\"⁨hat⁩\") مباشرة بعد الفاصلة ثم الفاعل المفرد (\"⁨der Vermieter⁩\"). والفعل \"⁨behalten⁩\" يأخذ الفعل المساعد \"⁨haben⁩\".",
+        "de": "Steht der \"Obwohl\"-Nebensatz zuerst, folgt direkt nach dem Komma das Hilfsverb (\"hat\") und dann das Subjekt (\"der Vermieter\"). \"behalten\" bildet das Perfekt mit \"haben\".",
+        "en": "When the \"Obwohl\" clause comes first, the auxiliary verb (\"hat\") follows immediately after the comma, then the singular subject (\"der Vermieter\"). \"behalten\" forms the Perfekt with \"haben\".",
+        "es": "Cuando la subordinada con \"Obwohl\" va primero, el verbo auxiliar (\"hat\") sigue justo tras la coma y luego va el sujeto singular (\"der Vermieter\"). \"behalten\" forma el Perfekt con \"haben\".",
+        "ru": "Если придаточное с \"Obwohl\" стоит первым, сразу после запятой идёт вспомогательный глагол (\"hat\"), а затем подлежащее (\"der Vermieter\"). Глагол \"behalten\" образует Perfekt с \"haben\".",
+        "tr": "\"Obwohl\" yan cümlesi başta olduğunda, virgülden hemen sonra yardımcı fiil (\"hat\") ve ardından tekil özne (\"der Vermieter\") gelir. \"behalten\" fiili Perfekt zamanını \"haben\" ile kurar."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-27",
+      "text": "Der Vermieter erlaubt uns, eine Katze ___.",
+      "answers": ["halten", "gehalten", "zu halten", "zu hält"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "بعد الفعل \"⁨erlauben⁩\" نستخدم المصدر مع \"⁨zu⁩\". بعد \"⁨zu⁩\" يأتي الفعل دائما في المصدر: \"⁨zu halten⁩\".",
+        "de": "Nach \"erlauben\" braucht man den Infinitiv mit \"zu\". Nach \"zu\" steht immer der Infinitiv: \"zu halten\".",
+        "en": "After \"erlauben\", you need the infinitive with \"zu\". After \"zu\", the verb is always in the infinitive: \"zu halten\".",
+        "es": "Después de \"erlauben\" se necesita el infinitivo con \"zu\". Después de \"zu\" el verbo siempre va en infinitivo: \"zu halten\".",
+        "ru": "После \"erlauben\" нужен инфинитив с \"zu\". После \"zu\" глагол всегда стоит в инфинитиве: \"zu halten\".",
+        "tr": "\"erlauben\" fiilinden sonra \"zu\" ile mastar kullanılır. \"zu\" sözcüğünden sonra fiil her zaman mastar halindedir: \"zu halten\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-28",
+      "text": "Obwohl die Straße laut ist, ___ nicht aus.",
+      "answers": ["wir ziehen", "ausziehen wir", "ziehen wir", "wir ausziehen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "بعد الجملة الفرعية مع \"⁨Obwohl⁩\" يبدأ الجزء الرئيسي مباشرة بالفعل المصرف (\"⁨ziehen⁩\") ثم الفاعل (\"⁨wir⁩\")، وتبقى البادئة \"⁨aus⁩\" في نهاية الجملة الرئيسية.",
+        "de": "Nach dem \"Obwohl\"-Nebensatz beginnt der Hauptsatz direkt mit dem konjugierten Verb (\"ziehen\"), dann folgt das Subjekt (\"wir\"). Die Vorsilbe \"aus\" steht am Satzende.",
+        "en": "After the \"Obwohl\" clause, the main clause starts directly with the conjugated verb (\"ziehen\"), followed by the subject (\"wir\"). The separable prefix \"aus\" stays at the end.",
+        "es": "Tras la subordinada con \"Obwohl\", la oración principal empieza directamente con el verbo conjugado (\"ziehen\") y luego el sujeto (\"wir\"). El prefijo \"aus\" queda al final.",
+        "ru": "После придаточного с \"Obwohl\" главное предложение начинается прямо со спрягаемого глагола (\"ziehen\"), затем идёт подлежащее (\"wir\"). Отделяемая приставка \"aus\" стоит в конце.",
+        "tr": "\"Obwohl\" yan cümlesinden sonra ana cümle doğrudan çekimli fiille (\"ziehen\") başlar, ardından özne (\"wir\") gelir. Ayrılan ön ek \"aus\" cümlenin sonunda kalır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-29",
+      "text": "Unsere Nachbarn wollen im Herbst ___.",
+      "answers": ["umziehen", "umzuziehen", "zu umziehen", "umgezogen"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Infinitiv mit zu",
+      "explanation": {
+        "ar": "الفعل \"⁨wollen⁩\" فعل ناقص (⁨Modalverb⁩). بعد الأفعال الناقصة نستخدم المصدر بدون \"⁨zu⁩\"، لذلك نكتب \"⁨umziehen⁩\".",
+        "de": "\"wollen\" ist ein Modalverb. Nach Modalverben steht der Infinitiv ohne \"zu\", deshalb ist \"umziehen\" richtig.",
+        "en": "\"wollen\" is a modal verb. After modal verbs, we use the infinitive without \"zu\", so \"umziehen\" is correct.",
+        "es": "\"wollen\" es un verbo modal. Después de los verbos modales se usa el infinitivo sin \"zu\", por eso \"umziehen\" es correcto.",
+        "ru": "\"wollen\" — модальный глагол. После модальных глаголов инфинитив стоит без \"zu\", поэтому правильно \"umziehen\".",
+        "tr": "\"wollen\" bir modal fiildir. Modal fiillerden sonra mastar \"zu\" olmadan kullanılır, bu yüzden \"umziehen\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-02-30",
+      "text": "Obwohl der Nachbar ___, beschwere ich mich nicht.",
+      "answers": [
+        "abends laute Musik hört",
+        "hört abends laute Musik",
+        "abends hört laute Musik",
+        "laute Musik hört abends"
+      ],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "obwohl",
+      "explanation": {
+        "ar": "حتى عندما تكون جملة \"⁨Obwohl⁩\" في بداية الجملة، يبقى الفعل المصرف (\"⁨hört⁩\") في نهاية الجملة الفرعية قبل الفاصلة مباشرة.",
+        "de": "Auch wenn der \"Obwohl\"-Nebensatz am Satzanfang steht, muss das konjugierte Verb (\"hört\") am Ende des Nebensatzes direkt vor dem Komma stehen.",
+        "en": "Even when the \"Obwohl\" clause is at the beginning of the sentence, the conjugated verb (\"hört\") must go at the end of the clause, right before the comma.",
+        "es": "Incluso cuando la subordinada con \"Obwohl\" está al principio, el verbo conjugado (\"hört\") debe ir al final de la subordinada, justo antes de la coma.",
+        "ru": "Даже если придаточное с \"Obwohl\" стоит в начале предложения, спрягаемый глагол (\"hört\") должен стоять в конце придаточного, прямо перед запятой.",
+        "tr": "\"Obwohl\" yan cümlesi cümlenin başında olsa bile çekimli fiil (\"hört\") yan cümlenin sonunda, virgülden hemen önce yer almalıdır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}

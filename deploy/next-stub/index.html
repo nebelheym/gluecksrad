@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flinki</title>
+    <!-- Flinki moved from /gluecksrad/next/ to /gluecksrad/. Links keep their #fragment (class links, routes). -->
+    <script>
+      location.replace('/gluecksrad/' + location.search + location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/gluecksrad/" /></noscript>
+  </head>
+  <body>
+    <p><a href="/gluecksrad/">Flinki</a></p>
+    <script>
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+    </script>
+  </body>
+</html>

@@ -1,4 +1,3 @@
-import { registerSW } from 'virtual:pwa-register';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './app/App';
@@ -16,4 +15,3 @@ initI18n().then(() => {
     </StrictMode>,
   );
 });
-registerSW({ immediate: true });

@@ -5,7 +5,7 @@
 Обучающая веб-платформа для группы Integrationskurs (16 человек) и преподавателя: подготовка к экзамену **DTZ (A2/B1)**, экзамен — апрель 2027. Вырастает из сайта «Glücksrad – Wer geht an die Tafel?» (колесо имён, пары, группы); колесо остаётся модулем «Glücksrad». Учитель — на проекторе, студенты — с телефонов и ноутбуков. Репозиторий и адрес — `nebelheym/gluecksrad`, `https://nebelheym.github.io/gluecksrad/` (не переименовываются, см. `decisions.md`).
 
 ## Статус
-Этап: **0 «Фундамент»** — `docs/tasks/E0-foundation.md`. Дальше — этап 1 «Sprechen», этап 2 «Тесты (QST)» (`docs/roadmap.md`).
+**Переключение выполнено 07.12.2026:** Flinki — в корне `/gluecksrad/`, старый сайт — `/gluecksrad/old/`, `/next/` — редирект (`decisions.md`). Этап: **0 «Фундамент»** — `docs/tasks/E0-foundation.md`. Дальше — этап 1 «Sprechen», этап 2 «Тесты (QST)» (`docs/roadmap.md`).
 Спецификация: `docs/spec/` — **черновик**, утверждается пользователем по частям перед каждым этапом.
 
 IMPORTANT: требования в статусе «черновик» не реализуются. Отклонение от `docs/ARCHITECTURE.md` (другая библиотека, модель данных, сервис) — только после согласования с пользователем и с записью в `docs/decisions.md`.
@@ -48,9 +48,9 @@ IMPORTANT: требования в статусе «черновик» не ре
 
 Новое приложение (`app/`, Node 22; все команды — из папки `app/`):
 - `npm ci` — установка
-- `npm run dev` — локальный сервер (http://localhost:5173/gluecksrad/next/)
+- `npm run dev` — локальный сервер (http://localhost:5173/gluecksrad/)
 - `npm run typecheck` / `npm run lint` / `npm test` — проверки (то же самое выполняет CI; `npm run format` — автоформат Biome)
-- `npm run build` — сборка в `app/dist` (`BASE` по умолчанию `/gluecksrad/next/`)
+- `npm run build` — сборка в `app/dist` (`BASE` по умолчанию `/gluecksrad/`)
 - `npm run e2e` — Playwright (смоук, языки/RTL/офлайн, колесо); сам собирает и запускает preview. В облачной среде с предустановленным Chromium: `PW_CHROMIUM=/opt/pw-browsers/chromium npm run e2e`
 - Деплой — `.github/workflows/deploy.yml`: push в `main` → проверки `app/` → Pages (старый сайт в корне, `app/` в `next/`). Красные проверки блокируют только `next/`.
 

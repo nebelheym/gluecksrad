@@ -1,0 +1,50 @@
+{
+  "id": "a2-2",
+  "label": "A2.2",
+  "kind": "course",
+  "provisional": false,
+  "topics": [
+    {
+      "id": "l7",
+      "lesson": 7,
+      "title": "Einkaufsbummel",
+      "hint": "Demonstrativpronomen der/die/das, Adjektivdeklination (Nominativ, Akkusativ)",
+      "sets": ["a2-01"]
+    },
+    {
+      "id": "l8",
+      "lesson": 8,
+      "title": "Arbeitsalltag",
+      "hint": "dürfen, Imperativ, Possessivpronomen im Dativ, Konjunktiv II",
+      "sets": []
+    },
+    {
+      "id": "l9",
+      "lesson": 9,
+      "title": "Schule und Bildungssystem",
+      "hint": "dass-Sätze, jeder, Modalverben im Präteritum",
+      "sets": []
+    },
+    {
+      "id": "l10",
+      "lesson": 10,
+      "title": "Gesundheit und Selbstfürsorge",
+      "hint": "Possessivpronomen im Akkusativ, damit-Sätze, Verben mit Dativ",
+      "sets": []
+    },
+    {
+      "id": "l11",
+      "lesson": 11,
+      "title": "Bank und Bankgeschäfte",
+      "hint": "Relativpronomen, indirekte Fragen, Passiv Präsens",
+      "sets": []
+    },
+    {
+      "id": "l12",
+      "lesson": 12,
+      "title": "Freizeit und Unterhaltung",
+      "hint": "einer/welche, reflexive Verben, deshalb und trotzdem",
+      "sets": []
+    }
+  ]
+}
