@@ -47,6 +47,16 @@ export function Timer({ part, onStop, resetKey }: Props) {
   const latest = useRef({ cfg, sound, onStop, phase });
   latest.current = { cfg, sound, onStop, phase };
 
+  // PWA-02.4: the update banner stays hidden while a timer is counting
+  const busy = phase === 'prep' || phase === 'running' || phase === 'paused';
+  useEffect(() => {
+    if (busy) document.documentElement.dataset.timer = 'on';
+    else delete document.documentElement.dataset.timer;
+    return () => {
+      delete document.documentElement.dataset.timer;
+    };
+  }, [busy]);
+
   const elapsedMs = () =>
     latest.current.phase === 'running'
       ? m.current.acc + (performance.now() - m.current.t0)
