@@ -81,18 +81,27 @@ function ensureModel(model: string) {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Gemini TTS (generateContent, API key in the header). One line per call; result is cached by text+voice+model,
- * so an interrupted run (free-tier rate limits!) continues where it stopped. Output: 24 kHz mono s16le PCM -> wav. */
-async function synthGemini(text: string, voice: Voice, wav: string) {
-  const v = CLOUD_VOICES[voice];
+type SpeechConfig =
+  | { voiceConfig: { prebuiltVoiceConfig: { voiceName: string } } }
+  | {
+      multiSpeakerVoiceConfig: {
+        speakerVoiceConfigs: {
+          speaker: string;
+          voiceConfig: { prebuiltVoiceConfig: { voiceName: string } };
+        }[];
+      };
+    };
+
+/** Gemini TTS (generateContent, API key in the header). Result is cached by prompt+voices+model, so an interrupted
+ * run (free-tier limits!) continues where it stopped. Output: 24 kHz mono s16le PCM -> wav. */
+async function geminiCall(prompt: string, speechConfig: SpeechConfig, wav: string) {
   const key = createHash('sha256')
-    .update(JSON.stringify([ttsModel, v, text]))
+    .update(JSON.stringify([ttsModel, prompt, speechConfig]))
     .digest('hex')
     .slice(0, 24);
   mkdirSync(cacheDir, { recursive: true });
   const cached = join(cacheDir, `${key}.wav`);
   if (existsSync(cached)) return void writeFileSync(wav, readFileSync(cached));
-  const prompt = `Sprich auf Deutsch wie ${v.style}. Lies nur den Text nach dem Doppelpunkt vor: ${text}`;
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${ttsModel}:generateContent`,
@@ -101,17 +110,16 @@ async function synthGemini(text: string, voice: Voice, wav: string) {
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey ?? '' },
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            responseModalities: ['AUDIO'],
-            speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: v.name } } },
-          },
+          generationConfig: { responseModalities: ['AUDIO'], speechConfig },
         }),
       },
     );
     if (res.status === 429 || res.status >= 500) {
-      if (attempt >= 8) throw new Error(`Gemini TTS ${res.status} after ${attempt} attempts`);
-      const wait = Math.min(65000, 8000 * attempt);
-      console.warn(`    Gemini ${res.status}, повтор через ${wait / 1000} с`);
+      const body = (await res.text()).replace(/\s+/g, ' ').slice(0, 400);
+      if (attempt >= 6)
+        throw new Error(`Gemini TTS ${res.status} after ${attempt} attempts: ${body}`);
+      const wait = Math.min(65000, 15000 * attempt);
+      console.warn(`    Gemini ${res.status}, повтор через ${wait / 1000} с: ${body}`);
       await sleep(wait);
       continue;
     }
@@ -147,6 +155,50 @@ async function synthGemini(text: string, voice: Voice, wav: string) {
     await sleep(Number(process.env.GEMINI_TTS_DELAY_MS ?? 0));
     return;
   }
+}
+
+const geminiVoice = (v: string) => ({ prebuiltVoiceConfig: { voiceName: v } });
+
+/** Whole track in ONE request when it has one or two speakers (free tier counts requests, not seconds);
+ * the model sets the pauses itself. Tracks with more speakers fall back to one request per line. */
+async function synthGeminiTrack(track: Track, wav: string): Promise<boolean> {
+  const who = [...new Set(track.lines.map((l) => l.who))];
+  const voiceOf = (k: string): Voice => track.speakers[k]?.voice ?? 'thorsten';
+  if (who.length === 1) {
+    const v = CLOUD_VOICES[voiceOf(who[0] as string)];
+    const text = track.lines.map((l) => l.text).join('\n');
+    const prompt = `Sprich auf Deutsch wie ${v.style}. Lies nur den Text nach dem Doppelpunkt vor: ${text}`;
+    await geminiCall(prompt, { voiceConfig: geminiVoice(v.name) }, wav);
+    return true;
+  }
+  if (who.length === 2) {
+    const label = (k: string) => `${track.speakers[k]?.name ?? k} (${k})`;
+    const [a, b] = who as [string, string];
+    const va = CLOUD_VOICES[voiceOf(a)];
+    const vb = CLOUD_VOICES[voiceOf(b)];
+    const head = `Sprich auf Deutsch. Lies das Gespräch zwischen ${label(a)} und ${label(b)} vor: ${label(a)} ist ${va.style}, ${label(b)} ist ${vb.style}. Natürliche kurze Pausen zwischen den Sprechern.`;
+    const body = track.lines.map((l) => `${label(l.who)}: ${l.text}`).join('\n');
+    await geminiCall(
+      `${head}\n${body}`,
+      {
+        multiSpeakerVoiceConfig: {
+          speakerVoiceConfigs: [
+            { speaker: label(a), voiceConfig: geminiVoice(va.name) },
+            { speaker: label(b), voiceConfig: geminiVoice(vb.name) },
+          ],
+        },
+      },
+      wav,
+    );
+    return true;
+  }
+  return false;
+}
+
+async function synthGeminiLine(text: string, voice: Voice, wav: string) {
+  const v = CLOUD_VOICES[voice];
+  const prompt = `Sprich auf Deutsch wie ${v.style}. Lies nur den Text nach dem Doppelpunkt vor: ${text}`;
+  await geminiCall(prompt, { voiceConfig: geminiVoice(v.name) }, wav);
 }
 
 function synth(text: string, voice: Voice, wav: string) {
@@ -247,17 +299,22 @@ async function buildTrack(track: Track) {
   const lead = join(tmp, 'lead.wav');
   wavSilence(lead, spec.lead);
   add(lead);
-  for (const [i, line] of track.lines.entries()) {
-    const wav = join(tmp, `${String(i).padStart(3, '0')}.wav`);
-    const voice = track.speakers[line.who]?.voice ?? 'thorsten';
-    if (engine === 'gemini' && !fake) await synthGemini(line.text, voice, wav);
-    else synth(line.text, voice, wav);
-    add(wav);
-    if (i < track.lines.length - 1) {
-      const gap = join(tmp, `gap${i}.wav`);
-      const [lo, hi] = spec.gap;
-      wavSilence(gap, lo + (hi - lo) * rand(`${track.id}:${i}`));
-      add(gap);
+  const whole = join(tmp, 'whole.wav');
+  if (engine === 'gemini' && !fake && (await synthGeminiTrack(track, whole))) {
+    add(whole);
+  } else {
+    for (const [i, line] of track.lines.entries()) {
+      const wav = join(tmp, `${String(i).padStart(3, '0')}.wav`);
+      const voice = track.speakers[line.who]?.voice ?? 'thorsten';
+      if (engine === 'gemini' && !fake) await synthGeminiLine(line.text, voice, wav);
+      else synth(line.text, voice, wav);
+      add(wav);
+      if (i < track.lines.length - 1) {
+        const gap = join(tmp, `gap${i}.wav`);
+        const [lo, hi] = spec.gap;
+        wavSilence(gap, lo + (hi - lo) * rand(`${track.id}:${i}`));
+        add(gap);
+      }
     }
   }
   const tail = join(tmp, 'tail.wav');
