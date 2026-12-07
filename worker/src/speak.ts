@@ -1,5 +1,13 @@
 import type { Env } from './env';
-import { charge, gate, NEURONS_STT, NEURONS_TEXT, spend } from './limits';
+import {
+  charge,
+  gate,
+  NEURONS_TEXT_RESERVE,
+  spend,
+  sttNeurons,
+  TEXT_MAX_OUT_TOKENS,
+  textNeurons,
+} from './limits';
 import {
   type Level,
   SPEAK_SCHEMA,
@@ -200,12 +208,13 @@ async function analyse(
   lang: string,
   task: SpeakTask,
   transcript: string,
-  onAttempt: () => Promise<void>,
+  /** reserve the worst case before the call, refund the difference to the real usage after it */
+  budget: { reserve: () => Promise<void>; settle: (usage: unknown) => Promise<void> },
 ) {
   const ids = task.points.map((p) => p.id);
   const notes: string[] = [];
   for (const format of FORMATS) {
-    await onAttempt();
+    await budget.reserve();
     try {
       const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', {
         messages: [
@@ -213,8 +222,9 @@ async function analyse(
           { role: 'user', content: userPrompt(task, transcript) },
         ],
         ...format,
-        max_tokens: 3000,
+        max_tokens: TEXT_MAX_OUT_TOKENS,
       });
+      await budget.settle((out as { usage?: unknown } | null)?.usage);
       const a = parseAnalysis(reply(out), ids);
       if (a) return a;
       notes.push(`#${notes.length + 1} unusable reply: ${shapeOf(out)}`);
@@ -260,7 +270,7 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
     );
 
   let transcript = '';
-  await spend(env, g, NEURONS_STT);
+  await spend(env, g, sttNeurons(duration));
   try {
     const stt = (await env.AI.run(env.SPEECH_MODEL ?? '@cf/openai/whisper-large-v3-turbo', {
       audio: toBase64(audio),
@@ -272,9 +282,15 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
   }
   if (wordCount(transcript) < MIN_WORDS) throw new SpeakFail('no-speech');
 
-  const analysis = await analyse(env, meta.lang, meta.task, transcript, () =>
-    spend(env, g, NEURONS_TEXT),
-  );
+  const analysis = await analyse(env, meta.lang, meta.task, transcript, {
+    reserve: () => spend(env, g, NEURONS_TEXT_RESERVE),
+    settle: async (usage) => {
+      const u = usage as { prompt_tokens?: number; completion_tokens?: number } | undefined;
+      if (typeof u?.prompt_tokens !== 'number' || typeof u?.completion_tokens !== 'number') return;
+      const real = textNeurons(u.prompt_tokens, u.completion_tokens);
+      if (real < NEURONS_TEXT_RESERVE) await spend(env, g, real - NEURONS_TEXT_RESERVE);
+    },
+  });
   await charge(env, g);
   return {
     transcript,

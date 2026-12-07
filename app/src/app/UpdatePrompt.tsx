@@ -4,6 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { useLocation } from 'react-router-dom';
 
 const HOUR = 60 * 60 * 1000;
+/** A waiting version found within this time after the page opened is applied without asking. */
+const AUTO_APPLY_WITHIN_MS = 30_000;
+const AUTO_KEY = 'startklar_sw_auto_applied';
 
 /** PWA-02.4: no banner on exam routes, in projector mode or while a timer is counting. */
 export function shouldShowUpdate(
@@ -55,6 +58,18 @@ export function UpdatePrompt() {
       });
     },
   });
+
+  // Right after opening the app (a plain reload, a fresh visit) nobody is in the middle of anything:
+  // apply the waiting version at once instead of asking, so nobody has to know about Ctrl+Shift+R.
+  // Guarded against reload loops; the banner stays for updates found later, and never on exam routes.
+  useEffect(() => {
+    if (!shouldShowUpdate(needRefresh, pathname, dataset)) return;
+    if (performance.now() > AUTO_APPLY_WITHIN_MS) return;
+    const last = Number(sessionStorage.getItem(AUTO_KEY) ?? 0);
+    if (Date.now() - last < 60_000) return;
+    sessionStorage.setItem(AUTO_KEY, String(Date.now()));
+    void updateServiceWorker(true);
+  }, [needRefresh, pathname, dataset, updateServiceWorker]);
 
   // closed banner comes back on the next check (needRefresh stays true until reload)
   useEffect(() => {

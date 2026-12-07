@@ -1,11 +1,28 @@
 import type { Env } from './env';
 
-/** Estimated neurons per call, shared free quota is 10 000/day (SPA-04.3). */
-export const NEURONS_SPEAK = 100;
-/** Whisper part of NEURONS_SPEAK: spent whenever Whisper runs, even if nothing useful came out. */
-export const NEURONS_STT = 70;
-/** One text-model attempt (a schema retry is a second attempt). */
-export const NEURONS_TEXT = 30;
+/**
+ * Workers AI prices (Dec 2026): Whisper large-v3-turbo 46.63 neurons per audio minute;
+ * Gemma 4 26B 9 091 neurons per M input tokens and 27 273 per M output tokens (reasoning tokens count as output).
+ */
+export const STT_PER_MINUTE = 46.63;
+const IN_PER_TOKEN = 9091 / 1e6;
+const OUT_PER_TOKEN = 27273 / 1e6;
+/** Output budget of one text attempt (`max_tokens` in speak.ts) and a generous input size. */
+export const TEXT_MAX_OUT_TOKENS = 3000;
+const TEXT_MAX_IN_TOKENS = 2000;
+
+/** Worst case of one text attempt: reserved before the call, refunded to the real usage after it (SEC-07). */
+export const NEURONS_TEXT_RESERVE = Math.ceil(
+  TEXT_MAX_IN_TOKENS * IN_PER_TOKEN + TEXT_MAX_OUT_TOKENS * OUT_PER_TOKEN,
+);
+/** Neurons for Whisper on a recording of this length. */
+export const sttNeurons = (seconds: number) => Math.ceil((STT_PER_MINUTE * seconds) / 60);
+/** Real cost of a text call from its reported token usage. */
+export const textNeurons = (promptTokens: number, completionTokens: number) =>
+  Math.ceil(promptTokens * IN_PER_TOKEN + completionTokens * OUT_PER_TOKEN);
+
+/** Headroom the gate demands before starting: longest Whisper (95 s) plus one worst-case text attempt. */
+export const NEURONS_SPEAK = sttNeurons(95) + NEURONS_TEXT_RESERVE;
 
 export const DAY_TTL = 48 * 3600;
 
@@ -64,7 +81,9 @@ export async function gate(env: Env, deviceId: string, now = new Date()): Promis
 }
 
 async function add(env: Env, key: string, n: number): Promise<void> {
-  await env.LIMITS.put(key, String((await count(env, key)) + n), { expirationTtl: DAY_TTL });
+  await env.LIMITS.put(key, String(Math.max(0, (await count(env, key)) + n)), {
+    expirationTtl: DAY_TTL,
+  });
 }
 
 /**
