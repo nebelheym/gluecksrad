@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { Flinki } from '../../components/mascot/Flinki';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { HomeScreenHint, requestPersistence } from './DataPanel';
@@ -55,15 +56,20 @@ export function Runner({ set, only, onRestart }: Props) {
     return (
       <main className="mx-auto max-w-2xl p-6">
         {head}
-        <h1 className="mb-2 text-3xl font-extrabold">{t('uben.result')}</h1>
-        <p className="mb-4 text-2xl font-bold" data-testid="score">
-          {t('uben.score', { c: score, n: items.length })}
-        </p>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-col items-center gap-2 text-center">
+          <div className="pop-in">
+            <Flinki pose={score * 2 >= items.length ? 'correct' : 'waiting'} size={128} />
+          </div>
+          <h1 className="text-3xl font-extrabold">{t('uben.result')}</h1>
+          <p className="mb-4 text-2xl font-bold" data-testid="score">
+            {t('uben.score', { c: score, n: items.length })}
+          </p>
+        </div>
+        <div className="flex flex-wrap justify-center gap-3">
           {mistakes.length > 0 ? (
             <button
               type="button"
-              className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+              className="press rounded-2xl bg-accent px-5 py-3 font-black text-white"
               onClick={() => onRestart(mistakes)}
             >
               {t('uben.repeat', { n: mistakes.length })}
@@ -73,7 +79,7 @@ export function Runner({ set, only, onRestart }: Props) {
           )}
           <button
             type="button"
-            className="rounded-button border border-field-border bg-surface px-4 py-3 font-bold"
+            className="press-soft rounded-2xl border-2 border-field-border bg-surface px-5 py-3 font-black"
             onClick={() => onRestart()}
           >
             {t('uben.again')}
@@ -94,6 +100,19 @@ export function Runner({ set, only, onRestart }: Props) {
   return (
     <main className="mx-auto max-w-2xl p-6">
       {head}
+      <div
+        className="mb-3 h-3.5 overflow-hidden rounded-full bg-divider"
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={items.length}
+        aria-valuenow={idx + (picked !== null ? 1 : 0)}
+        aria-label={t('uben.question', { i: idx + 1, n: items.length })}
+      >
+        <div
+          className="h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2 transition-[width] duration-300"
+          style={{ width: `${((idx + (picked !== null ? 1 : 0)) / items.length) * 100}%` }}
+        />
+      </div>
       <p className="mb-1 text-muted">
         {set.level} #{set.number} · {t('uben.question', { i: idx + 1, n: items.length })}
       </p>
@@ -109,11 +128,11 @@ export function Runner({ set, only, onRestart }: Props) {
         {item.order.map((orig, pos) => {
           const state =
             picked === null
-              ? 'border-field-border bg-surface'
+              ? 'press-soft border-field-border bg-surface'
               : pos === right
-                ? 'border-good bg-good-bg'
+                ? 'pop-in border-good bg-good-bg text-good'
                 : pos === picked
-                  ? 'border-again bg-again-bg'
+                  ? 'wiggle border-again bg-again-bg text-again'
                   : 'border-field-border bg-surface opacity-60';
           return (
             <button
@@ -122,7 +141,7 @@ export function Runner({ set, only, onRestart }: Props) {
               disabled={picked !== null}
               onClick={() => answer(pos)}
               data-testid={`opt-${pos}`}
-              className={`rounded-button border-2 px-4 py-3 text-start text-lg font-bold ${state}`}
+              className={`rounded-2xl border-2 px-4 py-3 text-start text-lg font-extrabold ${state}`}
             >
               {q.answers[orig]}
             </button>
@@ -131,12 +150,17 @@ export function Runner({ set, only, onRestart }: Props) {
       </div>
       {picked !== null && (
         <section className="mt-4 flex flex-col gap-3" aria-live="polite">
-          <p
-            className={`text-xl font-extrabold ${wasRight ? 'text-good' : 'text-again'}`}
-            data-testid="verdict"
-          >
-            {wasRight ? t('uben.correct') : t('uben.wrong')}
-          </p>
+          <div className="flex items-center gap-3">
+            <div className="pop-in">
+              <Flinki pose={wasRight ? 'correct' : 'error'} size={64} />
+            </div>
+            <p
+              className={`text-xl font-extrabold ${wasRight ? 'text-good' : 'text-again'}`}
+              data-testid="verdict"
+            >
+              {wasRight ? t('uben.correct') : t('uben.wrong')}
+            </p>
+          </div>
           {!wasRight && (
             <p>
               {t('uben.correctIs')}{' '}
@@ -179,7 +203,7 @@ export function Runner({ set, only, onRestart }: Props) {
           )}
           <button
             type="button"
-            className="self-start rounded-button bg-accent px-5 py-3 font-bold text-white"
+            className="press w-full rounded-2xl bg-accent px-5 py-3.5 text-lg font-black text-white sm:w-auto sm:self-start"
             data-testid="next"
             onClick={() => {
               setPicked(null);
