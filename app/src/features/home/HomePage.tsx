@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Icon, type IconName } from '../../components/icons';
 import { Flinki } from '../../components/mascot/Flinki';
 import { Mascot as Buffel } from '../../styles/buffel/Mascot';
+import { StatPills } from '../progress/StatPills';
 
 const BUFFEL_URL = 'https://buffel.pages.dev/';
 
@@ -63,6 +64,7 @@ export function HomePage() {
           {t('home.choose')}
         </h1>
       </div>
+      <StatPills />
       <div className="grid grid-cols-2 gap-3 sm:gap-4">
         {tiles.map((x) => (
           <Link

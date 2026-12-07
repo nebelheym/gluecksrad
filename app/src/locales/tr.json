@@ -366,5 +366,7 @@
   "mascot.correct": "Doğru",
   "mascot.error": "Hata",
   "mascot.waiting": "Bekliyor",
-  "home.buffel": "Kelimeleri Büffel'de öğreniyoruz"
+  "home.buffel": "Kelimeleri Büffel'de öğreniyoruz",
+  "stats.streak": "Üst üste gün: {n}",
+  "stats.xp": "Deneyim puanı: {n}, seviye {l}"
 }

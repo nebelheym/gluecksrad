@@ -366,5 +366,7 @@
   "mascot.correct": "صحيح",
   "mascot.error": "خطأ",
   "mascot.waiting": "انتظار",
-  "home.buffel": "نتعلم الكلمات في Büffel"
+  "home.buffel": "نتعلم الكلمات في Büffel",
+  "stats.streak": "أيام متتالية: {n}",
+  "stats.xp": "نقاط الخبرة: {n}، المستوى {l}"
 }

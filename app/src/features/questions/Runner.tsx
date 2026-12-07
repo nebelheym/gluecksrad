@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { Flinki } from '../../components/mascot/Flinki';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
+import { XP_PER_CORRECT } from '../progress/stats';
 import { HomeScreenHint, requestPersistence } from './DataPanel';
 import { pickExplanation, splitGerman } from './explain';
 import { attemptsFor, recordAttempt, wrongQuestionIds } from './log';
@@ -64,8 +65,16 @@ export function Runner({ set, only, onRestart }: Props) {
           <p className="mb-4 text-2xl font-bold" data-testid="score">
             {t('uben.score', { c: score, n: items.length })}
           </p>
+          {score > 0 && (
+            <p
+              className="pop-in rounded-full bg-accent-soft px-4 py-1 text-xl font-black text-accent"
+              data-testid="xp-gain"
+            >
+              +{new Intl.NumberFormat(i18n.language).format(score * XP_PER_CORRECT)} XP
+            </p>
+          )}
         </div>
-        <div className="flex flex-wrap justify-center gap-3">
+        <div className="mt-4 flex flex-wrap justify-center gap-3">
           {mistakes.length > 0 ? (
             <button
               type="button"
