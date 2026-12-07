@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import type { QuestionSet } from '../../content/questions';
-import { fileNameFor, getVocab, toBuffelCsv } from '../../content/vocab';
+import { fileNameFor, getVocab, sectionFor, toBuffelCsv } from '../../content/vocab';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
 import { DEFAULT_LEVEL, getLevel, type LevelId, levels, type Topic } from '../../levels';
@@ -23,7 +23,7 @@ function VocabButton({ level, topic }: { level: LevelId; topic: Topic }) {
   const words = getVocab(level, topic.id);
   if (words.length === 0) return null;
   const label = getLevel(level)?.label ?? level;
-  const section = `Flinki ${label} ${topic.lesson ? `L${topic.lesson}` : topic.title}`;
+  const section = sectionFor(label, topic);
   const download = () => {
     const csv = toBuffelCsv(words, section, `Flinki ${label}`);
     const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
