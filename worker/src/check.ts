@@ -10,7 +10,7 @@ import {
   systemPrompt,
   userPrompt,
 } from './prompt-check';
-import { level, reply, shapeOf, str, status, toObject } from './speak';
+import { level, reply, shapeOf, status, str, toObject } from './speak';
 
 /** SCH-04: limits of the Schreiben check. */
 export const MAX_CHARS = 2000;
@@ -34,7 +34,9 @@ export const checkReserve = (model: string) => {
   return Math.ceil(CHECK_MAX_IN_TOKENS * i + CHECK_MAX_OUT_TOKENS * o);
 };
 export const checkNeurons = (model: string, usage: unknown): number | null => {
-  const u = usage as { prompt_tokens?: number; completion_tokens?: number; neurons?: number } | undefined;
+  const u = usage as
+    | { prompt_tokens?: number; completion_tokens?: number; neurons?: number }
+    | undefined;
   if (typeof u?.neurons === 'number') return Math.ceil(u.neurons);
   if (typeof u?.prompt_tokens !== 'number' || typeof u?.completion_tokens !== 'number') return null;
   const [i, o] = ratesOf(model);
@@ -102,7 +104,8 @@ export function parseCheck(raw: unknown, points: string[]): CheckAnalysis | null
   }
   const given = Array.isArray(o.leitpunkte) ? (o.leitpunkte as Record<string, unknown>[]) : [];
   const leitpunkte = points.map((point, i) => {
-    const p = given.length === points.length ? given[i] : given.find((x) => str(x?.point).trim() === point);
+    const p =
+      given.length === points.length ? given[i] : given.find((x) => str(x?.point).trim() === point);
     return { point, status: status(p?.status) ?? 'no', comment: str(p?.comment ?? p?.note) };
   });
   const errors = (Array.isArray(o.errors) ? (o.errors as Record<string, unknown>[]) : [])
@@ -130,7 +133,9 @@ const errText = (e: unknown) => (e instanceof Error ? e.message : String(e)).sli
 
 const FORMATS: Record<string, unknown>[] = [
   { response_format: { type: 'json_schema', json_schema: CHECK_SCHEMA } },
-  { response_format: { type: 'json_schema', json_schema: { name: 'check', schema: CHECK_SCHEMA } } },
+  {
+    response_format: { type: 'json_schema', json_schema: { name: 'check', schema: CHECK_SCHEMA } },
+  },
 ];
 
 const num = (v: string | undefined, d: number) => {
@@ -140,7 +145,12 @@ const num = (v: string | undefined, d: number) => {
 
 /** The whole /check flow. The letter lives only in this function's memory (SCH-04.7). */
 export async function check(env: Env, body: CheckBody): Promise<CheckResult> {
-  if (!body || !shortStr(body.deviceId, 64) || typeof body.lang !== 'string' || !validCheckTask(body.task))
+  if (
+    !body ||
+    !shortStr(body.deviceId, 64) ||
+    typeof body.lang !== 'string' ||
+    !validCheckTask(body.task)
+  )
     throw new CheckFail('bad-request');
   if (typeof body.text !== 'string') throw new CheckFail('bad-request');
   if (body.text.length > MAX_CHARS) throw new CheckFail('too-long');
@@ -174,7 +184,8 @@ export async function check(env: Env, body: CheckBody): Promise<CheckResult> {
         temperature: 0.2,
       });
       const real = checkNeurons(model, (out as { usage?: unknown } | null)?.usage);
-      if (real !== null && real < reserve) await add(env, neuronKey, real - reserve);
+      // settle to the real cost both ways: a long non-Latin letter can cost more than the reserve (SEC-07)
+      if (real !== null && real !== reserve) await add(env, neuronKey, real - reserve);
       const a = parseCheck(reply(out), body.task.leitpunkte);
       if (a) {
         await add(env, deviceKey, 1);
@@ -188,4 +199,3 @@ export async function check(env: Env, body: CheckBody): Promise<CheckResult> {
   }
   throw new CheckFail('ai-failed', `check: ${notes.join(' | ')}`.slice(0, 900));
 }
-

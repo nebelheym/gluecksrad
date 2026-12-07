@@ -1,5 +1,5 @@
-import type { Env } from './env';
 import { type CheckBody, CheckFail, check } from './check';
+import type { Env } from './env';
 import { SpeakFail, type SpeakMeta, speak } from './speak';
 
 const STATUS: Record<string, number> = {
