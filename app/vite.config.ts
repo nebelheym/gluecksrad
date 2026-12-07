@@ -10,11 +10,13 @@ import { defineConfig } from 'vitest/config';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OLD_IMAGES = resolve(here, '../images');
+// BASE is set by CI; the app lives at the site root since the switchover (docs/ARCHITECTURE.md §7).
+const BASE = process.env.BASE ?? '/gluecksrad/';
 
 /**
  * Photo data of the old site (images/manifest.json, images/credits.json) as `virtual:photos`, so it is
  * bundled and cached by the service worker. The long source URLs of credits.json are dropped.
- * In dev/preview the photos themselves are served from ../images (CI copies them to /next/images).
+ * In dev/preview the photos themselves are served from ../images (CI copies them to images/).
  */
 function photos(): Plugin {
   const ID = 'virtual:photos';
@@ -45,23 +47,22 @@ function photos(): Plugin {
       return `export default ${JSON.stringify({ manifest, credits })}`;
     },
     configureServer(server) {
-      server.middlewares.use(serve('/gluecksrad/next/images/'));
+      server.middlewares.use(serve(`${BASE}images/`));
     },
     configurePreviewServer(server) {
-      server.middlewares.use(serve('/gluecksrad/next/images/'));
+      server.middlewares.use(serve(`${BASE}images/`));
     },
   };
 }
 
-// BASE is set by CI: '/gluecksrad/next/' until the switchover (see docs/ARCHITECTURE.md §7).
 export default defineConfig({
-  base: process.env.BASE ?? '/gluecksrad/next/',
+  base: BASE,
   plugins: [
     react(),
     tailwindcss(),
     photos(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       filename: 'sw.js',
       manifestFilename: 'manifest.webmanifest',
       includeAssets: [
@@ -98,6 +99,10 @@ export default defineConfig({
       workbox: {
         cacheId: 'startklar',
         cleanupOutdatedCaches: true,
+        // The old Glücksrad site (/old/) and the /next/ redirect stub have their own pages and service workers.
+        navigateFallbackDenylist: [/\/old\//, /\/next\//, /\/privacy\.html/],
+        // Removes the caches of the old site's service worker that this one replaced at the same URL.
+        importScripts: ['legacy-cleanup.js'],
         // App shell, fonts and all language files are cached on first visit (works offline after).
         globPatterns: ['**/*.{js,css,html,woff2,svg,webmanifest}'],
         // 137 photos are not cached at install (first load on a phone stays light): they are cached as they are viewed
@@ -116,5 +121,8 @@ export default defineConfig({
       },
     }),
   ],
-  test: { environment: 'node', include: ['src/**/*.test.ts', 'src/**/*.test.tsx'] },
+  test: {
+    environment: 'node',
+    include: ['src/**/*.test.ts', 'src/**/*.test.tsx', 'scripts/**/*.test.ts'],
+  },
 });

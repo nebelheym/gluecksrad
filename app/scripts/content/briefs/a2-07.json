@@ -1,0 +1,28 @@
+{
+  "id": "a2-07",
+  "number": 7,
+  "level": "A2",
+  "slug": "einkaufen-adjektivendungen",
+  "title": "Einkaufen: der/die/das, Adjektivendungen",
+  "description": "Demonstrativpronomen der, die, das und Adjektivendungen nach bestimmtem und unbestimmtem Artikel (Nominativ, Akkusativ). Einfach gut! A2.2, Lektion 7",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.2, Lektion 7",
+  "notes": "Thema der Lektion: Einkaufen (Geschäft, Kleidung, Möbel, Geräte, Preise, Beratung, Umtausch). Nur Grammatik bis Niveau A2.2 Lektion 7: kein Genitiv, keine Relativsätze, kein Passiv, keine Adjektive im Dativ.",
+  "topics": [
+    {
+      "name": "Demonstrativpronomen",
+      "count": 10,
+      "focus": "der, die, das, die (Plural) als Demonstrativpronomen im Nominativ und Akkusativ, z. B. in Gesprächen beim Einkaufen (\"Wie findest du den Mantel? – Den finde ich gut.\")."
+    },
+    {
+      "name": "Adjektiv nach der/die/das",
+      "count": 10,
+      "focus": "Adjektivendungen nach bestimmtem Artikel im Nominativ und Akkusativ, alle Genera und Plural."
+    },
+    {
+      "name": "Adjektiv nach ein/eine",
+      "count": 10,
+      "focus": "Adjektivendungen nach unbestimmtem Artikel und kein im Nominativ und Akkusativ, alle Genera."
+    }
+  ]
+}

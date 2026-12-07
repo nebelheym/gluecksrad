@@ -1,0 +1,50 @@
+{
+  "id": "a2-1",
+  "label": "A2.1",
+  "kind": "course",
+  "provisional": false,
+  "topics": [
+    {
+      "id": "l1",
+      "lesson": 1,
+      "title": "Internet, Kommunikation und Informationen",
+      "hint": "man, Personalpronomen im Akkusativ, Indefinitpronomen",
+      "sets": []
+    },
+    {
+      "id": "l2",
+      "lesson": 2,
+      "title": "Mit Bus und Bahn unterwegs",
+      "hint": "Komparativ und Superlativ, lokale Präpositionen, deshalb",
+      "sets": []
+    },
+    {
+      "id": "l3",
+      "lesson": 3,
+      "title": "Eine neue Wohnung finden und einrichten",
+      "hint": "Wechselpräpositionen, Verben mit Akkusativ und Dativ, zuerst/dann/danach",
+      "sets": []
+    },
+    {
+      "id": "l4",
+      "lesson": 4,
+      "title": "Auf dem Amt",
+      "hint": "Genitiv bei Namen, alles/etwas/nichts, Nebensätze mit wenn",
+      "sets": []
+    },
+    {
+      "id": "l5",
+      "lesson": 5,
+      "title": "Ausbildung und Weiterbildung",
+      "hint": "Präpositionen seit/vor/nach, Perfekt der trennbaren Verben, Perfekt ohne ge-",
+      "sets": []
+    },
+    {
+      "id": "l6",
+      "lesson": 6,
+      "title": "Arbeitssuche und Lebenslauf",
+      "hint": "reflexive Verben, denn und weil, Zeitangaben bis/ab/für",
+      "sets": []
+    }
+  ]
+}

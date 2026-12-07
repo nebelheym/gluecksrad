@@ -4,6 +4,7 @@ export type Scale = 'normal' | 'projector';
 
 const LANG_KEY = 'startklar_lang';
 const SCALE_KEY = 'startklar_scale';
+const LEVEL_KEY = 'startklar_level';
 
 function read(key: string): string | null {
   try {
@@ -26,4 +27,6 @@ export const prefs = {
   setLang: (lang: Language) => write(LANG_KEY, lang),
   getScale: (): Scale => (read(SCALE_KEY) === 'projector' ? 'projector' : 'normal'),
   setScale: (scale: Scale) => write(SCALE_KEY, scale),
+  getLevel: () => read(LEVEL_KEY),
+  setLevel: (id: string) => write(LEVEL_KEY, id),
 };

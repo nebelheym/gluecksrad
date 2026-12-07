@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { Header } from '../components/Header';
+import { startSync } from '../data/sync/engine';
 import { HoerenHub, HoerenMode, HoerenSetMenu } from '../features/hoeren/HoerenPage';
 import { FlinkiPage } from '../features/home/FlinkiPage';
 import { HomePage } from '../features/home/HomePage';
@@ -10,10 +11,13 @@ import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { prefs, type Scale } from '../lib/prefs';
 import { ShareImport } from './ShareImport';
+import { UpdatePrompt } from './UpdatePrompt';
 
 // Hash routes: GitHub Pages has no SPA fallback (docs/ARCHITECTURE.md §2).
 export function App() {
   const [scale, setScale] = useState<Scale>(prefs.getScale);
+
+  useEffect(startSync, []);
 
   useEffect(() => {
     document.documentElement.dataset.scale = scale;
@@ -23,6 +27,7 @@ export function App() {
   return (
     <HashRouter>
       <ShareImport />
+      <UpdatePrompt />
       <Header scale={scale} onScaleChange={setScale} />
       <Routes>
         <Route path="/" element={<HomePage />} />

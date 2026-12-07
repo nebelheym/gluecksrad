@@ -1,0 +1,27 @@
+{
+  "id": "a2-06",
+  "number": 6,
+  "level": "A2",
+  "slug": "modalverben-imperativ-trennbar",
+  "title": "Modalverben, Imperativ, trennbare Verben",
+  "description": "Modalverben im Präsens, Imperativ (du, ihr, Sie) und trennbare Verben. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "topics": [
+    {
+      "name": "Modalverben",
+      "count": 10,
+      "focus": "können, müssen, dürfen, sollen, wollen, mögen/möchten im Präsens: Konjugation, Bedeutung, Infinitiv am Satzende."
+    },
+    {
+      "name": "Imperativ",
+      "count": 10,
+      "focus": "Imperativ für du, ihr und Sie, auch mit Vokalwechsel (nimm, gib, lies), sein (sei, seid, seien Sie) und trennbaren Verben."
+    },
+    {
+      "name": "Trennbare Verben",
+      "count": 10,
+      "focus": "Präfix am Satzende, nicht trennen nach Modalverben, Unterschied zu untrennbaren Verben (be-, ver-, er-) im Präsens."
+    }
+  ]
+}

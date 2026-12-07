@@ -1,0 +1,28 @@
+{
+  "id": "a2-08",
+  "number": 8,
+  "level": "A2",
+  "slug": "arbeit-duerfen-konjunktiv",
+  "title": "Arbeit: dürfen, höfliche Bitten, Dativ",
+  "description": "„dürfen“ mit Verneinung, Konjunktiv II für höfliche Bitten, Wünsche und Ratschläge, Possessivpronomen und Verben mit Dativ. Einfach gut! A2.2, Lektion 8",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.2, Lektion 8",
+  "notes": "Thema der Lektion: Arbeit und Arbeitsalltag (Kollegen, Chefin, Pausen, Urlaub, Schicht, Regeln am Arbeitsplatz). Nur Grammatik bis Niveau A2.2 Lektion 8: kein \"um … zu\", keine Relativsätze, kein Passiv, kein Konjunktiv II der Vergangenheit, keine irrealen Bedingungssätze.",
+  "topics": [
+    {
+      "name": "dürfen und Verbote",
+      "count": 10,
+      "focus": "\"dürfen\" mit und ohne Verneinung, Abgrenzung \"nicht dürfen\" und \"nicht müssen\", Regeln am Arbeitsplatz."
+    },
+    {
+      "name": "Konjunktiv II",
+      "count": 10,
+      "focus": "könnte, würde, hätte gern, wäre, sollte: höfliche Bitte, Wunsch und Ratschlag."
+    },
+    {
+      "name": "Dativ",
+      "count": 10,
+      "focus": "Verben mit Dativ (helfen, gehören, danken, gefallen, passen, antworten) und Possessivpronomen im Dativ (meinem, deiner, unseren)."
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "id": "b1-01",
+  "number": 1,
+  "level": "B1",
+  "version": 1,
+  "title": "Reisen: Adjektive im Dativ, entweder … oder",
+  "description": "Adjektive im Dativ, zweiteilige Konjunktionen und „wegen“ mit Genitiv. Einfach gut! B1.1, Lektion 1",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! B1.1, Lektion 1",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "b1-01-01",
+      "text": "Wir fahren mit dem ___ Bus direkt zum Strand.",
+      "answers": ["schnelle", "schneller", "schnellen", "schnellem"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "بعد حرف الجر \"⁨mit⁩\" نستخدم حالة الجر (⁨Dativ⁩). وبعد أداة التعريف \"⁨dem⁩\" يأخذ الصفة دائماً النهاية \"⁨-en⁩\": \"⁨mit dem schnellen Bus⁩\".",
+        "de": "Nach der Präposition \"mit\" steht der Dativ. Nach dem bestimmten Artikel \"dem\" bekommt das Adjektiv im Dativ immer die Endung \"-en\": \"mit dem schnellen Bus\".",
+        "en": "The preposition \"mit\" always takes the dative case. After the definite article \"dem\", the adjective always gets the ending \"-en\": \"mit dem schnellen Bus\".",
+        "es": "La preposición \"mit\" siempre rige dativo. Después del artículo determinado \"dem\", el adjetivo siempre lleva la terminación \"-en\": \"mit dem schnellen Bus\".",
+        "ru": "После предлога \"mit\" всегда используется Dativ. После определённого артикля \"dem\" прилагательное получает окончание \"-en\": \"mit dem schnellen Bus\".",
+        "tr": "\"mit\" edatından sonra her zaman Dativ kullanılır. Belirli artikel \"dem\" sonrası sıfat her zaman \"-en\" eki alır: \"mit dem schnellen Bus\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-02",
+      "text": "Wir buchen entweder ein Hotelzimmer ___ eine Ferienwohnung.",
+      "answers": ["aber", "und", "als auch", "oder"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "أداة الربط المزدوجة هي \"⁨entweder … oder⁩\". وهي تعبّر عن الاختيار بين إمكانيتين.",
+        "de": "Die zweiteilige Konjunktion heißt \"entweder … oder\". Sie zeigt eine Wahl zwischen zwei Möglichkeiten.",
+        "en": "The two-part conjunction is \"entweder … oder\". It expresses a choice between two options.",
+        "es": "La conjunción en dos partes es \"entweder … oder\". Expresa una elección entre dos opciones.",
+        "ru": "Двойной союз — \"entweder … oder\". Он обозначает выбор между двумя вариантами.",
+        "tr": "İki parçalı bağlaç \"entweder … oder\" şeklindedir. İki seçenek arasında bir tercih bildirir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-03",
+      "text": "Wegen ___ kalten Wetters gehen wir heute nicht an den Strand.",
+      "answers": ["das", "der", "den", "des"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨das Wetter⁩\" محايدة، لذلك تكون الأداة \"⁨des⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"das Wetter\" ist neutral, deshalb heißt der Artikel \"des\".",
+        "en": "\"wegen\" takes the genitive case. Because \"das Wetter\" is neuter, the article becomes \"des\".",
+        "es": "Después de \"wegen\" se usa el genitivo. Como \"das Wetter\" es neutro, el artículo es \"des\".",
+        "ru": "После \"wegen\" используется Genitiv. Слово \"das Wetter\" среднего рода, поэтому нужен артикль \"des\".",
+        "tr": "\"wegen\" edatından sonra Genitiv gelir. \"das Wetter\" nötr olduğu için artikel \"des\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-04",
+      "text": "In der ___ Ferienwohnung funktioniert die Heizung nicht.",
+      "answers": ["neue", "neuer", "neuen", "neuem"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "هنا يحدد حرف الجر \"⁨in⁩\" المكان، لذلك نستخدم حالة الجر (⁨Dativ⁩). وبعد أداة التعريف \"⁨der⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨in der neuen Ferienwohnung⁩\".",
+        "de": "Auf die Frage \"Wo?\" steht nach \"in\" der Dativ. Nach dem bestimmten Artikel \"der\" hat das Adjektiv im Dativ die Endung \"-en\": \"in der neuen Ferienwohnung\".",
+        "en": "For a fixed location (\"Wo?\"), \"in\" takes the dative case. After the definite article \"der\", the adjective ends in \"-en\": \"in der neuen Ferienwohnung\".",
+        "es": "Para indicar un lugar fijo (\"Wo?\"), \"in\" rige dativo. Después del artículo determinado \"der\", el adjetivo termina en \"-en\": \"in der neuen Ferienwohnung\".",
+        "ru": "На вопрос «Где?» после \"in\" используется Dativ. После определённого артикля \"der\" прилагательное получает окончание \"-en\": \"in der neuen Ferienwohnung\".",
+        "tr": "\"Nerede?\" sorusuna cevap verirken \"in\" edatı Dativ alır. Belirli artikel \"der\" sonrası sıfat \"-en\" eki alır: \"in der neuen Ferienwohnung\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-05",
+      "text": "Das Hotel liegt zwar direkt am Strand, ___ die Zimmer sind sehr laut.",
+      "answers": ["aber", "oder", "denn", "als auch"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "بعد \"⁨zwar⁩\" تأتي دائمًا \"⁨aber⁩\". وتعبّر \"⁨zwar …, aber⁩\" عن تناقض بين فكرتين.",
+        "de": "Nach \"zwar\" steht \"aber\". Mit \"zwar …, aber\" zeigt man einen Gegensatz.",
+        "en": "\"aber\" follows \"zwar\". The pair \"zwar …, aber\" expresses a contrast.",
+        "es": "Después de \"zwar\" se usa \"aber\". Con \"zwar …, aber\" se expresa un contraste.",
+        "ru": "После \"zwar\" используется \"aber\". Союз \"zwar …, aber\" выражает противопоставление.",
+        "tr": "\"zwar\" sözcüğünden sonra \"aber\" gelir. \"zwar …, aber\" bir karşıtlık bildirir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-06",
+      "text": "Am Flughafen warten wir wegen ___ Verspätung schon zwei Stunden.",
+      "answers": ["der", "die", "das", "des"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨die Verspätung⁩\" مؤنثة، لذلك تصبح الأداة \"⁨der⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"die Verspätung\" ist feminin, deshalb wird der Artikel zu \"der\".",
+        "en": "\"wegen\" requires the genitive case. Because \"die Verspätung\" is feminine, the article changes to \"der\".",
+        "es": "Después de \"wegen\" se usa el genitivo. Como \"die Verspätung\" es femenina, el artículo cambia a \"der\".",
+        "ru": "После \"wegen\" стоит Genitiv. Слово \"die Verspätung\" женского рода, поэтому артикль меняется на \"der\".",
+        "tr": "\"wegen\" edatı Genitiv gerektirir. \"die Verspätung\" dişil olduğu için artikel \"der\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-07",
+      "text": "Dieses Jahr haben wir im ___ Hotel am Meer übernachtet.",
+      "answers": ["kleines", "kleinen", "kleine", "kleinem"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "الكلمة \"⁨im⁩\" هي اختصار لـ \"⁨in dem⁩\" وتستخدم مع حالة الجر (⁨Dativ⁩). وبعد أداة التعريف \"⁨dem⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨im kleinen Hotel⁩\".",
+        "de": "\"im\" ist die Kurzform für \"in dem\" (Dativ). Nach dem bestimmten Artikel \"dem\" endet das Adjektiv auf \"-en\": \"im kleinen Hotel\".",
+        "en": "\"im\" is short for \"in dem\" (dative). Because it contains the definite article \"dem\", the adjective ends in \"-en\": \"im kleinen Hotel\".",
+        "es": "\"im\" es la contracción de \"in dem\" (dativo). Como incluye el artículo determinado \"dem\", el adjetivo termina en \"-en\": \"im kleinen Hotel\".",
+        "ru": "\"im\" — это сокращение от \"in dem\" (Dativ). После определённого артикля \"dem\" прилагательное получает окончание \"-en\": \"im kleinen Hotel\".",
+        "tr": "\"im\", \"in dem\" (Dativ) ifadesinin kısaltmasıdır. İçinde belirli artikel \"dem\" olduğu için sıfat \"-en\" eki alır: \"im kleinen Hotel\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-08",
+      "text": "Bei diesem Angebot bekommen Gäste sowohl Frühstück ___ Abendessen.",
+      "answers": ["als auch", "aber auch", "oder auch", "und auch"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "أداة الربط الصحيحة هي \"⁨sowohl … als auch⁩\". وهي تعني أن كلا الأمرين مشمول.",
+        "de": "Die feste Verbindung heißt \"sowohl … als auch\". Sie bedeutet, dass beide Dinge dabei sind.",
+        "en": "The fixed pair is \"sowohl … als auch\". It means that both things are included.",
+        "es": "La expresión fija es \"sowohl … als auch\". Significa que ambas cosas están incluidas.",
+        "ru": "Устойчивый двойной союз — \"sowohl … als auch\". Он означает, что включены оба варианта.",
+        "tr": "Doğru kalıp \"sowohl … als auch\" şeklindedir. Her iki şeyin de dahil olduğunu gösterir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-09",
+      "text": "Wegen ___ sind wir erst spät im Hotel angekommen.",
+      "answers": ["der große Stau", "den großen Stau", "des großen Staus", "das große Stau"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. مع المذكر \"⁨der Stau⁩\" نستخدم \"⁨des⁩\" والصفة تنتهي بـ \"⁨-en⁩\" والاسم بـ \"⁨-s⁩\": \"⁨des großen Staus⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. Bei \"der Stau\" (maskulin) braucht man \"des\", die Adjektivendung \"-en\" und das \"-s\" am Nomen: \"des großen Staus\".",
+        "en": "\"wegen\" takes the genitive. For masculine \"der Stau\", you need \"des\", the adjective ending \"-en\", and \"-s\" on the noun: \"des großen Staus\".",
+        "es": "Después de \"wegen\" se usa el genitivo. Con \"der Stau\" (masculino) se necesita \"des\", la terminación \"-en\" y \"-s\" en el sustantivo: \"des großen Staus\".",
+        "ru": "После \"wegen\" стоит Genitiv. Для слова мужского рода \"der Stau\" нужны артикль \"des\", окончание \"-en\" у прилагательного и \"-s\" у существительного: \"des großen Staus\".",
+        "tr": "\"wegen\" ile Genitiv kullanılır. Eril \"der Stau\" için \"des\", sıfatta \"-en\" ve isimde \"-s\" eki gerekir: \"des großen Staus\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-10",
+      "text": "Bist du mit den ___ Angeboten im Internet zufrieden?",
+      "answers": ["aktuelle", "aktuellen", "aktueller", "aktuellem"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "يأتي بعد \"⁨mit⁩\" دائماً حالة الجر (⁨Dativ⁩). ومع أداة التعريف للجمع \"⁨den⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨mit den aktuellen Angeboten⁩\".",
+        "de": "Nach \"mit\" steht der Dativ. Nach dem bestimmten Artikel im Plural \"den\" bekommt das Adjektiv immer die Endung \"-en\": \"mit den aktuellen Angeboten\".",
+        "en": "\"mit\" always requires the dative case. After the plural definite article \"den\", the adjective always takes the ending \"-en\": \"mit den aktuellen Angeboten\".",
+        "es": "\"mit\" siempre rige dativo. Después del artículo determinado plural \"den\", el adjetivo siempre lleva la terminación \"-en\": \"mit den aktuellen Angeboten\".",
+        "ru": "После \"mit\" используется Dativ. После определённого артикля множественного числа \"den\" прилагательное получает окончание \"-en\": \"mit den aktuellen Angeboten\".",
+        "tr": "\"mit\" edatı Dativ gerektirir. Çoğul belirli artikel \"den\" sonrasında sıfat her zaman \"-en\" eki alır: \"mit den aktuellen Angeboten\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-11",
+      "text": "___ hatte der Zug Verspätung, aber ich habe den Flug noch erreicht.",
+      "answers": ["Entweder", "Zwar", "Sowohl", "Oder"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "مع \"⁨aber⁩\" نستخدم \"⁨Zwar⁩\". عندما تأتي \"⁨Zwar⁩\" في المركز الأول، يأتي الفعل \"⁨hatte⁩\" في المركز الثاني مباشرة.",
+        "de": "Zu \"aber\" passt hier \"Zwar\". Steht \"Zwar\" auf Position 1, folgt das Verb \"hatte\" direkt auf Position 2.",
+        "en": "\"Zwar\" pairs with \"aber\". When \"Zwar\" is in position 1, the verb \"hatte\" follows directly in position 2.",
+        "es": "\"Zwar\" se combina con \"aber\". Cuando \"Zwar\" está en posición 1, el verbo \"hatte\" va directamente en posición 2.",
+        "ru": "К \"aber\" подходит \"Zwar\". Когда \"Zwar\" стоит на 1-м месте, глагол \"hatte\" идёт сразу на 2-м месте.",
+        "tr": "\"aber\" ile \"Zwar\" eşleşir. \"Zwar\" 1. sırada olduğunda \"hatte\" fiili hemen 2. sırada gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-12",
+      "text": "Viele Familien buchen wegen ___ günstigen Angebote schon im Winter.",
+      "answers": ["der", "die", "das", "des"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨Angebote⁩\" في صيغة الجمع، وأداة الجمع في ⁨Genitiv⁩ هي \"⁨der⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"Angebote\" ist Plural, und der Artikel im Genitiv Plural heißt \"der\".",
+        "en": "\"wegen\" takes the genitive case. \"Angebote\" is plural, and the genitive plural article is \"der\".",
+        "es": "Después de \"wegen\" va el genitivo. \"Angebote\" es plural, y el artículo en genitivo plural es \"der\".",
+        "ru": "После \"wegen\" нужен Genitiv. \"Angebote\" — это множественное число, а артикль в Genitiv Plural — \"der\".",
+        "tr": "\"wegen\" edatından sonra Genitiv gelir. \"Angebote\" çoğuldur ve çoğul Genitiv artikeli \"der\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-13",
+      "text": "Wir haben den Urlaub bei einem ___ Reisebüro gebucht.",
+      "answers": ["gutes", "guten", "guter", "gutem"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "بعد حرف الجر \"⁨bei⁩\" نستخدم حالة الجر (⁨Dativ⁩). وبعد أداة التنكير \"⁨einem⁩\" تأخذ الصفة دائماً النهاية \"⁨-en⁩\": \"⁨bei einem guten Reisebüro⁩\".",
+        "de": "Nach \"bei\" steht immer der Dativ. Nach dem unbestimmten Artikel \"einem\" bekommt das Adjektiv im Dativ die Endung \"-en\": \"bei einem guten Reisebüro\".",
+        "en": "The preposition \"bei\" always takes the dative case. After the indefinite article \"einem\", the adjective ends in \"-en\": \"bei einem guten Reisebüro\".",
+        "es": "La preposición \"bei\" siempre rige dativo. Después del artículo indeterminado \"einem\", el adjetivo termina en \"-en\": \"bei einem guten Reisebüro\".",
+        "ru": "После предлога \"bei\" всегда используется Dativ. После неопределённого артикля \"einem\" прилагательное получает окончание \"-en\": \"bei einem guten Reisebüro\".",
+        "tr": "\"bei\" edatı her zaman Dativ ile kullanılır. Belirsiz artikel \"einem\" sonrasında sıfat \"-en\" eki alır: \"bei einem guten Reisebüro\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-14",
+      "text": "Die Region bietet ___ im Sommer als auch im Winter viele Wanderwege.",
+      "answers": ["sowohl", "zwar", "entweder", "aber"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "قبل \"⁨als auch⁩\" نستخدم دائمًا \"⁨sowohl⁩\". وتعني \"⁨sowohl … als auch⁩\" في كلا الفصلين معًا.",
+        "de": "Vor \"als auch\" steht immer \"sowohl\". \"sowohl … als auch\" verbindet hier beide Jahreszeiten.",
+        "en": "\"sowohl\" always goes before \"als auch\". Here, \"sowohl … als auch\" connects both seasons.",
+        "es": "Delante de \"als auch\" siempre va \"sowohl\". Aquí \"sowohl … als auch\" une ambas estaciones.",
+        "ru": "Перед \"als auch\" всегда стоит \"sowohl\". Здесь \"sowohl … als auch\" объединяет оба времени года.",
+        "tr": "\"als auch\" ifadesinden önce her zaman \"sowohl\" gelir. Burada \"sowohl … als auch\" her iki mevsimi bağlar."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-15",
+      "text": "___ des Streiks am Flughafen fallen heute viele Flüge aus.",
+      "answers": ["Mit", "Ohne", "Wegen", "Für"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تشير \"⁨des Streiks⁩\" إلى حالة ⁨Genitiv⁩، والجملة تعبّر عن السبب. فقط \"⁨Wegen⁩\" تأخذ ⁨Genitiv⁩ وتعطي المعنى الصحيح.",
+        "de": "\"des Streiks\" steht im Genitiv und nennt den Grund. Nur \"Wegen\" passt zur Bedeutung und steht mit dem Genitiv.",
+        "en": "\"des Streiks\" is in the genitive and gives the reason. Only \"Wegen\" fits the meaning and takes the genitive case.",
+        "es": "\"des Streiks\" está en genitivo e indica el motivo. Solo \"Wegen\" encaja con el significado y rige genitivo.",
+        "ru": "\"des Streiks\" стоит в Genitiv и указывает на причину. Только \"Wegen\" подходит по смыслу и требует Genitiv.",
+        "tr": "\"des Streiks\" Genitiv halindedir ve sebep bildirir. Sadece \"Wegen\" hem anlama uyar hem de Genitiv alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-16",
+      "text": "Im Winter träume ich oft von einer ___ Insel im Süden.",
+      "answers": ["sonnigen", "sonniger", "sonnige", "sonnigem"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "حرف الجر \"⁨von⁩\" يتطلب حالة الجر (⁨Dativ⁩). وبعد أداة التنكير \"⁨einer⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨von einer sonnigen Insel⁩\".",
+        "de": "Nach \"von\" steht der Dativ. Nach dem unbestimmten Artikel \"einer\" endet das Adjektiv im Dativ immer auf \"-en\": \"von einer sonnigen Insel\".",
+        "en": "The preposition \"von\" always takes the dative case. After the indefinite article \"einer\", the adjective always ends in \"-en\": \"von einer sonnigen Insel\".",
+        "es": "La preposición \"von\" siempre rige dativo. Después del artículo indeterminado \"einer\", el adjetivo siempre termina en \"-en\": \"von einer sonnigen Insel\".",
+        "ru": "После предлога \"von\" всегда стоит Dativ. После неопределённого артикля \"einer\" прилагательное получает окончание \"-en\": \"von einer sonnigen Insel\".",
+        "tr": "\"von\" edatı her zaman Dativ gerektirir. Belirsiz artikel \"einer\" sonrasında sıfat her zaman \"-en\" eki alır: \"von einer sonnigen Insel\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-17",
+      "text": "Im Urlaub gefällt mir beides: ___.",
+      "answers": [
+        "entweder Baden oder Wandern",
+        "zwar Baden, aber kein Wandern",
+        "sowohl Baden und auch Wandern",
+        "sowohl Baden als auch Wandern"
+      ],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "كلمة \"⁨beides⁩\" تعني الأمرين معًا. لذلك نستخدم \"⁨sowohl … als auch⁩\".",
+        "de": "Das Wort \"beides\" zeigt, dass zwei Dinge gemeint sind. Dafür benutzt man \"sowohl … als auch\".",
+        "en": "The word \"beides\" shows that both things are meant. For this, you use \"sowohl … als auch\".",
+        "es": "La palabra \"beides\" indica que se incluyen ambas cosas. Para eso se usa \"sowohl … als auch\".",
+        "ru": "Слово \"beides\" показывает, что имеются в виду оба занятия. Для этого используется \"sowohl … als auch\".",
+        "tr": "\"beides\" sözcüğü her iki etkinliğin de sevildiğini gösterir. Bunun için \"sowohl … als auch\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-18",
+      "text": "Im Hotel konnten wir wegen ___ nebenan kaum schlafen.",
+      "answers": ["eine Baustelle", "ein Baustelle", "einen Baustelle", "einer Baustelle"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨die Baustelle⁩\" مؤنثة، لذلك تصبح \"⁨eine Baustelle⁩\" في ⁨Genitiv⁩ \"⁨einer Baustelle⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"die Baustelle\" ist feminin, deshalb heißt es im Genitiv \"einer Baustelle\".",
+        "en": "\"wegen\" requires the genitive case. Since \"die Baustelle\" is feminine, it becomes \"einer Baustelle\" in the genitive.",
+        "es": "Después de \"wegen\" se usa el genitivo. Como \"die Baustelle\" es femenina, en genitivo es \"einer Baustelle\".",
+        "ru": "После \"wegen\" используется Genitiv. Слово \"die Baustelle\" женского рода, поэтому в Genitiv нужно \"einer Baustelle\".",
+        "tr": "\"wegen\" edatından sonra Genitiv kullanılır. \"die Baustelle\" dişil olduğu için Genitiv hali \"einer Baustelle\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-19",
+      "text": "Nach einem ___ Flug schlafe ich im Hotel sofort ein.",
+      "answers": ["langer", "langem", "langen", "lange"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "بعد \"⁨nach⁩\" نستخدم دائماً حالة الجر (⁨Dativ⁩). وبعد أداة التنكير \"⁨einem⁩\" تأخذ الصفة النهاية \"⁨-en⁩\": \"⁨nach einem langen Flug⁩\".",
+        "de": "Nach \"nach\" steht immer der Dativ. Nach dem unbestimmten Artikel \"einem\" bekommt das Adjektiv die Endung \"-en\": \"nach einem langen Flug\".",
+        "en": "\"nach\" always requires the dative case. After the indefinite article \"einem\", the adjective takes the ending \"-en\": \"nach einem langen Flug\".",
+        "es": "\"nach\" siempre rige dativo. Después del artículo indeterminado \"einem\", el adjetivo lleva la terminación \"-en\": \"nach einem langen Flug\".",
+        "ru": "После предлога \"nach\" всегда используется Dativ. После неопределённого артикля \"einem\" прилагательное получает окончание \"-en\": \"nach einem langen Flug\".",
+        "tr": "\"nach\" edatından sonra her zaman Dativ gelir. Belirsiz artikel \"einem\" sonrasında sıfat \"-en\" eki alır: \"nach einem langen Flug\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-20",
+      "text": "Ich bin nicht ganz zufrieden: Das Zimmer ist ___.",
+      "answers": [
+        "sowohl sauber als auch groß",
+        "zwar sauber, aber sehr klein",
+        "zwar sauber, oder sehr klein",
+        "entweder sauber oder klein"
+      ],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "عبارة \"⁨nicht ganz zufrieden⁩\" تدل على وجود ميزة وعيب معًا. لذلك تناسب \"⁨zwar …, aber⁩\" للتعبير عن التناقض.",
+        "de": "\"nicht ganz zufrieden\" zeigt einen Vorteil und einen Nachteil. Diesen Gegensatz drückt man mit \"zwar …, aber\" aus.",
+        "en": "\"nicht ganz zufrieden\" indicates one advantage and one disadvantage. You express this contrast with \"zwar …, aber\".",
+        "es": "\"nicht ganz zufrieden\" indica una ventaja y una desventaja. Este contraste se expresa con \"zwar …, aber\".",
+        "ru": "\"nicht ganz zufrieden\" указывает на плюс и минус. Это противопоставление выражают с помощью \"zwar …, aber\".",
+        "tr": "\"nicht ganz zufrieden\" bir artı ve bir eksi olduğunu gösterir. Bu karşıtlık \"zwar …, aber\" ile ifade edilir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-21",
+      "text": "Wegen des ___ auf der Autobahn nehmen wir heute die Bahn.",
+      "answers": ["Unfall", "Unfällen", "Unfälle", "Unfalls"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "بعد \"⁨wegen des⁩\" نستخدم حالة ⁨Genitiv⁩ للمفرد المذكر. الاسم \"⁨der Unfall⁩\" يأخذ النهاية \"⁨-s⁩\": \"⁨Unfalls⁩\".",
+        "de": "Nach \"wegen des\" steht der Genitiv Singular. Maskuline Nomen wie \"der Unfall\" bekommen am Ende ein \"-s\": \"Unfalls\".",
+        "en": "After \"wegen des\" you need the genitive singular. Masculine nouns like \"der Unfall\" take the ending \"-s\": \"Unfalls\".",
+        "es": "Después de \"wegen des\" se usa el genitivo singular. Los sustantivos masculinos como \"der Unfall\" añaden \"-s\": \"Unfalls\".",
+        "ru": "После \"wegen des\" нужен Genitiv единственного числа. Существительные мужского рода, как \"der Unfall\", получают окончание \"-s\": \"Unfalls\".",
+        "tr": "\"wegen des\" sonrasında tekil Genitiv gelir. \"der Unfall\" gibi eril isimler sonuna \"-s\" eki alır: \"Unfalls\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-22",
+      "text": "Bei ___ Regen bleiben die Gäste lieber im Hotel.",
+      "answers": ["starkem", "starker", "starken", "starke"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "بعد \"⁨bei⁩\" نستخدم حالة الجر (⁨Dativ⁩). كلمة \"⁨Regen⁩\" مذكرة (\"⁨der Regen⁩\") وبدون أداة تأخذ الصفة النهاية \"⁨-em⁩\": \"⁨bei starkem Regen⁩\".",
+        "de": "Nach \"bei\" steht der Dativ. \"Regen\" ist maskulin (\"der Regen\"); ohne Artikel bekommt das Adjektiv im Dativ die Endung \"-em\": \"bei starkem Regen\".",
+        "en": "\"bei\" takes the dative case. \"Regen\" is masculine (\"der Regen\"), so without an article the adjective takes the ending \"-em\": \"bei starkem Regen\".",
+        "es": "\"bei\" rige dativo. \"Regen\" es masculino (\"der Regen\"), por eso sin artículo el adjetivo lleva la terminación \"-em\": \"bei starkem Regen\".",
+        "ru": "После \"bei\" используется Dativ. Слово \"Regen\" мужского рода (\"der Regen\"), поэтому без артикля прилагательное получает окончание \"-em\": \"bei starkem Regen\".",
+        "tr": "\"bei\" edatı Dativ alır. \"Regen\" eril bir isimdir (\"der Regen\"); artikelsiz kullanımda sıfat \"-em\" eki alır: \"bei starkem Regen\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-23",
+      "text": "Entweder stornieren wir das Hotel, ___.",
+      "answers": [
+        "aber wir ändern das Datum",
+        "oder ändern wir das Datum",
+        "oder wir ändern das Datum",
+        "oder wir das Datum ändern"
+      ],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "بعد \"⁨Entweder⁩\" تأتي \"⁨oder⁩\". وتكون \"⁨oder⁩\" في المركز 0، لذلك يتبعها الفاعل \"⁨wir⁩\" ثم الفعل \"⁨ändern⁩\".",
+        "de": "Auf \"Entweder\" folgt \"oder\". \"oder\" steht auf Position 0, danach kommen das Subjekt \"wir\" und das Verb \"ändern\".",
+        "en": "\"oder\" follows \"Entweder\". \"oder\" is in position 0, followed by the subject \"wir\" and the verb \"ändern\".",
+        "es": "Después de \"Entweder\" viene \"oder\". \"oder\" ocupa la posición 0, seguida del sujeto \"wir\" y el verbo \"ändern\".",
+        "ru": "После \"Entweder\" идёт \"oder\". Союз \"oder\" занимает позицию 0, за ним следуют подлежащее \"wir\" и глагол \"ändern\".",
+        "tr": "\"Entweder\" bağlacından sonra \"oder\" gelir. \"oder\" 0. sıradadır, ardından özne \"wir\" ve fiil \"ändern\" gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-24",
+      "text": "Unser Reiseleiter hat die Wanderung wegen des ___ Sturms abgesagt.",
+      "answers": ["starke", "starken", "starker", "starkes"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "في حالة ⁨Genitiv⁩ بعد الأداة \"⁨des⁩\" تنتهي الصفة دائمًا بـ \"⁨-en⁩\": \"⁨des starken Sturms⁩\".",
+        "de": "Im Genitiv nach \"des\" hat das Adjektiv immer die Endung \"-en\": \"des starken Sturms\".",
+        "en": "In the genitive case after \"des\", the adjective always takes the ending \"-en\": \"des starken Sturms\".",
+        "es": "En genitivo después de \"des\", el adjetivo siempre lleva la terminación \"-en\": \"des starken Sturms\".",
+        "ru": "В Genitiv после артикля \"des\" прилагательное всегда имеет окончание \"-en\": \"des starken Sturms\".",
+        "tr": "Genitiv halinde \"des\" artikelinden sonra sıfat her zaman \"-en\" eki alır: \"des starken Sturms\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-25",
+      "text": "Der Flug aus Madrid landet heute mit ___ Verspätung.",
+      "answers": ["großer", "großen", "großem", "große"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "بعد \"⁨mit⁩\" نستخدم حالة الجر (⁨Dativ⁩). كلمة \"⁨Verspätung⁩\" مؤنثة (\"⁨die Verspätung⁩\") وبدون أداة تأخذ الصفة النهاية \"⁨-er⁩\": \"⁨mit großer Verspätung⁩\".",
+        "de": "Nach \"mit\" steht der Dativ. \"Verspätung\" ist feminin (\"die Verspätung\"); ohne Artikel endet das Adjektiv im Dativ auf \"-er\": \"mit großer Verspätung\".",
+        "en": "\"mit\" takes the dative case. \"Verspätung\" is feminine (\"die Verspätung\"), so without an article the adjective ends in \"-er\": \"mit großer Verspätung\".",
+        "es": "\"mit\" rige dativo. \"Verspätung\" es femenino (\"die Verspätung\"), así que sin artículo el adjetivo termina en \"-er\": \"mit großer Verspätung\".",
+        "ru": "После \"mit\" используется Dativ. Слово \"Verspätung\" женского рода (\"die Verspätung\"), поэтому без артикля прилагательное получает окончание \"-er\": \"mit großer Verspätung\".",
+        "tr": "\"mit\" edatı Dativ gerektirir. \"Verspätung\" dişil bir isimdir (\"die Verspätung\"); artikelsiz olduğunda sıfat \"-er\" eki alır: \"mit großer Verspätung\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-26",
+      "text": "Das Reisebüro organisiert alles: Es reserviert ___.",
+      "answers": [
+        "entweder Flüge oder Zimmer",
+        "sowohl Flüge und auch Zimmer",
+        "zwar Flüge, aber keine Zimmer",
+        "sowohl Flüge als auch Zimmer"
+      ],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "كلمة \"⁨alles⁩\" تعني أن الوكالة تحجز الاثنين معًا. لذلك نستخدم \"⁨sowohl … als auch⁩\".",
+        "de": "\"alles\" bedeutet, dass das Reisebüro beide Dinge bucht. Dafür braucht man \"sowohl … als auch\".",
+        "en": "\"alles\" means that the travel agency books both things. For that, you need \"sowohl … als auch\".",
+        "es": "\"alles\" significa que la agencia reserva ambas cosas. Para eso se necesita \"sowohl … als auch\".",
+        "ru": "Слово \"alles\" означает, что агентство бронирует и то, и другое. Для этого нужен союз \"sowohl … als auch\".",
+        "tr": "\"alles\" ifadesi ajansın her iki şeyi de rezerve ettiğini gösterir. Bunun için \"sowohl … als auch\" gerekir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-27",
+      "text": "Zahlt das Hotel dir wegen ___ Beschwerde das Geld zurück?",
+      "answers": ["deine", "deinen", "deines", "deiner"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨die Beschwerde⁩\" مؤنثة، لذلك تصبح أداة الملكية \"⁨deiner⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"die Beschwerde\" ist feminin, deshalb heißt der Possessivartikel \"deiner\".",
+        "en": "\"wegen\" requires the genitive case. Because \"die Beschwerde\" is feminine, the possessive article becomes \"deiner\".",
+        "es": "Después de \"wegen\" se usa el genitivo. Como \"die Beschwerde\" es femenina, el posesivo cambia a \"deiner\".",
+        "ru": "После \"wegen\" требуется Genitiv. Слово \"die Beschwerde\" женского рода, поэтому притяжательное местоимение — \"deiner\".",
+        "tr": "\"wegen\" edatı Genitiv ister. \"die Beschwerde\" dişil olduğu için iyelik artikeli \"deiner\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-28",
+      "text": "Wir suchen für den Urlaub eine Unterkunft in ___ Lage.",
+      "answers": ["ruhige", "ruhiger", "ruhigen", "ruhigem"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Adjektive im Dativ",
+      "explanation": {
+        "ar": "هنا يحدد حرف الجر \"⁨in⁩\" المكان (⁨Dativ⁩). كلمة \"⁨Lage⁩\" مؤنثة (\"⁨die Lage⁩\") وبدون أداة تأخذ الصفة النهاية \"⁨-er⁩\": \"⁨in ruhiger Lage⁩\".",
+        "de": "Auf die Frage \"Wo?\" steht nach \"in\" der Dativ. \"Lage\" ist feminin (\"die Lage\"); ohne Artikel hat das Adjektiv im Dativ die Endung \"-er\": \"in ruhiger Lage\".",
+        "en": "For a location (\"Wo?\"), \"in\" takes the dative case. \"Lage\" is feminine (\"die Lage\"), so without an article the adjective ends in \"-er\": \"in ruhiger Lage\".",
+        "es": "Para indicar un lugar (\"Wo?\"), \"in\" rige dativo. \"Lage\" es femenino (\"die Lage\"), por eso sin artículo el adjetivo termina en \"-er\": \"in ruhiger Lage\".",
+        "ru": "На вопрос «Где?» после \"in\" стоит Dativ. Слово \"Lage\" женского рода (\"die Lage\"), поэтому без артикля прилагательное получает окончание \"-er\": \"in ruhiger Lage\".",
+        "tr": "\"Nerede?\" sorusu için \"in\" Dativ alır. \"Lage\" dişil bir isimdir (\"die Lage\"); artikelsiz olduğunda sıfat \"-er\" eki alır: \"in ruhiger Lage\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-29",
+      "text": "___ bleiben wir am Strand, oder wir gehen ins Museum.",
+      "answers": ["Zwar", "Entweder", "Sowohl", "Aber"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Zweiteilige Konjunktionen",
+      "explanation": {
+        "ar": "مع \"⁨oder⁩\" نستخدم \"⁨Entweder⁩\". عندما تأتي \"⁨Entweder⁩\" في المركز الأول، يتبعها الفعل \"⁨bleiben⁩\" مباشرة.",
+        "de": "Zu \"oder\" gehört \"Entweder\". Steht \"Entweder\" auf Position 1, folgt das Verb \"bleiben\" direkt danach.",
+        "en": "\"Entweder\" belongs with \"oder\". When \"Entweder\" is in position 1, the verb \"bleiben\" comes right after it.",
+        "es": "\"Entweder\" va con \"oder\". Cuando \"Entweder\" está en posición 1, el verbo \"bleiben\" va justo después.",
+        "ru": "С \"oder\" сочетается \"Entweder\". Если \"Entweder\" стоит на 1-м месте, глагол \"bleiben\" следует сразу за ним.",
+        "tr": "\"oder\" ile \"Entweder\" birlikte kullanılır. \"Entweder\" 1. sırada olduğunda \"bleiben\" fiili hemen ardından gelir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "b1-01-30",
+      "text": "Wegen ___ guten Angebots fahren wir im August nach Spanien.",
+      "answers": ["diese", "diesen", "dieses", "dieser"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "wegen + Genitiv",
+      "explanation": {
+        "ar": "تأخذ \"⁨wegen⁩\" حالة ⁨Genitiv⁩. كلمة \"⁨das Angebot⁩\" محايدة، لذلك تكون أداة الإشارة \"⁨dieses⁩\".",
+        "de": "Nach \"wegen\" steht der Genitiv. \"das Angebot\" ist neutral, deshalb heißt der Artikel \"dieses\".",
+        "en": "\"wegen\" takes the genitive case. Since \"das Angebot\" is neuter, the demonstrative article becomes \"dieses\".",
+        "es": "Después de \"wegen\" se usa el genitivo. Como \"das Angebot\" es neutro, el demostrativo es \"dieses\".",
+        "ru": "После \"wegen\" используется Genitiv. Слово \"das Angebot\" среднего рода, поэтому указательное местоимение — \"dieses\".",
+        "tr": "\"wegen\" edatından sonra Genitiv gelir. \"das Angebot\" nötr olduğu için işaret artikeli \"dieses\" olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}
