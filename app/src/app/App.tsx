@@ -10,6 +10,7 @@ import { LessonHome, LessonRunRoute } from '../features/lessons/LessonPage';
 import { ProfilePage } from '../features/progress/ProfilePage';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
+import { SpeakAiHub } from '../features/sprechen-ai/SpeakAiPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { prefs, type Scale } from '../lib/prefs';
 import { ShareImport } from './ShareImport';
@@ -35,6 +36,7 @@ export function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/wheel" element={<WheelPage />} />
         <Route path="/sprechen" element={<SprechenHub />} />
+        <Route path="/sprechen-ai" element={<SpeakAiHub />} />
         <Route path="/sprechen/:part" element={<SprechenPage />} />
         <Route path="/flinki" element={<FlinkiPage />} />
         <Route path="/hoeren" element={<HoerenHub />} />

@@ -32,6 +32,13 @@ export function SprechenHub() {
           </Link>
         ))}
       </div>
+      <Link
+        to="/sprechen-ai"
+        className="press-soft mt-4 block rounded-[1.25rem] border-2 border-accent bg-accent-soft p-5"
+      >
+        <h2 className="text-2xl font-bold">🎙 {t('spa.title')}</h2>
+        <p className="text-muted">{t('spa.card')}</p>
+      </Link>
     </main>
   );
 }
