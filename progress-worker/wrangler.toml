@@ -1,0 +1,42 @@
+# Cloudflare Worker flinki-progress: group progress for the teacher (docs/spec/teacher-progress.md TPR).
+# Stores only aggregates (topic, %, day), never answers, texts, names, e-mail or IP (TPR, SEC-01).
+# Secret GROUP_CREATE_CODE (who may create groups, TPR-06.3) is uploaded from GitHub Actions.
+name = "flinki-progress"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# No Workers Logs: nick and request bodies must not end up in logs (TPR-06.6).
+[observability]
+enabled = false
+
+# No database_id: wrangler (>= 4.45) creates the database on the first deploy.
+[[d1_databases]]
+binding = "DB"
+database_name = "flinki-progress"
+
+# General per-IP limit, 30 requests/minute (TPR-06.1). The IP is not stored.
+[[unsafe.bindings]]
+name = "RATE"
+type = "ratelimit"
+namespace_id = "1002"
+simple = { limit = 30, period = 60 }
+
+# Stricter per-IP limit for anything that tries a code: 5/minute (TPR-06.1).
+[[unsafe.bindings]]
+name = "LOGIN_RATE"
+type = "ratelimit"
+namespace_id = "1003"
+simple = { limit = 5, period = 60 }
+
+# Daily clean-up of expired data (TPR-05).
+[triggers]
+crons = ["17 3 * * *"]
+
+[vars]
+ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"
+MAX_MEMBERS = "40"
+MAX_GROUPS = "20"
+STUDENT_TTL_DAYS = "90"
+GROUP_TTL_DAYS = "180"
+HARD_END = "2027-07-31"
