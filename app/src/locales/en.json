@@ -397,5 +397,10 @@
   "levels.lesson": "Lesson {n}",
   "update.available": "A new version is available",
   "update.reload": "Update",
-  "update.dismiss": "Close"
+  "update.dismiss": "Close",
+  "vocab.button": "Learn the words in Büffel",
+  "vocab.count": "{n} words for this lesson",
+  "vocab.download": "1. Download the word list (CSV)",
+  "vocab.open": "2. Open Büffel",
+  "vocab.howto": "In Büffel: choose Import and pick the file you downloaded."
 }

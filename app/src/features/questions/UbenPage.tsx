@@ -2,9 +2,17 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { type QuestionSet, questionSets } from '../../content/questions';
+import { fileNameFor, getVocab, toBuffelCsv } from '../../content/vocab';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
-import { DEFAULT_LEVEL, FALLBACK_LEVEL, getLevel, type LevelId, levels } from '../../levels';
+import {
+  DEFAULT_LEVEL,
+  FALLBACK_LEVEL,
+  getLevel,
+  type LevelId,
+  levels,
+  type Topic,
+} from '../../levels';
 import { prefs } from '../../lib/prefs';
 import { DataPanel } from './DataPanel';
 import { db } from './db';
@@ -26,6 +34,55 @@ function topicsFor(levelId: LevelId, sets: QuestionSet[]) {
   }));
   const rest = levelId === FALLBACK_LEVEL ? sets.filter((s) => !listed.has(s.id)) : [];
   return { rows, rest };
+}
+
+const BUFFEL_URL = 'https://buffel.pages.dev/';
+
+/** "Learn the words in Büffel": downloads the topic's word list as Büffel import CSV (IMP-01), then opens Büffel. */
+function VocabButton({ level, topic }: { level: LevelId; topic: Topic }) {
+  const { t } = useTranslation();
+  const words = getVocab(level, topic.id);
+  if (words.length === 0) return null;
+  const label = getLevel(level)?.label ?? level;
+  const section = `Flinki ${label} ${topic.lesson ? `L${topic.lesson}` : topic.title}`;
+  const download = () => {
+    const csv = toBuffelCsv(words, section, `Flinki ${label}`);
+    const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = fileNameFor(level, topic.id);
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  return (
+    <details
+      data-testid="vocab"
+      className="mt-2 rounded-card border-2 border-field-border bg-surface p-3"
+    >
+      <summary className="cursor-pointer font-bold text-accent">
+        🦬 {t('vocab.button')} · {t('vocab.count', { n: words.length })}
+      </summary>
+      <div className="mt-3 grid gap-2">
+        <button
+          type="button"
+          data-testid="vocab-download"
+          onClick={download}
+          className="press-soft rounded-full bg-accent px-4 py-2 text-start font-bold text-white"
+        >
+          {t('vocab.download')}
+        </button>
+        <a
+          href={BUFFEL_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="press-soft rounded-full border-2 border-accent px-4 py-2 font-bold text-accent"
+        >
+          {t('vocab.open')}
+        </a>
+        <p className="text-sm text-muted">{t('vocab.howto')}</p>
+      </div>
+    </details>
+  );
 }
 
 function SetLink({ s, attempts }: { s: QuestionSet; attempts: Attempt[] }) {
@@ -128,6 +185,7 @@ export function UbenHub() {
                 {t('home.soon')}
               </p>
             )}
+            <VocabButton level={levelId} topic={topic} />
           </section>
         ))}
         {rest.length > 0 && (

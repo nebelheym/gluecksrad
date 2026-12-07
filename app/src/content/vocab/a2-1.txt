@@ -1,0 +1,108 @@
+# l1
+das Internet | - | интернет | internet
+die E-Mail | E-Mails | электронное письмо | e-mail
+das Handy | Handys | мобильный телефон | mobile phone
+der Computer | Computer | компьютер | computer
+die Nachricht | Nachrichten | сообщение, новость | message, news
+die Webseite | Webseiten | веб-сайт | website
+das Passwort | Passwörter | пароль | password
+suchen | | искать | to search
+finden | | находить | to find
+schicken | | отправлять | to send
+telefonieren | | говорить по телефону | to phone
+chatten | | общаться в чате | to chat
+herunterladen | | скачивать | to download
+die Information | Informationen | информация | information
+erreichbar | | доступный (по связи) | reachable
+das Netz | Netze | сеть | network
+die Zeitung | Zeitungen | газета | newspaper
+# l2
+die Fahrt | Fahrten | поездка | journey
+die Verbindung | Verbindungen | рейс, соединение | connection
+die Verspätung | Verspätungen | опоздание | delay
+der Fahrgast | Fahrgäste | пассажир | passenger
+der Fahrkartenautomat | Fahrkartenautomaten | автомат для билетов | ticket machine
+die Monatskarte | Monatskarten | месячный проездной | monthly pass
+einsteigen | | садиться | to get on
+aussteigen | | выходить | to get off
+umsteigen | | пересаживаться | to change
+entwerten | | компостировать | to validate
+schnell | | быстрый | fast
+langsam | | медленный | slow
+pünktlich | | вовремя | punctual
+direkt | | прямой | direct
+der Bahnsteig | Bahnsteige | платформа | platform
+das Ticket | Tickets | билет | ticket
+die Richtung | Richtungen | направление | direction
+# l3
+die Miete | Mieten | арендная плата | rent
+die Nebenkosten | pl | коммунальные платежи | extra costs
+die Kaution | Kautionen | залог | deposit
+der Vermieter | Vermieter | арендодатель | landlord
+der Mieter | Mieter | съёмщик | tenant
+der Mietvertrag | Mietverträge | договор аренды | rental contract
+der Umzug | Umzüge | переезд | move
+einrichten | | обставлять | to furnish
+aufstellen | | ставить | to set up
+hängen | | вешать | to hang
+legen | | класть | to lay
+stellen | | ставить | to put (upright)
+der Flur | Flure | коридор | hall
+der Keller | Keller | подвал | cellar
+der Aufzug | Aufzüge | лифт | lift
+möbliert | | с мебелью | furnished
+zuerst | | сначала | first
+danach | | после этого | afterwards
+# l4
+das Amt | Ämter | учреждение, ведомство | office, authority
+das Formular | Formulare | бланк | form
+der Antrag | Anträge | заявление | application
+die Anmeldung | Anmeldungen | регистрация | registration
+der Ausweis | Ausweise | удостоверение | ID
+die Aufenthaltserlaubnis | Aufenthaltserlaubnisse | вид на жительство | residence permit
+die Unterschrift | Unterschriften | подпись | signature
+das Datum | Daten | дата | date
+der Termin | Termine | назначенное время | appointment
+die Gebühr | Gebühren | сбор | fee
+ausfüllen | | заполнять | to fill in
+unterschreiben | | подписывать | to sign
+abgeben | | сдавать | to hand in
+beantragen | | подавать заявление | to apply for
+anmelden | | регистрировать | to register
+das Wartezimmer | Wartezimmer | комната ожидания | waiting room
+zuständig | | компетентный, ответственный | responsible
+# l5
+die Ausbildung | Ausbildungen | профессиональное обучение | vocational training
+die Weiterbildung | Weiterbildungen | повышение квалификации | further training
+die Schule | Schulen | школа | school
+das Studium | Studien | учёба в вузе | studies
+das Zeugnis | Zeugnisse | аттестат, свидетельство | certificate
+der Abschluss | Abschlüsse | диплом, окончание | qualification
+das Praktikum | Praktika | практика, стажировка | internship
+die Prüfung | Prüfungen | экзамен | exam
+bestehen | | сдать (экзамен) | to pass
+durchfallen | | провалиться | to fail
+lernen | | учиться | to learn
+studieren | | изучать, учиться в вузе | to study
+teilnehmen | | участвовать | to take part
+der Anfänger | Anfänger | начинающий | beginner
+die Fortbildung | Fortbildungen | курсы повышения квалификации | training
+anerkennen | | признавать | to recognise
+# l6
+die Bewerbung | Bewerbungen | заявка на работу | application
+der Lebenslauf | Lebensläufe | резюме | CV
+das Anschreiben | Anschreiben | сопроводительное письмо | cover letter
+das Vorstellungsgespräch | Vorstellungsgespräche | собеседование | job interview
+die Stelle | Stellen | вакансия | job
+die Stellenanzeige | Stellenanzeigen | объявление о вакансии | job advert
+der Arbeitgeber | Arbeitgeber | работодатель | employer
+der Arbeitnehmer | Arbeitnehmer | работник | employee
+die Arbeitserfahrung | Arbeitserfahrungen | опыт работы | work experience
+die Kenntnisse | pl | знания, навыки | skills
+sich bewerben | | подавать заявку на работу | to apply
+sich vorstellen | | представляться | to introduce oneself
+sich interessieren | | интересоваться | to be interested
+sich vorbereiten | | готовиться | to prepare
+arbeitslos | | безработный | unemployed
+das Gehalt | Gehälter | оклад | salary
+der Vertrag | Verträge | договор | contract
