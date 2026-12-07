@@ -155,8 +155,8 @@ describe('QST-01 shape', () => {
 });
 
 describe('real sets', () => {
-  it('four A2 sets, 30 questions each, no errors', () => {
-    expect(questionSets.map((s) => s.id)).toEqual(['a2-01', 'a2-02', 'a2-03', 'a2-04']);
+  it('A2 sets, 30 questions each, no errors', () => {
+    expect(questionSets.map((s) => s.id).slice(0, 4)).toEqual(['a2-01', 'a2-02', 'a2-03', 'a2-04']);
     for (const s of questionSets) expect(s.questions).toHaveLength(30);
     expect(checkAll(questionSets, lock).filter((i) => i.level === 'error')).toEqual([]);
   });

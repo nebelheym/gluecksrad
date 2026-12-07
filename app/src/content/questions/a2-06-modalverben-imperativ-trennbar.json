@@ -1,0 +1,568 @@
+{
+  "id": "a2-06",
+  "number": 6,
+  "level": "A2",
+  "version": 1,
+  "title": "Modalverben, Imperativ, trennbare Verben",
+  "description": "Modalverben im Präsens, Imperativ (du, ihr, Sie) und trennbare Verben. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "a2-06-01",
+      "text": "Mein Kollege ___ sehr gut Deutsch sprechen.",
+      "answers": ["können", "kann", "kannst", "könnt"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "مع الضمير \"⁨er/sie/es⁩\" (\"⁨Mein Kollege⁩\") يصبح الفعل \"⁨können⁩\" في المضارع \"⁨kann⁩\". الأفعال الناقصة لا تأخذ النهاية \"⁨-t⁩\" مع الغائب المفرد.",
+        "de": "Bei „er/sie/es“ („Mein Kollege“) heißt „können“ im Präsens „kann“. Modalverben haben in der 3. Person Singular kein „-t“.",
+        "en": "With \"er/sie/es\" (\"Mein Kollege\"), \"können\" changes to \"kann\" in the present tense. Modal verbs take no \"-t\" ending in the 3rd person singular.",
+        "es": "Con \"er/sie/es\" (\"Mein Kollege\"), \"können\" cambia a \"kann\" en presente. Los verbos modales no llevan \"-t\" en la 3.ª persona del singular.",
+        "ru": "С подлежащим «er/sie/es» («Mein Kollege») глагол «können» в настоящем времени имеет форму «kann». У модальных глаголов в 3-м лице единственного числа нет окончания «-t».",
+        "tr": "\"er/sie/es\" (\"Mein Kollege\") öznesiyle \"können\" fiili şimdiki zamanda \"kann\" olur. Modal fiiller 3. tekil şahısta \"-t\" eki almaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-02",
+      "text": "Paul, ___ bitte deine Tabletten nach dem Essen!",
+      "answers": ["nimm", "nimmst", "nehme", "nehmt"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "هذه صيغة الأمر مع الضمير \"⁨du⁩\" (لوجود \"⁨Paul⁩\" و\"⁨deine⁩\"). في الفعل \"⁨nehmen⁩\" يتغير الحرف الصوتي إلى \"⁨i⁩\"، فتصبح الصيغة \"⁨nimm⁩\".",
+        "de": "Das ist der Imperativ für \"du\" (\"Paul\", \"deine\"). Bei \"nehmen\" wechselt der Vokal von \"e\" zu \"i\": \"nimm\".",
+        "en": "This is the imperative for \"du\" (\"Paul\", \"deine\"). The verb \"nehmen\" changes its vowel from \"e\" to \"i\": \"nimm\".",
+        "es": "Es el imperativo para \"du\" (\"Paul\", \"deine\"). En el verbo \"nehmen\" cambia la vocal de \"e\" a \"i\": \"nimm\".",
+        "ru": "Это повелительное наклонение для \"du\" (\"Paul\", \"deine\"). У глагола \"nehmen\" гласная \"e\" меняется на \"i\": \"nimm\".",
+        "tr": "Bu \"du\" için emir kipidir (\"Paul\", \"deine\"). \"nehmen\" fiilinde ünlü harf \"e\"den \"i\"ye dönüşür: \"nimm\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-03",
+      "text": "Meine Arbeit ___ jeden Morgen um acht Uhr an.",
+      "answers": ["anfängt", "fängt", "fangen", "anfangen"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "الفعل \"⁨anfangen⁩\" فعل منفصل. البادئة \"⁨an⁩\" تأتي في نهاية الجملة، والفعل المصرف \"⁨fängt⁩\" يأتي في المركز الثاني.",
+        "de": "\"anfangen\" ist ein trennbares Verb. Die Vorsilbe \"an\" steht am Satzende und \"fängt\" steht auf Position 2.",
+        "en": "\"anfangen\" is a separable verb. The prefix \"an\" goes to the end of the sentence, and the conjugated verb \"fängt\" is in position 2.",
+        "es": "\"anfangen\" es un verbo separable. El prefijo \"an\" va al final de la oración y \"fängt\" va en la posición 2.",
+        "ru": "\"anfangen\" — отделяемый глагол. Приставка \"an\" стоит в конце предложения, а спрягаемый глагол \"fängt\" — на 2-м месте.",
+        "tr": "\"anfangen\" ayrılabilen bir fiildir. \"an\" öneki cümle sonuna gider, çekimli fiil \"fängt\" ise 2. sırada yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-04",
+      "text": "Wann ___ du das Formular beim Amt abgeben?",
+      "answers": ["muss", "müsst", "musst", "müssen"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "مع \"⁨du⁩\" يصبح الفعل \"⁨müssen⁩\" في المضارع \"⁨musst⁩\" بدون أوملاوت. أما \"⁨müsst⁩\" فتُستخدم فقط مع \"⁨ihr⁩\".",
+        "de": "Bei „du“ heißt „müssen“ im Präsens „musst“ ohne Umlaut. „müsst“ benutzt man nur bei „ihr“.",
+        "en": "With \"du\", \"müssen\" becomes \"musst\" without an umlaut in the present tense. \"müsst\" is only used with \"ihr\".",
+        "es": "Con \"du\", \"müssen\" se conjuga \"musst\" sin diéresis en presente. \"müsst\" solo se usa con \"ihr\".",
+        "ru": "С «du» глагол «müssen» в настоящем времени имеет форму «musst» без умлаута. Форма «müsst» используется только с «ihr».",
+        "tr": "\"du\" öznesiyle \"müssen\" fiili şimdiki zamanda umlautsız olarak \"musst\" olur. \"müsst\" yalnızca \"ihr\" ile kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-05",
+      "text": "Sara, ___ deinem Bruder bitte den Einkaufszettel!",
+      "answers": ["gib", "gebe", "gibst", "gebt"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "مع الضمير \"⁨du⁩\" (\"⁨Sara⁩\" و\"⁨deinem⁩\") يتغير الحرف الصوتي في الفعل \"⁨geben⁩\" من \"⁨e⁩\" إلى \"⁨i⁩\". لذلك صيغة الأمر الصحيحة هي \"⁨gib⁩\".",
+        "de": "Für \"du\" (\"Sara\", \"deinem\") ändert sich bei \"geben\" der Vokal von \"e\" zu \"i\". Deshalb heißt der Imperativ \"gib\".",
+        "en": "For \"du\" (\"Sara\", \"deinem\"), the verb \"geben\" changes its vowel from \"e\" to \"i\". Therefore, the imperative is \"gib\".",
+        "es": "Para \"du\" (\"Sara\", \"deinem\"), el verbo \"geben\" cambia la vocal de \"e\" a \"i\". Por eso el imperativo es \"gib\".",
+        "ru": "Для \"du\" (\"Sara\", \"deinem\") у глагола \"geben\" гласная \"e\" меняется на \"i\". Поэтому правильная форма — \"gib\".",
+        "tr": "\"du\" için (\"Sara\", \"deinem\") \"geben\" fiilinde \"e\" harfi \"i\" olur. Bu yüzden emir kipi \"gib\" şeklindedir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-06",
+      "text": "Frau Demir sitzt im Bürgeramt und ___.",
+      "answers": [
+        "ausfüllt das Formular",
+        "füllt das Formular aus",
+        "füllt aus das Formular",
+        "das Formular ausfüllt"
+      ],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "الفعل \"⁨ausfüllen⁩\" فعل منفصل. في الجملة الرئيسية يأتي \"⁨füllt⁩\" بعد \"⁨und⁩\"، وتأتي البادئة \"⁨aus⁩\" في نهاية الجملة.",
+        "de": "\"ausfüllen\" ist ein trennbares Verb. Im Hauptsatz steht \"füllt\" vorn und die Vorsilbe \"aus\" steht ganz am Satzende.",
+        "en": "\"ausfüllen\" is a separable verb. In a main clause, \"füllt\" stays near the front and the prefix \"aus\" goes to the very end.",
+        "es": "\"ausfüllen\" es un verbo separable. En la oración principal, \"füllt\" va delante y el prefijo \"aus\" va al final de la oración.",
+        "ru": "\"ausfüllen\" — отделяемый глагол. В главном предложении \"füllt\" стоит в начале части предложения, а приставка \"aus\" — в самом конце.",
+        "tr": "\"ausfüllen\" ayrılabilen bir fiildir. Ana cümlede \"füllt\" önde durur, \"aus\" öneki ise cümlenin en sonuna gider."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-07",
+      "text": "Im Krankenhaus ist Rauchen verboten. Man ___ dort nicht rauchen.",
+      "answers": ["muss", "darf", "mag", "will"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "للتعبير عن المنع نستخدم \"⁨nicht dürfen⁩\" (\"⁨man darf⁩\"). أما \"⁨nicht müssen⁩\" فتعني فقط أن الأمر ليس واجباً.",
+        "de": "Für ein Verbot benutzt man „nicht dürfen“ („man darf“). „nicht müssen“ bedeutet nur, dass etwas keine Pflicht ist.",
+        "en": "Use \"nicht dürfen\" (\"man darf\") to express a prohibition. \"nicht müssen\" only means that something is not necessary.",
+        "es": "Para expresar una prohibición se usa \"nicht dürfen\" (\"man darf\"). \"nicht müssen\" solo indica que algo no es obligatorio.",
+        "ru": "Для запрета используется «nicht dürfen» («man darf»). «nicht müssen» означает лишь отсутствие обязанности.",
+        "tr": "Yasak bildirmek için \"nicht dürfen\" (\"man darf\") kullanılır. \"nicht müssen\" sadece zorunluluk olmadığını gösterir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-08",
+      "text": "___ bitte deinen Brief vom Amt sehr genau!",
+      "answers": ["Lese", "Lies", "Lest", "Liest"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "كلمة \"⁨deinen⁩\" تدل على الضمير \"⁨du⁩\". في الفعل \"⁨lesen⁩\" يتغير الحرف الصوتي من \"⁨e⁩\" إلى \"⁨ie⁩\"، فتصبح صيغة الأمر \"⁨Lies⁩\".",
+        "de": "Das Wort \"deinen\" zeigt die Form \"du\". Bei \"lesen\" wechselt der Vokal von \"e\" zu \"ie\", also heißt der Imperativ \"Lies\".",
+        "en": "The word \"deinen\" shows the \"du\" form. With \"lesen\", the vowel changes from \"e\" to \"ie\", so the imperative is \"Lies\".",
+        "es": "La palabra \"deinen\" indica la forma \"du\". En \"lesen\" la vocal cambia de \"e\" a \"ie\", así que el imperativo es \"Lies\".",
+        "ru": "Слово \"deinen\" указывает на форму \"du\". У глагола \"lesen\" гласная \"e\" меняется на \"ie\", поэтому правильно \"Lies\".",
+        "tr": "\"deinen\" kelimesi \"du\" formunu gösterir. \"lesen\" fiilinde \"e\" harfi \"ie\" olur, bu yüzden emir kipi \"Lies\"tir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-09",
+      "text": "Am Freitag kauft mein Vater für die ganze Woche ___.",
+      "answers": ["kauft ein", "einkauft", "ein", "einkaufen"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "الفعل \"⁨einkaufen⁩\" منفصل، والفعل المصرف \"⁨kauft⁩\" موجود بالفعل في المركز الثاني. لذلك نضع البادئة \"⁨ein⁩\" فقط في نهاية الجملة.",
+        "de": "\"einkaufen\" ist trennbar und \"kauft\" steht schon auf Position 2. Am Satzende fehlt nur die Vorsilbe \"ein\".",
+        "en": "\"einkaufen\" is separable and \"kauft\" is already in position 2. Only the prefix \"ein\" is needed at the end of the sentence.",
+        "es": "\"einkaufen\" es separable y \"kauft\" ya está en la posición 2. Al final de la oración solo falta el prefijo \"ein\".",
+        "ru": "\"einkaufen\" — отделяемый глагол, и \"kauft\" уже стоит на 2-м месте. В конце предложения нужна только приставка \"ein\".",
+        "tr": "\"einkaufen\" ayrılabilen bir fiildir ve \"kauft\" zaten 2. sıradadır. Cümle sonunda sadece \"ein\" öneki eksiktir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-10",
+      "text": "Ich ___ bald eine größere Wohnung in der Stadt mieten.",
+      "answers": ["wollt", "willst", "wollen", "will"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "مع \"⁨ich⁩\" يتغير الحرف الصوتي في \"⁨wollen⁩\" إلى \"⁨i⁩\" ولا تضاف نهاية في المضارع: \"⁨ich will⁩\".",
+        "de": "Bei „ich“ ändert sich der Vokal von „wollen“ zu „i“ und es gibt keine Endung: „ich will“.",
+        "en": "With \"ich\", the vowel in \"wollen\" changes to \"i\" and there is no \"-e\" ending: \"ich will\".",
+        "es": "Con \"ich\", la vocal de \"wollen\" cambia a \"i\" y no lleva terminación: \"ich will\".",
+        "ru": "С «ich» гласная в «wollen» меняется на «i», и окончание отсутствует: «ich will».",
+        "tr": "\"ich\" öznesiyle \"wollen\" fiilindeki ünlü \"i\" olur ve sonuna ek gelmez: \"ich will\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-11",
+      "text": "___ bitte nicht traurig! Deine Oma kommt morgen wieder.",
+      "answers": ["Bist", "Seid", "Seien", "Sei"],
+      "correct": 4,
+      "timeLimit": 30,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "كلمة \"⁨Deine⁩\" تدل على الضمير \"⁨du⁩\". للفعل \"⁨sein⁩\" صيغة أمر خاصة مع \"⁨du⁩\" وهي \"⁨Sei⁩\".",
+        "de": "Das Wort \"Deine\" zeigt die Form \"du\". Das Verb \"sein\" hat im Imperativ für \"du\" die besondere Form \"Sei\".",
+        "en": "The word \"Deine\" shows the \"du\" form. The verb \"sein\" has the special imperative form \"Sei\" for \"du\".",
+        "es": "La palabra \"Deine\" indica la forma \"du\". El verbo \"sein\" tiene una forma especial en imperativo para \"du\": \"Sei\".",
+        "ru": "Слово \"Deine\" указывает на форму \"du\". У глагола \"sein\" в повелительном наклонении для \"du\" особая форма — \"Sei\".",
+        "tr": "\"Deine\" kelimesi \"du\" formunu gösterir. \"sein\" fiilinin \"du\" için özel emir kipi \"Sei\"dir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-12",
+      "text": "___ du heute noch beim Arzt an?",
+      "answers": ["Anrufst", "Rufen", "Anrufen", "Rufst"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "في سؤال نعم/لا مع الفعل المنفصل \"⁨anrufen⁩\" يأتي الفعل المصرف \"⁨Rufst⁩\" في المركز الأول، بينما تبقى البادئة \"⁨an⁩\" في نهاية السؤال.",
+        "de": "In einer Ja/Nein-Frage steht das Verb \"Rufst\" auf Position 1. Die Vorsilbe \"an\" von \"anrufen\" steht schon am Satzende.",
+        "en": "In a yes/no question, the conjugated verb \"Rufst\" goes in position 1. The prefix \"an\" of \"anrufen\" is already at the end.",
+        "es": "En una pregunta de sí o no, el verbo \"Rufst\" va en la posición 1. El prefijo \"an\" de \"anrufen\" ya está al final.",
+        "ru": "В вопросе без вопросительного слова глагол \"Rufst\" стоит на 1-м месте. Приставка \"an\" от глагола \"anrufen\" уже стоит в конце.",
+        "tr": "Evet/Hayır sorusunda çekimli fiil \"Rufst\" 1. sırada yer alır. \"anrufen\" fiilinin \"an\" öneki zaten cümle sonundadır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-13",
+      "text": "Meine Tochter ___ ein Eis mit Schokolade kaufen.",
+      "answers": ["möchte", "möchtet", "möchtest", "möchten"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "مع \"⁨er/sie/es⁩\" (\"⁨Meine Tochter⁩\") تكون الصيغة \"⁨möchte⁩\" بدون \"⁨-t⁩\" في النهاية. أما \"⁨möchtet⁩\" فتُستخدم فقط مع \"⁨ihr⁩\".",
+        "de": "Bei „er/sie/es“ („Meine Tochter“) heißt es „möchte“ ohne „-t“ am Ende. „möchtet“ benutzt man nur bei „ihr“.",
+        "en": "With \"er/sie/es\" (\"Meine Tochter\"), the form is \"möchte\" without a \"-t\" ending. \"möchtet\" is only used with \"ihr\".",
+        "es": "Con \"er/sie/es\" (\"Meine Tochter\"), la forma es \"möchte\" sin \"-t\" al final. \"möchtet\" solo se usa con \"ihr\".",
+        "ru": "С «er/sie/es» («Meine Tochter») используется форма «möchte» без «-t» на конце. «möchtet» употребляется только с «ihr».",
+        "tr": "\"er/sie/es\" (\"Meine Tochter\") ile sonuna \"-t\" gelmeden \"möchte\" kullanılır. \"möchtet\" sadece \"ihr\" ile kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-14",
+      "text": "Jonas, ___ am Samstag bitte dein Zimmer auf!",
+      "answers": ["räumst", "aufräum", "räum", "räumt"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "الفعل \"⁨aufräumen⁩\" فعل منفصل، والبادئة \"⁨auf⁩\" موجودة في نهاية الجملة. في صيغة الأمر مع \"⁨du⁩\" نستخدم \"⁨räum⁩\" فقط بدون \"⁨-st⁩\".",
+        "de": "\"aufräumen\" ist ein trennbares Verb, deshalb steht \"auf\" am Satzende. Im Imperativ für \"du\" benutzt man nur \"räum\" ohne \"-st\".",
+        "en": "\"aufräumen\" is a separable verb, so \"auf\" goes at the end of the sentence. In the \"du\" imperative, you use \"räum\" without \"-st\".",
+        "es": "\"aufräumen\" es un verbo separable, por eso \"auf\" va al final de la frase. En el imperativo de \"du\" se usa \"räum\" sin \"-st\".",
+        "ru": "\"aufräumen\" — отделяемый глагол, поэтому приставка \"auf\" стоит в конце предложения. В императиве для \"du\" используется форма \"räum\" без \"-st\".",
+        "tr": "\"aufräumen\" ayrılabilen bir fiildir, bu yüzden \"auf\" cümle sonundadır. \"du\" emir kipinde \"-st\" olmadan sadece \"räum\" kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-15",
+      "text": "Jeden Nachmittag ___ meine Tochter von der Schule ab.",
+      "answers": ["hole ich", "abhole ich", "ich hole", "ich abhole"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "بعد \"⁨Jeden Nachmittag⁩\" يأتي الفعل المصرف \"⁨hole⁩\" في المركز الثاني ثم الفاعل \"⁨ich⁩\". البادئة \"⁨ab⁩\" من \"⁨abholen⁩\" موجودة في النهاية.",
+        "de": "Nach \"Jeden Nachmittag\" steht das Verb \"hole\" auf Position 2 und dann das Subjekt \"ich\". Die Vorsilbe \"ab\" steht am Ende.",
+        "en": "After \"Jeden Nachmittag\", the verb \"hole\" must be in position 2 followed by \"ich\". The prefix \"ab\" of \"abholen\" is at the end.",
+        "es": "Después de \"Jeden Nachmittag\", el verbo \"hole\" va en la posición 2 seguido de \"ich\". El prefijo \"ab\" ya está al final.",
+        "ru": "После \"Jeden Nachmittag\" на 2-м месте стоит глагол \"hole\", а затем подлежащее \"ich\". Приставка \"ab\" от \"abholen\" стоит в конце.",
+        "tr": "\"Jeden Nachmittag\" ifadesinden sonra 2. sırada fiil \"hole\", ardından özne \"ich\" gelir. \"ab\" öneki ise cümle sonundadır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-16",
+      "text": "Kinder, ihr ___ nach den Hausaufgaben draußen spielen.",
+      "answers": ["darft", "darfst", "dürft", "dürfen"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "في صيغة الجمع يبقى الحرف الصوتي في \"⁨dürfen⁩\" كما هو (\"⁨ü⁩\"): \"⁨ihr dürft⁩\". التحول إلى \"⁨a⁩\" يحدث في المفرد فقط.",
+        "de": "Im Plural bleibt der Vokal von „dürfen“ gleich („ü“): „ihr dürft“. Der Wechsel zu „a“ passiert nur im Singular.",
+        "en": "In the plural, \"dürfen\" keeps its vowel (\"ü\"): \"ihr dürft\". The change to \"a\" only happens in the singular.",
+        "es": "En plural, \"dürfen\" mantiene su vocal (\"ü\"): \"ihr dürft\". El cambio a \"a\" solo ocurre en singular.",
+        "ru": "Во множественном числе гласная в «dürfen» сохраняется («ü»): «ihr dürft». Чередование на «a» происходит только в единственном числе.",
+        "tr": "Çoğul çekimde \"dürfen\" fiilinin ünlüsü (\"ü\") değişmez: \"ihr dürft\". \"a\" ünlüsüne geçiş sadece tekil şahıslarda olur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-17",
+      "text": "Kinder, ___ bitte leise! Eure Nachbarn schlafen schon.",
+      "answers": ["sind", "seid", "sei", "seien"],
+      "correct": 2,
+      "timeLimit": 30,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "كلمتا \"⁨Kinder⁩\" و\"⁨Eure⁩\" تدلان على الضمير \"⁨ihr⁩\". صيغة الأمر للفعل \"⁨sein⁩\" مع \"⁨ihr⁩\" هي \"⁨seid⁩\".",
+        "de": "\"Kinder\" und \"Eure\" zeigen die Form \"ihr\". Der Imperativ von \"sein\" für \"ihr\" heißt \"seid\".",
+        "en": "\"Kinder\" and \"Eure\" show the \"ihr\" form. The imperative of \"sein\" for \"ihr\" is \"seid\".",
+        "es": "\"Kinder\" y \"Eure\" indican la forma \"ihr\". El imperativo de \"sein\" para \"ihr\" es \"seid\".",
+        "ru": "\"Kinder\" и \"Eure\" указывают на форму \"ihr\". Повелительное наклонение глагола \"sein\" для \"ihr\" — \"seid\".",
+        "tr": "\"Kinder\" ve \"Eure\" kelimeleri \"ihr\" formunu gösterir. \"sein\" fiilinin \"ihr\" için emir kipi \"seid\"dir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-18",
+      "text": "Vor dem Besuch müssen wir noch das Wohnzimmer ___.",
+      "answers": ["räumen auf", "auf räumen", "aufräumt", "aufräumen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "بعد الفعل الناقص \"⁨müssen⁩\" لا ينفصل الفعل \"⁨aufräumen⁩\". بل يأتي في صيغة المصدر متصلاً في نهاية الجملة.",
+        "de": "Nach dem Modalverb \"müssen\" trennt man das Verb nicht. \"aufräumen\" steht zusammen im Infinitiv am Satzende.",
+        "en": "After the modal verb \"müssen\", you do not separate the verb. \"aufräumen\" stays together in the infinitive at the end.",
+        "es": "Después del verbo modal \"müssen\", el verbo no se separa. \"aufräumen\" va junto en infinitivo al final de la oración.",
+        "ru": "После модального глагола \"müssen\" глагол не отделяется. \"aufräumen\" стоит слитно в инфинитиве в конце предложения.",
+        "tr": "\"müssen\" modal fiilinden sonra fiil ayrılmaz. \"aufräumen\" cümle sonunda bitişik ve mastar hâlinde bulunur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-19",
+      "text": "Beim Bürgeramt müssen wir unseren Pass ___.",
+      "answers": ["zeigen", "zeigt", "zu zeigen", "gezeigt"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "بعد الفعل الناقص (\"⁨müssen⁩\") يأتي الفعل الثاني في نهاية الجملة بصيغة المصدر بدون \"⁨zu⁩\": \"⁨zeigen⁩\".",
+        "de": "Nach einem Modalverb („müssen“) steht das zweite Verb am Satzende im Infinitiv ohne „zu“: „zeigen“.",
+        "en": "After a modal verb (\"müssen\"), the second verb goes at the end of the sentence in the infinitive without \"zu\": \"zeigen\".",
+        "es": "Después de un verbo modal (\"müssen\"), el segundo verbo va al final de la oración en infinitivo sin \"zu\": \"zeigen\".",
+        "ru": "После модального глагола («müssen») второй глагол стоит в конце предложения в инфинитиве без «zu»: «zeigen».",
+        "tr": "Bir modal fiilden (\"müssen\") sonra ikinci fiil cümle sonunda \"zu\" olmadan mastar hâlinde bulunur: \"zeigen\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-20",
+      "text": "Der Zug fährt gleich ab. Kinder, ___!",
+      "answers": ["steigen ein", "einsteigt", "steig ein", "steigt ein"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "كلمة \"⁨Kinder⁩\" تدل على \"⁨ihr⁩\"، والفعل \"⁨einsteigen⁩\" منفصل. لذلك نضع \"⁨steigt⁩\" أولاً ثم البادئة \"⁨ein⁩\" في النهاية: \"⁨steigt ein⁩\".",
+        "de": "\"Kinder\" zeigt die Form \"ihr\", und \"einsteigen\" ist trennbar. Deshalb steht \"steigt\" vorn und \"ein\" am Ende: \"steigt ein\".",
+        "en": "\"Kinder\" shows the \"ihr\" form, and \"einsteigen\" is separable. Therefore, \"steigt\" comes first and \"ein\" goes at the end: \"steigt ein\".",
+        "es": "\"Kinder\" indica la forma \"ihr\" y \"einsteigen\" es separable. Por eso \"steigt\" va primero y \"ein\" al final: \"steigt ein\".",
+        "ru": "\"Kinder\" указывает на форму \"ihr\", а глагол \"einsteigen\" отделяемый. Поэтому \"steigt\" стоит сначала, а \"ein\" в конце: \"steigt ein\".",
+        "tr": "\"Kinder\" kelimesi \"ihr\" formunu gösterir ve \"einsteigen\" ayrılabilen bir fiildir. Bu yüzden \"steigt\" başa, \"ein\" sona gelir: \"steigt ein\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-21",
+      "text": "Darf ich am Samstag meinen Freund zum Essen ___?",
+      "answers": ["bringe mit", "mitbringen", "bringen mit", "mitbringe"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "بسبب وجود الفعل الناقص \"⁨Darf⁩\" لا ينفصل الفعل \"⁨mitbringen⁩\"، ويبقى بصيغة المصدر في نهاية السؤال.",
+        "de": "Mit dem Modalverb \"Darf\" trennt man \"mitbringen\" nicht. Es steht als Infinitiv am Ende der Frage.",
+        "en": "With the modal verb \"Darf\", \"mitbringen\" is not separated. It goes at the end of the question in its infinitive form.",
+        "es": "Con el verbo modal \"Darf\", \"mitbringen\" no se separa. Va al final de la pregunta en infinitivo.",
+        "ru": "С модальным глаголом \"Darf\" глагол \"mitbringen\" не отделяется. Он стоит в конце вопроса в форме инфинитива.",
+        "tr": "\"Darf\" modal fiili ile \"mitbringen\" ayrılmaz. Sorunun sonunda mastar biçiminde yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-22",
+      "text": "Nach der Arbeit soll ich noch im Supermarkt ___.",
+      "answers": ["kaufe ein", "einkaufen", "einzukaufen", "eingekauft"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "مع الفعل الناقص (\"⁨soll⁩\") يبقى الفعل المنفصل متصلاً بصيغة المصدر بدون \"⁨zu⁩\" في نهاية الجملة: \"⁨einkaufen⁩\".",
+        "de": "Mit einem Modalverb („soll“) bleibt ein trennbares Verb im Infinitiv zusammen und steht ohne „zu“ am Satzende: „einkaufen“.",
+        "en": "With a modal verb (\"soll\"), a separable verb stays together in the infinitive without \"zu\" at the end of the sentence: \"einkaufen\".",
+        "es": "Con un verbo modal (\"soll\"), un verbo separable no se separa y va al final en infinitivo sin \"zu\": \"einkaufen\".",
+        "ru": "С модальным глаголом («soll») отделяемая приставка не отделяется, и глагол стоит в конце предложения в инфинитиве без «zu»: «einkaufen».",
+        "tr": "Modal fiille (\"soll\") birlikte ayrılabilen fiil ayrılmaz ve cümle sonunda \"zu\" olmadan mastar hâlinde kalır: \"einkaufen\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-23",
+      "text": "Max und Lea, ___ bitte noch Brot und Käse im Supermarkt!",
+      "answers": ["kauft", "kaufst", "kauf", "kaufen"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "الخطاب موجه لشخصين (\"⁨Max und Lea⁩\")، أي الضمير \"⁨ihr⁩\". صيغة الأمر مع \"⁨ihr⁩\" تطابق المضارع بدون ضمير، وهي \"⁨kauft⁩\".",
+        "de": "Du sprichst mit zwei Personen (\"Max und Lea\"), also mit \"ihr\". Der Imperativ für \"ihr\" ist die normale \"ihr\"-Form ohne Pronomen: \"kauft\".",
+        "en": "You are speaking to two people (\"Max und Lea\"), so it is the \"ihr\" form. The \"ihr\" imperative uses the normal \"ihr\" verb form without the pronoun: \"kauft\".",
+        "es": "Hablas con dos personas (\"Max und Lea\"), así que es la forma \"ihr\". El imperativo de \"ihr\" usa la forma normal de \"ihr\" sin pronombre: \"kauft\".",
+        "ru": "Обращение к двум людям (\"Max und Lea\") требует формы \"ihr\". Императив для \"ihr\" совпадает с обычной формой на \"-t\" без местоимения: \"kauft\".",
+        "tr": "İki kişiyle konuşulduğu için (\"Max und Lea\") \"ihr\" formu kullanılır. \"ihr\" emir kipi zamirsiz normal \"ihr\" çekimidir: \"kauft\"."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-24",
+      "text": "Mein Kollege hat angerufen. Wann soll ich ihn ___?",
+      "answers": ["rufe zurück", "rufen zurück", "zurückrufe", "zurückrufen"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "عند وجود الفعل الناقص \"⁨soll⁩\" لا ينفصل الفعل \"⁨zurückrufen⁩\"، بل يبقى متصلاً في صيغة المصدر في نهاية الجملة.",
+        "de": "Nach dem Modalverb \"soll\" bleibt das Verb \"zurückrufen\" zusammen. Es steht im Infinitiv am Satzende.",
+        "en": "After the modal verb \"soll\", \"zurückrufen\" stays together without separating. It goes at the end in the infinitive.",
+        "es": "Después del verbo modal \"soll\", el verbo \"zurückrufen\" no se separa. Va en infinitivo al final de la oración.",
+        "ru": "После модального глагола \"soll\" глагол \"zurückrufen\" не отделяется. Он стоит в инфинитиве в конце предложения.",
+        "tr": "\"soll\" modal fiilinden sonra \"zurückrufen\" fiili ayrılmaz. Cümle sonunda mastar olarak kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-25",
+      "text": "Meine Brille ist weg. Ohne Brille ___ ich den Text nicht lesen.",
+      "answers": ["darf", "muss", "kann", "soll"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "بدون النظارة لا يمكن القراءة. للتعبير عن القدرة أو الإمكانية نستخدم \"⁨können⁩\" (\"⁨ich kann⁩\").",
+        "de": "Ohne Brille ist das Lesen nicht möglich. Für eine Fähigkeit oder Möglichkeit benutzt man „können“ („ich kann“).",
+        "en": "Without glasses, reading is not possible. Use \"können\" (\"ich kann\") to express ability or possibility.",
+        "es": "Sin gafas no es posible leer. Para expresar capacidad o posibilidad se usa \"können\" (\"ich kann\").",
+        "ru": "Без очков читать невозможно. Для выражения способности или возможности используется «können» («ich kann»).",
+        "tr": "Gözlüksüz okumak mümkün değildir. Yetenek veya olasılık bildirmek için \"können\" (\"ich kann\") kullanılır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-26",
+      "text": "Frau Becker, ___ bitte morgen um acht Uhr im Büro!",
+      "answers": ["seien Sie", "seid Sie", "sei Sie", "sind Sie"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "مع \"⁨Frau Becker⁩\" نستخدم صيغة الاحترام \"⁨Sie⁩\". للفعل \"⁨sein⁩\" صيغة أمر خاصة مع \"⁨Sie⁩\" وهي \"⁨seien Sie⁩\" وليس \"⁨sind Sie⁩\".",
+        "de": "Bei \"Frau Becker\" braucht man die Höflichkeitsform \"Sie\". Das Verb \"sein\" hat hier die besondere Imperativform \"seien Sie\".",
+        "en": "With \"Frau Becker\", you need the formal \"Sie\" form. The verb \"sein\" has the special formal imperative \"seien Sie\".",
+        "es": "Con \"Frau Becker\" se necesita la forma formal \"Sie\". El verbo \"sein\" tiene aquí la forma especial de imperativo \"seien Sie\".",
+        "ru": "С \"Frau Becker\" нужна вежливая форма \"Sie\". У глагола \"sein\" здесь особая форма императива — \"seien Sie\".",
+        "tr": "\"Frau Becker\" ile resmi \"Sie\" formu gerekir. \"sein\" fiilinin resmi emir kipi özel olarak \"seien Sie\"dir."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-27",
+      "text": "Im Supermarkt habe ich kein Bargeld. Ich ___.",
+      "answers": [
+        "zahle mit Karte be",
+        "mit Karte bezahle",
+        "zahle be mit Karte",
+        "bezahle mit Karte"
+      ],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "الأفعال التي تبدأ بـ \"⁨be⁩-\" مثل \"⁨bezahlen⁩\" غير منفصلة. لذلك يبقى \"⁨bezahle⁩\" متصلاً في المركز الثاني.",
+        "de": "Verben mit der Vorsilbe \"be-\" sind nicht trennbar. Deshalb bleibt \"bezahle\" zusammen auf Position 2.",
+        "en": "Verbs with the prefix \"be-\" are inseparable. Therefore, \"bezahle\" stays together in position 2.",
+        "es": "Los verbos con el prefijo \"be-\" son inseparables. Por eso, \"bezahle\" se queda junto en la posición 2.",
+        "ru": "Глаголы с приставкой \"be-\" — неотделяемые. Поэтому \"bezahle\" не разделяется и стоит на 2-м месте.",
+        "tr": "\"be-\" ön ekli fiiller ayrılmaz. Bu yüzden \"bezahle\" bitişik kalır ve 2. sırada yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-28",
+      "text": "Es ist unser großer Wunsch: Nächstes Jahr ___ wir ein Haus kaufen.",
+      "answers": ["müssen", "dürfen", "wollen", "sollen"],
+      "correct": 3,
+      "timeLimit": 30,
+      "topic": "Modalverben",
+      "explanation": {
+        "ar": "للتعبير عن رغبة أو خطة شخصية نستخدم \"⁨wollen⁩\" (\"⁨wir wollen⁩\"). أما \"⁨müssen⁩\" و\"⁨dürfen⁩\" و\"⁨sollen⁩\" فلا تتناسب مع كلمة \"⁨Wunsch⁩\".",
+        "de": "Für einen eigenen Wunsch oder Plan benutzt man „wollen“ („wir wollen“). „müssen“, „dürfen“ und „sollen“ passen nicht zu „Wunsch“.",
+        "en": "Use \"wollen\" (\"wir wollen\") for your own wish or plan. \"müssen\", \"dürfen\", and \"sollen\" do not match \"Wunsch\".",
+        "es": "Para un deseo o plan propio se usa \"wollen\" (\"wir wollen\"). \"müssen\", \"dürfen\" y \"sollen\" no encajan con \"Wunsch\".",
+        "ru": "Для собственного желания или плана используется «wollen» («wir wollen»). «müssen», «dürfen» и «sollen» не подходят к слову «Wunsch».",
+        "tr": "Kişisel bir istek veya plan için \"wollen\" (\"wir wollen\") kullanılır. \"müssen\", \"dürfen\" ve \"sollen\" \"Wunsch\" anlamıyla uyuşmaz."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-29",
+      "text": "___ bitte zum Termin am Montag Ihren Mietvertrag mit!",
+      "answers": ["Bringen Sie", "Bringt Sie", "Mitbringen Sie", "Bringen"],
+      "correct": 1,
+      "timeLimit": 30,
+      "topic": "Imperativ",
+      "explanation": {
+        "ar": "كلمة \"⁨Ihren⁩\" تدل على صيغة الاحترام \"⁨Sie⁩\". الفعل \"⁨mitbringen⁩\" منفصل و\"⁨mit⁩\" في نهاية الجملة، لذلك نستخدم \"⁨Bringen Sie⁩\".",
+        "de": "\"Ihren\" zeigt die Höflichkeitsform \"Sie\". Weil \"mitbringen\" trennbar ist und \"mit\" am Ende steht, ist \"Bringen Sie\" richtig.",
+        "en": "\"Ihren\" shows the formal \"Sie\" form. Because \"mitbringen\" is separable and \"mit\" is at the end, \"Bringen Sie\" is correct.",
+        "es": "\"Ihren\" indica la forma formal \"Sie\". Como \"mitbringen\" es separable y \"mit\" va al final, \"Bringen Sie\" es correcto.",
+        "ru": "\"Ihren\" указывает на вежливую форму \"Sie\". Поскольку \"mitbringen\" — отделяемый глагол и \"mit\" стоит в конце, правильно \"Bringen Sie\".",
+        "tr": "\"Ihren\" kelimesi resmi \"Sie\" formunu gösterir. \"mitbringen\" ayrılabilen bir fiil olduğu ve \"mit\" sonda yer aldığı için \"Bringen Sie\" doğrudur."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    },
+    {
+      "id": "a2-06-30",
+      "text": "Der Brief ist vom Jobcenter. ___?",
+      "answers": [
+        "Stehen Sie den Text ver",
+        "Stehen ver Sie den Text",
+        "Verstehen Sie den Text",
+        "Verstehe Sie den Text"
+      ],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Trennbare Verben",
+      "explanation": {
+        "ar": "الفعل \"⁨verstehen⁩\" يبدأ بـ \"⁨ver⁩-\" وهو فعل غير منفصل. في السؤال مع \"⁨Sie⁩\" يأتي \"⁨Verstehen⁩\" متصلاً في المركز الأول.",
+        "de": "\"verstehen\" beginnt mit \"ver-\" und ist nicht trennbar. In der Frage mit \"Sie\" steht \"Verstehen\" zusammen auf Position 1.",
+        "en": "\"verstehen\" starts with \"ver-\" and is inseparable. In a question with \"Sie\", \"Verstehen\" stays together in position 1.",
+        "es": "\"verstehen\" empieza por \"ver-\" y es inseparable. En la pregunta con \"Sie\", \"Verstehen\" va junto en la posición 1.",
+        "ru": "\"verstehen\" начинается с неотделяемой приставки \"ver-\". В вопросе с \"Sie\" форма \"Verstehen\" стоит слитно на 1-м месте.",
+        "tr": "\"verstehen\" fiili \"ver-\" ile başlar ve ayrılmaz. \"Sie\" ile soruda \"Verstehen\" bitişik olarak 1. sırada yer alır."
+      },
+      "explanationReviewed": [],
+      "reviewed": false
+    }
+  ]
+}
