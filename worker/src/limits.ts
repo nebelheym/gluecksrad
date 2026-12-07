@@ -59,7 +59,7 @@ export const limitsOf = (env: Env): Limits => ({
   perDevice: num(env.SPEAK_PER_DEVICE, 5),
   total: num(env.SPEAK_TOTAL, 40),
   neuronCap: num(env.NEURON_CAP, 9000),
-  perIp: num(env.SPEAK_PER_IP, 30),
+  perIp: num(env.SPEAK_PER_IP, 40),
 });
 
 export type Gate =
