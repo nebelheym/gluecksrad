@@ -62,7 +62,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "station-announcement"
         },
         {
           "id": "hoeren-02-t1-4",
@@ -179,7 +180,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-02-t2-2",
@@ -197,7 +199,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-02-t2-3",
@@ -215,7 +218,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-02-t2-4",
@@ -233,7 +237,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-02-t2-5",
@@ -251,7 +256,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         }
       ],
       "items": [
@@ -395,7 +401,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         },
         {
           "id": "hoeren-02-t3-2",
@@ -433,7 +440,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "shop-announcement"
         },
         {
           "id": "hoeren-02-t3-3",
@@ -475,7 +483,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         },
         {
           "id": "hoeren-02-t3-4",
@@ -517,7 +526,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         }
       ],
       "items": [
@@ -720,7 +730,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         }
       ],
       "statements": [

@@ -9,6 +9,11 @@ on:
         description: 'Regenerate all tracks'
         type: boolean
         default: false
+      engine:
+        description: 'TTS engine (google needs the GOOGLE_TTS_API_KEY secret)'
+        type: choice
+        options: [google, piper]
+        default: google
 permissions:
   contents: write
 jobs:
@@ -27,7 +32,10 @@ jobs:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install piper-tts
-      - run: node scripts/audio-generate.ts ${{ inputs.force && '--force' || '' }}
+        if: ${{ inputs.engine == 'piper' }}
+      - run: node scripts/audio-generate.ts --engine=${{ inputs.engine }} ${{ inputs.force && '--force' || '' }}
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
       - uses: actions/upload-artifact@v4
         with:
           name: hoeren-audio
