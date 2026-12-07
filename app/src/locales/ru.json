@@ -369,16 +369,13 @@
   "home.buffel": "Слова учим в Büffel",
   "stats.streak": "Дней подряд: {n}",
   "stats.xp": "Очки опыта: {n}, уровень {l}",
-<<<<<<< HEAD
-  "update.available": "Доступна новая версия",
-  "update.reload": "Обновить",
-  "update.dismiss": "Закрыть"
-=======
   "levels.pick": "Выбери уровень",
   "levels.course": "Уровень курса интеграции",
   "levels.exam": "Экзамен DTZ (A2/B1)",
   "levels.provisional": "список тем предварительный",
   "levels.other": "Другие упражнения",
-  "levels.lesson": "Урок {n}"
->>>>>>> origin/main
+  "levels.lesson": "Урок {n}",
+  "update.available": "Доступна новая версия",
+  "update.reload": "Обновить",
+  "update.dismiss": "Закрыть"
 }

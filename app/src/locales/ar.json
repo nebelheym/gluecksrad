@@ -369,16 +369,13 @@
   "home.buffel": "نتعلم الكلمات في Büffel",
   "stats.streak": "أيام متتالية: {n}",
   "stats.xp": "نقاط الخبرة: {n}، المستوى {l}",
-<<<<<<< HEAD
-  "update.available": "يتوفر إصدار جديد",
-  "update.reload": "تحديث",
-  "update.dismiss": "إغلاق"
-=======
   "levels.pick": "اختر المستوى",
   "levels.course": "مستوى دورة الاندماج",
   "levels.exam": "امتحان DTZ ‏(A2/B1)",
   "levels.provisional": "قائمة المواضيع مؤقتة",
   "levels.other": "تمارين أخرى",
-  "levels.lesson": "الدرس {n}"
->>>>>>> origin/main
+  "levels.lesson": "الدرس {n}",
+  "update.available": "يتوفر إصدار جديد",
+  "update.reload": "تحديث",
+  "update.dismiss": "إغلاق"
 }

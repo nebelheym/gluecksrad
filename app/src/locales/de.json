@@ -369,16 +369,13 @@
   "home.buffel": "Wörter lernen wir in Büffel",
   "stats.streak": "Tage in Folge: {n}",
   "stats.xp": "Erfahrungspunkte: {n}, Level {l}",
-<<<<<<< HEAD
-  "update.available": "Neue Version verfügbar",
-  "update.reload": "Aktualisieren",
-  "update.dismiss": "Schließen"
-=======
   "levels.pick": "Niveau wählen",
   "levels.course": "Niveau im Integrationskurs",
   "levels.exam": "Prüfung DTZ (A2/B1)",
   "levels.provisional": "Themenliste vorläufig",
   "levels.other": "Weitere Übungen",
-  "levels.lesson": "Lektion {n}"
->>>>>>> origin/main
+  "levels.lesson": "Lektion {n}",
+  "update.available": "Neue Version verfügbar",
+  "update.reload": "Aktualisieren",
+  "update.dismiss": "Schließen"
 }
