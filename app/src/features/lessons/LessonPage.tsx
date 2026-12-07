@@ -8,7 +8,9 @@ import { questionSets } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
+import { NewAchievements } from '../progress/Achievements';
 import { XP_PER_CORRECT } from '../progress/stats';
+import { useDoneAtStart } from '../progress/useAchievements';
 import { HomeScreenHint, requestPersistence } from '../questions/DataPanel';
 import { db } from '../questions/db';
 import { ExplanationBox } from '../questions/ExplanationBox';
@@ -181,6 +183,7 @@ interface RunProps {
 function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps) {
   const { t, i18n } = useTranslation();
   const deviceId = useStore((s) => s.deviceId);
+  const doneAtStart = useDoneAtStart();
   const [steps] = useState(initial);
   const [idx, setIdx] = useState(0);
   const [result, setResult] = useState<StepResult | null>(null);
@@ -279,6 +282,7 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
               ))}
           </ul>
         )}
+        {wrong && <NewAchievements before={doneAtStart} />}
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           {nWrong > 0 ? (
             <button

@@ -7,6 +7,7 @@ import { FlinkiPage } from '../features/home/FlinkiPage';
 import { HomePage } from '../features/home/HomePage';
 import { LesenHub, LesenMode, LesenSetMenu } from '../features/lesen/LesenPage';
 import { LessonHome, LessonRunRoute } from '../features/lessons/LessonPage';
+import { ProfilePage } from '../features/progress/ProfilePage';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { WheelPage } from '../features/wheel/WheelPage';
@@ -42,6 +43,7 @@ export function App() {
         <Route path="/lesen" element={<LesenHub />} />
         <Route path="/lesen/:setId" element={<LesenSetMenu />} />
         <Route path="/lesen/:setId/:mode" element={<LesenMode />} />
+        <Route path="/profile" element={<ProfilePage />} />
         <Route path="/uben" element={<UbenHub />} />
         <Route path="/uben/l/:lessonId" element={<LessonHome />} />
         <Route path="/uben/l/:lessonId/:part" element={<LessonRunRoute />} />
