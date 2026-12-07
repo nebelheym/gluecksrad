@@ -1,0 +1,33 @@
+# SCH-03: compare Workers AI models on own sample letters (worker/compare/).
+# Runs on push to claude/** when worker/compare or the prompt changes, or manually.
+# Result is pushed to the orphan branch `ai-compare-output` (report.md + results.json); letters are own samples, no student data.
+name: ai-compare
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['worker/compare/**', 'worker/src/prompt.mjs', '.github/workflows/ai-compare.yml']
+permissions:
+  contents: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node worker/compare/run.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Push result to branch ai-compare-output
+        if: ${{ always() }}
+        run: |
+          mkdir -p /tmp/out && cp -r worker/compare/out/. /tmp/out/ 2>/dev/null || true
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git checkout -q --orphan ai-compare-output
+          git rm -rq --cached . && git clean -fdxq
+          cp -r /tmp/out/. . && git add -A
+          git commit -qm "ai-compare ${{ github.sha }}" && git push -qf origin ai-compare-output
