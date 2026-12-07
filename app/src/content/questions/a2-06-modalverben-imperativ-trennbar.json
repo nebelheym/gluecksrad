@@ -304,18 +304,18 @@
     },
     {
       "id": "a2-06-17",
-      "text": "Kinder, ___ bitte leise! Eure Nachbarn schlafen schon.",
+      "text": "Kinder, ___ bitte leise! Die Nachbarn schlafen schon.",
       "answers": ["sind", "seid", "sei", "seien"],
       "correct": 2,
       "timeLimit": 30,
       "topic": "Imperativ",
       "explanation": {
-        "ar": "كلمتا \"⁨Kinder⁩\" و\"⁨Eure⁩\" تدلان على الضمير \"⁨ihr⁩\". صيغة الأمر للفعل \"⁨sein⁩\" مع \"⁨ihr⁩\" هي \"⁨seid⁩\".",
-        "de": "\"Kinder\" und \"Eure\" zeigen die Form \"ihr\". Der Imperativ von \"sein\" für \"ihr\" heißt \"seid\".",
-        "en": "\"Kinder\" and \"Eure\" show the \"ihr\" form. The imperative of \"sein\" for \"ihr\" is \"seid\".",
-        "es": "\"Kinder\" y \"Eure\" indican la forma \"ihr\". El imperativo de \"sein\" para \"ihr\" es \"seid\".",
-        "ru": "\"Kinder\" и \"Eure\" указывают на форму \"ihr\". Повелительное наклонение глагола \"sein\" для \"ihr\" — \"seid\".",
-        "tr": "\"Kinder\" ve \"Eure\" kelimeleri \"ihr\" formunu gösterir. \"sein\" fiilinin \"ihr\" için emir kipi \"seid\"dir."
+        "ar": "كلمة \"⁨Kinder⁩\" تدل على الضمير \"⁨ihr⁩\". صيغة الأمر للفعل \"⁨sein⁩\" مع \"⁨ihr⁩\" هي \"⁨seid⁩\".",
+        "de": "\"Kinder\" zeigt die Form \"ihr\". Der Imperativ von \"sein\" für \"ihr\" heißt \"seid\".",
+        "en": "\"Kinder\" shows the \"ihr\" form. The imperative of \"sein\" for \"ihr\" is \"seid\".",
+        "es": "\"Kinder\" indica la forma \"ihr\". El imperativo de \"sein\" para \"ihr\" es \"seid\".",
+        "ru": "\"Kinder\" указывает на форму \"ihr\". Повелительное наклонение глагола \"sein\" для \"ihr\" — \"seid\".",
+        "tr": "\"Kinder\" kelimesi \"ihr\" formunu gösterir. \"sein\" fiilinin \"ihr\" için emir kipi \"seid\"dir."
       },
       "explanationReviewed": [],
       "reviewed": false
@@ -484,7 +484,7 @@
     },
     {
       "id": "a2-06-27",
-      "text": "Im Supermarkt habe ich kein Bargeld. Ich ___.",
+      "text": "Ich habe heute kein Bargeld dabei. Ich ___.",
       "answers": [
         "zahle mit Karte be",
         "mit Karte bezahle",
