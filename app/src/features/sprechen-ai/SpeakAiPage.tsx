@@ -134,6 +134,7 @@ function Session({ teil, onBack }: { teil: 1 | 2; onBack: () => void }) {
   const rec = useRecorder();
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<ApiErrorCode | null>(null);
+  const [errDetail, setErrDetail] = useState('');
   const [result, setResult] = useState<SpeakResult | null>(null);
 
   const record = () => {
@@ -152,6 +153,7 @@ function Session({ teil, onBack }: { teil: 1 | 2; onBack: () => void }) {
       history.add({ at: new Date().toISOString(), teil, title: prompt.title, result: r });
     } catch (e) {
       setErr(e instanceof ApiError ? e.code : 'ai-failed');
+      setErrDetail(e instanceof ApiError ? (e.detail ?? '') : '');
     } finally {
       setBusy(false);
     }
@@ -258,6 +260,11 @@ function Session({ teil, onBack }: { teil: 1 | 2; onBack: () => void }) {
           {err && (
             <p className="font-bold text-bad" role="alert">
               {t(`spa.err.${err}` as const)}
+            </p>
+          )}
+          {err === 'ai-failed' && errDetail && (
+            <p className="text-xs text-muted" dir="ltr" lang="en">
+              {errDetail}
             </p>
           )}
         </div>

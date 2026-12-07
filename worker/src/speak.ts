@@ -24,10 +24,16 @@ export type SpeakError =
   | 'ai-failed';
 
 export class SpeakFail extends Error {
-  constructor(public code: SpeakError) {
+  constructor(
+    public code: SpeakError,
+    /** where it failed and the platform's error text; never user content (SEC-09) */
+    public detail?: string,
+  ) {
     super(code);
   }
 }
+
+const errText = (e: unknown) => (e instanceof Error ? e.message : String(e)).slice(0, 300);
 
 export interface SpeakMeta {
   deviceId: string;
@@ -96,10 +102,24 @@ export function parseAnalysis(raw: unknown, pointIds: string[]): SpeakAnalysis |
   return { points: o.points, criteria, errors, tip: o.tip };
 }
 
-function reply(r: unknown): unknown {
-  const o = r as { response?: unknown; result?: unknown } | null;
-  return o?.response ?? o?.result ?? r;
+/** Text of a model reply: Workers AI returns `{response}` for older models and OpenAI-style `choices` for newer ones. */
+export function reply(r: unknown): unknown {
+  const o = r as {
+    response?: unknown;
+    result?: unknown;
+    choices?: { message?: { content?: unknown } }[];
+  } | null;
+  return o?.choices?.[0]?.message?.content ?? o?.response ?? o?.result ?? r;
 }
+
+/** Ways to ask for JSON, tried in turn: OpenAI-style schema, bare schema, plain prompt (the prompt always asks for JSON). */
+const FORMATS: Record<string, unknown>[] = [
+  {
+    response_format: { type: 'json_schema', json_schema: { name: 'speak', schema: SPEAK_SCHEMA } },
+  },
+  { response_format: { type: 'json_schema', json_schema: SPEAK_SCHEMA } },
+  {},
+];
 
 async function analyse(
   env: Env,
@@ -109,7 +129,8 @@ async function analyse(
   onAttempt: () => Promise<void>,
 ) {
   const ids = task.points.map((p) => p.id);
-  for (let attempt = 0; attempt < 2; attempt++) {
+  let last = 'reply does not match the schema';
+  for (const format of FORMATS) {
     await onAttempt();
     try {
       const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', {
@@ -117,16 +138,16 @@ async function analyse(
           { role: 'system', content: systemPrompt(lang) },
           { role: 'user', content: userPrompt(task, transcript) },
         ],
-        response_format: { type: 'json_schema', json_schema: SPEAK_SCHEMA },
-        max_tokens: 900,
+        ...format,
+        max_tokens: 1200,
       });
       const a = parseAnalysis(reply(out), ids);
       if (a) return a;
-    } catch {
-      // fall through to the retry
+    } catch (e) {
+      last = errText(e);
     }
   }
-  throw new SpeakFail('ai-failed');
+  throw new SpeakFail('ai-failed', `analysis: ${last}`);
 }
 
 const MAX_POINTS = 8;
@@ -171,8 +192,8 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
       language: 'de',
     })) as { text?: string };
     transcript = (stt.text ?? '').trim();
-  } catch {
-    throw new SpeakFail('ai-failed');
+  } catch (e) {
+    throw new SpeakFail('ai-failed', `speech: ${errText(e)}`);
   }
   if (wordCount(transcript) < MIN_WORDS) throw new SpeakFail('no-speech');
 
