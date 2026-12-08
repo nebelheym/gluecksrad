@@ -5,6 +5,8 @@ import { checkHoeren, validateHoerenShape } from '../src/content/hoeren/rules.ts
 import type { HoerenSet } from '../src/content/hoeren/types.ts';
 import { checkLesen, validateLesenShape } from '../src/content/lesen/rules.ts';
 import type { LesenSet } from '../src/content/lesen/types.ts';
+import { checkLesson, uncoveredReport, validateLessonShape } from '../src/content/lessons/rules.ts';
+import type { Lesson } from '../src/content/lessons/types.ts';
 import { checkAll, validateShape } from '../src/content/questions/rules.ts';
 import type { FrozenLock, QuestionSet } from '../src/content/questions/types.ts';
 
@@ -53,12 +55,31 @@ const hoerenIssues = hoeren.flatMap((s) =>
     audioFiles.filter((f) => f.startsWith(`${s.id}-`)),
   ),
 );
-const issues = [...checkAll(sets, lock), ...lesen.flatMap((s) => checkLesen(s)), ...hoerenIssues];
+// Lessons (LSN-05): references to QST sets, gaps, box, pairs; uncovered QST questions as warnings
+const lessonDir = join(import.meta.dirname, '../src/content/lessons');
+const lessons: Lesson[] = [];
+for (const f of readdirSync(lessonDir).filter((f) => f.endsWith('.json'))) {
+  const raw = JSON.parse(readFileSync(join(lessonDir, f), 'utf8'));
+  const errs = validateLessonShape(raw, f);
+  for (const e of errs) console.error(`ОШИБКА  ${e}`);
+  shapeErrors += errs.length;
+  if (!errs.length) lessons.push(raw);
+}
+const lessonIssues = [
+  ...lessons.flatMap((l) => checkLesson(l, sets)),
+  ...uncoveredReport(lessons, sets),
+];
+const issues = [
+  ...checkAll(sets, lock),
+  ...lessonIssues,
+  ...lesen.flatMap((s) => checkLesen(s)),
+  ...hoerenIssues,
+];
 const errors = issues.filter((i) => i.level === 'error');
 const warnings = issues.filter((i) => i.level === 'warning');
 for (const i of errors) console.error(`ОШИБКА  ${i.message}`);
 for (const i of warnings) console.warn(`предупреждение  ${i.message}`);
 console.log(
-  `\nНаборов: ${sets.length} (QST) + ${lesen.length} (Lesen) + ${hoeren.length} (Hören). ${errors.length + shapeErrors} ошибок, ${warnings.length} предупреждений.`,
+  `\nНаборов: ${sets.length} (QST) + ${lesen.length} (Lesen) + ${hoeren.length} (Hören), уроков: ${lessons.length}. ${errors.length + shapeErrors} ошибок, ${warnings.length} предупреждений.`,
 );
 process.exit(errors.length + shapeErrors > 0 ? 1 : 0);

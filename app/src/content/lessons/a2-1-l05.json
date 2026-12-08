@@ -1,0 +1,34 @@
+{
+  "id": "a2-1-l05",
+  "level": "a2-1",
+  "lesson": 5,
+  "version": 1,
+  "title": "Ausbildung und Weiterbildung",
+  "source": "Einfach gut! A2.1, Lektion 5",
+  "topics": [
+    {
+      "id": "zeitpraep",
+      "title": "Zeitangaben: seit, vor, bis, ab, für",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "zeitpraep-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-03",
+            "ids": [
+              "a2-03-03",
+              "a2-03-08",
+              "a2-03-12",
+              "a2-03-17",
+              "a2-03-21",
+              "a2-03-25",
+              "a2-03-28"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

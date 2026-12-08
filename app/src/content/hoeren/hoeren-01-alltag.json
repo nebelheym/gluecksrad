@@ -26,7 +26,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "answering-machine"
         },
         {
           "id": "hoeren-01-t1-2",
@@ -44,7 +45,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "station-announcement"
         },
         {
           "id": "hoeren-01-t1-3",
@@ -62,7 +64,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "shop-announcement"
         },
         {
           "id": "hoeren-01-t1-4",
@@ -80,7 +83,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "answering-machine"
         }
       ],
       "items": [
@@ -175,7 +179,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-01-t2-2",
@@ -193,7 +198,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-01-t2-3",
@@ -211,7 +217,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-01-t2-4",
@@ -229,7 +236,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         },
         {
           "id": "hoeren-01-t2-5",
@@ -247,7 +255,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "radio"
         }
       ],
       "items": [
@@ -395,7 +404,9 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue",
+          "ambience": "office"
         },
         {
           "id": "hoeren-01-t3-2",
@@ -441,7 +452,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         },
         {
           "id": "hoeren-01-t3-3",
@@ -483,7 +495,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "answering-machine"
         },
         {
           "id": "hoeren-01-t3-4",
@@ -529,7 +542,9 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue",
+          "ambience": "street"
         }
       ],
       "items": [
@@ -736,7 +751,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "dialogue"
         }
       ],
       "statements": [

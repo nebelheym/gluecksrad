@@ -1,0 +1,45 @@
+name: Progress worker
+
+# Cloudflare Worker flinki-progress (progress-worker/, docs/spec/teacher-progress.md TPR).
+# Tests on every PR that touches it; deploy on push to main. Secrets: CLOUDFLARE_API_TOKEN,
+# CLOUDFLARE_ACCOUNT_ID, GROUP_CREATE_CODE (the last one is uploaded to the Worker, never to the site).
+on:
+  push:
+    branches: [main]
+    paths: ['progress-worker/**', '.github/workflows/progress-worker.yml']
+  pull_request:
+    paths: ['progress-worker/**', '.github/workflows/progress-worker.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: progress-worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: progress-worker/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deploy
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GROUP_CREATE_CODE: ${{ secrets.GROUP_CREATE_CODE }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$GROUP_CREATE_CODE" ]; then
+            echo "::warning::Secrets are missing: the worker is not deployed"
+            exit 0
+          fi
+          npx wrangler deploy
+          printf '%s' "$GROUP_CREATE_CODE" | npx wrangler secret put GROUP_CREATE_CODE

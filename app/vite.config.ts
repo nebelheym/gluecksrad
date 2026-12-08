@@ -1,4 +1,4 @@
-import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
+import { createReadStream, existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,14 +7,17 @@ import react from '@vitejs/plugin-react';
 import type { Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
+import { fileNameFor, parseVocab, sectionFor, toBuffelCsv } from './src/content/vocab/core.ts';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OLD_IMAGES = resolve(here, '../images');
+// BASE is set by CI; the app lives at the site root since the switchover (docs/ARCHITECTURE.md §7).
+const BASE = process.env.BASE ?? '/gluecksrad/';
 
 /**
  * Photo data of the old site (images/manifest.json, images/credits.json) as `virtual:photos`, so it is
  * bundled and cached by the service worker. The long source URLs of credits.json are dropped.
- * In dev/preview the photos themselves are served from ../images (CI copies them to /next/images).
+ * In dev/preview the photos themselves are served from ../images (CI copies them to images/).
  */
 function photos(): Plugin {
   const ID = 'virtual:photos';
@@ -45,23 +48,70 @@ function photos(): Plugin {
       return `export default ${JSON.stringify({ manifest, credits })}`;
     },
     configureServer(server) {
-      server.middlewares.use(serve('/gluecksrad/next/images/'));
+      server.middlewares.use(serve(`${BASE}images/`));
     },
     configurePreviewServer(server) {
-      server.middlewares.use(serve('/gluecksrad/next/images/'));
+      server.middlewares.use(serve(`${BASE}images/`));
     },
   };
 }
 
-// BASE is set by CI: '/gluecksrad/next/' until the switchover (see docs/ARCHITECTURE.md §7).
+/**
+ * Word lists as static files `words/<file>.csv` + `words/index.json` (Büffel import CSV, same files as the
+ * "Learn the words in Büffel" button). GitHub Pages serves them with `Access-Control-Allow-Origin: *`,
+ * so Büffel can fetch them by URL without any server of ours.
+ */
+function wordFiles(): Plugin {
+  const vocabDir = join(here, 'src/content/vocab');
+  const levelsDir = join(here, 'src/levels');
+  return {
+    name: 'flinki-word-files',
+    generateBundle() {
+      const index: { level: string; topic: string; title: string; count: number; file: string }[] =
+        [];
+      for (const f of readdirSync(levelsDir).filter((f) => f.endsWith('.json'))) {
+        const level = JSON.parse(readFileSync(join(levelsDir, f), 'utf8')) as {
+          id: string;
+          label: string;
+          topics: { id: string; lesson?: number; title: string }[];
+        };
+        const vocab = parseVocab(readFileSync(join(vocabDir, `${level.id}.txt`), 'utf8'));
+        for (const topic of level.topics) {
+          const words = vocab.get(topic.id) ?? [];
+          if (words.length === 0) continue;
+          const file = fileNameFor(level.id, topic.id);
+          this.emitFile({
+            type: 'asset',
+            fileName: `words/${file}`,
+            source: toBuffelCsv(words, sectionFor(level.label, topic), `Flinki ${level.label}`),
+          });
+          index.push({
+            level: level.id,
+            topic: topic.id,
+            title: topic.title,
+            count: words.length,
+            file,
+          });
+        }
+      }
+      this.emitFile({
+        type: 'asset',
+        fileName: 'words/index.json',
+        source: `${JSON.stringify(index, null, 2)}\n`,
+      });
+    },
+  };
+}
+
 export default defineConfig({
-  base: process.env.BASE ?? '/gluecksrad/next/',
+  base: BASE,
   plugins: [
     react(),
     tailwindcss(),
     photos(),
+    wordFiles(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       filename: 'sw.js',
       manifestFilename: 'manifest.webmanifest',
       includeAssets: [
@@ -77,7 +127,7 @@ export default defineConfig({
         scope: './',
         display: 'standalone',
         background_color: '#fbf6f0',
-        theme_color: '#c2410c',
+        theme_color: '#fbf6f0',
         icons: [
           { src: 'flinki/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
           { src: 'flinki/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -98,6 +148,10 @@ export default defineConfig({
       workbox: {
         cacheId: 'startklar',
         cleanupOutdatedCaches: true,
+        // The old Glücksrad site (/old/) and the /next/ redirect stub have their own pages and service workers.
+        navigateFallbackDenylist: [/\/old\//, /\/next\//, /\/privacy\.html/, /\/words\//],
+        // Removes the caches of the old site's service worker that this one replaced at the same URL.
+        importScripts: ['legacy-cleanup.js'],
         // App shell, fonts and all language files are cached on first visit (works offline after).
         globPatterns: ['**/*.{js,css,html,woff2,svg,webmanifest}'],
         // 137 photos are not cached at install (first load on a phone stays light): they are cached as they are viewed
@@ -116,5 +170,8 @@ export default defineConfig({
       },
     }),
   ],
-  test: { environment: 'node', include: ['src/**/*.test.ts', 'src/**/*.test.tsx'] },
+  test: {
+    environment: 'node',
+    include: ['src/**/*.test.ts', 'src/**/*.test.tsx', 'scripts/**/*.test.ts'],
+  },
 });

@@ -1,0 +1,50 @@
+{
+  "id": "a2-1-l06",
+  "level": "a2-1",
+  "lesson": 6,
+  "version": 1,
+  "title": "Arbeitssuche und Lebenslauf",
+  "source": "Einfach gut! A2.1, Lektion 6",
+  "topics": [
+    {
+      "id": "reflexiv",
+      "title": "Reflexive Verben mit Präposition",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "reflexiv-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-03",
+            "ids": ["a2-03-04", "a2-03-10", "a2-03-14", "a2-03-18", "a2-03-23", "a2-03-29"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "denn-weil",
+      "title": "Sätze mit denn und weil",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "denn-weil-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": [
+              "a2-02-03",
+              "a2-02-06",
+              "a2-02-16",
+              "a2-02-23",
+              "a2-02-04",
+              "a2-02-18",
+              "a2-02-27"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

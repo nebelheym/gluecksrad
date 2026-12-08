@@ -1,0 +1,39 @@
+name = "flinki-ai"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# No Workers Logs / traces: nothing about requests is kept by Cloudflare for us (SEC-09.1, audit SEC-07).
+[observability]
+enabled = false
+
+# Workers AI binding: no AI key anywhere (SEC-04).
+[ai]
+binding = "AI"
+
+# Only counters live here (day:<date>:...), TTL 48 h. No audio, no text (SEC-09).
+# No id: wrangler (>= 4.45) creates the namespace on the first deploy and writes it to the account.
+[[kv_namespaces]]
+binding = "LIMITS"
+
+# Per-IP rate limit, 10 requests/minute (SCH-04.5). The IP is not stored.
+[[unsafe.bindings]]
+name = "RATE"
+type = "ratelimit"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
+
+[vars]
+ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"
+SPEAK_PER_DEVICE = "5"
+SPEAK_TOTAL = "40"
+SPEAK_PER_IP = "40"
+NEURON_CAP = "9000"
+SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
+TEXT_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+# Schreiben (SCH-03/04): model chosen by comparison 07.12.2026 (docs/references/schreiben-models.md)
+CHECK_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+CHECK_PER_DEVICE = "5"
+CHECK_TOTAL = "200"
+# second barrier per network (SEC-09.9): as high as the project ceiling, the class shares one school Wi-Fi
+CHECK_PER_IP = "200"

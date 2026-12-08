@@ -1,0 +1,37 @@
+{
+  "id": "a2-1-l03",
+  "level": "a2-1",
+  "lesson": 3,
+  "version": 1,
+  "title": "Eine neue Wohnung finden und einrichten",
+  "source": "Einfach gut! A2.1, Lektion 3",
+  "topics": [
+    {
+      "id": "wechselpraep",
+      "title": "Wechselpräpositionen",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "wechselpraep-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-03",
+            "ids": [
+              "a2-03-01",
+              "a2-03-05",
+              "a2-03-06",
+              "a2-03-09",
+              "a2-03-13",
+              "a2-03-16",
+              "a2-03-19",
+              "a2-03-22",
+              "a2-03-26",
+              "a2-03-30"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,11 @@
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
+import { setGloss, useGloss } from '../lib/useGloss';
+import { setUseMode, useUseMode } from '../lib/useUseMode';
 import { Flinki } from './mascot/Flinki';
 
 // Language names are shown in their own language, never translated.
@@ -23,24 +26,61 @@ interface Props {
 export function Header({ scale, onScaleChange }: Props) {
   const { t, i18n } = useTranslation();
   const projector = scale === 'projector';
+  const use = useUseMode();
+  const gloss = useGloss();
+  // projector mode is a teacher tool: only in group mode; leaving it switches the big scale off
+  useEffect(() => {
+    if (use === 'solo' && scale === 'projector') onScaleChange('normal');
+  }, [use, scale, onScaleChange]);
   return (
-    <header className="flex flex-wrap items-center justify-between gap-3 border-b border-field-border bg-surface px-4 py-3">
+    <header className="flex flex-wrap items-center justify-between gap-3 border-b border-field-border bg-bg px-4 py-3">
       <Link
         to="/"
         className="flex items-center gap-2 text-xl font-extrabold text-accent"
         aria-label={t('nav.home')}
       >
-        <Flinki pose="greeting" size={32} />
+        <Flinki pose="calm" size={32} />
         Flinki
       </Link>
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-3">
+        <fieldset
+          aria-label={t('use.label')}
+          className="m-0 flex overflow-hidden rounded-button border border-field-border p-0"
+        >
+          {(['solo', 'group'] as const).map((m) => (
+            <button
+              key={m}
+              type="button"
+              aria-pressed={use === m}
+              data-testid={`use-${m}`}
+              onClick={() => setUseMode(m)}
+              className="px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+            >
+              {t(`use.${m}` as const)}
+            </button>
+          ))}
+        </fieldset>
+        {use === 'group' && (
+          <button
+            type="button"
+            aria-pressed={projector}
+            data-testid="projector"
+            onClick={() => onScaleChange(projector ? 'normal' : 'projector')}
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+          >
+            {t('nav.projector')}
+          </button>
+        )}
         <button
           type="button"
-          aria-pressed={projector}
-          onClick={() => onScaleChange(projector ? 'normal' : 'projector')}
+          aria-pressed={gloss}
+          data-testid="gloss-toggle"
+          title={t('gloss.toggle')}
+          aria-label={t('gloss.toggle')}
+          onClick={() => setGloss(!gloss)}
           className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
         >
-          {t('nav.projector')}
+          Aa
         </button>
         <label className="flex items-center gap-2">
           <span className="sr-only">{t('nav.language')}</span>

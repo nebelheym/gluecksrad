@@ -1,18 +1,21 @@
 {
   "hoeren-01-t1-1": {
-    "hash": "545c808d3cbf84a8",
-    "bytes": 120912,
-    "seconds": 24.1
+    "hash": "e39a61fc054ec008",
+    "bytes": 133189,
+    "seconds": 26.5,
+    "engine": "gemini"
   },
   "hoeren-01-t1-2": {
-    "hash": "87e260b397427dea",
-    "bytes": 76634,
-    "seconds": 15.2
+    "hash": "ae075ff43637ccfa",
+    "bytes": 112422,
+    "seconds": 22.4,
+    "engine": "gemini"
   },
   "hoeren-01-t1-3": {
-    "hash": "a12fb6df0546ef85",
-    "bytes": 80814,
-    "seconds": 16.1
+    "hash": "e55b5619cbd41fba",
+    "bytes": 103801,
+    "seconds": 20.7,
+    "engine": "gemini"
   },
   "hoeren-01-t1-4": {
     "hash": "b9ca8636b901ca4b",

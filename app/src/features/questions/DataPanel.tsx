@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Dialog } from '../../components/Dialog';
+import { useSyncTick } from '../../data/sync/useSyncTick';
+import { leaveQuietly } from '../../data/tpr';
 import { attemptCount, exportLog, importLog, wipeAllData } from './log';
 
 /** iPhone/iPad Safari that is not installed to the Home Screen can lose data after 7 days (SEC-08.3). */
@@ -42,8 +44,9 @@ export function DataPanel() {
   const file = useRef<HTMLInputElement>(null);
 
   const refresh = () => void attemptCount().then(setCount);
-  // biome-ignore lint/correctness/useExhaustiveDependencies: load once
-  useEffect(refresh, []);
+  const tick = useSyncTick();
+  // biome-ignore lint/correctness/useExhaustiveDependencies: load once and after sync
+  useEffect(refresh, [tick]);
 
   const doExport = async () => {
     const blob = new Blob([await exportLog()], { type: 'application/json' });
@@ -65,6 +68,7 @@ export function DataPanel() {
     if (file.current) file.current.value = '';
   };
   const doWipe = async () => {
+    await leaveQuietly(); // TPR-04.3: also remove what the teacher could see
     await wipeAllData();
     location.reload();
   };

@@ -1,0 +1,880 @@
+{
+  "id": "b1-1-l02",
+  "level": "b1-1",
+  "lesson": 2,
+  "version": 1,
+  "title": "Nachbarschaft, Wohnen und Miete",
+  "source": "Einfach gut! B1.1, Lektion 2",
+  "topics": [
+    {
+      "id": "zu-infinitiv",
+      "title": "Infinitiv mit zu",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "zu-infinitiv-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": [
+              "b1-02-01",
+              "b1-02-04",
+              "b1-02-07",
+              "b1-02-10",
+              "b1-02-13",
+              "b1-02-16",
+              "b1-02-19",
+              "b1-02-21",
+              "b1-02-23",
+              "b1-02-25",
+              "b1-02-27",
+              "b1-02-29"
+            ]
+          }
+        },
+        {
+          "id": "zu-infinitiv-2",
+          "instruction": "Ergänzen Sie.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد العبارة «⁨es ist wichtig⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨einhalten⁩» قابل للانفصال، لذلك توضع «⁨zu⁩» بين البادئة «⁨ein⁩-» و«⁨halten⁩» في كلمة واحدة: «⁨einzuhalten⁩».",
+                "de": "Nach „es ist wichtig“ steht der Infinitiv mit „zu“. „einhalten“ ist ein trennbares Verb, deshalb steht „zu“ zwischen der Vorsilbe „ein-“ und „halten“: „einzuhalten“.",
+                "en": "After \"es ist wichtig\", we use the infinitive with \"zu\". Because \"einhalten\" is a separable verb, \"zu\" goes between the prefix \"ein-\" and \"halten\": \"einzuhalten\".",
+                "es": "Después de «es ist wichtig» se usa el infinitivo con «zu». Como «einhalten» es un verbo separable, «zu» se coloca entre el prefijo «ein-» y «halten»: «einzuhalten».",
+                "ru": "После выражения «es ist wichtig» используется инфинитив с «zu». Глагол «einhalten» имеет отделяемую приставку, поэтому «zu» ставится между «ein-» и «halten»: «einzuhalten».",
+                "tr": "\"es ist wichtig\" ifadesinden sonra \"zu\" ile mastar kullanılır. \"einhalten\" ayrılabilen bir fiil olduğu için \"zu\", \"ein-\" ön eki ile \"halten\" arasına yazılır: \"einzuhalten\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In einem Mehrfamilienhaus ist es wichtig, die Ruhezeiten ab 22 Uhr ___.",
+              "hint": "(einhalten)",
+              "answers": [["einzuhalten"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "بعد الفعل «⁨vergessen⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨überweisen⁩» غير قابل للانفصال، لذلك توضع «⁨zu⁩» قبل الفعل: «⁨zu überweisen⁩».",
+                "de": "Nach dem Verb „vergessen“ steht der Infinitiv mit „zu“. „überweisen“ ist nicht trennbar, deshalb steht „zu“ vor dem Verb: „zu überweisen“.",
+                "en": "After the verb \"vergessen\", we use the infinitive with \"zu\". Because \"überweisen\" is inseparable, \"zu\" comes before the verb: \"zu überweisen\".",
+                "es": "Después del verbo «vergessen» se usa el infinitivo con «zu». Como «überweisen» es un verbo inseparable, «zu» va delante del verbo: «zu überweisen».",
+                "ru": "После глагола «vergessen» используется инфинитив с «zu». Глагол «überweisen» имеет неотделяемую приставку, поэтому «zu» ставится перед глаголом: «zu überweisen».",
+                "tr": "\"vergessen\" fiilinden sonra \"zu\" ile mastar kullanılır. \"überweisen\" ayrılmayan bir fiil olduğu için \"zu\" fiilden önce gelir: \"zu überweisen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Bitte vergessen Sie nicht, die Miete immer pünktlich ___.",
+              "hint": "(überweisen)",
+              "answers": [["zu überweisen"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "بعد الفعل «⁨vorhaben⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨ausziehen⁩» قابل للانفصال، لذلك توضع «⁨zu⁩» بين «⁨aus⁩-» و«⁨ziehen⁩» في كلمة واحدة: «⁨auszuziehen⁩».",
+                "de": "Nach „vorhaben“ steht der Infinitiv mit „zu“. „ausziehen“ ist ein trennbares Verb, deshalb steht „zu“ zwischen „aus-“ und „ziehen“: „auszuziehen“.",
+                "en": "After \"vorhaben\", we use the infinitive with \"zu\". Because \"ausziehen\" is a separable verb, \"zu\" goes between \"aus-\" and \"ziehen\": \"auszuziehen\".",
+                "es": "Después de «vorhaben» se usa el infinitivo con «zu». Como «ausziehen» es un verbo separable, «zu» se coloca entre «aus-» y «ziehen»: «auszuziehen».",
+                "ru": "После глагола «vorhaben» используется инфинитив с «zu». Глагол «ausziehen» имеет отделяемую приставку, поэтому «zu» ставится между «aus-» и «ziehen»: «auszuziehen».",
+                "tr": "\"vorhaben\" fiilinden sonra \"zu\" ile mastar kullanılır. \"ausziehen\" ayrılabilen bir fiil olduğu için \"zu\", \"aus-\" ile \"ziehen\" arasına yazılır: \"auszuziehen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben vor, am Ende des Monats aus dieser Wohnung ___.",
+              "hint": "(ausziehen)",
+              "answers": [["auszuziehen"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "بعد الفعل «⁨bitten⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨reparieren⁩» غير قابل للانفصال، لذلك توضع «⁨zu⁩» قبل الفعل: «⁨zu reparieren⁩».",
+                "de": "Nach dem Verb „bitten“ steht der Infinitiv mit „zu“. „reparieren“ ist nicht trennbar, deshalb steht „zu“ vor dem Verb: „zu reparieren“.",
+                "en": "After the verb \"bitten\", we use the infinitive with \"zu\". Because \"reparieren\" is not separable, \"zu\" comes before the verb: \"zu reparieren\".",
+                "es": "Después del verbo «bitten» se usa el infinitivo con «zu». Como «reparieren» no es separable, «zu» va delante del verbo: «zu reparieren».",
+                "ru": "После глагола «bitten» используется инфинитив с «zu». Глагол «reparieren» не имеет отделяемой приставки, поэтому «zu» ставится перед ним: «zu reparieren».",
+                "tr": "\"bitten\" fiilinden sonra \"zu\" ile mastar kullanılır. \"reparieren\" ayrılabilen bir fiil olmadığı için \"zu\" fiilden önce gelir: \"zu reparieren\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Heizung im Wohnzimmer funktioniert nicht, deshalb bitte ich Sie, sie bald ___.",
+              "hint": "(reparieren)",
+              "answers": [["zu reparieren"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "بعد الفعل «⁨versuchen⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨sprechen⁩» فعل بسيط غير قابل للانفصال، لذلك توضع «⁨zu⁩» قبله: «⁨zu sprechen⁩».",
+                "de": "Nach dem Verb „versuchen“ steht der Infinitiv mit „zu“. „sprechen“ ist ein einfaches Verb, deshalb steht „zu“ vor dem Verb: „zu sprechen“.",
+                "en": "After the verb \"versuchen\", we use the infinitive with \"zu\". Because \"sprechen\" is a simple verb, \"zu\" comes before the verb: \"zu sprechen\".",
+                "es": "Después del verbo «versuchen» se usa el infinitivo con «zu». Como «sprechen» es un verbo simple, «zu» va delante del verbo: «zu sprechen».",
+                "ru": "После глагола «versuchen» используется инфинитив с «zu». «sprechen» — простой глагол без приставки, поэтому «zu» ставится перед ним: «zu sprechen».",
+                "tr": "\"versuchen\" fiilinden sonra \"zu\" ile mastar kullanılır. \"sprechen\" basit bir fiil olduğu için \"zu\" fiilden önce gelir: \"zu sprechen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Bei Problemen mit dem Lärm versuche ich immer zuerst, ruhig mit den Nachbarn ___.",
+              "hint": "(sprechen)",
+              "answers": [["zu sprechen"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "بعد العبارة «⁨es ist nötig⁩» نستخدم المصدر مع «⁨zu⁩». الفعل «⁨mitteilen⁩» قابل للانفصال، لذلك توضع «⁨zu⁩» بين «⁨mit⁩-» و«⁨teilen⁩» في كلمة واحدة: «⁨mitzuteilen⁩».",
+                "de": "Nach „es ist nötig“ steht der Infinitiv mit „zu“. „mitteilen“ ist ein trennbares Verb, deshalb steht „zu“ zwischen „mit-“ und „teilen“: „mitzuteilen“.",
+                "en": "After \"es ist nötig\", we use the infinitive with \"zu\". Because \"mitteilen\" is a separable verb, \"zu\" goes between \"mit-\" and \"teilen\": \"mitzuteilen\".",
+                "es": "Después de «es ist nötig» se usa el infinitivo con «zu». Como «mitteilen» es un verbo separable, «zu» se coloca entre «mit-» y «teilen»: «mitzuteilen».",
+                "ru": "После выражения «es ist nötig» используется инфинитив с «zu». Глагол «mitteilen» имеет отделяемую приставку, поэтому «zu» ставится между «mit-» и «teilen»: «mitzuteilen».",
+                "tr": "\"es ist nötig\" ifadesinden sonra \"zu\" ile mastar kullanılır. \"mitteilen\" ayrılabilen bir fiil olduğu için \"zu\", \"mit-\" ile \"teilen\" arasına yazılır: \"mitzuteilen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wenn etwas in der Wohnung kaputt ist, ist es nötig, dem Vermieter den Schaden sofort schriftlich ___.",
+              "hint": "(mitteilen)",
+              "answers": [["mitzuteilen"]]
+            }
+          ]
+        },
+        {
+          "id": "zu-infinitiv-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Ich räume den Keller auf. [Ich habe vor, …] → Ich habe vor, den Keller aufzuräumen.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد عبارة «⁨Es ist wichtig⁩,» يأتي المصدر مع «⁨zu⁩» في نهاية الجملة وتُحذف «⁨man muss⁩». لأن الفعل «⁨einhalten⁩» فعل منفصل، توضع «⁨zu⁩» بين البادئة والفعل: «⁨einzuhalten⁩».",
+                "de": "Nach „Es ist wichtig,“ steht der Infinitiv mit „zu“ am Satzende, und „man muss“ fällt weg. Weil „einhalten“ ein trennbares Verb ist, steht „zu“ zwischen der Vorsilbe und dem Verb: „einzuhalten“.",
+                "en": "After \"Es ist wichtig,\", the infinitive with \"zu\" goes at the end of the clause, and \"man muss\" is dropped. Because \"einhalten\" is a separable verb, \"zu\" goes between the prefix and the verb: \"einzuhalten\".",
+                "es": "Después de «Es ist wichtig,», el infinitivo con «zu» va al final de la oración y se omite «man muss». Como «einhalten» es un verbo separable, «zu» se coloca entre el prefijo y el verbo: «einzuhalten».",
+                "ru": "После «Es ist wichtig,» инфинитив с «zu» стоит в конце предложения, а «man muss» опускается. Так как «einhalten» — глагол с отделяемой приставкой, «zu» ставится между приставкой и глаголом: «einzuhalten».",
+                "tr": "\"Es ist wichtig,\" ifadesinden sonra \"zu\" + mastar cümle sonuna gelir ve \"man muss\" düşer. \"einhalten\" ayrılabilen bir fiil olduğu için \"zu\" ön ek ile fiil arasına gelir: \"einzuhalten\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Man muss die Hausordnung einhalten.",
+              "cue": "Es ist wichtig, …",
+              "answers": ["Es ist wichtig, die Hausordnung einzuhalten."]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "بعد عبارة «⁨das Recht haben⁩,» يأتي المصدر مع «⁨zu⁩» في نهاية الجملة ويُحذف الفعل الناقص «⁨dürfen⁩». لأن الفعل «⁨verlangen⁩» غير منفصل، توضع «⁨zu⁩» قبل الفعل مباشرة: «⁨zu verlangen⁩».",
+                "de": "Nach „das Recht haben,“ folgt der Infinitiv mit „zu“ am Satzende, und das Modalverb „dürfen“ fällt weg. Weil „verlangen“ nicht trennbar ist, steht „zu“ direkt vor dem Verb: „zu verlangen“.",
+                "en": "After \"das Recht haben,\", the infinitive with \"zu\" comes at the end, and the modal verb \"dürfen\" is dropped. Because \"verlangen\" is an inseparable verb, \"zu\" goes directly before the verb: \"zu verlangen\".",
+                "es": "Después de «das Recht haben,», el infinitivo con «zu» va al final y se omite el verbo modal «dürfen». Como «verlangen» es un verbo inseparable, «zu» se coloca directamente delante del verbo: «zu verlangen».",
+                "ru": "После «das Recht haben,» в конце предложения ставится инфинитив с «zu», а модальный глагол «dürfen» опускается. Так как «verlangen» — глагол с неотделяемой приставкой, «zu» стоит перед глаголом: «zu verlangen».",
+                "tr": "\"das Recht haben,\" ifadesinden sonra cümle sonunda \"zu\" + mastar kullanılır ve \"dürfen\" modal fiili düşer. \"verlangen\" ayrılamayan bir fiil olduğu için \"zu\" fiilin hemen önüne gelir: \"zu verlangen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mieter dürfen eine Reparatur verlangen.",
+              "cue": "Mieter haben das Recht, …",
+              "answers": ["Mieter haben das Recht, eine Reparatur zu verlangen."]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "يُصاغ الطلب المهذب مع «⁨Ich bitte Sie⁩,» باستخدام «⁨zu⁩» + المصدر في نهاية الجملة وتُحذف كلمة «⁨Bitte⁩». الفعل «⁨reparieren⁩» غير منفصل، لذلك نكتب «⁨zu reparieren⁩».",
+                "de": "Eine höfliche Bitte mit „Ich bitte Sie,“ wird mit „zu“ + Infinitiv am Satzende gebildet, und „Bitte“ fällt weg. Das Verb „reparieren“ ist nicht trennbar, deshalb heißt es „zu reparieren“.",
+                "en": "A polite request with \"Ich bitte Sie,\" uses \"zu\" + infinitive at the end of the sentence, and \"Bitte\" is dropped. The verb \"reparieren\" is inseparable, so the form is \"zu reparieren\".",
+                "es": "Una petición formal con «Ich bitte Sie,» se forma con «zu» + infinitivo al final de la oración y se omite «Bitte». El verbo «reparieren» no es separable, por eso se escribe «zu reparieren».",
+                "ru": "Вежливая просьба с «Ich bitte Sie,» строится с «zu» + инфинитив в конце предложения, а слово «Bitte» опускается. Глагол «reparieren» неотделяемый, поэтому пишется «zu reparieren».",
+                "tr": "\"Ich bitte Sie,\" ile kurulan kibar ricada cümle sonunda \"zu\" + mastar kullanılır ve \"Bitte\" düşer. \"reparieren\" ayrılmayan bir fiil olduğu için \"zu reparieren\" şeklinde yazılır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Bitte reparieren Sie die Heizung.",
+              "cue": "Ich bitte Sie, …",
+              "answers": ["Ich bitte Sie, die Heizung zu reparieren."]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "بعد الفعل «⁨vorhaben⁩» يأتي المصدر مع «⁨zu⁩» في النهاية، ويأتي الضمير الانعكاسي «⁨mich⁩» مباشرة بعد الفاصلة. لأن الفعل «⁨entschuldigen⁩» غير منفصل، توضع «⁨zu⁩» قبل الفعل: «⁨zu entschuldigen⁩».",
+                "de": "Nach „vorhaben“ steht der Infinitiv mit „zu“ am Ende, und das Reflexivpronomen „mich“ steht direkt nach dem Komma. Weil „entschuldigen“ nicht trennbar ist, steht „zu“ vor dem Verb: „zu entschuldigen“.",
+                "en": "After \"vorhaben\", the infinitive with \"zu\" goes at the end, and the reflexive pronoun \"mich\" stands right after the comma. Because \"entschuldigen\" is inseparable, \"zu\" goes before the verb: \"zu entschuldigen\".",
+                "es": "Después de «vorhaben», el infinitivo con «zu» va al final y el pronombre reflexivo «mich» se coloca justo después de la coma. Como «entschuldigen» es inseparable, «zu» va delante del verbo: «zu entschuldigen».",
+                "ru": "После «vorhaben» инфинитив с «zu» ставится в конце, а возвратное местоимение «mich» стоит сразу после запятой. Так как «entschuldigen» — неотделяемый глагол, «zu» пишется перед ним: «zu entschuldigen».",
+                "tr": "\"vorhaben\" fiilinden sonra \"zu\" + mastar sona gelir ve dönüşlü zamir \"mich\" virgülden hemen sonra yer alır. \"entschuldigen\" ayrılamayan bir fiil olduğu için \"zu\" fiilin önüne gelir: \"zu entschuldigen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich entschuldige mich bei der Nachbarin.",
+              "cue": "Ich habe vor, …",
+              "answers": ["Ich habe vor, mich bei der Nachbarin zu entschuldigen."]
+            }
+          ]
+        },
+        {
+          "id": "zu-infinitiv-4",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد «⁨es ist wichtig⁩» تأتي جملة مصدرية مع «⁨zu⁩»، ويُوضع الفعل في آخر الجملة تمامًا. في الفعل المنفصل «⁨abschließen⁩» توضع «⁨zu⁩» في الوسط: «⁨abzuschließen⁩».",
+                "de": "Nach „es ist wichtig“ steht ein Infinitivsatz mit „zu“, und das Verb steht ganz am Ende. Bei dem trennbaren Verb „abschließen“ steht „zu“ in der Mitte: „abzuschließen“.",
+                "en": "After \"es ist wichtig\", we use an infinitive clause with \"zu\", and the verb goes at the very end. For the separable verb \"abschließen\", \"zu\" goes between the prefix and the stem: \"abzuschließen\".",
+                "es": "Después de «es ist wichtig» va una oración de infinitivo con «zu», y el verbo se coloca al final. En el verbo separable «abschließen», «zu» va en el medio: «abzuschließen».",
+                "ru": "После «es ist wichtig» стоит инфинитивный оборот с «zu», а глагол ставится в самый конец. В глаголе с отделяемой приставкой «abschließen» частица «zu» стоит в середине: «abzuschließen».",
+                "tr": "\"es ist wichtig\" ifadesinden sonra \"zu\" ile bir mastar cümlesi gelir ve fiil en sonda yer alır. Ayrılabilen \"abschließen\" fiilinde \"zu\" ortaya gelir: \"abzuschließen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Es", "ist wichtig,", "abends", "die Haustür", "abzuschließen"],
+              "answers": ["Es ist wichtig, die Haustür abends abzuschließen"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "بعد الفعل «⁨bitten⁩» تأتي جملة مصدرية مع «⁨zu⁩» في النهاية. وتوضع كلمة «⁨zu⁩» مباشرة قبل المصدر «⁨stellen⁩»: «⁨leiser zu stellen⁩».",
+                "de": "Nach dem Verb „bitten“ folgt ein Infinitivsatz mit „zu“ am Ende. Das Wort „zu“ steht direkt vor dem Infinitiv „stellen“, also „leiser zu stellen“.",
+                "en": "After the verb \"bitten\", an infinitive clause with \"zu\" follows at the end. The word \"zu\" goes directly before the infinitive \"stellen\": \"leiser zu stellen\".",
+                "es": "Después del verbo «bitten» sigue una oración de infinitivo con «zu» al final. La palabra «zu» va directamente antes del infinitivo «stellen»: «leiser zu stellen».",
+                "ru": "После глагола «bitten» следует инфинитивный оборот с «zu» в конце. Частица «zu» стоит прямо перед инфинитивом «stellen»: «leiser zu stellen».",
+                "tr": "\"bitten\" fiilinden sonra sonda \"zu\" ile bir mastar cümlesi gelir. \"zu\" sözcüğü doğrudan \"stellen\" mastarından önce yer alır: \"leiser zu stellen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich bitte Sie,", "ab 22 Uhr", "die Musik", "leiser", "zu", "stellen"],
+              "answers": ["Ich bitte Sie, die Musik ab 22 Uhr leiser zu stellen"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "بعد «⁨das Recht haben⁩» نستخدم جملة مصدرية مع «⁨zu⁩». ويأتي المفعول به «⁨die Nebenkosten⁩» قبل «⁨zu prüfen⁩» في نهاية الجملة.",
+                "de": "Nach „das Recht haben“ benutzt man einen Infinitivsatz mit „zu“. Das Objekt „die Nebenkosten“ steht vor „zu prüfen“ am Satzende.",
+                "en": "After \"das Recht haben\", we use an infinitive clause with \"zu\". The object \"die Nebenkosten\" comes before \"zu prüfen\" at the end of the sentence.",
+                "es": "Después de «das Recht haben» se usa una oración de infinitivo con «zu». El objeto «die Nebenkosten» va antes de «zu prüfen» al final de la oración.",
+                "ru": "После «das Recht haben» используется инфинитивный оборот с «zu». Дополнение «die Nebenkosten» стоит перед «zu prüfen» в конце предложения.",
+                "tr": "\"das Recht haben\" ifadesinden sonra \"zu\" ile bir mastar cümlesi kullanılır. \"die Nebenkosten\" nesnesi, cümle sonundaki \"zu prüfen\" ifadesinden önce gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Als Mieter", "haben Sie", "das Recht,", "die Nebenkosten", "zu", "prüfen"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "بعد «⁨vergessen⁩» تأتي جملة مصدرية مع «⁨zu⁩»، ويكون الفعل في النهاية. وبما أن «⁨abschicken⁩» فعل منفصل، توضع «⁨zu⁩» بين البادئة والفعل: «⁨abzuschicken⁩».",
+                "de": "Nach „vergessen“ steht ein Infinitivsatz mit „zu“, und das Verb steht am Ende. Da „abschicken“ trennbar ist, steht „zu“ zwischen Vorsilbe und Verb: „abzuschicken“.",
+                "en": "After \"vergessen\", we use an infinitive clause with \"zu\", with the verb at the end. Because \"abschicken\" is separable, \"zu\" goes between the prefix and the verb: \"abzuschicken\".",
+                "es": "Después de «vergessen» va una oración de infinitivo con «zu», con el verbo al final. Como «abschicken» es separable, «zu» va entre el prefijo y el verbo: «abzuschicken».",
+                "ru": "После «vergessen» стоит инфинитивный оборот с «zu», и глагол находится в конце. Поскольку «abschicken» — глагол с отделяемой приставкой, «zu» ставится между приставкой и основой: «abzuschicken».",
+                "tr": "\"vergessen\" fiilinden sonra \"zu\" ile bir mastar cümlesi gelir ve fiil sonda yer alır. \"abschicken\" ayrılabilen bir fiil olduğu için \"zu\" ön ek ile fiilin arasına gelir: \"abzuschicken\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Vergessen Sie", "nicht,", "die Kündigung", "rechtzeitig", "abzuschicken"],
+              "answers": ["Vergessen Sie nicht, rechtzeitig die Kündigung abzuschicken"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partikeln",
+      "title": "Partikeln: wirklich, ziemlich, total …",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "partikeln-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": ["b1-02-03", "b1-02-06", "b1-02-09", "b1-02-12", "b1-02-15", "b1-02-18"]
+          }
+        },
+        {
+          "id": "partikeln-2",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "الكلمة \"⁨total⁩\" تقوّي الصفة \"⁨laut⁩\" بدرجة كبيرة. ولأن الموسيقى عالية جدًا في المساء، فإن التحدث مع الجار عن أوقات الهدوء هو النتيجة المناسبة.",
+                "de": "„total“ verstärkt das Adjektiv „laut“ sehr stark. Wenn die Musik abends viel zu laut ist, passt ein Gespräch mit dem Nachbarn über die Ruhezeiten.",
+                "en": "\"total\" strongly intensifies the adjective \"laut\". Because the music is far too loud in the evening, talking to the neighbor about quiet hours is the logical consequence.",
+                "es": "«total» intensifica mucho el adjetivo «laut». Como la música está demasiado alta por la noche, hablar con el vecino sobre los horarios de silencio es la consecuencia adecuada.",
+                "ru": "Частица «total» сильно усиливает прилагательное «laut». Поскольку музыка вечером слишком громкая, логичным следствием будет разговор с соседом о времени тишины.",
+                "tr": "\"total\" sözcüğü \"laut\" sıfatını çok güçlü bir şekilde pekiştirir. Müzik akşamları çok yüksek olduğu için komşuyla sessizlik saatleri hakkında konuşmak uygun sonuçtur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Die Musik aus der Wohnung über mir ist am späten Abend total laut.",
+              "answer": "Deshalb spreche ich morgen ruhig mit dem Nachbarn über die Ruhezeiten."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "التعبير \"⁨überhaupt nicht⁩\" يؤكد النفي بقوة، أي إن التدفئة لا تعمل إطلاقًا. لذلك فإن الإبلاغ عن العطل فورًا وبشكل خطي لإدارة المبنى هو النتيجة المناسبة.",
+                "de": "„überhaupt nicht“ verneint die Aussage sehr stark: Die Heizung bleibt komplett kalt. Deshalb muss man diesen Schaden sofort der Hausverwaltung melden.",
+                "en": "\"überhaupt nicht\" strongly negates the statement, meaning the heating does not work at all. Therefore, reporting the damage immediately to the property management is the right consequence.",
+                "es": "«überhaupt nicht» refuerza mucho la negación: la calefacción no funciona en absoluto. Por eso, comunicar el daño de inmediato por escrito a la administración del edificio es la consecuencia adecuada.",
+                "ru": "«überhaupt nicht» очень сильно усиливает отрицание: отопление совсем не работает. Поэтому логично сразу письменно сообщить о поломке в домоуправление.",
+                "tr": "\"überhaupt nicht\" ifadesi olumsuzluğu çok güçlü kılar, yani kalorifer hiç çalışmaz. Bu yüzden hasarı hemen bina yönetimine yazılı olarak bildirmek doğru sonuçtur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Die Heizung in unserem Wohnzimmer funktioniert überhaupt nicht.",
+              "answer": "Also melden wir den Schaden sofort schriftlich bei der Hausverwaltung."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "التعبير \"⁨gar nicht⁩\" يقوّي النفي ويوضح أن الدرج ليس نظيفًا على الإطلاق. لذلك فإن تذكير مشرف المبنى لجميع السكان بجدول التنظيف هو النتيجة المناسبة.",
+                "de": "„gar nicht“ macht die Verneinung sehr stark: Das Treppenhaus ist sehr schmutzig. Deshalb erinnert der Hausmeister an den Putzplan.",
+                "en": "\"gar nicht\" strongly reinforces the negation, meaning the stairwell is not clean at all. That is why the caretaker reminding all residents about the cleaning schedule fits best.",
+                "es": "«gar nicht» refuerza la negación e indica que la escalera no está nada limpia. Por eso encaja que el conserje recuerde el plan de limpieza a todos los vecinos.",
+                "ru": "«gar nicht» усиливает отрицание и означает, что лестничная клетка совсем не чистая. Поэтому подходит напоминание управдома всем жильцам о графике уборки.",
+                "tr": "\"gar nicht\" olumsuzluğu güçlendirir ve merdiven boşluğunun hiç temiz olmadığını gösterir. Bu yüzden bina görevlisinin tüm sakinlere temizlik planını hatırlatması doğru sonuçtur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Das Treppenhaus ist nach dem Wochenende gar nicht sauber.",
+              "answer": "Deswegen erinnert der Hausmeister alle Bewohner an den Putzplan."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "الكلمة \"⁨wirklich⁩\" تؤكد كلمة \"⁨lange⁩\" وتوضح أن مدة الانتظار طويلة فعلًا. لذلك فإن إرسال رسالة رسمية إلى المؤجر تتضمن مهلة لتحويل المبلغ هو النتيجة المناسبة.",
+                "de": "„wirklich“ betont „lange“ und zeigt, dass die Wartezeit schon sehr lang ist. Als Mieter schickt man dann einen formellen Brief mit einer Frist an den Vermieter.",
+                "en": "\"wirklich\" emphasizes \"lange\" and shows that the waiting time has been genuinely long. Sending a formal letter with a payment deadline to the landlord is the logical next step.",
+                "es": "«wirklich» enfatiza «lange» y muestra que la espera ya es realmente larga. Por eso, enviar una carta formal al propietario con un plazo para la transferencia es la consecuencia adecuada.",
+                "ru": "Частица «wirklich» подчёркивает слово «lange» и показывает, что ожидание действительно затянулось. В такой ситуации логично отправить арендодателю официальное письмо со сроком для перевода денег.",
+                "tr": "\"wirklich\" sözcüğü \"lange\" kelimesini vurgular ve bekleme süresinin gerçekten uzun olduğunu gösterir. Bu durumda ev sahibine ödeme için bir süre belirten resmî bir mektup göndermek uygun sonuçtur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Ich warte schon wirklich lange auf meine Kaution.",
+              "answer": "Deshalb schicke ich dem Vermieter heute einen formellen Brief mit einer Frist für die Überweisung."
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "التعبير \"⁨nicht besonders⁩\" يخفف من النفي مع الصفة \"⁨groß⁩\" ويعني «ليست كبيرة جدًا». وبما أن المساحة في المطبخ محدودة، فإن وضع طاولة الطعام في غرفة المعيشة هو الحل المناسب.",
+                "de": "„nicht besonders“ schwächt „groß“ ab und bedeutet „eher klein“. Weil in der Küche wenig Platz ist, steht der Esstisch besser im Wohnzimmer.",
+                "en": "\"nicht besonders\" softens the negation of \"groß\" and means \"rather small\". Since there is not much space in the kitchen, putting the dining table in the living room makes sense.",
+                "es": "«nicht besonders» suaviza la negación de «groß» y significa «más bien pequeña». Como hay poco espacio en la cocina, poner la mesa de comedor en la sala de estar es la consecuencia lógica.",
+                "ru": "«nicht besonders» смягчает отрицание перед «groß» и означает «не слишком большая». Поскольку на кухне мало места, обеденный стол логично поставить в гостиную.",
+                "tr": "\"nicht besonders\" ifadesi \"groß\" sıfatını yumuşatarak olumsuzlar ve \"pek büyük değil\" anlamına gelir. Mutfakta az yer olduğu için yemek masasını oturma odasına koymak mantıklı bir sonuçtur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Die Küche in unserer neuen Wohnung ist nicht besonders groß.",
+              "answer": "Deshalb stellen wir den Esstisch ins Wohnzimmer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obwohl",
+      "title": "Nebensätze mit obwohl",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "obwohl-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "b1-02",
+            "ids": [
+              "b1-02-02",
+              "b1-02-05",
+              "b1-02-08",
+              "b1-02-11",
+              "b1-02-14",
+              "b1-02-17",
+              "b1-02-20",
+              "b1-02-22",
+              "b1-02-24",
+              "b1-02-26",
+              "b1-02-28",
+              "b1-02-30"
+            ]
+          }
+        },
+        {
+          "id": "obwohl-2",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "تُستخدم \"⁨obwohl⁩\" للتعبير عن التناقض: الجار يعرف أوقات الهدوء لكنه يعزف الجيتار بصوت عالٍ رغم ذلك. الضمير \"⁨er⁩\" يعود على \"⁨Unser Nachbar⁩\" والفعل \"⁨kennt⁩\" يأتي في نهاية الجملة.",
+                "de": "Mit „obwohl“ nennt man einen Gegensatz: Der Nachbar kennt die Ruhezeiten, spielt aber trotzdem laut Gitarre. Das Pronomen „er“ passt zu „Unser Nachbar“ und das Verb „kennt“ steht am Ende.",
+                "en": "Use \"obwohl\" to express a contrast: the neighbor knows the quiet hours, yet still plays guitar loudly. The pronoun \"er\" refers to \"Unser Nachbar\", and the verb \"kennt\" goes to the end.",
+                "es": "Con \"obwohl\" se expresa un contraste: el vecino conoce el horario de silencio, pero aun así toca la guitarra muy fuerte. El pronombre \"er\" se refiere a \"Unser Nachbar\" y el verbo \"kennt\" va al final.",
+                "ru": "Союз „obwohl“ выражает противоречие: сосед знает правила тишины, но всё равно громко играет на гитаре. Местоимение „er“ относится к „Unser Nachbar“, а глагол „kennt“ стоит в конце.",
+                "tr": "\"obwohl\" bir zıtlık bildirir: Komşu sessizlik saatlerini bilmesine rağmen yine de yüksek sesle gitar çalıyor. \"er\" zamiri \"Unser Nachbar\" ifadesine gönderme yapar ve \"kennt\" fiili sona gider."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Unser Nachbar spielt spät am Abend sehr laut Gitarre,",
+              "answer": "obwohl er die Ruhezeiten in der Hausordnung genau kennt."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "توضح جملة \"⁨obwohl⁩\" التناقض: رغم مرور ثلاثة أسابيع على إرسال الشكوى، لا يوجد رد بعد. الضمير \"⁨sie⁩\" يعود على \"⁨Frau Kaya⁩\"، وفي صيغة الماضي يأتي \"⁨abgeschickt hat⁩\" في النهاية.",
+                "de": "Der Satz mit „obwohl“ zeigt den Gegensatz: Drei Wochen nach der Beschwerde gibt es noch keine Antwort. „sie“ bezieht sich auf „Frau Kaya“, und im Perfekt steht „abgeschickt hat“ am Ende.",
+                "en": "The \"obwohl\" clause shows the contrast: three weeks after sending the complaint, there is still no reply. \"sie\" refers to \"Frau Kaya\", and in the perfect tense \"abgeschickt hat\" goes to the end.",
+                "es": "La oración con \"obwohl\" muestra el contraste: tres semanas después de enviar la queja, todavía no hay respuesta. \"sie\" se refiere a \"Frau Kaya\", y en perfecto \"abgeschickt hat\" va al final.",
+                "ru": "Придаточное с „obwohl“ показывает противоречие: через три недели после жалобы ответа всё ещё нет. Местоимение „sie“ относится к „Frau Kaya“, а в перфекте „abgeschickt hat“ стоит в конце.",
+                "tr": "\"obwohl\" cümlesi zıtlığı gösterir: Şikâyet gönderileli üç hafta olmasına rağmen hâlâ yanıt yoktur. \"sie\" zamiri \"Frau Kaya\"yı karşılar ve Perfekt yapısında \"abgeschickt hat\" sona gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Frau Kaya wartet immer noch auf eine schriftliche Antwort,",
+              "answer": "obwohl sie ihre Beschwerde vor drei Wochen abgeschickt hat."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "تعبّر \"⁨obwohl⁩\" عن التناقض: توجد مساحة كافية في القبو، ومع ذلك تُوضع الدراجات في الممر. الضمير \"⁨sie⁩\" للجمع يعود على \"⁨Die Nachbarn⁩\" والفعل \"⁨haben⁩\" يأتي في النهاية.",
+                "de": "„obwohl“ drückt den Gegensatz aus: Es gibt Platz im Keller, aber die Fahrräder stehen trotzdem im Flur. „sie“ (Plural) passt zu „Die Nachbarn“ und „haben“ steht am Ende.",
+                "en": "\"obwohl\" expresses the contrast: there is room in the basement, yet the bikes are still placed in the hallway. Plural \"sie\" refers to \"Die Nachbarn\", and \"haben\" stands at the end.",
+                "es": "\"obwohl\" expresa el contraste: hay espacio suficiente en el sótano, pero aun así dejan las bicicletas en el pasillo. \"sie\" en plural se refiere a \"Die Nachbarn\" y \"haben\" va al final.",
+                "ru": "Союз „obwohl“ передаёт противоречие: в подвале достаточно места, но велосипеды всё равно стоят в коридоре. „sie“ во множественном числе относится к „Die Nachbarn“, а глагол „haben“ стоит в конце.",
+                "tr": "\"obwohl\" zıtlığı ifade eder: Bodrumda yeterli yer olmasına rağmen bisikletler hâlâ koridora konuyor. Çoğul \"sie\" zamiri \"Die Nachbarn\"a gönderme yapar ve \"haben\" sonda bulunur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Die Nachbarn im dritten Stock stellen ihre Fahrräder immer in den Flur,",
+              "answer": "obwohl sie im Keller genug Platz dafür haben."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تقدّم \"⁨obwohl⁩\" تناقضاً: المنزل غالٍ جداً رغم أنه لا يحتوي على شرفة أو حديقة. الضمير \"⁨es⁩\" يعود على \"⁨Das kleine Haus⁩\"، والفعل \"⁨hat⁩\" يأتي في نهاية الجملة.",
+                "de": "Mit „obwohl“ nennt man einen Gegensatz: Das Haus kostet viel, aber es hat keinen Balkon und keinen Garten. Das Pronomen „es“ passt zu „Das kleine Haus“ und das Verb „hat“ steht am Ende.",
+                "en": "\"obwohl\" introduces a contrast: the house is very expensive even without a balcony or garden. The pronoun \"es\" refers to \"Das kleine Haus\", and the verb \"hat\" stands at the end.",
+                "es": "\"obwohl\" introduce un contraste: la casa es muy cara aunque no tiene balcón ni jardín. El pronombre \"es\" se refiere a \"Das kleine Haus\" y el verbo \"hat\" va al final.",
+                "ru": "Союз „obwohl“ вводит противоречие: дом очень дорогой, хотя в нём нет ни балкона, ни сада. Местоимение „es“ относится к „Das kleine Haus“, а глагол „hat“ стоит в конце.",
+                "tr": "\"obwohl\" bir zıtlık kurar: Balkonu ve bahçesi olmamasına rağmen ev çok pahalıdır. \"es\" zamiri \"Das kleine Haus\" ifadesine gönderme yapar ve \"hat\" fiili sonda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Das kleine Haus am Stadtrand ist sehr teuer,",
+              "answer": "obwohl es keinen Balkon und keinen Garten hat."
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "تُظهر جملة \"⁨obwohl⁩\" التناقض مع ارتفاع التكاليف الإضافية، كما أن الضمير \"⁨sie⁩\" يعود على \"⁨Elena⁩\". في الجملة الجانبية يأتي الفعل المساعد \"⁨hat⁩\" في النهاية.",
+                "de": "Der Satz mit „obwohl“ nennt den Gegensatz zu den hohen Nebenkosten, und „sie“ passt zu „Elena“. Im Nebensatz steht das Hilfsverb „hat“ am Ende.",
+                "en": "The \"obwohl\" clause states the contrast to the higher utility costs, and \"sie\" refers to \"Elena\". In the subordinate clause, the auxiliary verb \"hat\" stands at the end.",
+                "es": "La oración con \"obwohl\" muestra el contraste con los gastos adicionales más altos, y \"sie\" se refiere a \"Elena\". En la subordinada, el verbo auxiliar \"hat\" va al final.",
+                "ru": "Придаточное с «obwohl» показывает противоречие с высокими коммунальными расходами, а «sie» относится к «Elena». В придаточном предложении вспомогательный глагол «hat» стоит в конце.",
+                "tr": "\"obwohl\" yan cümlesi yüksek yan giderlerle olan zıtlığı gösterir ve \"sie\" öznesi \"Elena\" ile uyumludur. Yan cümlede yardımcı fiil \"hat\" en sonda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Elena muss dieses Jahr viel mehr Nebenkosten zahlen,",
+              "answer": "obwohl sie im Winter nur selten geheizt hat."
+            }
+          ]
+        },
+        {
+          "id": "obwohl-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Es ist spät. Die Nachbarn hören laute Musik. [obwohl] → Obwohl es spät ist, hören die Nachbarn laute Musik.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد «⁨obwohl⁩» يأتي الفعل «⁨ist⁩» في نهاية الجملة الفرعية. وإذا جاءت الجملة الفرعية أولاً، تبدأ الجملة الرئيسية بعد الفاصلة مباشرةً بالفعل «⁨funktioniert⁩».",
+                "de": "Nach „obwohl“ steht das Verb „ist“ am Ende des Nebensatzes. Steht der Nebensatz zuerst, beginnt der Hauptsatz nach dem Komma direkt mit dem Verb „funktioniert“.",
+                "en": "After \"obwohl\", the verb \"ist\" goes to the end of the subordinate clause. When the subordinate clause comes first, the main clause starts directly with the verb \"funktioniert\" after the comma.",
+                "es": "Después de «obwohl», el verbo «ist» va al final de la oración subordinada. Si la subordinada va primero, la oración principal empieza justo después de la coma con el verbo «funktioniert».",
+                "ru": "После «obwohl» глагол «ist» стоит в конце придаточного предложения. Если придаточное стоит первым, главное предложение после запятой сразу начинается с глагола «funktioniert».",
+                "tr": "\"obwohl\" bağlacından sonra \"ist\" fiili yan cümlenin sonuna gider. Yan cümle başta olursa, ana cümle virgülden sonra doğrudan \"funktioniert\" fiiliyle başlar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Wohnung ist neu. Die Heizung funktioniert nicht.",
+              "cue": "obwohl",
+              "answers": [
+                "Obwohl die Wohnung neu ist, funktioniert die Heizung nicht.",
+                "Die Heizung funktioniert nicht, obwohl die Wohnung neu ist."
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "تدل «⁨obwohl⁩» على التناقض ويأتي الفعل «⁨steigt⁩» في نهاية الجملة الفرعية. بعد الفاصلة تبدأ الجملة الرئيسية بالفعل «⁨kündigen⁩»، أو يمكن أن تأتي الجملة الرئيسية قبل «⁨obwohl⁩».",
+                "de": "„obwohl“ zeigt einen Gegensatz, und das Verb „steigt“ steht am Ende des Nebensatzes. Nach dem Komma folgt im Hauptsatz zuerst das Verb „kündigen“, oder der Hauptsatz steht vor „obwohl“.",
+                "en": "\"obwohl\" expresses a contrast and sends the verb \"steigt\" to the end of the subordinate clause. After the comma, the main clause begins with the verb \"kündigen\", or the main clause can come before \"obwohl\".",
+                "es": "«obwohl» expresa un contraste y coloca el verbo «steigt» al final de la oración subordinada. Tras la coma, la oración principal empieza con el verbo «kündigen», o también puede ir antes de «obwohl».",
+                "ru": "Союз «obwohl» выражает противоречие, и глагол «steigt» стоит в конце придаточного предложения. После запятой главное предложение начинается с глагола «kündigen», либо главное предложение может стоять перед «obwohl».",
+                "tr": "\"obwohl\" bir zıtlık bildirir ve \"steigt\" fiilini yan cümlenin sonuna gönderir. Virgülden sonra ana cümle \"kündigen\" fiiliyle başlar ya da ana cümle \"obwohl\" cümlesinden önce gelebilir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Miete steigt. Wir kündigen die Wohnung nicht.",
+              "cue": "obwohl",
+              "answers": [
+                "Obwohl die Miete steigt, kündigen wir die Wohnung nicht.",
+                "Wir kündigen die Wohnung nicht, obwohl die Miete steigt."
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "في الجملة الفرعية مع «⁨obwohl⁩» يأتي الفعل الناقص «⁨dürfen⁩» في النهاية تماماً بعد المصدر «⁨halten⁩». وإذا بدأت الجملة بـ «⁨obwohl⁩»، يأتي الفعل «⁨hat⁩» في الجملة الرئيسية مباشرةً بعد الفاصلة.",
+                "de": "Im Nebensatz mit „obwohl“ steht das Modalverb „dürfen“ ganz am Ende hinter dem Infinitiv „halten“. Beginnt der Satz mit „obwohl“, steht das Verb „hat“ im Hauptsatz direkt nach dem Komma.",
+                "en": "In a clause with \"obwohl\", the modal verb \"dürfen\" goes to the very end after the infinitive \"halten\". If the sentence starts with \"obwohl\", the verb \"hat\" in the main clause comes right after the comma.",
+                "es": "En la subordinada con «obwohl», el verbo modal «dürfen» va al final del todo, detrás del infinitivo «halten». Si la oración empieza con «obwohl», el verbo «hat» de la principal va justo después de la coma.",
+                "ru": "В придаточном с «obwohl» модальный глагол «dürfen» стоит в самом конце после инфинитива «halten». Если предложение начинается с «obwohl», глагол «hat» в главном предложении стоит сразу после запятой.",
+                "tr": "\"obwohl\" yan cümlesinde modal fiil \"dürfen\", mastar \"halten\" fiilinden sonra en sonda yer alır. Cümle \"obwohl\" ile başlarsa, ana cümledeki \"hat\" fiili virgülden hemen sonra gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir dürfen keine Haustiere halten. Unser Nachbar hat einen Hund.",
+              "cue": "obwohl",
+              "answers": [
+                "Obwohl wir keine Haustiere halten dürfen, hat unser Nachbar einen Hund.",
+                "Unser Nachbar hat einen Hund, obwohl wir keine Haustiere halten dürfen."
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "في زمن ⁨Perfekt⁩ يأتي الفعل المساعد «⁨habe⁩» في الجملة الفرعية مع «⁨obwohl⁩» في النهاية تماماً بعد «⁨geschrieben⁩». وإذا جاءت الجملة الفرعية أولاً، يتبع الفاصلة مباشرةً الفعل «⁨antwortet⁩».",
+                "de": "Im Perfekt steht im Nebensatz mit „obwohl“ das Hilfsverb „habe“ ganz am Ende nach „geschrieben“. Steht der Nebensatz zuerst, folgt nach dem Komma sofort das Verb „antwortet“.",
+                "en": "In the Perfekt tense, the auxiliary verb \"habe\" goes to the very end after \"geschrieben\" in an \"obwohl\" clause. When the subordinate clause comes first, the verb \"antwortet\" follows immediately after the comma.",
+                "es": "En Perfekt, el verbo auxiliar «habe» va al final del todo, después de «geschrieben», en la subordinada con «obwohl». Si la subordinada va primero, el verbo «antwortet» sigue inmediatamente después de la coma.",
+                "ru": "В форме Perfekt вспомогательный глагол «habe» в придаточном с «obwohl» стоит в самом конце после «geschrieben». Если придаточное стоит первым, после запятой сразу следует глагол «antwortet».",
+                "tr": "Perfekt zamanında \"obwohl\" yan cümlesinde yardımcı fiil \"habe\", \"geschrieben\" sözcüğünden sonra en sona gelir. Yan cümle baştaysa, virgülden hemen sonra \"antwortet\" fiili gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe eine Beschwerde geschrieben. Die Vermieterin antwortet nicht.",
+              "cue": "obwohl",
+              "answers": [
+                "Obwohl ich eine Beschwerde geschrieben habe, antwortet die Vermieterin nicht.",
+                "Die Vermieterin antwortet nicht, obwohl ich eine Beschwerde geschrieben habe."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "obwohl-4",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد \"⁨obwohl⁩\" يأتي الفعل المصرّف \"⁨sind⁩\" في نهاية الجملة الفرعية. وتوضع فاصلة قبل \"⁨obwohl⁩\".",
+                "de": "Nach „obwohl“ steht das konjugierte Verb „sind“ am Ende vom Nebensatz. Vor „obwohl“ steht ein Komma.",
+                "en": "After \"obwohl\", the conjugated verb \"sind\" goes at the very end of the subordinate clause. A comma is placed before \"obwohl\".",
+                "es": "Después de «obwohl», el verbo conjugado «sind» va al final de la oración subordinada. Se pone una coma antes de «obwohl».",
+                "ru": "После союза «obwohl» спрягаемый глагол «sind» стоит в самом конце придаточного предложения. Перед «obwohl» ставится запятая.",
+                "tr": "\"obwohl\" bağlacından sonra çekimli fiil \"sind\" yan cümlenin en sonunda yer alır. \"obwohl\" kelimesinden önce virgül konur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Wir",
+                "mieten die Wohnung,",
+                "obwohl",
+                "die Nebenkosten",
+                "sehr hoch",
+                "sind"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "في الجملة الفرعية مع \"⁨obwohl⁩\" يأتي الفعل \"⁨verbietet⁩\" في النهاية تماماً. ويمكن أن يأتي الضمير \"⁨das⁩\" قبل أو بعد \"⁨die Hausordnung⁩\".",
+                "de": "Im Nebensatz mit „obwohl“ steht das Verb „verbietet“ ganz am Ende. Das Pronomen „das“ kann vor oder nach „die Hausordnung“ stehen.",
+                "en": "In a subordinate clause with \"obwohl\", the verb \"verbietet\" goes at the very end. The pronoun \"das\" can stand before or after \"die Hausordnung\".",
+                "es": "En la oración subordinada con «obwohl», el verbo «verbietet» va al final. El pronombre «das» puede ir antes o después de «die Hausordnung».",
+                "ru": "В придаточном предложении с «obwohl» глагол «verbietet» стоит в самом конце. Местоимение «das» может стоять до или после «die Hausordnung».",
+                "tr": "\"obwohl\" ile kurulan yan cümlede \"verbietet\" fiili en sona gelir. \"das\" zamiri \"die Hausordnung\" ifadesinden önce veya sonra yer alabilir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Mein Nachbar",
+                "hört abends",
+                "laute Musik,",
+                "obwohl",
+                "die Hausordnung",
+                "das",
+                "verbietet"
+              ],
+              "answers": [
+                "Mein Nachbar hört abends laute Musik, obwohl das die Hausordnung verbietet"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "في زمن ⁨Perfekt⁩ يأتي الفعل المساعد \"⁨habe⁩\" في نهاية جملة \"⁨obwohl⁩\" بعد \"⁨geschrieben⁩\". ومباشرة بعد الفاصلة يأتي فعل الجملة الرئيسية \"⁨antwortet⁩\".",
+                "de": "Im Perfekt steht im „obwohl“-Nebensatz das Hilfsverb „habe“ ganz am Ende, nach „geschrieben“. Direkt nach dem Komma steht das Verb „antwortet“ vom Hauptsatz.",
+                "en": "In the Perfekt tense, the auxiliary verb \"habe\" goes at the very end of the \"obwohl\" clause, after \"geschrieben\". Right after the comma comes the main-clause verb \"antwortet\".",
+                "es": "En Perfekt, el verbo auxiliar «habe» va al final de la subordinada con «obwohl», después de «geschrieben». Justo después de la coma va el verbo principal «antwortet».",
+                "ru": "В Perfekt в придаточном с «obwohl» вспомогательный глагол «habe» стоит в самом конце, после «geschrieben». Сразу после запятой идёт глагол главного предложения «antwortet».",
+                "tr": "Perfekt zamanında \"obwohl\" yan cümlesinde yardımcı fiil \"habe\", \"geschrieben\" kelimesinden sonra en sonda yer alır. Virgülden hemen sonra ana cümlenin fiili \"antwortet\" gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Obwohl",
+                "ich",
+                "einen formellen Brief",
+                "geschrieben",
+                "habe,",
+                "antwortet",
+                "der Vermieter nicht"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "بعد \"⁨obwohl⁩\" يبقى الفعل القابل للانفصال \"⁨auszieht⁩\" متصلاً في نهاية الجملة. وتوضع فاصلة قبل \"⁨obwohl⁩\".",
+                "de": "Nach „obwohl“ steht das trennbare Verb „auszieht“ zusammen am Ende vom Satz. Vor „obwohl“ steht ein Komma.",
+                "en": "After \"obwohl\", the separable verb \"auszieht\" stays together at the end of the clause. A comma goes before \"obwohl\".",
+                "es": "Después de «obwohl», el verbo separable «auszieht» se mantiene unido al final de la oración. Se pone una coma antes de «obwohl».",
+                "ru": "После «obwohl» отделяемый глагол «auszieht» пишется слитно и стоит в конце предложения. Перед «obwohl» ставится запятая.",
+                "tr": "\"obwohl\" bağlacından sonra ayrılabilen fiil \"auszieht\" ayrılmadan cümlenin sonunda yer alır. \"obwohl\" kelimesinden önce virgül konur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Er",
+                "bezahlt die Miete für März,",
+                "obwohl",
+                "er",
+                "schon im Februar",
+                "auszieht"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wortschatz-wohnen",
+      "title": "Wortschatz: Wohnen und Miete",
+      "kind": "vocab",
+      "exercises": [
+        {
+          "id": "ww-1",
+          "instruction": "Was bedeutet das? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "⁨Kaution⁩ هو مبلغ تأمين يدفعه المستأجر في البداية كضمان. يسترجع المستأجر هذا المال عند الانتقال من الشقة إذا لم يكن هناك أي ضرر.",
+                "de": "Die Kaution ist ein Geldbetrag zur Sicherheit für den Vermieter. Wenn man auszieht und die Wohnung in Ordnung ist, bekommt man dieses Geld zurück.",
+                "en": "A Kaution is a security deposit that you pay to the landlord at the beginning. You get this money back when you move out and nothing is damaged.",
+                "es": "Kaution es una fianza que se paga al principio como garantía. Se recupera ese dinero al mudarse si no hay daños en el piso.",
+                "ru": "Kaution — это залог, который арендатор платит в начале в качестве гарантии. Эти деньги возвращают при выезде, если в квартире ничего не сломано.",
+                "tr": "Kaution, başlangıçta güvence olarak ödenen depozito parasıdır. Evden çıkarken bir zarar yoksa bu para geri alınır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Kaution",
+              "answer": "Geld, das man am Anfang als Sicherheit bezahlt und beim Auszug zurückbekommt, wenn nichts kaputt ist."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "⁨Nebenkosten⁩ هي التكاليف الإضافية الشهرية مثل التدفئة والماء والقمامة. يدفعها المستأجر كل شهر بالإضافة إلى الإيجار الأساسي.",
+                "de": "Die Nebenkosten sind zusätzliche Kosten für Heizung, Wasser und Müll. Man bezahlt sie jeden Monat extra zur normalen Miete.",
+                "en": "Nebenkosten are extra monthly utility charges for things like heating, water, and garbage collection. You pay them in addition to the base rent.",
+                "es": "Nebenkosten son los gastos adicionales mensuales de calefacción, agua y basura. Se pagan cada mes además del alquiler base.",
+                "ru": "Nebenkosten — это дополнительные коммунальные расходы за отопление, воду и вывоз мусора. Их платят каждый месяц отдельно к основной аренде.",
+                "tr": "Nebenkosten, ısınma, su ve çöp gibi ek aylık giderlerdir. Bunlar normal kiraya ek olarak her ay ödenir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Nebenkosten (Pl.)",
+              "answer": "Monatliche Beträge für Heizung, Wasser und Müll, die man zusätzlich zur normalen Miete bezahlt."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "⁨Hausordnung⁩ هي قائمة القواعد الخاصة بجميع السكان في المبنى. وهي توضّح مثلاً كيفية استخدام الدرج والفناء المشترك.",
+                "de": "In der Hausordnung stehen wichtige Regeln für alle Bewohner im Gebäude. Sie zeigt zum Beispiel, wie man das Treppenhaus oder den Hof nutzt.",
+                "en": "The Hausordnung lists the rules for everyone living in the building. For example, it explains how residents share the staircase and courtyard.",
+                "es": "La Hausordnung es la lista de normas para la convivencia de todos los vecinos del edificio. Por ejemplo, indica cómo usar la escalera y el patio.",
+                "ru": "Hausordnung — это правила проживания для всех жильцов дома. Например, в них указано, как пользоваться лестничной клеткой и двором.",
+                "tr": "Hausordnung, binadaki tüm sakinler için geçerli kuralların listesidir. Örneğin merdiven boşluğunun ve avlunun nasıl kullanılacağını belirtir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Hausordnung",
+              "answer": "Eine Liste mit Regeln für das Zusammenleben im Gebäude, zum Beispiel für das Treppenhaus und den Hof."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "⁨Hausmeister⁩ هو مشرف المبنى الذي يهتم بالصيانة والأمور التقنية. وهو يصلح مثلاً المصابيح أو الأبواب المعطّلة.",
+                "de": "Der Hausmeister arbeitet im Wohngebäude und hilft bei technischen Problemen. Er repariert zum Beispiel kaputte Lampen oder Türen.",
+                "en": "A Hausmeister is the building caretaker who handles maintenance and technical issues. For example, they repair broken lights or doors.",
+                "es": "El Hausmeister es el conserje o encargado de mantenimiento del edificio. Por ejemplo, repara lámparas o puertas rotas y se ocupa de las instalaciones.",
+                "ru": "Hausmeister — это смотритель дома, который отвечает за порядок и технику в здании. Например, он чинит сломанные лампы или двери.",
+                "tr": "Hausmeister, binada çalışan ve teknik sorunlarla ilgilenen bina görevlisidir. Örneğin bozuk lambaları veya kapıları tamir eder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "der Hausmeister",
+              "answer": "Ein Mitarbeiter im Gebäude, der kaputte Lampen oder Türen repariert und sich um die Technik kümmert."
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "⁨Nachtruhe⁩ هي فترة الهدوء الليلي من الساعة 22 حتى 6 صباحاً. خلال هذه الساعات يجب على جميع الجيران الالتزام بالهدوء وعدم تشغيل الموسيقى بصوت عالٍ.",
+                "de": "In der Nachtruhe von 22 bis 6 Uhr müssen alle Bewohner ruhig sein. Man darf in diesen Stunden keine laute Musik hören.",
+                "en": "Nachtruhe refers to the quiet hours between 10 p.m. and 6 a.m. During these hours, all neighbors must keep noise down and avoid loud music.",
+                "es": "Nachtruhe es el horario de descanso nocturno entre las 22:00 y las 6:00. Durante estas horas todos los vecinos deben guardar silencio y no poner música alta.",
+                "ru": "Nachtruhe — это время ночной тишины с 22 до 6 часов. В эти часы все соседи должны соблюдать тишину и не включать громкую музыку.",
+                "tr": "Nachtruhe, saat 22.00 ile 06.00 arasındaki gece sessizliği saatleridir. Bu saatlerde tüm komşular sessiz olmalı ve yüksek sesle müzik dinlememelidir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Nachtruhe",
+              "answer": "Die Zeit zwischen 22 und 6 Uhr, in der alle Nachbarn sehr leise sein müssen."
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "⁨Beschwerde⁩ هي شكوى يقدّمها المستأجر عبر رسالة أو محادثة للإبلاغ عن مشكلة في الشقة. والهدف منها هو طلب حلّ لهذه المشكلة.",
+                "de": "Bei einer Beschwerde sagt oder schreibt man, dass etwas in der Wohnung nicht funktioniert oder stört. Man möchte damit eine schnelle Lösung finden.",
+                "en": "A Beschwerde is a complaint in which you report a problem or disturbance in your apartment, either in writing or in person. You use it to ask for a solution.",
+                "es": "Una Beschwerde es una queja por carta o en persona para informar sobre un problema en el piso. Sirve para pedir una solución.",
+                "ru": "Beschwerde — это жалоба в письме или разговоре, когда жилец сообщает о проблеме в квартире. Так он просит найти решение.",
+                "tr": "Beschwerde, dairedeki bir sorunu veya rahatsızlığı yazılı ya da sözlü olarak bildirdiğiniz şikâyettir. Bu şekilde soruna bir çözüm bulunmasını istersiniz."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Beschwerde",
+              "answer": "Ein Brief oder ein Gespräch, in dem man ein Problem in der Wohnung meldet und eine Lösung wünscht."
+            }
+          ]
+        },
+        {
+          "id": "ww-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": [
+            "Miete",
+            "Kaution",
+            "Hausordnung",
+            "Vermieter",
+            "Nachbarn",
+            "Kündigung",
+            "Nebenkosten",
+            "Mietvertrag"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "يحتوي «⁨Hausordnung⁩» على قواعد السكن في المبنى، مثل الهدوء بعد الساعة 22. كما أن «⁨in der⁩» تتطلب اسماً مؤنثاً مفرداً.",
+                "de": "In der „Hausordnung“ stehen die Regeln für alle Bewohner im Haus, zum Beispiel zur Ruhezeit ab 22 Uhr. Außerdem passt hier nur ein feminines Nomen zu „in der“.",
+                "en": "The „Hausordnung“ lists the rules for everyone living in the building, such as quiet hours after 10 p.m. Also, „in der“ requires a feminine singular noun.",
+                "es": "En la «Hausordnung» están las normas para todos los vecinos del edificio, como el horario de silencio desde las 22 horas. Además, «in der» exige un sustantivo femenino en singular.",
+                "ru": "В «Hausordnung» записаны правила проживания в доме, например о тишине после 22 часов. Кроме того, после «in der» нужно существительное женского рода в единственном числе.",
+                "tr": "„Hausordnung“ apartmandaki herkes için kuralları içerir, örneğin saat 22'den sonra sessiz olma kuralı gibi. Ayrıca „in der“ ifadesinden sonra tekil dişil bir isim gelmelidir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In der ___ steht, dass man ab 22 Uhr leise sein muss und im Treppenhaus nicht rauchen darf.",
+              "answers": [["Hausordnung"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "«⁨Vermieter⁩» هو صاحب الشقة المسؤول عن الإصلاحات مثل عطل التدفئة. وبعد «⁨mein⁩» نحتاج هنا إلى اسم مذكر مفرد.",
+                "de": "Der „Vermieter“ ist der Besitzer der Wohnung und kümmert sich um Reparaturen wie eine kaputte Heizung. Nach „mein“ steht hier ein maskulines Nomen im Singular.",
+                "en": "The „Vermieter“ is the landlord who takes care of repairs like a broken heating system. After „mein“, a masculine singular noun is needed here.",
+                "es": "El «Vermieter» es el propietario de la vivienda y se encarga de reparaciones como una calefacción estropeada. Después de «mein» hace falta un sustantivo masculino en singular.",
+                "ru": "«Vermieter» — это арендодатель, который отвечает за ремонт, например сломанного отопления. После «mein» здесь нужно существительное мужского рода в единственном числе.",
+                "tr": "„Vermieter“ ev sahibidir ve bozuk kalorifer gibi tamiratlarla ilgilenir. Ayrıca „mein“ kelimesinden sonra burada tekil eril bir isim gerekir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mein ___ schickt morgen einen Handwerker, weil die Heizung im Wohnzimmer kaputt ist.",
+              "answers": [["Vermieter"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "يحتوي «⁨Mietvertrag⁩» على جميع حقوق المستأجر وواجباته. ومن الناحية النحوية تتطلب «⁨den⁩» اسماً مذكراً مفرداً، لذلك لا تناسب «⁨Hausordnung⁩».",
+                "de": "Im „Mietvertrag“ stehen alle wichtigen Vereinbarungen, Rechte und Pflichten für Mieter. Zu „den“ passt hier grammatisch nur ein maskulines Nomen, nicht „Hausordnung“.",
+                "en": "The „Mietvertrag“ contains all the rights and duties of a tenant. Grammatically, „den“ requires a masculine singular noun, which rules out „Hausordnung“.",
+                "es": "El «Mietvertrag» recoge todos los derechos y obligaciones del inquilino. Además, el artículo «den» exige un sustantivo masculino en singular, por lo que «Hausordnung» no sirve.",
+                "ru": "В «Mietvertrag» указаны все права и обязанности арендатора. Артикль «den» требует существительного мужского рода, поэтому «Hausordnung» не подходит.",
+                "tr": "„Mietvertrag“ kiracının tüm haklarını ve sorumluluklarını içerir. Dilbilgisi açısından „den“ artikeli tekil eril bir isim gerektirir, bu yüzden „Hausordnung“ uymaz."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich lese den ___ sehr genau, weil ich alle meine Rechte und Pflichten als Mieter kennen möchte.",
+              "answers": [["Mietvertrag"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "عندما تريد الانتقال من الشقة، يجب إرسال «⁨Kündigung⁩» (إشعار إنهاء العقد) كتابياً. وتكون المهلة في ألمانيا عادةً ثلاثة أشهر.",
+                "de": "Wenn man aus einer Wohnung ausziehen möchte, muss man dem Vermieter schriftlich eine „Kündigung“ schicken. In Deutschland beträgt die Frist dafür meistens drei Monate.",
+                "en": "When you want to move out of an apartment, you must send a written „Kündigung“ (notice of termination). In Germany, the notice period is usually three months.",
+                "es": "Cuando quieres dejar una vivienda, debes enviar una «Kündigung» (rescisión del contrato) por escrito. En Alemania, el plazo suele ser de tres meses.",
+                "ru": "Если вы хотите съехать из квартиры, нужно отправить письменное уведомление о расторжении договора — «Kündigung». В Германии срок уведомления обычно составляет три месяца.",
+                "tr": "Bir daireden taşınmak istediğinizde yazılı olarak „Kündigung“ (fesih bildirimi) göndermeniz gerekir. Almanya'da bu süre genellikle üç aydır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wenn wir ausziehen möchten, müssen wir die ___ drei Monate vorher schriftlich per Post schicken.",
+              "answers": [["Kündigung"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "«⁨Nachbarn⁩» هم الأشخاص الذين يسكنون في الشقق الأخرى في المبنى، مثل الطابق العلوي. ويدل الفعل «⁨sind⁩» وعبارة «⁨mit ihnen⁩» على أن الحديث عن عدة أشخاص.",
+                "de": "„Nachbarn“ sind die Menschen, die in den anderen Wohnungen im Haus leben, zum Beispiel über uns. Das Verb „sind“ und „mit ihnen“ zeigen, dass es um mehrere Personen geht.",
+                "en": "„Nachbarn“ are the people living in the other apartments in the building, such as upstairs. Both „sind“ and „mit ihnen“ show that this refers to several people.",
+                "es": "Los «Nachbarn» son las personas que viven en los otros pisos del edificio, por ejemplo en el piso de arriba. Tanto «sind» como «mit ihnen» indican que se trata de varias personas.",
+                "ru": "«Nachbarn» — это люди, живущие в других квартирах дома, например этажом выше. Глагол «sind» и «mit ihnen» показывают, что речь идёт о нескольких людях.",
+                "tr": "„Nachbarn“ binadaki diğer dairelerde, örneğin üst katta yaşayan kişilerdir. „sind“ fiili ve „mit ihnen“ ifadesi birden fazla kişiden bahsedildiğini gösterir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Weil die ___ über uns abends sehr laut sind, habe ich zuerst mit ihnen gesprochen und danach den Vermieter informiert.",
+              "answers": [["Nachbarn"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "«⁨Kaution⁩» هو مبلغ التأمين الذي يُدفع قبل السكن في الشقة. وعند مغادرة الشقة يسترد المستأجر مبلغ «⁨Kaution⁩» إذا كان كل شيء سليماً.",
+                "de": "Die „Kaution“ ist Geld zur Sicherheit, das man vor dem Einzug bezahlt. Wenn beim Auszug alles in Ordnung ist, bekommt man die „Kaution“ zurück.",
+                "en": "The „Kaution“ is a security deposit paid before moving in. You get the „Kaution“ back when you move out, as long as everything is in good condition.",
+                "es": "La «Kaution» es una fianza que se paga antes de entrar a vivir en el piso. Al mudarse, se recupera el dinero si la vivienda está en buen estado.",
+                "ru": "«Kaution» — это залог, который платят перед заселением. При выезде эти деньги возвращают, если с квартирой всё в порядке.",
+                "tr": "„Kaution“ taşınmadan önce ödenen depozitodur. Evden çıkarken her şey yolundaysa „Kaution“ geri ödenir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Vor dem Einzug muss ich eine ___ von 1.200 Euro bezahlen, aber beim Auszug bekomme ich das Geld zurück.",
+              "answers": [["Kaution"]]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

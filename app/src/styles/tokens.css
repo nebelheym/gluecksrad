@@ -37,6 +37,13 @@
   --color-hard: #a8520c;
   --color-good: #17773f;
 
+  /* game tiles: white text on each (checked in contrast.test.ts) */
+  --color-tile-blue: #1d5fc4;
+  --color-tile-green: #15803d;
+  --color-tile-purple: #6d44c9;
+  --color-tile-amber: #a65800;
+  --color-tile-rose: #b4235a;
+
   --color-status-new: #cdbfae;
   --color-status-learning: #c2410c;
 

@@ -8,7 +8,7 @@ import { asSetLike } from './scoring';
 
 const latest = (): LesenSet[] =>
   lesenSets.filter((s) => !lesenSets.some((o) => o.id === s.id && o.version > s.version));
-const card = 'rounded-card bg-surface p-4 shadow-card hover:outline-2 hover:outline-accent block';
+const card = 'press-soft rounded-[1.25rem] border-2 border-field-border bg-surface p-4 block';
 
 export function LesenHub() {
   const { t } = useTranslation();
@@ -77,7 +77,7 @@ export function LesenSetMenu() {
       <Link
         to={`/lesen/${set.id}/pruefung`}
         data-testid="start-pruefung"
-        className="inline-block rounded-button bg-accent px-5 py-3 font-extrabold text-white"
+        className="inline-block press rounded-2xl bg-accent px-5 py-3 font-black text-white"
       >
         {t('lesen.pruefung', { n: 45 })}
       </Link>

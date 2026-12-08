@@ -16,6 +16,9 @@ export interface NewAttempt {
   /** Original (Blooket) position of the chosen answer, "1"–"4". */
   answer: string;
   correct: boolean;
+  lessonId?: string;
+  topicId?: string;
+  exType?: string;
 }
 
 /** Append one attempt. The log is never edited. */
@@ -71,7 +74,7 @@ export function summarize(set: SetLike, attempts: Attempt[]): SetSummary {
   return { total: set.questions.length, answered, correct };
 }
 
-const EXPORT_FORMAT = 'startklar-attempts';
+export const EXPORT_FORMAT = 'startklar-attempts';
 
 export async function exportLog(db: StartklarDb = defaultDb): Promise<string> {
   const attempts = await db.attempts.orderBy('createdAt').toArray();
@@ -102,7 +105,12 @@ export async function importLog(text: string, db: StartklarDb = defaultDb): Prom
     throw new Error('invalid');
   }
   if (data?.format !== EXPORT_FORMAT || !Array.isArray(data.attempts)) throw new Error('invalid');
-  const rows = data.attempts.filter(isAttempt);
+  return mergeAttempts(data.attempts, db);
+}
+
+/** Adds the valid attempts whose ids are not in the log yet (file import and sync, SYNC-03). */
+export async function mergeAttempts(list: unknown[], db: StartklarDb = defaultDb): Promise<number> {
+  const rows = list.filter(isAttempt);
   const have = new Set(
     await db.attempts
       .bulkGet(rows.map((r) => r.id))

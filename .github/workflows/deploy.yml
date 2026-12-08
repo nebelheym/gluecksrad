@@ -1,7 +1,8 @@
 name: Deploy
 
-# Old site is published to the root as-is; the new app (app/) to /next/.
-# App checks gate only /next/: if they fail, the old site is still published (docs/ARCHITECTURE.md §7).
+# Since the switchover (07.12.2026) the new app (app/) is published to the root, the old Glücksrad site as-is to /old/,
+# and /next/ is a redirect stub to the root (docs/ARCHITECTURE.md §7).
+# If the app checks fail, the root is taken from the last green build (the old site at /old/ is always published).
 on:
   push:
     branches: [main]
@@ -37,12 +38,38 @@ jobs:
       - run: npm run check:questions
       - run: npm run build
         env:
-          BASE: /gluecksrad/next/
+          BASE: /gluecksrad/
+          # Worker flinki-sync (SYNC-06), a repository variable, not a secret; empty = Google token model only
+          VITE_SYNC_URL: ${{ vars.SYNC_WORKER_URL }}
       - uses: actions/upload-artifact@v4
         with:
-          name: next
+          name: app
           path: app/dist
           if-no-files-found: error
+
+  worker:
+    # Red Worker never blocks the site (SPA-04, as in E3).
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deploy Worker
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
   publish:
     needs: app
@@ -57,40 +84,48 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Assemble site (old site as-is in the root)
+      - name: Assemble site (new app in the root, old site in /old/, redirect stub in /next/)
         run: |
-          mkdir -p _site
-          cp -r index.html js css images sw.js manifest.webmanifest icon.svg CREDITS.md _site/
+          mkdir -p _site/old _site/next
+          cp -r index.html js css images sw.js manifest.webmanifest icon.svg CREDITS.md _site/old/
+          cp deploy/next-stub/index.html deploy/next-stub/sw.js _site/next/
       - uses: actions/download-artifact@v4
         id: download
         continue-on-error: true
         with:
-          name: next
-          path: _site/next
-      - name: Add photos to /next/
+          name: app
+          path: _site
+      - name: Add photos to the root
         if: steps.download.outcome == 'success'
-        run: cp -r images _site/next/images
-      - name: Remember this green build of /next/
+        run: cp -r images _site/images
+      - name: Remember this green build
         if: steps.download.outcome == 'success'
         uses: actions/cache/save@v4
         with:
-          path: _site/next
-          key: next-green-${{ github.sha }}
-      - name: Checks failed - reuse /next/ from the last green build
+          path: |
+            _site
+            !_site/old
+            !_site/next
+          key: app-green-${{ github.sha }}
+      - name: Checks failed - reuse the root from the last green build
         id: fallback
         if: steps.download.outcome != 'success'
         uses: actions/cache/restore@v4
         with:
-          path: _site/next
-          key: next-green-none
-          restore-keys: next-green-
-      - name: Report /next/ state
+          path: |
+            _site
+            !_site/old
+            !_site/next
+          key: app-green-none
+          restore-keys: app-green-
+      - name: Report state
         if: steps.download.outcome != 'success'
         run: |
-          if [ "${{ steps.fallback.outputs.cache-hit }}" = "" ] && [ ! -d _site/next ]; then
-            echo "::warning::app checks failed and no green build exists - /next/ is not published"
+          if [ "${{ steps.fallback.outputs.cache-hit }}" = "" ] && [ ! -f _site/index.html ]; then
+            echo "::error::app checks failed and no green build exists - the root has no app (the old site is at /old/)"
+            exit 1
           else
-            echo "::warning::app checks failed - /next/ is taken from the last green build"
+            echo "::warning::app checks failed - the root is taken from the last green build"
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

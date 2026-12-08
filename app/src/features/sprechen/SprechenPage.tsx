@@ -24,7 +24,7 @@ export function SprechenHub() {
           <Link
             key={p}
             to={`/sprechen/${p}`}
-            className="rounded-card bg-surface p-5 shadow-card hover:outline-2 hover:outline-accent"
+            className="press-soft rounded-[1.25rem] border-2 border-field-border bg-surface p-5"
           >
             <h2 className="text-2xl font-bold">{t('sprechen.part', { n: p })}</h2>
             <p className="text-muted">{t(`sprechen.teil${p}` as const)}</p>
@@ -32,6 +32,13 @@ export function SprechenHub() {
           </Link>
         ))}
       </div>
+      <Link
+        to="/sprechen-ai"
+        className="press-soft mt-4 block rounded-[1.25rem] border-2 border-accent bg-accent-soft p-5"
+      >
+        <h2 className="text-2xl font-bold">🎙 {t('spa.title')}</h2>
+        <p className="text-muted">{t('spa.card')}</p>
+      </Link>
     </main>
   );
 }
@@ -144,7 +151,7 @@ function Lesson({ part }: { part: PartId }) {
               <button
                 type="button"
                 onClick={p.newRound}
-                className="w-full rounded-card bg-accent px-6 py-4 text-xl font-extrabold text-white shadow-card"
+                className="w-full press rounded-2xl bg-accent px-6 py-4 text-xl font-black text-white"
               >
                 {t('sprechen.newRound')}
               </button>
@@ -153,7 +160,7 @@ function Lesson({ part }: { part: PartId }) {
                 type="button"
                 onClick={spin}
                 disabled={spinning || p.slices.length === 0}
-                className="w-full rounded-card bg-accent px-6 py-4 text-xl font-extrabold text-white shadow-card disabled:opacity-50"
+                className="w-full press rounded-2xl bg-accent px-6 py-4 text-xl font-black text-white disabled:opacity-50"
               >
                 🎡 {t('wheel.spin')}
               </button>

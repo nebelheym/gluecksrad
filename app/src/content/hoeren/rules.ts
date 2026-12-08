@@ -1,6 +1,6 @@
 /** Shape and content rules for Hören sets (LH-03, LH-04). Self-contained so the check script runs it with Node. */
 import type { Issue } from '../questions/rules.ts';
-import { HOEREN_ITEMS, HOEREN_TRACKS, type HoerenSet, VOICES } from './types.ts';
+import { GENRES, HOEREN_ITEMS, HOEREN_TRACKS, type HoerenSet, VOICES } from './types.ts';
 
 const LANGS = ['de', 'en', 'ru', 'tr', 'ar', 'es'];
 const isObj = (v: unknown): v is Record<string, unknown> =>
@@ -92,6 +92,7 @@ export function checkHoeren(set: HoerenSet, audioFiles?: string[]): Issue[] {
       for (const [k, s] of Object.entries(tr.speakers))
         if (!VOICES.includes(s.voice))
           err(`${x}: у говорящего ${k} неизвестный голос «${s.voice}»`);
+      if (tr.genre && !GENRES.includes(tr.genre)) err(`${x}: неизвестный жанр «${tr.genre}»`);
       for (const l of tr.lines) {
         if (!tr.speakers[l.who]) err(`${x}: реплика от неизвестного говорящего «${l.who}»`);
         if (!l.text.trim()) err(`${x}: пустая реплика`);

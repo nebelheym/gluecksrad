@@ -1,0 +1,42 @@
+{
+  "id": "a2-2-l09",
+  "level": "a2-2",
+  "lesson": 9,
+  "version": 1,
+  "title": "Schule und Bildungssystem",
+  "source": "Einfach gut! A2.2, Lektion 9",
+  "topics": [
+    {
+      "id": "dass",
+      "title": "Sätze mit dass",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "dass-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": ["a2-02-09", "a2-02-11", "a2-02-13", "a2-02-22"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "jeder",
+      "title": "jeder, jede, jedes und alle",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "jeder-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-01",
+            "ids": ["a2-01-25", "a2-01-26", "a2-01-27", "a2-01-28", "a2-01-29", "a2-01-30"]
+          }
+        }
+      ]
+    }
+  ]
+}

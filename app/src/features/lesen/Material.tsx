@@ -1,5 +1,6 @@
 import { Fragment } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Gloss } from '../../components/Gloss';
 import type { Material as MaterialData } from '../../content/lesen';
 
 interface Props {
@@ -23,7 +24,9 @@ export function Material({ material: m, gapNumbers }: Props) {
             {m.rows.map((r) => (
               <div key={r.label} className="rounded-button bg-bg p-2">
                 <dt className="font-extrabold text-accent">{r.label}</dt>
-                <dd>{r.text}</dd>
+                <dd>
+                  <Gloss text={r.text} />
+                </dd>
               </div>
             ))}
           </dl>
@@ -42,7 +45,9 @@ export function Material({ material: m, gapNumbers }: Props) {
               </span>
               <div>
                 <h4 className="font-extrabold">{a.title}</h4>
-                <p>{a.text}</p>
+                <p>
+                  <Gloss text={a.text} />
+                </p>
               </div>
             </article>
           ))}
@@ -57,7 +62,7 @@ export function Material({ material: m, gapNumbers }: Props) {
             </h3>
             {x.body.split('\n').map((p) => (
               <p key={p} className="mb-2 last:mb-0">
-                {p}
+                <Gloss text={p} />
               </p>
             ))}
           </article>
@@ -67,7 +72,7 @@ export function Material({ material: m, gapNumbers }: Props) {
           <h3 className="mb-2 text-heading font-extrabold">{m.title}</h3>
           {m.paragraphs.map((p) => (
             <p key={p} className="mb-2 last:mb-0">
-              {p}
+              <Gloss text={p} />
             </p>
           ))}
         </section>

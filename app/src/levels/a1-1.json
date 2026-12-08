@@ -1,0 +1,50 @@
+{
+  "id": "a1-1",
+  "label": "A1.1",
+  "kind": "course",
+  "provisional": false,
+  "topics": [
+    {
+      "id": "l1",
+      "lesson": 1,
+      "title": "Begrüßen, Herkunft und Sprachen",
+      "hint": "Verbstellung, W-Fragen, Präsens (sein, heißen, kommen, sprechen)",
+      "sets": []
+    },
+    {
+      "id": "l2",
+      "lesson": 2,
+      "title": "Familie und persönliche Daten",
+      "hint": "Possessivartikel mein/meine, Personalpronomen, Präsens (haben, wohnen)",
+      "sets": []
+    },
+    {
+      "id": "l3",
+      "lesson": 3,
+      "title": "Im Deutschkurs",
+      "hint": "bestimmter/unbestimmter Artikel, Negation (nicht, kein), Komposita",
+      "sets": []
+    },
+    {
+      "id": "l4",
+      "lesson": 4,
+      "title": "Einkaufen im Supermarkt",
+      "hint": "Nominativ und Akkusativ, Plural, Präsens (brauchen, essen, mögen)",
+      "sets": []
+    },
+    {
+      "id": "l5",
+      "lesson": 5,
+      "title": "Tagesablauf und Uhrzeit",
+      "hint": "Zeitadverbien (immer, oft, nie), trennbare Verben",
+      "sets": []
+    },
+    {
+      "id": "l6",
+      "lesson": 6,
+      "title": "Wohnungssuche und Einrichtung",
+      "hint": "Personalpronomen er/sie/es, Possessivartikel mein/dein/ihr/Ihr",
+      "sets": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "a2-1-l02",
+  "level": "a2-1",
+  "lesson": 2,
+  "version": 1,
+  "title": "Mit Bus und Bahn unterwegs",
+  "source": "Einfach gut! A2.1, Lektion 2",
+  "topics": [
+    {
+      "id": "praep-dat-akk",
+      "title": "Lokale Präpositionen mit Dativ und Akkusativ",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "praep-dat-akk-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-03",
+            "ids": [
+              "a2-03-02",
+              "a2-03-07",
+              "a2-03-11",
+              "a2-03-15",
+              "a2-03-20",
+              "a2-03-24",
+              "a2-03-27"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

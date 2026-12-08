@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Flinki } from '../../components/mascot/Flinki';
-import { type TrackSource, trackSource } from './audio';
+import { isNewVoice, type TrackSource, trackSource } from './audio';
 
 interface Props {
   trackId: string;
@@ -28,6 +28,7 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
   const [slow, setSlow] = useState(false);
   const [ended, setEnded] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [newVoice, setNewVoice] = useState(false);
 
   useEffect(() => {
     let url: string | null = null;
@@ -43,10 +44,18 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
     };
   }, [trackId]);
 
+  useEffect(() => {
+    let live = true;
+    void isNewVoice(trackId).then((v) => live && setNewVoice(v));
+    return () => {
+      live = false;
+    };
+  }, [trackId]);
+
   if (src === 'loading')
     return (
       <p className="flex items-center gap-2 text-sm text-muted">
-        <Flinki pose="waiting" size={28} />
+        <Flinki pose="wink" size={28} />
         {t('hoeren.loading')}
       </p>
     );
@@ -85,6 +94,11 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
       className="flex flex-col gap-2 rounded-card bg-accent-soft p-3"
       data-testid={`player-${trackId}`}
     >
+      {newVoice && (
+        <p data-testid="new-voice" className="text-xs font-bold text-accent">
+          🆕 {t('hoeren.newVoice')}
+        </p>
+      )}
       {/* biome-ignore lint/a11y/useMediaCaption: the transcript is shown after the task (LH-04) */}
       <audio
         ref={ref}
@@ -106,7 +120,7 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
           <button
             type="button"
             data-testid="play"
-            className="rounded-button bg-accent px-4 py-2 font-extrabold text-white disabled:opacity-50"
+            className="press rounded-2xl bg-accent px-4 py-2 font-black text-white disabled:opacity-50"
             disabled={used || playing}
             onClick={play}
           >
@@ -117,7 +131,7 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
             <button
               type="button"
               data-testid="play"
-              className="rounded-button bg-accent px-4 py-2 font-extrabold text-white"
+              className="press rounded-2xl bg-accent px-4 py-2 font-black text-white"
               onClick={() => (playing ? el()?.pause() : play())}
             >
               {playing ? `⏸ ${t('hoeren.pause')}` : `▶ ${t('hoeren.play')}`}

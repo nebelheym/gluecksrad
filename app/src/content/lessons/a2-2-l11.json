@@ -1,0 +1,52 @@
+{
+  "id": "a2-2-l11",
+  "level": "a2-2",
+  "lesson": 11,
+  "version": 1,
+  "title": "Bank und Bankgeschäfte",
+  "source": "Einfach gut! A2.2, Lektion 11",
+  "topics": [
+    {
+      "id": "relativ",
+      "title": "Relativpronomen",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "relativ-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-04",
+            "ids": [
+              "a2-04-03",
+              "a2-04-06",
+              "a2-04-09",
+              "a2-04-13",
+              "a2-04-16",
+              "a2-04-19",
+              "a2-04-22",
+              "a2-04-26",
+              "a2-04-29"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ob",
+      "title": "Indirekte Fragen mit ob",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "ob-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "from": {
+            "set": "a2-02",
+            "ids": ["a2-02-10", "a2-02-14", "a2-02-24", "a2-02-25"]
+          }
+        }
+      ]
+    }
+  ]
+}

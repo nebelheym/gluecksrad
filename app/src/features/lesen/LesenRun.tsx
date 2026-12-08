@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
+import { GlossProvider } from '../../components/Gloss';
 import { LESEN_MINUTES, type LesenSet } from '../../content/lesen';
 import { useStore } from '../../data/store';
 import { requestPersistence } from '../questions/DataPanel';
@@ -150,7 +151,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
           {mistakes.length > 0 ? (
             <button
               type="button"
-              className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+              className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
               onClick={() => navigate(`/lesen/${set.id}/fehler`)}
             >
               {t('lesen.repeat', { n: mistakes.length })}
@@ -235,27 +236,29 @@ export function LesenRun({ set, mode, teile, only }: Props) {
         {seg('text', t('lesen.text'))}
         {seg('tasks', t('lesen.tasks'))}
       </div>
-      <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
-        <div className={`${view === 'text' ? '' : 'hidden'} lg:sticky lg:top-2 lg:block`}>
-          <Material material={part.material} gapNumbers={gapNumbers} />
+      <GlossProvider value={mode !== 'pruefung'}>
+        <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
+          <div className={`${view === 'text' ? '' : 'hidden'} lg:sticky lg:top-2 lg:block`}>
+            <Material material={part.material} gapNumbers={gapNumbers} />
+          </div>
+          <div className={`${view === 'tasks' ? '' : 'hidden'} lg:block`}>
+            <ol className="grid gap-3">
+              {part.items.map((i) => (
+                <ItemView
+                  key={i.id}
+                  item={i}
+                  number={numberOf(i.id)}
+                  adIds={adIds}
+                  answer={answers[i.id]}
+                  onAnswer={(a) => answer(i.id, a)}
+                  reveal={mode === 'ueben' && !!answers[i.id]}
+                  locked={mode === 'ueben' && !!answers[i.id]}
+                />
+              ))}
+            </ol>
+          </div>
         </div>
-        <div className={`${view === 'tasks' ? '' : 'hidden'} lg:block`}>
-          <ol className="grid gap-3">
-            {part.items.map((i) => (
-              <ItemView
-                key={i.id}
-                item={i}
-                number={numberOf(i.id)}
-                adIds={adIds}
-                answer={answers[i.id]}
-                onAnswer={(a) => answer(i.id, a)}
-                reveal={mode === 'ueben' && !!answers[i.id]}
-                locked={mode === 'ueben' && !!answers[i.id]}
-              />
-            ))}
-          </ol>
-        </div>
-      </div>
+      </GlossProvider>
       <div className="mt-4 flex flex-wrap items-center gap-2">
         {pos > 0 && (
           <button
@@ -275,7 +278,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
               setView('tasks');
               window.scrollTo(0, 0);
             }}
-            className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+            className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
           >
             {t('lesen.next', { n: parts[pos + 1]?.teil })} →
           </button>
@@ -284,7 +287,7 @@ export function LesenRun({ set, mode, teile, only }: Props) {
             type="button"
             data-testid="finish"
             onClick={() => finish()}
-            className="rounded-button bg-accent px-4 py-3 font-bold text-white"
+            className="press rounded-2xl bg-accent px-4 py-3 font-black text-white"
           >
             {mode === 'pruefung' ? t('lesen.submit') : t('lesen.finish')}
           </button>

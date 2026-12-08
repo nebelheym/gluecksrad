@@ -48,7 +48,7 @@ export function DownloadPanel({ ids }: { ids: string[] }) {
             data-testid="download"
             disabled={busy !== null}
             onClick={go}
-            className="rounded-button bg-accent px-4 py-2 font-bold text-white disabled:opacity-60"
+            className="press rounded-2xl bg-accent px-4 py-2 font-black text-white disabled:opacity-60"
           >
             {busy !== null ? t('hoeren.dlBusy', { c: busy, n: st.total }) : t('hoeren.dl')}
           </button>
