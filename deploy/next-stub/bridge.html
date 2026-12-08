@@ -23,11 +23,12 @@
           return;
         }
         var PREFIX = /^(startklar_|gluecksrad_)/;
+        var SKIP = ['startklar_sync_token', 'startklar_sync_grant', 'startklar_sw_auto_applied'];
         function readLs() {
           var out = {};
           for (var i = 0; i < localStorage.length; i++) {
             var k = localStorage.key(i);
-            if (PREFIX.test(k)) out[k] = localStorage.getItem(k);
+            if (PREFIX.test(k) && SKIP.indexOf(k) < 0) out[k] = localStorage.getItem(k);
           }
           return out;
         }
