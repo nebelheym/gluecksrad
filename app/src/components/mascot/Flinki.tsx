@@ -1,4 +1,5 @@
 import { useProfile } from '../../data/profile';
+import { useTeacherMode } from '../../lib/useTeacherMode';
 
 // Flinki, the fox: our own artwork (MIT, like the rest of this repository). Four poses, one 64x64 drawing.
 // The colours are part of the illustration and do not follow the theme tokens.
@@ -175,6 +176,33 @@ function Cap() {
   );
 }
 
+/** Teacher outfit: a burgundy beret with a gold button and round glasses; unlike the level cap it is not black and square. */
+function TeacherHat() {
+  return (
+    <g>
+      <path
+        d="M17 20C17 10 26 7 34 8C43 9 48 14 47 20C42 17 24 17 17 20Z"
+        fill="#9B2335"
+        stroke="#6E1424"
+        strokeWidth="1"
+        strokeLinejoin="round"
+      />
+      <circle cx="33" cy="7.500" r="1.800" fill="#F5B800" />
+    </g>
+  );
+}
+
+function Glasses() {
+  const g = { fill: 'none', stroke: INK, strokeWidth: 1.5 };
+  return (
+    <g {...g}>
+      <circle cx="24" cy="33" r="6" />
+      <circle cx="40" cy="33" r="6" />
+      <path d="M30 33Q32 31.500 34 33" strokeLinecap="round" />
+    </g>
+  );
+}
+
 function Crown() {
   return (
     <path
@@ -194,6 +222,7 @@ export function Flinki({
   fur: furProp,
   wave = false,
   rank = 0,
+  teacher: teacherProp,
 }: {
   pose?: FlinkiPose;
   size?: number;
@@ -205,7 +234,11 @@ export function Flinki({
   rank?: 0 | 1 | 2 | 3;
   /** accessible name; without it the picture is decorative */
   title?: string;
+  /** teacher beret and glasses; default: on when this device is unlocked as the teacher's. Pass false for previews. */
+  teacher?: boolean;
 }) {
+  const teacherMode = useTeacherMode();
+  const teacher = teacherProp ?? teacherMode;
   // without an explicit fur the fox wears the colour chosen in the profile
   const profileFur = useProfile((s) => s.profile.avatar);
   const furIndex = furProp ?? profileFur ?? 0;
@@ -240,9 +273,9 @@ export function Flinki({
       <Eyes pose={pose} />
       <Mouth pose={pose} />
       <Extras pose={pose} fur={fur} dark={dark} />
+      {teacher && <Glasses />}
       {rank >= 1 && <Scarf />}
-      {rank === 2 && <Cap />}
-      {rank === 3 && <Crown />}
+      {teacher ? <TeacherHat /> : rank === 2 ? <Cap /> : rank === 3 ? <Crown /> : null}
     </svg>
   );
 }

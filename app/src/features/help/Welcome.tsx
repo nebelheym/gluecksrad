@@ -136,7 +136,7 @@ export function Welcome() {
                     fur === i ? 'border-accent bg-accent-soft' : 'border-field-border bg-surface'
                   }`}
                 >
-                  <Flinki size={48} fur={i} />
+                  <Flinki size={48} fur={i} teacher={false} />
                 </button>
               ))}
             </div>
