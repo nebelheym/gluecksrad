@@ -81,7 +81,7 @@ export function HomePage() {
   return (
     <main className="mx-auto max-w-3xl p-4 sm:p-6">
       <div className="mb-5 flex items-end gap-3">
-        <Flinki pose="greeting" size={84} />
+        <Flinki pose="greeting" size={84} wave />
         <h1 className="press-soft rounded-card border-2 border-field-border bg-surface px-4 py-3 text-xl font-extrabold">
           {t('home.choose')}
         </h1>
