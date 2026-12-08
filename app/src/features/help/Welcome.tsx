@@ -70,19 +70,16 @@ export function Welcome() {
         {step === 0 && (
           <>
             {/* first thing: the interface language (the browser's one is preselected); Arabic flips to RTL at once */}
-            <div
-              role="radiogroup"
+            <fieldset
               aria-label={t('nav.language')}
-              className="flex flex-wrap gap-2"
+              className="m-0 flex flex-wrap gap-2 border-0 p-0"
               data-testid="welcome-lang"
             >
               {LANGUAGES.map((l) => (
                 <button
                   key={l}
                   type="button"
-                  // biome-ignore lint/a11y/useSemanticElements: styled toggle buttons
-                  role="radio"
-                  aria-checked={i18n.language === l}
+                  aria-pressed={i18n.language === l}
                   lang={l}
                   data-testid={`welcome-lang-${l}`}
                   onClick={() => void setLanguage(l)}
@@ -95,7 +92,7 @@ export function Welcome() {
                   {LANGUAGE_NAMES[l]}
                 </button>
               ))}
-            </div>
+            </fieldset>
             <div className="flex items-center gap-3">
               <Flinki pose="greeting" size={88} />
               <h2 className="text-2xl font-extrabold">{t('welcome.title')}</h2>

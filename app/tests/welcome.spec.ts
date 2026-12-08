@@ -52,7 +52,7 @@ test('HLP-01: the wizard starts with the language; the browser language is prese
   await page.goto('./#/');
   await expect(page.getByTestId('welcome-lang')).toBeVisible();
   await page.getByTestId('welcome-lang-ar').click();
-  await expect(page.getByTestId('welcome-lang-ar')).toHaveAttribute('aria-checked', 'true');
+  await expect(page.getByTestId('welcome-lang-ar')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   await page.getByTestId('welcome-lang-ru').click();
   await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
