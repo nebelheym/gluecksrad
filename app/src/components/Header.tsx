@@ -39,7 +39,7 @@ export function Header({ scale, onScaleChange }: Props) {
         className="flex items-center gap-2 text-xl font-extrabold text-accent"
         aria-label={t('nav.home')}
       >
-        <Flinki pose="greeting" size={32} />
+        <Flinki pose="calm" size={32} />
         Flinki
       </Link>
       <div className="flex flex-wrap items-center gap-3">

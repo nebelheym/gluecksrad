@@ -1,9 +1,10 @@
 // Flinki, the fox: our own artwork (MIT, like the rest of this repository). Four poses, one 64x64 drawing.
 // The colours are part of the illustration and do not follow the theme tokens.
-export type FlinkiPose = 'greeting' | 'correct' | 'cheer' | 'wink' | 'proud' | 'teacher';
+export type FlinkiPose = 'greeting' | 'calm' | 'correct' | 'cheer' | 'wink' | 'proud' | 'teacher';
 /** Only kind, happy faces: there is no angry, sad, bored or neutral pose. */
 export const FLINKI_POSES: readonly FlinkiPose[] = [
   'greeting',
+  'calm',
   'correct',
   'cheer',
   'wink',
@@ -81,26 +82,17 @@ function Eyes({ pose }: { pose: FlinkiPose }) {
 function Mouth({ pose }: { pose: FlinkiPose }) {
   const common = { fill: 'none', stroke: INK, strokeWidth: 1.9, strokeLinecap: 'round' as const };
   if (pose === 'correct' || pose === 'wink')
-    return (
-      <path
-        d="M26.5 47Q32 53 37.5 47Z"
-        fill={INK}
-        stroke={INK}
-        strokeWidth="1.2"
-        strokeLinejoin="round"
-      />
-    );
+    return <path d="M26.500 47Q32 53 37.500 47" {...common} />;
   if (pose === 'cheer')
     return (
       <g>
         <path
-          d="M25 46.500Q32 57 39 46.500Z"
+          d="M27 47Q32 54.500 37 47Z"
           fill={INK}
           stroke={INK}
           strokeWidth="1.2"
           strokeLinejoin="round"
         />
-        <path d="M28.500 52.500Q32 49.500 35.500 52.500Q32 55 28.500 52.500Z" fill="#F2788A" />
       </g>
     );
   if (pose === 'proud') return <path d="M25.500 47Q32 54 38.500 47" {...common} />;
@@ -112,6 +104,7 @@ const HEART =
 
 /** Extra pieces around the head that carry the pose: waving paw, sparkles, hearts, star. */
 function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: string }) {
+  if (pose === 'calm') return null;
   if (pose === 'greeting')
     return (
       <g>
@@ -127,13 +120,8 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
     return (
       <g fill="#F5B800">
         <path data-fx="twinkle" d="M54 8l1.8 4.2L60 14l-4.2 1.8L54 20l-1.8-4.2L48 14l4.2-1.8z" />
-        <path data-fx="twinkle" d="M8 12l1.2 2.8L12 16l-2.8 1.2L8 20l-1.2-2.8L4 16l2.8-1.2z" />
         {pose === 'cheer' && (
-          <>
-            <circle cx="32" cy="6" r="2" fill="#E8590C" />
-            <circle cx="58" cy="26" r="1.800" fill="#2F9E44" />
-            <circle cx="5" cy="27" r="1.800" fill="#3B82F6" />
-          </>
+          <path data-fx="twinkle" d="M8 12l1.2 2.8L12 16l-2.8 1.2L8 20l-1.2-2.8L4 16l2.8-1.2z" />
         )}
       </g>
     );
