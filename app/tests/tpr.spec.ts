@@ -80,10 +80,15 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   });
   await page.addInitScript(() => localStorage.setItem('startklar_lang', 'de'));
   await page.goto('./#/teacher');
+  await expect(page.getByTestId('use-group')).toHaveCount(0);
   await page.getByLabel('Gruppencode').fill('ABC234');
   await page.getByLabel('Lehrercode').fill('A'.repeat(20));
   await page.getByRole('button', { name: 'Öffnen' }).click();
   await expect(page.getByTestId('tpr-member')).toContainText('Anna');
   await expect(page.getByTestId('tpr-member')).toContainText('90%');
   await expect(page.getByTestId('tpr-level')).toContainText('A2');
+  // a right teacher code unlocks group and projector mode on this device
+  await expect(page.getByTestId('use-group')).toBeVisible();
+  await page.reload();
+  await expect(page.getByTestId('use-group')).toBeVisible();
 });

@@ -10,6 +10,7 @@ import {
   type TeacherCreds,
   type TeacherView,
 } from '../../data/tpr';
+import { setTeacherMode } from '../../lib/useTeacherMode';
 import { estimateLevel, levelRows } from './level';
 import { errKey } from './SharePanel';
 
@@ -49,8 +50,10 @@ export function TeacherPage() {
   const load = useCallback(
     async (c: TeacherCreds) => {
       const v = await run(() => call<TeacherView>('/teacher/view', c));
-      if (v) setView(v);
-      else setView(null);
+      if (v) {
+        setView(v);
+        setTeacherMode(true); // valid teacher code: group and projector mode appear on this device
+      } else setView(null);
     },
     [run],
   );
@@ -69,6 +72,7 @@ export function TeacherPage() {
   };
   const forget = () => {
     saveTeacher(null);
+    setTeacherMode(false);
     setCreds(null);
     setView(null);
     setNote('');

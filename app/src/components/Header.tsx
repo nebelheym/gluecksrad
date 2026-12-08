@@ -5,6 +5,7 @@ import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
 import { setGloss, useGloss } from '../lib/useGloss';
+import { useTeacherMode } from '../lib/useTeacherMode';
 import { setUseMode, useUseMode } from '../lib/useUseMode';
 import { Flinki } from './mascot/Flinki';
 
@@ -27,11 +28,14 @@ export function Header({ scale, onScaleChange }: Props) {
   const { t, i18n } = useTranslation();
   const projector = scale === 'projector';
   const use = useUseMode();
+  const teacher = useTeacherMode();
   const gloss = useGloss();
-  // projector mode is a teacher tool: only in group mode; leaving it switches the big scale off
+  // group and projector mode are teacher tools: without the teacher code they are off and hidden
   useEffect(() => {
-    if (use === 'solo' && scale === 'projector') onScaleChange('normal');
-  }, [use, scale, onScaleChange]);
+    if (teacher) return;
+    if (use === 'group') setUseMode('solo');
+    if (scale === 'projector') onScaleChange('normal');
+  }, [teacher, use, scale, onScaleChange]);
   return (
     <header className="flex flex-wrap items-center justify-between gap-3 border-b border-field-border bg-bg px-4 py-3">
       <Link
@@ -43,24 +47,26 @@ export function Header({ scale, onScaleChange }: Props) {
         Flinki
       </Link>
       <div className="flex flex-wrap items-center gap-3">
-        <fieldset
-          aria-label={t('use.label')}
-          className="m-0 flex overflow-hidden rounded-button border border-field-border p-0"
-        >
-          {(['solo', 'group'] as const).map((m) => (
-            <button
-              key={m}
-              type="button"
-              aria-pressed={use === m}
-              data-testid={`use-${m}`}
-              onClick={() => setUseMode(m)}
-              className="px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
-            >
-              {t(`use.${m}` as const)}
-            </button>
-          ))}
-        </fieldset>
-        {use === 'group' && (
+        {teacher && (
+          <fieldset
+            aria-label={t('use.label')}
+            className="m-0 flex overflow-hidden rounded-button border border-field-border p-0"
+          >
+            {(['solo', 'group'] as const).map((m) => (
+              <button
+                key={m}
+                type="button"
+                aria-pressed={use === m}
+                data-testid={`use-${m}`}
+                onClick={() => setUseMode(m)}
+                className="px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+              >
+                {t(`use.${m}` as const)}
+              </button>
+            ))}
+          </fieldset>
+        )}
+        {teacher && use === 'group' && (
           <button
             type="button"
             aria-pressed={projector}
