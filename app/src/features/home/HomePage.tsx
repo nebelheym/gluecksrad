@@ -46,6 +46,13 @@ export function HomePage() {
       color: 'bg-(--color-tile-blue)',
     },
     {
+      to: '/schreiben',
+      icon: 'pen',
+      title: t('sch.title'),
+      desc: t('home.schreibenDesc'),
+      color: 'bg-(--color-tile-rose)',
+    },
+    {
       to: '/lesen',
       icon: 'book',
       title: t('lesen.title'),
