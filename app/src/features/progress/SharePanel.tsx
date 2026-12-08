@@ -47,6 +47,7 @@ export function SharePanel() {
   const connect = () => {
     setAsk(false);
     setAgree(false);
+    setCode('');
     return guard(async () => {
       await joinGroup(code, nick);
       setState(loadTpr());
@@ -160,7 +161,15 @@ export function SharePanel() {
             >
               {t('tpr.share')}
             </button>
-            <button type="button" className={btn} onClick={() => setAsk(false)}>
+            <button
+              type="button"
+              className={btn}
+              onClick={() => {
+                setAsk(false);
+                setAgree(false);
+                setCode('');
+              }}
+            >
               {t('dlg.cancel')}
             </button>
           </div>
