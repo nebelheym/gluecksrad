@@ -4,6 +4,8 @@ import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { useStore } from '../data/store';
 import { startSync } from '../data/sync/engine';
+import { HelpTour } from '../features/help/HelpTour';
+import { Welcome } from '../features/help/Welcome';
 import { HoerenHub, HoerenMode, HoerenSetMenu } from '../features/hoeren/HoerenPage';
 import { FlinkiPage } from '../features/home/FlinkiPage';
 import { HomePage } from '../features/home/HomePage';
@@ -49,6 +51,8 @@ export function App() {
     <HashRouter>
       <ShareImport />
       <UpdatePrompt />
+      <Welcome />
+      <HelpTour />
       <Header scale={scale} onScaleChange={setScale} />
       <RouteTransition>
         <Routes>

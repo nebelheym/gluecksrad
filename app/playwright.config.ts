@@ -4,6 +4,16 @@ export default defineConfig({
   testDir: 'tests',
   use: {
     baseURL: 'http://localhost:4173/gluecksrad/',
+    // the first-visit wizard is off by default; tests/welcome.spec.ts switches it on
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: 'http://localhost:4173',
+          localStorage: [{ name: 'startklar_onboarded', value: '1' }],
+        },
+      ],
+    },
     launchOptions: { executablePath: process.env.PW_CHROMIUM },
   },
   projects: [
