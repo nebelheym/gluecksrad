@@ -579,7 +579,6 @@
   "tpr.codeLabel": "Código del grupo",
   "tpr.connect": "Conectar con un grupo",
   "tpr.consentTitle": "¿Compartir tu progreso con el profesor?",
-  "tpr.consent": "Se envía: tu apodo, los temas practicados, porcentajes y la fecha. NO se envía: tus respuestas, tus cartas, tu nombre. Solo lo ve el profesor de tu grupo. Puedes parar en cualquier momento y borrar tus datos del servidor. Escribe el código del grupo:",
   "tpr.share": "Sí, compartir",
   "tpr.on": "Compartes tu progreso con el grupo {code} como «{nick}».",
   "tpr.last": "Último envío: {time}",
@@ -634,5 +633,13 @@
   "gloss.toggle": "Toca una palabra: traducción",
   "gloss.noTranslation": "Aún no hay traducción en tu idioma",
   "gloss.unknown": "No está en el glosario",
-  "gloss.close": "Cerrar"
+  "gloss.close": "Cerrar",
+  "tpr.consent.sees": "Tu profesor ve: tu apodo, los temas que has practicado, tus resultados en porcentaje y una estimación de nivel (A1 a B1) calculada con ellos.",
+  "tpr.consent.never": "No se envía: tus respuestas, tus cartas, tu nombre real, tu correo.",
+  "tpr.consent.nick": "Elige un apodo que tu profesor reconozca (por ejemplo «Anna K»), pero no tu nombre completo.",
+  "tpr.consent.stop": "Puedes parar en cualquier momento: «Dejar de compartir» borra todo en el servidor.",
+  "tpr.consent.check": "Lo permito voluntariamente.",
+  "tpr.t.level": "Nivel (estimación)",
+  "tpr.t.levelNone": "aún pocos datos",
+  "tpr.t.byLevel": "{level}: {n} respuestas · media {pct}%"
 }

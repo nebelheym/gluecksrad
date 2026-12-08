@@ -22,6 +22,8 @@ export function SharePanel() {
   const nick = useProfile((s) => s.profile.nick);
   const [state, setState] = useState<TprState | null>(() => loadTpr());
   const [ask, setAsk] = useState(false);
+  const [agree, setAgree] = useState(false);
+  const [code, setCode] = useState('');
   const [stop, setStop] = useState(false);
   const [msg, setMsg] = useState('');
   const [busy, setBusy] = useState(false);
@@ -42,8 +44,9 @@ export function SharePanel() {
       await pushProgress(await db.attempts.toArray());
       setState(loadTpr());
     });
-  const connect = (code: string) => {
+  const connect = () => {
     setAsk(false);
+    setAgree(false);
     return guard(async () => {
       await joinGroup(code, nick);
       setState(loadTpr());
@@ -115,6 +118,54 @@ export function SharePanel() {
           )}
         </>
       )}
+      {ask && (
+        <div
+          className="flex flex-col gap-2 rounded-card border-2 border-accent bg-accent-soft p-4"
+          data-testid="tpr-plate"
+        >
+          <h3 className="font-extrabold">{t('tpr.consentTitle')}</h3>
+          <ul className="list-disc ps-5">
+            <li>{t('tpr.consent.sees')}</li>
+            <li>{t('tpr.consent.never')}</li>
+            <li>{t('tpr.consent.nick')}</li>
+            <li>{t('tpr.consent.stop')}</li>
+          </ul>
+          <label className="flex items-start gap-2 font-bold">
+            <input
+              type="checkbox"
+              className="mt-1"
+              checked={agree}
+              data-testid="tpr-agree"
+              onChange={(e) => setAgree(e.target.checked)}
+            />
+            {t('tpr.consent.check')}
+          </label>
+          <label className="font-bold" htmlFor="tpr-code">
+            {t('tpr.codeLabel')}
+          </label>
+          <input
+            id="tpr-code"
+            value={code}
+            maxLength={6}
+            autoComplete="off"
+            onChange={(e) => setCode(e.target.value)}
+            className="rounded-2xl border-2 border-field-border bg-surface p-3 text-lg font-bold"
+          />
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              className={btn}
+              disabled={!agree || code.trim().length !== 6}
+              onClick={() => void connect()}
+            >
+              {t('tpr.share')}
+            </button>
+            <button type="button" className={btn} onClick={() => setAsk(false)}>
+              {t('dlg.cancel')}
+            </button>
+          </div>
+        </div>
+      )}
       {msg && (
         <p role="alert" className="font-bold text-again">
           {msg}
@@ -125,15 +176,6 @@ export function SharePanel() {
           {t('tpr.teacherLink')}
         </Link>
       </p>
-      <Dialog
-        open={ask}
-        title={t('tpr.consentTitle')}
-        hint={t('tpr.consent')}
-        field={{ value: '', label: t('tpr.codeLabel') }}
-        okLabel={t('tpr.share')}
-        onClose={() => setAsk(false)}
-        onSubmit={(v) => void connect(v)}
-      />
       <Dialog
         open={stop}
         danger
