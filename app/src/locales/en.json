@@ -579,7 +579,6 @@
   "tpr.codeLabel": "Group code",
   "tpr.connect": "Connect to a group",
   "tpr.consentTitle": "Share your progress with the teacher?",
-  "tpr.consent": "Sent: your nickname, the topics you practised, percentages and the date. NOT sent: your answers, your letters, your name. Only the teacher of your group can see it. You can stop at any time and delete your data from the server. Enter the group code:",
   "tpr.share": "Yes, share",
   "tpr.on": "You share your progress with group {code} as “{nick}”.",
   "tpr.last": "Last sent: {time}",
@@ -634,5 +633,13 @@
   "gloss.toggle": "Tap a word: translation",
   "gloss.noTranslation": "No translation in your language yet",
   "gloss.unknown": "Not in the glossary",
-  "gloss.close": "Close"
+  "gloss.close": "Close",
+  "tpr.consent.sees": "Your teacher sees: your nickname, the topics you practised, your results in percent and a level estimate (A1 to B1) calculated from them.",
+  "tpr.consent.never": "Not sent: your answers, your letters, your real name, your e-mail.",
+  "tpr.consent.nick": "Choose a nickname your teacher will recognise (for example “Anna K”), but not your full name.",
+  "tpr.consent.stop": "You can stop at any time: “Stop sharing” deletes everything on the server.",
+  "tpr.consent.check": "I allow this of my own free will.",
+  "tpr.t.level": "Level (estimate)",
+  "tpr.t.levelNone": "not enough data yet",
+  "tpr.t.byLevel": "{level}: {n} answers · avg {pct}%"
 }

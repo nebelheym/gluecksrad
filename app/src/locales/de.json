@@ -579,7 +579,6 @@
   "tpr.codeLabel": "Gruppencode",
   "tpr.connect": "Mit Gruppe verbinden",
   "tpr.consentTitle": "Fortschritt mit der Lehrkraft teilen?",
-  "tpr.consent": "Gesendet werden: dein Nickname, die geübten Themen, Prozentwerte und das Datum. NICHT gesendet werden: deine Antworten, deine Briefe, dein Name. Sehen kann es nur die Lehrkraft deiner Gruppe. Du kannst jederzeit aufhören und deine Daten auf dem Server löschen. Gib den Gruppencode ein:",
   "tpr.share": "Ja, teilen",
   "tpr.on": "Du teilst deinen Fortschritt mit der Gruppe {code} als „{nick}“.",
   "tpr.last": "Zuletzt gesendet: {time}",
@@ -634,5 +633,13 @@
   "gloss.toggle": "Tipp auf ein Wort: Übersetzung",
   "gloss.noTranslation": "Kein Eintrag in deiner Sprache",
   "gloss.unknown": "Nicht im Wörterbuch",
-  "gloss.close": "Schließen"
+  "gloss.close": "Schließen",
+  "tpr.consent.sees": "Deine Lehrkraft sieht: deinen Nickname, die Themen, die du geübt hast, deine Ergebnisse in Prozent und eine daraus berechnete Niveau-Einschätzung (A1 bis B1).",
+  "tpr.consent.never": "Nicht gesendet werden: deine Antworten, deine Briefe, dein echter Name, deine E-Mail.",
+  "tpr.consent.nick": "Wähle einen Nickname, den deine Lehrkraft erkennt (zum Beispiel „Anna K“), aber nicht deinen vollen Namen.",
+  "tpr.consent.stop": "Du kannst jederzeit aufhören: „Teilen beenden“ löscht alles beim Server.",
+  "tpr.consent.check": "Ich erlaube das freiwillig.",
+  "tpr.t.level": "Niveau (Schätzung)",
+  "tpr.t.levelNone": "noch zu wenig Daten",
+  "tpr.t.byLevel": "{level}: {n} Antworten · Ø {pct} %"
 }

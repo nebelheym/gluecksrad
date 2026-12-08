@@ -11,6 +11,7 @@ import {
   type TeacherView,
 } from '../../data/tpr';
 import { setTeacherMode } from '../../lib/useTeacherMode';
+import { estimateLevel, levelRows } from './level';
 import { errKey } from './SharePanel';
 
 const titleOf = new Map(questionSets.map((s) => [s.id, s.title]));
@@ -217,6 +218,19 @@ export function TeacherPage() {
                     {t('tpr.t.active', { day: day(m.active) })}
                   </span>
                 </div>
+                <p className="mt-1 font-bold" data-testid="tpr-level">
+                  {t('tpr.t.level')}:{' '}
+                  {estimateLevel(m.topics) ?? (
+                    <span className="text-muted">{t('tpr.t.levelNone')}</span>
+                  )}
+                </p>
+                <ul className="mt-1 text-sm text-muted">
+                  {levelRows(m.topics).map((r) => (
+                    <li key={r.level}>
+                      {t('tpr.t.byLevel', { level: r.level, n: r.answers, pct: r.avg })}
+                    </li>
+                  ))}
+                </ul>
                 {m.topics.length === 0 ? (
                   <p className="text-sm text-muted">{t('tpr.t.noTopics')}</p>
                 ) : (

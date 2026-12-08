@@ -579,7 +579,6 @@
   "tpr.codeLabel": "Grup kodu",
   "tpr.connect": "Gruba bağlan",
   "tpr.consentTitle": "İlerlemeni öğretmenle paylaşmak ister misin?",
-  "tpr.consent": "Gönderilenler: takma adın, çalıştığın konular, yüzdeler ve tarih. GÖNDERİLMEYENLER: cevapların, mektupların, adın. Yalnızca grubunun öğretmeni görebilir. İstediğin zaman bırakabilir ve verilerini sunucudan silebilirsin. Grup kodunu gir:",
   "tpr.share": "Evet, paylaş",
   "tpr.on": "İlerlemeni {code} grubuyla “{nick}” olarak paylaşıyorsun.",
   "tpr.last": "Son gönderim: {time}",
@@ -634,5 +633,13 @@
   "gloss.toggle": "Kelimeye dokun: çeviri",
   "gloss.noTranslation": "Dilinde henüz çeviri yok",
   "gloss.unknown": "Sözlükte yok",
-  "gloss.close": "Kapat"
+  "gloss.close": "Kapat",
+  "tpr.consent.sees": "Öğretmenin görür: takma adını, çalıştığın konuları, yüzde olarak sonuçlarını ve bunlardan hesaplanan bir seviye tahminini (A1–B1).",
+  "tpr.consent.never": "Gönderilmez: cevapların, mektupların, gerçek adın, e-postan.",
+  "tpr.consent.nick": "Öğretmeninin tanıyacağı bir takma ad seç (örneğin “Anna K”), ama tam adını değil.",
+  "tpr.consent.stop": "İstediğin zaman bırakabilirsin: “Paylaşmayı bırak” sunucudaki her şeyi siler.",
+  "tpr.consent.check": "Bunu kendi isteğimle onaylıyorum.",
+  "tpr.t.level": "Seviye (tahmin)",
+  "tpr.t.levelNone": "henüz yeterli veri yok",
+  "tpr.t.byLevel": "{level}: {n} cevap · ort. {pct}%"
 }

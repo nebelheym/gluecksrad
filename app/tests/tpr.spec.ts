@@ -32,8 +32,12 @@ test('TPR-01/03/04: opt-in joins a group, sends aggregates only, stopping delete
   await expect(page.getByTestId('tpr-connect')).toHaveCount(0);
   await page.getByTestId('nick-input').fill('Anna');
   await page.getByTestId('tpr-connect').click();
-  await expect(page.getByRole('dialog')).toContainText('NICHT gesendet');
+  await expect(page.getByTestId('tpr-plate')).toContainText('Nicht gesendet');
   await page.getByLabel('Gruppencode').fill('abc234');
+  // the plate needs an explicit tick before anything can be sent
+  await expect(page.getByRole('button', { name: 'Ja, teilen' })).toBeDisabled();
+  expect(calls).toHaveLength(0);
+  await page.getByTestId('tpr-agree').check();
   await page.getByRole('button', { name: 'Ja, teilen' }).click();
   await expect(page.getByTestId('tpr-on')).toContainText('ABC234');
 
@@ -68,7 +72,7 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
             nick: 'Anna',
             joined: '2026-12-08',
             active: '2026-12-08',
-            topics: [{ topicId: 'x-1', attempts: 4, best: 90, last: 75, lastAt: '2026-12-08' }],
+            topics: [{ topicId: 'a2-01', attempts: 30, best: 90, last: 75, lastAt: '2026-12-08' }],
           },
         ],
       }),
@@ -82,6 +86,7 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   await page.getByRole('button', { name: 'Öffnen' }).click();
   await expect(page.getByTestId('tpr-member')).toContainText('Anna');
   await expect(page.getByTestId('tpr-member')).toContainText('90%');
+  await expect(page.getByTestId('tpr-level')).toContainText('A2');
   // a right teacher code unlocks group and projector mode on this device
   await expect(page.getByTestId('use-group')).toBeVisible();
   await page.reload();
