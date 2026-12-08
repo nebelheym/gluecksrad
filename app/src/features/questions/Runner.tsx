@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { Flinki } from '../../components/mascot/Flinki';
+import { Flinki, poseForAnswer, poseForScore } from '../../components/mascot/Flinki';
+import { say, sayResult } from '../../components/mascot/say';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { confetti } from '../../lib/confetti';
@@ -28,6 +29,7 @@ export function Runner({ set, only, onRestart }: Props) {
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
+  const [combo, setCombo] = useState(0); // correct answers in a row
   const [wrong, setWrong] = useState<string[] | null>(null);
   const done = idx >= items.length;
   const item = items[idx];
@@ -48,6 +50,7 @@ export function Runner({ set, only, onRestart }: Props) {
     const j = judge(item, pos);
     setPicked(pos);
     if (j.correct) setScore((s) => s + 1);
+    setCombo((c) => (j.correct ? c + 1 : 0));
     void recordAttempt(
       { setId: set.id, setVersion: set.version, questionId: item.question.id, ...j },
       deviceId,
@@ -69,9 +72,12 @@ export function Runner({ set, only, onRestart }: Props) {
         {head}
         <div className="flex flex-col items-center gap-2 text-center">
           <div className="pop-in">
-            <Flinki pose={score * 2 >= items.length ? 'correct' : 'waiting'} size={128} />
+            <Flinki pose={poseForScore(score, items.length)} size={128} />
           </div>
           <h1 className="text-3xl font-extrabold">{t('uben.result')}</h1>
+          <p className="font-bold text-muted" data-testid="fox-line">
+            {sayResult(t, score, items.length)}
+          </p>
           <p className="mb-4 text-2xl font-bold" data-testid="score">
             {t('uben.score', { c: score, n: items.length })}
           </p>
@@ -173,7 +179,7 @@ export function Runner({ set, only, onRestart }: Props) {
         <section className="mt-4 flex flex-col gap-3" aria-live="polite">
           <div className="flex items-center gap-3">
             <div className="pop-in">
-              <Flinki pose={wasRight ? 'correct' : 'error'} size={64} />
+              <Flinki pose={poseForAnswer(wasRight, combo)} size={wasRight ? 64 : 80} />
             </div>
             <p
               className={`text-xl font-extrabold ${wasRight ? 'text-good' : 'text-again'}`}
@@ -182,6 +188,14 @@ export function Runner({ set, only, onRestart }: Props) {
               {wasRight ? t('uben.correct') : t('uben.wrong')}
             </p>
           </div>
+          <p className="font-bold" data-testid="fox-line">
+            {wasRight ? say(t, 'yes', idx) : `↓ ${say(t, 'teach', idx)}`}
+          </p>
+          {wasRight && combo >= 3 && (
+            <p className="pop-in w-fit rounded-full bg-accent-soft px-3 py-1 font-black text-accent">
+              🔥 {t('mascot.say.combo', { n: combo })}
+            </p>
+          )}
           {!wasRight && (
             <p>
               {t('uben.correctIs')}{' '}
