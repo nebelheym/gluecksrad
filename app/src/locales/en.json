@@ -184,6 +184,7 @@
   "toast.backupBad": "This file is not a valid backup.",
   "toast.classDeleted": "Class deleted.",
   "footer.text": "Free & open source (MIT) · no cookies, no tracking, works offline",
+  "footer.privacy": "Privacy",
   "home.choose": "What would you like to do?",
   "home.wheelDesc": "Call someone to the board, fairly at random",
   "home.training": "Exam training",

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { useStore } from '../data/store';
 import { startSync } from '../data/sync/engine';
@@ -72,6 +73,7 @@ export function App() {
           <Route path="/uben/:setId" element={<UbenSet />} />
         </Routes>
       </RouteTransition>
+      <Footer />
     </HashRouter>
   );
 }
