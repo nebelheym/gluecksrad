@@ -31,7 +31,7 @@ function Eyes({ pose }: { pose: FlinkiPose }) {
   const dy = pose === 'waiting' ? -1.4 : 0;
   const dx = pose === 'waiting' ? 1.2 : 0;
   return (
-    <g>
+    <g data-fx="eyes">
       <circle cx="24" cy="33" r="3.2" fill={INK} />
       <circle cx="40" cy="33" r="3.2" fill={INK} />
       <circle cx={24.9 + dx} cy={32 + dy} r="1" fill="#fff" />
@@ -69,8 +69,10 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
     return (
       <g>
         <g transform="rotate(-18 55 44)">
-          <ellipse cx="55" cy="44" rx="5" ry="7" fill={fur} stroke={dark} strokeWidth="1" />
-          <ellipse cx="55" cy="46" rx="2.6" ry="3" fill={CREAM} />
+          <g data-fx="wave">
+            <ellipse cx="55" cy="44" rx="5" ry="7" fill={fur} stroke={dark} strokeWidth="1" />
+            <ellipse cx="55" cy="46" rx="2.6" ry="3" fill={CREAM} />
+          </g>
         </g>
         <path
           d="M60 31Q63 34 62 38M58 28Q63 30 64 35"
@@ -84,13 +86,14 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
   if (pose === 'correct')
     return (
       <g fill="#F5B800">
-        <path d="M54 8l1.8 4.2L60 14l-4.2 1.8L54 20l-1.8-4.2L48 14l4.2-1.8z" />
-        <path d="M8 12l1.2 2.8L12 16l-2.8 1.2L8 20l-1.2-2.8L4 16l2.8-1.2z" />
+        <path data-fx="twinkle" d="M54 8l1.8 4.2L60 14l-4.2 1.8L54 20l-1.8-4.2L48 14l4.2-1.8z" />
+        <path data-fx="twinkle" d="M8 12l1.2 2.8L12 16l-2.8 1.2L8 20l-1.2-2.8L4 16l2.8-1.2z" />
       </g>
     );
   if (pose === 'error')
     return (
       <path
+        data-fx="tear"
         d="M47 34c2 3 3.2 5 3.2 6.800a3.2 3.2 0 0 1-6.400 0C43.800 39 45 37 47 34z"
         fill="#6FB5F2"
         stroke="#2F7FC9"
@@ -98,7 +101,7 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
       />
     );
   return (
-    <g fill={dark}>
+    <g fill={dark} data-fx="dots">
       <circle cx="49" cy="12" r="1.8" />
       <circle cx="54" cy="8.5" r="2.3" />
       <circle cx="60" cy="5" r="2.8" />
@@ -125,7 +128,7 @@ export function Flinki({
       width={size}
       height={size}
       viewBox="0 0 64 64"
-      className="flex-none"
+      className="fx-svg flex-none"
       role={title ? 'img' : undefined}
       aria-label={title}
       aria-hidden={title ? undefined : true}
