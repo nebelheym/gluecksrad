@@ -1,6 +1,7 @@
 export interface Env {
   DB: D1Database;
   RATE?: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  JOIN_RATE?: { limit(o: { key: string }): Promise<{ success: boolean }> };
   LOGIN_RATE?: { limit(o: { key: string }): Promise<{ success: boolean }> };
   GROUP_CREATE_CODE?: string;
   ALLOWED_ORIGINS: string;

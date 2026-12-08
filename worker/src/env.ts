@@ -8,6 +8,7 @@ export interface Env {
   ALLOWED_ORIGINS: string;
   SPEAK_PER_DEVICE?: string;
   SPEAK_TOTAL?: string;
+  SPEAK_PER_IP?: string;
   NEURON_CAP?: string;
   SPEECH_MODEL?: string;
   TEXT_MODEL?: string;

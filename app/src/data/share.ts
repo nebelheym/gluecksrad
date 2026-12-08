@@ -20,14 +20,44 @@ const b64u = {
   },
 };
 
-async function pipe(bytes: Uint8Array, stream: CompressionStream | DecompressionStream) {
+/** A link longer than this is not a class (SEC, pentest 07.12.2026): ~100 KB of text, thousands of names. */
+export const MAX_HASH_CHARS = 100_000;
+/** Size of the unpacked JSON: a "zip bomb" link must not freeze the tab. */
+export const MAX_UNPACKED_BYTES = 1_000_000;
+
+async function pipe(
+  bytes: Uint8Array,
+  stream: CompressionStream | DecompressionStream,
+  maxOut = Number.POSITIVE_INFINITY,
+) {
   const w = stream.writable.getWriter();
-  void w.write(bytes as BufferSource);
-  void w.close();
-  return new Uint8Array(await new Response(stream.readable).arrayBuffer());
+  // A damaged or hostile stream rejects here; the read below reports it, so do not leave it unhandled.
+  w.write(bytes as BufferSource).catch(() => {});
+  w.close().catch(() => {});
+  const reader = stream.readable.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    total += value.length;
+    if (total > maxOut) {
+      await reader.cancel();
+      throw new Error('too large');
+    }
+    chunks.push(value);
+  }
+  const out = new Uint8Array(total);
+  let at = 0;
+  for (const c of chunks) {
+    out.set(c, at);
+    at += c.length;
+  }
+  return out;
 }
 const deflate = (b: Uint8Array) => pipe(b, new CompressionStream('deflate-raw'));
-const inflate = (b: Uint8Array) => pipe(b, new DecompressionStream('deflate-raw'));
+const inflate = (b: Uint8Array) =>
+  pipe(b, new DecompressionStream('deflate-raw'), MAX_UNPACKED_BYTES);
 
 async function deriveKey(pw: string, salt: Uint8Array) {
   const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, [
@@ -86,6 +116,7 @@ export async function parseShare(
   deviceId: string,
   password = '',
 ): Promise<ClassRecord> {
+  if (hash.length > MAX_HASH_CHARS) throw new Error('too large');
   let bytes = b64u.dec(hash.slice(3));
   if (isEncryptedHash(hash)) {
     const salt = bytes.slice(0, 16);
