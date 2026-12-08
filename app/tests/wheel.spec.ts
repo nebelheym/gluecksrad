@@ -153,6 +153,7 @@ test('whole class is split into pairs and fours in one slot-machine run', async 
 });
 
 test('header switch Allein/Gruppe changes the home tiles', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('startklar_teacher_mode', '1'));
   await page.goto('./#/');
   await expect(page.getByRole('link', { name: /Lesen/ }).first()).toBeVisible();
   await page.getByTestId('use-group').click();
