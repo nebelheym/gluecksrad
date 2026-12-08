@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Flinki } from '../../components/mascot/Flinki';
+import { Flinki, poseForAnswer, poseForScore } from '../../components/mascot/Flinki';
+import { say, sayResult } from '../../components/mascot/say';
 import { getLesson, type Lesson } from '../../content/lessons';
 import { questionSets } from '../../content/questions';
 import { useStore } from '../../data/store';
@@ -108,7 +109,7 @@ export function LessonHome() {
         data-testid="lesson-test"
         className="press mb-6 flex items-center gap-3 rounded-2xl bg-accent p-4 text-white"
       >
-        <Flinki pose="waiting" size={56} />
+        <Flinki pose="cheer" size={56} />
         <span>
           <span className="block text-xl font-black">{t('lsn.final')}</span>
           <span className="block">{t('lsn.finalHint')}</span>
@@ -189,6 +190,7 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
   const [idx, setIdx] = useState(0);
   const [result, setResult] = useState<StepResult | null>(null);
   const [score, setScore] = useState(0);
+  const [combo, setCombo] = useState(0); // correct steps in a row
   const [perTopic, setPerTopic] = useState<Record<string, { c: number; n: number }>>({});
   const [wrong, setWrong] = useState<Step[] | null>(null);
   const total = useMemo(() => steps.reduce((s, x) => s + stepSize(x), 0), [steps]);
@@ -213,6 +215,7 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
     setResult(r);
     const c = r.rows.filter((x) => x.correct).length;
     setScore((s) => s + c);
+    setCombo((k) => (r.verdict === 'wrong' ? 0 : k + 1));
     setPerTopic((m) => {
       const o = m[step.topicId] ?? { c: 0, n: 0 };
       return { ...m, [step.topicId]: { c: o.c + c, n: o.n + r.rows.length } };
@@ -253,9 +256,12 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
         {back}
         <div className="flex flex-col items-center gap-2 text-center">
           <div className="pop-in">
-            <Flinki pose={score * 2 >= total ? 'correct' : 'waiting'} size={128} />
+            <Flinki pose={poseForScore(score, total)} size={128} />
           </div>
           <h1 className="text-3xl font-extrabold">{t('uben.result')}</h1>
+          <p className="font-bold text-muted" data-testid="fox-line">
+            {sayResult(t, score, total)}
+          </p>
           <p className="mb-2 text-2xl font-bold" data-testid="score">
             {t('uben.score', { c: score, n: total })}
           </p>
@@ -380,7 +386,10 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
         <section className="mt-4 flex flex-col gap-3" aria-live="polite">
           <div className="flex items-center gap-3">
             <div className="pop-in">
-              <Flinki pose={result.verdict === 'wrong' ? 'error' : 'correct'} size={64} />
+              <Flinki
+                pose={poseForAnswer(result.verdict !== 'wrong', combo)}
+                size={result.verdict === 'wrong' ? 80 : 64}
+              />
             </div>
             <p
               className={`text-xl font-extrabold ${result.verdict === 'wrong' ? 'text-again' : 'text-good'}`}
@@ -389,6 +398,14 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
               {result.verdict === 'wrong' ? t('uben.wrong') : t('uben.correct')}
             </p>
           </div>
+          <p className="font-bold" data-testid="fox-line">
+            {result.verdict === 'wrong' ? `↓ ${say(t, 'teach', idx)}` : say(t, 'yes', idx)}
+          </p>
+          {result.verdict !== 'wrong' && combo >= 3 && (
+            <p className="pop-in w-fit rounded-full bg-accent-soft px-3 py-1 font-black text-accent">
+              🔥 {t('mascot.say.combo', { n: combo })}
+            </p>
+          )}
           {result.verdict === 'spelling' && (
             <p data-testid="spelling">
               {t('lsn.spelling')}{' '}

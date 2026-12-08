@@ -1,20 +1,24 @@
 import { expect, test } from '@playwright/test';
 
-test('Flinki: brand name, four poses in the gallery, pose follows the verdict', async ({
+test('Flinki: brand name, six kind poses in the gallery, pose follows the verdict', async ({
   page,
 }) => {
   await page.addInitScript(() => localStorage.setItem('startklar_lang', 'en'));
   await page.goto('./#/flinki');
   await expect(page).toHaveTitle('Flinki');
   await expect(page.locator('header a', { hasText: 'Flinki' })).toBeVisible();
-  for (const pose of ['greeting', 'correct', 'error', 'waiting'])
+  for (const pose of ['greeting', 'correct', 'cheer', 'wink', 'proud', 'teacher'])
     await expect(page.locator(`main svg[data-pose="${pose}"]`)).toHaveCount(1);
+  // no angry, sad, bored or neutral face exists
+  await expect(
+    page.locator('main svg[data-pose="error"], main svg[data-pose="waiting"]'),
+  ).toHaveCount(0);
 
   await page.goto('./#/lesen/lesen-01/teil1');
   await page.getByTestId('item-1-a').click();
   await expect(page.getByTestId('verdict-1').locator('svg')).toHaveAttribute(
     'data-pose',
-    /correct|error/,
+    /correct|teacher/,
   );
 });
 
