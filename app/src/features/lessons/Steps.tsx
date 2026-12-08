@@ -100,7 +100,7 @@ export function ChoiceStep({ step, result, onResult }: Props<Extract<Step, { kin
           const state = !result
             ? 'press-soft border-field-border bg-surface'
             : right
-              ? 'pop-in border-good bg-good-bg text-good'
+              ? 'ring-good border-good bg-good-bg text-good'
               : picked === orig
                 ? 'wiggle border-again bg-again-bg text-again'
                 : 'border-field-border bg-surface opacity-60';
