@@ -1,6 +1,6 @@
 import { createContext, Fragment, useContext, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { lookupWord } from '../content/glossary';
+import { cleanWord, lookupWord } from '../content/glossary';
 import { useGloss } from '../lib/useGloss';
 
 /** Exam mode switches the hints off: `<GlossAllowed value={false}>`. Default: allowed. */
@@ -66,7 +66,7 @@ export function Gloss({ text }: { text: string }) {
         >
           <span lang={hit?.lang ?? undefined} dir="auto">
             <span lang="de" dir="ltr" className="me-2 opacity-80">
-              {hit?.lemma ?? active.word}
+              {hit?.lemma ?? cleanWord(active.word)}
             </span>
             {hit?.text ?? (hit ? t('gloss.noTranslation') : t('gloss.unknown'))}
           </span>
