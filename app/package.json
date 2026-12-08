@@ -14,6 +14,7 @@
     "e2e": "playwright test --trace off",
     "check:questions": "node scripts/check-questions.ts",
     "content": "node scripts/content/generate-questions.ts",
+    "content:lesson": "node scripts/content/generate-lesson.ts",
     "audio:generate": "node scripts/audio-generate.ts"
   },
   "dependencies": {
