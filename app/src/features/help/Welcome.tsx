@@ -4,6 +4,8 @@ import { FLINKI_FURS, Flinki } from '../../components/mascot/Flinki';
 import { Sheet } from '../../components/Sheet';
 import { NICK_MAX, useProfile } from '../../data/profile';
 import { connect, syncAvailable, useSync } from '../../data/sync/engine';
+import { setLanguage } from '../../i18n';
+import { LANGUAGE_NAMES, LANGUAGES } from '../../i18n/languages';
 import { isOnboarded, markOnboarded, useTour } from '../../lib/onboarding';
 import { db } from '../questions/db';
 
@@ -12,7 +14,7 @@ import { db } from '../questions/db';
  * nothing leaves the device (only the Drive button talks to Google, and only when pressed).
  */
 export function Welcome() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { profile, edit } = useProfile();
   const sync = useSync();
   const setTour = useTour((s) => s.setOpen);
@@ -67,6 +69,33 @@ export function Welcome() {
       <div className="flex flex-col gap-3">
         {step === 0 && (
           <>
+            {/* first thing: the interface language (the browser's one is preselected); Arabic flips to RTL at once */}
+            <div
+              role="radiogroup"
+              aria-label={t('nav.language')}
+              className="flex flex-wrap gap-2"
+              data-testid="welcome-lang"
+            >
+              {LANGUAGES.map((l) => (
+                <button
+                  key={l}
+                  type="button"
+                  // biome-ignore lint/a11y/useSemanticElements: styled toggle buttons
+                  role="radio"
+                  aria-checked={i18n.language === l}
+                  lang={l}
+                  data-testid={`welcome-lang-${l}`}
+                  onClick={() => void setLanguage(l)}
+                  className={`press-soft rounded-button border-2 px-3 py-1.5 font-bold ${
+                    i18n.language === l
+                      ? 'border-accent bg-accent-soft'
+                      : 'border-field-border bg-surface'
+                  }`}
+                >
+                  {LANGUAGE_NAMES[l]}
+                </button>
+              ))}
+            </div>
             <div className="flex items-center gap-3">
               <Flinki pose="greeting" size={88} />
               <h2 className="text-2xl font-extrabold">{t('welcome.title')}</h2>

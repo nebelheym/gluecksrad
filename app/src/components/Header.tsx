@@ -2,23 +2,13 @@ import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router-dom';
 import { setLanguage } from '../i18n';
-import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
+import { isLanguage, LANGUAGE_NAMES, LANGUAGES } from '../i18n/languages';
 import { useTour } from '../lib/onboarding';
 import type { Scale } from '../lib/prefs';
 import { setGloss, useGloss } from '../lib/useGloss';
 import { useTeacherMode } from '../lib/useTeacherMode';
 import { setUseMode, useUseMode } from '../lib/useUseMode';
 import { Flinki } from './mascot/Flinki';
-
-// Language names are shown in their own language, never translated.
-const NAMES: Record<Language, string> = {
-  de: 'Deutsch',
-  en: 'English',
-  ru: 'Русский',
-  tr: 'Türkçe',
-  ar: 'العربية',
-  es: 'Español',
-};
 
 interface Props {
   scale: Scale;
@@ -122,7 +112,7 @@ export function Header({ scale, onScaleChange }: Props) {
           >
             {LANGUAGES.map((l) => (
               <option key={l} value={l}>
-                {NAMES[l]}
+                {LANGUAGE_NAMES[l]}
               </option>
             ))}
           </select>
