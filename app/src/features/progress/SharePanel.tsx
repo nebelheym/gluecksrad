@@ -82,6 +82,9 @@ export function SharePanel() {
             <button type="button" className={btn} disabled={busy} onClick={() => void send()}>
               {t('tpr.sendNow')}
             </button>
+            <button type="button" className={btn} disabled={busy} onClick={() => setAsk(true)}>
+              {t('tpr.newCode')}
+            </button>
             <button
               type="button"
               className={`${btn} text-again`}

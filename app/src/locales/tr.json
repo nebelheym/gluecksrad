@@ -562,5 +562,8 @@
   "tpr.t.creatorCode": "Oluşturma kodu",
   "tpr.t.create": "Grup oluştur",
   "tpr.t.created": "Grup kodu: {group} · Öğretmen kodu: {code}. İkisini de şimdi not al, öğretmen kodu bir kez gösterilir.",
-  "tpr.t.back": "Profile dön"
+  "tpr.t.back": "Profile dön",
+  "tpr.newCode": "Yeni grup kodunu gir",
+  "tpr.t.rotateGroup": "Yeni grup kodu",
+  "tpr.t.rotatedGroup": "Yeni grup kodu: {code}. Eskisi artık çalışmıyor. Gruba ilet; herkes profilinde “Yeni grup kodunu gir” ile girmeli."
 }
