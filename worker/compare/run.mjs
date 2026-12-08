@@ -53,6 +53,7 @@ async function run(model, task, text, lang) {
   const t0 = Date.now();
   let r = await fetch(`${base}/run/${model}`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(90000) }).catch((e) => ({ json: async () => ({ success: false, errors: [String(e)] }) }));
   let j = await r.json();
+  const first = j.success ? null : JSON.stringify(j.errors ?? j).slice(0, 300);
   if (!j.success) {
     // some models (gpt-oss) take Responses-style input
     r = await fetch(`${base}/run/${model}`, {
@@ -63,7 +64,7 @@ async function run(model, task, text, lang) {
     j = await r.json();
   }
   const ms = Date.now() - t0;
-  if (!j.success) return { error: JSON.stringify(j.errors ?? j).slice(0, 300), ms };
+  if (!j.success) return { error: `first: ${first} | fallback: ${JSON.stringify(j.errors ?? j).slice(0, 300)}`, ms };
   const res = j.result;
   const msg = res.choices?.[0]?.message;
   let raw = res.response ?? res.output_text ?? msg?.content ?? msg?.reasoning_content;
