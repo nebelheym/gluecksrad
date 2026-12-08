@@ -4,7 +4,7 @@
 
 Опора: `docs/spec/schreiben.md` (SCH-01…05), `docs/spec/security.md` (SEC-01, 04, 05, 06, 07), `docs/decisions.md` 07.12.2026 «ИИ-проверка Schreiben: Cloudflare Workers AI», `docs/ARCHITECTURE.md` (§1, §3 `worker/`, §6.5), `open-questions.md` R9.
 
-**Начинать только после того, как Сергей утвердил `spec/schreiben.md`** (статус «согласовано»).
+`spec/schreiben.md` согласован Сергеем 07.12.2026.
 
 ## Что сделать
 

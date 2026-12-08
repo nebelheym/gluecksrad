@@ -7,8 +7,10 @@ import { FlinkiPage } from '../features/home/FlinkiPage';
 import { HomePage } from '../features/home/HomePage';
 import { LesenHub, LesenMode, LesenSetMenu } from '../features/lesen/LesenPage';
 import { LessonHome, LessonRunRoute } from '../features/lessons/LessonPage';
+import { ProfilePage } from '../features/progress/ProfilePage';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
+import { SpeakAiHub } from '../features/sprechen-ai/SpeakAiPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { prefs, type Scale } from '../lib/prefs';
 import { ShareImport } from './ShareImport';
@@ -34,6 +36,7 @@ export function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/wheel" element={<WheelPage />} />
         <Route path="/sprechen" element={<SprechenHub />} />
+        <Route path="/sprechen-ai" element={<SpeakAiHub />} />
         <Route path="/sprechen/:part" element={<SprechenPage />} />
         <Route path="/flinki" element={<FlinkiPage />} />
         <Route path="/hoeren" element={<HoerenHub />} />
@@ -42,6 +45,7 @@ export function App() {
         <Route path="/lesen" element={<LesenHub />} />
         <Route path="/lesen/:setId" element={<LesenSetMenu />} />
         <Route path="/lesen/:setId/:mode" element={<LesenMode />} />
+        <Route path="/profile" element={<ProfilePage />} />
         <Route path="/uben" element={<UbenHub />} />
         <Route path="/uben/l/:lessonId" element={<LessonHome />} />
         <Route path="/uben/l/:lessonId/:part" element={<LessonRunRoute />} />

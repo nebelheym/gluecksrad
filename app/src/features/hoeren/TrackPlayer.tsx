@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Flinki } from '../../components/mascot/Flinki';
-import { type TrackSource, trackSource } from './audio';
+import { isNewVoice, type TrackSource, trackSource } from './audio';
 
 interface Props {
   trackId: string;
@@ -28,6 +28,7 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
   const [slow, setSlow] = useState(false);
   const [ended, setEnded] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [newVoice, setNewVoice] = useState(false);
 
   useEffect(() => {
     let url: string | null = null;
@@ -40,6 +41,14 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
     return () => {
       live = false;
       if (url) URL.revokeObjectURL(url);
+    };
+  }, [trackId]);
+
+  useEffect(() => {
+    let live = true;
+    void isNewVoice(trackId).then((v) => live && setNewVoice(v));
+    return () => {
+      live = false;
     };
   }, [trackId]);
 
@@ -85,6 +94,11 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
       className="flex flex-col gap-2 rounded-card bg-accent-soft p-3"
       data-testid={`player-${trackId}`}
     >
+      {newVoice && (
+        <p data-testid="new-voice" className="text-xs font-bold text-accent">
+          🆕 {t('hoeren.newVoice')}
+        </p>
+      )}
       {/* biome-ignore lint/a11y/useMediaCaption: the transcript is shown after the task (LH-04) */}
       <audio
         ref={ref}

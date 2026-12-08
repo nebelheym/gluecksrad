@@ -1,11 +1,13 @@
 import { create } from 'zustand';
 import { db } from '../../features/questions/db';
+import { type Profile, useProfile } from '../profile';
 import { useStore } from '../store';
 import {
   CLIENT_ID,
   currentToken,
   dropToken,
   hasToken,
+  preloadGis,
   requestToken,
   revoke,
   TokenError,
@@ -56,10 +58,18 @@ const remote = driveStore(currentToken);
 let running: Promise<void> | null = null;
 let timer: ReturnType<typeof setTimeout> | undefined;
 
+/** A tap renews a token that has less than this left, so the sync in the background never runs out of it. */
+const RENEW_BEFORE = 5 * 60_000;
+
 async function ensureToken(interactive: boolean, consent = false) {
-  if (hasToken()) return;
+  if (hasToken(interactive ? RENEW_BEFORE : undefined)) return;
   await requestToken(consent && interactive);
 }
+
+const profileIO = {
+  get: () => useProfile.getState().profile,
+  set: (p: Profile) => useProfile.getState().replace(p),
+};
 
 /** One round; `interactive` = started by a tap, so the Google window may open. */
 export function syncNow(interactive = false): Promise<void> {
@@ -72,13 +82,13 @@ export function syncNow(interactive = false): Promise<void> {
       const saved = load();
       let r: Awaited<ReturnType<typeof syncOnce>>;
       try {
-        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+        r = await syncOnce(remote, useStore.getState().deviceId, saved, undefined, profileIO);
       } catch (e) {
         if (!(e instanceof AuthError)) throw e;
         // token expired or revoked: one fresh try
         dropToken();
         await ensureToken(interactive);
-        r = await syncOnce(remote, useStore.getState().deviceId, saved);
+        r = await syncOnce(remote, useStore.getState().deviceId, saved, undefined, profileIO);
       }
       save({ ...r.memo, on: load().on });
       useSync.setState({ status: 'idle', lastSync: r.memo.lastSync, added: r.added });
@@ -156,6 +166,23 @@ export function startSync() {
     if (!last || Date.now() - Date.parse(last) > 60_000) void syncNow();
   });
   window.addEventListener('online', () => void syncNow());
+
+  // SYNC-04.2: Google gives a browser app no silent renewal; its window may open only on a tap.
+  // So the first tap anywhere after (or shortly before) the hour runs out renews the token:
+  // the Google window flashes and closes by itself, no sign-in button is needed.
+  void preloadGis();
+  let cooldown = 0;
+  const renewOnTap = () => {
+    if (running || !load().on || hasToken(RENEW_BEFORE) || !navigator.onLine) return;
+    if (Date.now() < cooldown) return;
+    cooldown = Date.now() + 60_000;
+    void syncNow(true).then(() => {
+      // closed or refused: do not open the window on every tap
+      if (useSync.getState().status !== 'idle') cooldown = Date.now() + 10 * 60_000;
+    });
+  };
+  document.addEventListener('pointerdown', renewOnTap, { capture: true });
+  document.addEventListener('keydown', renewOnTap, { capture: true });
   db.attempts.hook('creating', () => {
     if (load().on) schedule();
   });

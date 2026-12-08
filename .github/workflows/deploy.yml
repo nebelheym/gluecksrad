@@ -39,11 +39,37 @@ jobs:
       - run: npm run build
         env:
           BASE: /gluecksrad/
+          # Worker flinki-sync (SYNC-06), a repository variable, not a secret; empty = Google token model only
+          VITE_SYNC_URL: ${{ vars.SYNC_WORKER_URL }}
       - uses: actions/upload-artifact@v4
         with:
           name: app
           path: app/dist
           if-no-files-found: error
+
+  worker:
+    # Red Worker never blocks the site (SPA-04, as in E3).
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deploy Worker
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
   publish:
     needs: app
