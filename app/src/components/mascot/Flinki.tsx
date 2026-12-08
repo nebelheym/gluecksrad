@@ -74,13 +74,6 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
             <ellipse cx="55" cy="46" rx="2.6" ry="3" fill={CREAM} />
           </g>
         </g>
-        <path
-          d="M60 31Q63 34 62 38M58 28Q63 30 64 35"
-          fill="none"
-          stroke={dark}
-          strokeWidth="1.4"
-          strokeLinecap="round"
-        />
       </g>
     );
   if (pose === 'correct')
