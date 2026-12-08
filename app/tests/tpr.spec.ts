@@ -72,7 +72,12 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
             nick: 'Anna',
             joined: '2026-12-08',
             active: '2026-12-08',
-            topics: [{ topicId: 'a2-01', attempts: 30, best: 90, last: 75, lastAt: '2026-12-08' }],
+            topics: [
+              { topicId: 'a2-01', attempts: 30, best: 90, last: 75, lastAt: '2026-12-08' },
+              { topicId: 'b1-1-l01', attempts: 5, best: 60, last: 60, lastAt: '2026-12-08' },
+              { topicId: 'lesen-01', attempts: 5, best: 60, last: 60, lastAt: '2026-12-08' },
+              { topicId: 'hoeren-01', attempts: 5, best: 60, last: 60, lastAt: '2026-12-08' },
+            ],
           },
         ],
       }),
@@ -87,6 +92,11 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   await expect(page.getByTestId('tpr-member')).toContainText('Anna');
   await expect(page.getByTestId('tpr-member')).toContainText('90%');
   await expect(page.getByTestId('tpr-level')).toContainText('A2');
+  // readable names, never raw ids
+  const text = (await page.getByTestId('tpr-member').innerText()) ?? '';
+  expect(text).not.toMatch(/b1-1-l01|lesen-01|hoeren-01/);
+  expect(text).toContain('Lesen · Satz 1');
+  expect(text).toContain('Hören · Set 1');
   // a right teacher code unlocks group and projector mode on this device
   await expect(page.getByTestId('use-group')).toBeVisible();
   await page.reload();

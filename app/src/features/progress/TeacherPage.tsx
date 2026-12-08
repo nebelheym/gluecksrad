@@ -2,6 +2,9 @@ import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Dialog } from '../../components/Dialog';
+import { hoerenSets } from '../../content/hoeren';
+import { lesenSets } from '../../content/lesen';
+import { lessons } from '../../content/lessons';
 import { questionSets } from '../../content/questions';
 import {
   call,
@@ -14,7 +17,12 @@ import { setTeacherMode } from '../../lib/useTeacherMode';
 import { estimateLevel, levelRows } from './level';
 import { errKey } from './SharePanel';
 
-const titleOf = new Map(questionSets.map((s) => [s.id, s.title]));
+const germanTitles = new Map<string, string>([
+  ...questionSets.map((s) => [s.id, s.title] as const),
+  ...lessons.map((l) => [l.id, `${l.level.toUpperCase().replace('-', '.')} · ${l.title}`] as const),
+]);
+const lesenNo = new Map(lesenSets.map((s) => [s.id, s.number]));
+const hoerenNo = new Map(hoerenSets.map((s) => [s.id, s.number]));
 const tone = (pct: number) =>
   pct >= 80
     ? 'border-good bg-good-bg text-good'
@@ -33,6 +41,17 @@ export function TeacherPage() {
   const [rm, setRm] = useState<string | null>(null);
   const [delGroup, setDelGroup] = useState(false);
   const [creator, setCreator] = useState('');
+
+  /** A topic id as a readable name: German set/lesson title, or "Lesen · Satz 1" (never a raw id). */
+  const topicName = (id: string): string => {
+    const g = germanTitles.get(id);
+    if (g) return g;
+    const l = lesenNo.get(id);
+    if (l !== undefined) return t('lesen.set', { n: l });
+    const h = hoerenNo.get(id);
+    if (h !== undefined) return t('hoeren.set', { n: h });
+    return id;
+  };
 
   const run = useCallback(
     async <T,>(fn: () => Promise<T>): Promise<T | null> => {
@@ -245,7 +264,7 @@ export function TeacherPage() {
                           day: day(x.lastAt),
                         })}
                       >
-                        {titleOf.get(x.topicId) ?? x.topicId} · {x.best}%
+                        {topicName(x.topicId)} · {x.best}%
                       </li>
                     ))}
                   </ul>
