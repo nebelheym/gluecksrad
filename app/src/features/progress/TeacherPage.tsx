@@ -2,6 +2,9 @@ import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Dialog } from '../../components/Dialog';
+import { hoerenSets } from '../../content/hoeren';
+import { lesenSets } from '../../content/lesen';
+import { lessons } from '../../content/lessons';
 import { questionSets } from '../../content/questions';
 import {
   call,
@@ -11,10 +14,16 @@ import {
   type TeacherView,
 } from '../../data/tpr';
 import { setTeacherMode } from '../../lib/useTeacherMode';
+import { byTest } from './groupStats';
 import { estimateLevel, levelRows } from './level';
 import { errKey } from './SharePanel';
 
-const titleOf = new Map(questionSets.map((s) => [s.id, s.title]));
+const germanTitles = new Map<string, string>([
+  ...questionSets.map((s) => [s.id, s.title] as const),
+  ...lessons.map((l) => [l.id, `${l.level.toUpperCase().replace('-', '.')} · ${l.title}`] as const),
+]);
+const lesenNo = new Map(lesenSets.map((s) => [s.id, s.number]));
+const hoerenNo = new Map(hoerenSets.map((s) => [s.id, s.number]));
 const tone = (pct: number) =>
   pct >= 80
     ? 'border-good bg-good-bg text-good'
@@ -33,6 +42,18 @@ export function TeacherPage() {
   const [rm, setRm] = useState<string | null>(null);
   const [delGroup, setDelGroup] = useState(false);
   const [creator, setCreator] = useState('');
+  const [tab, setTab] = useState<'students' | 'tests'>('students');
+
+  /** A topic id as a readable name: German set/lesson title, or "Lesen · Satz 1" (never a raw id). */
+  const topicName = (id: string): string => {
+    const g = germanTitles.get(id);
+    if (g) return g;
+    const l = lesenNo.get(id);
+    if (l !== undefined) return t('lesen.set', { n: l });
+    const h = hoerenNo.get(id);
+    if (h !== undefined) return t('hoeren.set', { n: h });
+    return id;
+  };
 
   const run = useCallback(
     async <T,>(fn: () => Promise<T>): Promise<T | null> => {
@@ -84,6 +105,7 @@ export function TeacherPage() {
       new Date(`${d}T12:00:00`),
     );
 
+  const tests = view ? byTest(view.members) : [];
   const members = view
     ? [...view.members].sort(
         (a, b) => a.active.localeCompare(b.active) || a.nick.localeCompare(b.nick),
@@ -205,7 +227,57 @@ export function TeacherPage() {
             {t('tpr.t.group', { code: view.group.code })} · {t('tpr.t.caption')}
           </p>
           {members.length === 0 && <p>{t('tpr.t.empty')}</p>}
-          <ul className="grid gap-3">
+          <div className="mb-3 flex overflow-hidden rounded-button border border-field-border">
+            {(['students', 'tests'] as const).map((k) => (
+              <button
+                key={k}
+                type="button"
+                aria-pressed={tab === k}
+                data-testid={`tpr-tab-${k}`}
+                onClick={() => setTab(k)}
+                className="flex-1 px-3 py-2 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+              >
+                {t(k === 'students' ? 'tpr.t.tabStudents' : 'tpr.t.tabTests')}
+              </button>
+            ))}
+          </div>
+          {tab === 'tests' && (
+            <div data-testid="tpr-tests">
+              {tests.length === 0 && <p>{t('tpr.t.noTests')}</p>}
+              <ul className="grid gap-2">
+                {tests.map((r) => (
+                  <li key={r.topicId} className="rounded-card bg-surface p-3 shadow-card">
+                    <details data-testid="tpr-test">
+                      <summary className="cursor-pointer font-extrabold">
+                        {topicName(r.topicId)}
+                        <span className="ms-2 font-bold text-muted">
+                          {t('tpr.t.testSummary', {
+                            done: r.done.length,
+                            all: members.length,
+                            pct: r.avgBest,
+                          })}
+                        </span>
+                      </summary>
+                      <ul className="mt-2 text-sm">
+                        {r.done.map((d) => (
+                          <li key={d.nick}>
+                            <b>{d.nick}</b>:{' '}
+                            {t('tpr.t.testRow', { best: d.best, last: d.last, n: d.attempts })}
+                          </li>
+                        ))}
+                      </ul>
+                      {r.missing.length > 0 && (
+                        <p className="mt-2 text-sm text-muted">
+                          {t('tpr.t.notYet', { names: r.missing.join(', ') })}
+                        </p>
+                      )}
+                    </details>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <ul className={`grid gap-3 ${tab === 'tests' ? 'hidden' : ''}`}>
             {members.map((m) => (
               <li
                 key={m.nick}
@@ -245,7 +317,7 @@ export function TeacherPage() {
                           day: day(x.lastAt),
                         })}
                       >
-                        {titleOf.get(x.topicId) ?? x.topicId} · {x.best}%
+                        {topicName(x.topicId)} · {x.best}%
                       </li>
                     ))}
                   </ul>

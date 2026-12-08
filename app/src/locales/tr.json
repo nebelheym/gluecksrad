@@ -642,5 +642,12 @@
   "tpr.consent.check": "Bunu kendi isteğimle onaylıyorum.",
   "tpr.t.level": "Seviye (tahmin)",
   "tpr.t.levelNone": "henüz yeterli veri yok",
-  "tpr.t.byLevel": "{level}: {n} cevap · ort. {pct}%"
+  "tpr.t.byLevel": "{level}: {n} cevap · ort. {pct}%",
+  "tpr.t.tabStudents": "Öğrenciler",
+  "tpr.t.tabTests": "Testler",
+  "tpr.t.groupResults": "Grup sonuçları",
+  "tpr.t.testSummary": "{done}/{all} · ort. {pct}%",
+  "tpr.t.testRow": "{best}% (son {last}%, {n} cevap)",
+  "tpr.t.notYet": "Henüz yapmayanlar: {names}",
+  "tpr.t.noTests": "Henüz test yapılmadı."
 }

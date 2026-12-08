@@ -642,5 +642,12 @@
   "tpr.consent.check": "أسمح بذلك بإرادتي.",
   "tpr.t.level": "المستوى (تقدير)",
   "tpr.t.levelNone": "لا توجد بيانات كافية بعد",
-  "tpr.t.byLevel": "{level}: {n} إجابة · المتوسط {pct}%"
+  "tpr.t.byLevel": "{level}: {n} إجابة · المتوسط {pct}%",
+  "tpr.t.tabStudents": "الطلاب",
+  "tpr.t.tabTests": "الاختبارات",
+  "tpr.t.groupResults": "نتائج المجموعة",
+  "tpr.t.testSummary": "{done} من {all} · المتوسط {pct}%",
+  "tpr.t.testRow": "{best}% (آخر مرة {last}%، {n} إجابة)",
+  "tpr.t.notYet": "لم يُنجزه بعد: {names}",
+  "tpr.t.noTests": "لم يُنجز أي اختبار بعد."
 }

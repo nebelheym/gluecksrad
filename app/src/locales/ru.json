@@ -642,5 +642,12 @@
   "tpr.consent.check": "Я разрешаю это добровольно.",
   "tpr.t.level": "Уровень (оценка)",
   "tpr.t.levelNone": "пока мало данных",
-  "tpr.t.byLevel": "{level}: {n} ответов · в среднем {pct}%"
+  "tpr.t.byLevel": "{level}: {n} ответов · в среднем {pct}%",
+  "tpr.t.tabStudents": "Ученики",
+  "tpr.t.tabTests": "Тесты",
+  "tpr.t.groupResults": "Результаты группы",
+  "tpr.t.testSummary": "{done} из {all} · в среднем {pct}%",
+  "tpr.t.testRow": "{best}% (последний раз {last}%, ответов: {n})",
+  "tpr.t.notYet": "Ещё не делали: {names}",
+  "tpr.t.noTests": "Пока никто не делал тестов."
 }

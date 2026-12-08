@@ -642,5 +642,12 @@
   "tpr.consent.check": "Lo permito voluntariamente.",
   "tpr.t.level": "Nivel (estimación)",
   "tpr.t.levelNone": "aún pocos datos",
-  "tpr.t.byLevel": "{level}: {n} respuestas · media {pct}%"
+  "tpr.t.byLevel": "{level}: {n} respuestas · media {pct}%",
+  "tpr.t.tabStudents": "Alumnos",
+  "tpr.t.tabTests": "Tests",
+  "tpr.t.groupResults": "Resultados del grupo",
+  "tpr.t.testSummary": "{done} de {all} · media {pct}%",
+  "tpr.t.testRow": "{best}% (última {last}%, {n} respuestas)",
+  "tpr.t.notYet": "Aún no lo han hecho: {names}",
+  "tpr.t.noTests": "Todavía no se ha hecho ningún test."
 }

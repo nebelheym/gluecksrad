@@ -48,6 +48,15 @@ export function Header({ scale, onScaleChange }: Props) {
       </Link>
       <div className="flex flex-wrap items-center gap-3">
         {teacher && (
+          <Link
+            to="/teacher"
+            data-testid="group-results"
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold"
+          >
+            {t('tpr.t.groupResults')}
+          </Link>
+        )}
+        {teacher && (
           <fieldset
             aria-label={t('use.label')}
             className="m-0 flex overflow-hidden rounded-button border border-field-border p-0"
