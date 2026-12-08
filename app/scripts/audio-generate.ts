@@ -269,7 +269,10 @@ function ambienceFor(track: Track): string | null {
       : track.genre
         ? GENRES[track.genre].ambience
         : null;
-  return name ? join(ambienceDir, `${name}.mp3`) : null;
+  if (!name) return null;
+  // a real recording `<name>.mp3` wins; otherwise the synthetic bed from scripts/ambience-generate.ts
+  const real = join(ambienceDir, `${name}.mp3`);
+  return existsSync(real) ? real : join(ambienceDir, `synthetic-${name}.mp3`);
 }
 
 /** Repeatable "random" in [0,1) from the track id and line number, so a regenerated track has the same pauses. */

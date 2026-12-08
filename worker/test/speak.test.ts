@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { Env } from '../src/env';
 import worker from '../src/index';
-import { berlinDay } from '../src/limits';
+import { berlinDay, NEURONS_TEXT_RESERVE, sttNeurons, textNeurons } from '../src/limits';
 import { MAX_AUDIO_BYTES } from '../src/speak';
 
 const ORIGIN = 'https://nebelheym.github.io';
@@ -40,7 +40,14 @@ function makeEnv(over: Partial<Env> = {}, ai?: (m: string, i: unknown) => unknow
 }
 
 function req(
-  opts: { size?: number; dur?: number; device?: string; origin?: string; t?: unknown } = {},
+  opts: {
+    size?: number;
+    dur?: number;
+    device?: string;
+    origin?: string;
+    t?: unknown;
+    ip?: string;
+  } = {},
 ) {
   const form = new FormData();
   form.set(
@@ -60,7 +67,7 @@ function req(
   return new Request('https://x/speak', {
     method: 'POST',
     body: form,
-    headers: { origin: opts.origin ?? ORIGIN },
+    headers: { origin: opts.origin ?? ORIGIN, ...(opts.ip ? { 'cf-connecting-ip': opts.ip } : {}) },
   });
 }
 
@@ -131,7 +138,7 @@ describe('SPA-04 /speak', () => {
     });
     const r = await worker.fetch(req(), env);
     expect(r.status).toBe(502);
-    onlyNeurons(store, 70);
+    onlyNeurons(store, sttNeurons(40));
   });
 
   it('does not call the text model or charge when almost nothing was said', async () => {
@@ -139,7 +146,7 @@ describe('SPA-04 /speak', () => {
     const r = await worker.fetch(req(), env);
     expect(((await r.json()) as { error: string }).error).toBe('no-speech');
     expect(run).toHaveBeenCalledTimes(1);
-    onlyNeurons(store, 70);
+    onlyNeurons(store, sttNeurons(40));
   });
 
   it('tries every JSON format on a bad reply, then fails without charging', async () => {
@@ -149,14 +156,14 @@ describe('SPA-04 /speak', () => {
     const r = await worker.fetch(req(), env);
     expect(r.status).toBe(502);
     expect(run).toHaveBeenCalledTimes(4); // whisper + 3 formats
-    onlyNeurons(store, 160);
+    onlyNeurons(store, sttNeurons(40) + 3 * NEURONS_TEXT_RESERVE); // no usage reported: worst case stays charged
   });
 
   it('SEC-07: silent recordings cannot spend the quota past the neuron cap', async () => {
     const { env, store, run } = makeEnv({}, () => ({ text: '' }));
-    store.set(`day:${day()}:neurons`, '8850');
+    store.set(`day:${day()}:neurons`, '8800');
     for (let i = 0; i < 5; i++) await worker.fetch(req({ device: `bot-${i}` }), env);
-    expect(run).toHaveBeenCalledTimes(1); // 8850 -> 8920 after one silent call; the next one would pass 9000
+    expect(run).toHaveBeenCalledTimes(1); // 8800 + Whisper only; the next call would not leave room for a text attempt
   });
 
   it('SEC-07: rejects an oversized or malformed task before any AI call', async () => {
@@ -320,5 +327,98 @@ describe('SPA-04 /speak', () => {
     expect(b.detail).toContain('reasoning=str');
     expect(b.detail).not.toContain('Anna');
     expect(b.detail.length).toBeLessThanOrEqual(900);
+  });
+
+  it('SEC-07: reserves the worst case for the text call and settles to the reported usage', async () => {
+    const usage = { prompt_tokens: 1000, completion_tokens: 600 };
+    const { env, store } = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : { choices: [{ message: { content: JSON.stringify(GOOD) } }], usage },
+    );
+    const r = await worker.fetch(req(), env);
+    expect(r.status).toBe(200);
+    expect(store.get(`day:${day()}:neurons`)).toBe(
+      String(sttNeurons(40) + textNeurons(usage.prompt_tokens, usage.completion_tokens)),
+    );
+  });
+
+  it('SEC-07: a model that uses the whole output budget is charged the full reserve', async () => {
+    const usage = { prompt_tokens: 1000, completion_tokens: 3000 };
+    const { env, store } = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : { choices: [{ message: { content: JSON.stringify(GOOD) } }], usage },
+    );
+    await worker.fetch(req(), env);
+    const spent = Number(store.get(`day:${day()}:neurons`)) - sttNeurons(40);
+    expect(spent).toBeGreaterThan(80);
+    expect(spent).toBeLessThanOrEqual(NEURONS_TEXT_RESERVE);
+  });
+
+  it('pentest 07.12: a fresh device ID does not give a fresh quota to the same network', async () => {
+    const { env, run } = makeEnv({ SPEAK_PER_IP: '3', SPEAK_TOTAL: '100' } as Partial<Env>);
+    for (let i = 0; i < 3; i++)
+      expect((await worker.fetch(req({ device: `d-${i}`, ip: '203.0.113.7' }), env)).status).toBe(
+        200,
+      );
+    run.mockClear();
+    const r = await worker.fetch(req({ device: 'd-new', ip: '203.0.113.7' }), env);
+    expect(r.status).toBe(429);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-ip');
+    expect(run).not.toHaveBeenCalled();
+    // another network is not affected
+    expect((await worker.fetch(req({ device: 'd-new', ip: '198.51.100.9' }), env)).status).toBe(
+      200,
+    );
+  });
+
+  it('pentest 07.12: failed or silent requests count against the network too', async () => {
+    const { env, run } = makeEnv({ SPEAK_PER_IP: '2' } as Partial<Env>, () => ({ text: '' }));
+    for (let i = 0; i < 2; i++)
+      await worker.fetch(req({ device: `s-${i}`, ip: '203.0.113.7' }), env);
+    run.mockClear();
+    const r = await worker.fetch(req({ device: 's-x', ip: '203.0.113.7' }), env);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-ip');
+    expect(run).not.toHaveBeenCalled();
+  });
+
+  it('SEC-09.9: the IP is never a key or a value; only a salted pseudonym, and a different one each day', async () => {
+    const { env, store } = makeEnv();
+    await worker.fetch(req({ ip: '203.0.113.7' }), env);
+    for (const [k, v] of store) {
+      expect(k).not.toContain('203.0.113');
+      expect(v).not.toContain('203.0.113');
+    }
+    const ipKeys = [...store.keys()].filter((k) => k.includes(':ip:'));
+    expect(ipKeys).toHaveLength(1);
+    expect(ipKeys[0]).toMatch(/^day:\d{4}-\d{2}-\d{2}:ip:[0-9a-f]{16}$/);
+    // with another day's salt the same IP gives another key
+    const { ipPseudonym } = await import('../src/limits');
+    expect(await ipPseudonym(env, '203.0.113.7', '2099-01-01')).not.toBe(
+      ipKeys[0]?.split(':ip:')[1],
+    );
+  });
+
+  it('an IPv6 address is counted by its /64', async () => {
+    const { networkOf } = await import('../src/limits');
+    expect(networkOf('2001:db8:1:2:aaaa:bbbb:cccc:dddd')).toBe(networkOf('2001:db8:1:2::1'));
+    expect(networkOf('203.0.113.7')).toBe('203.0.113.7');
+  });
+
+  it('tells whether the model reported token usage (no text), so the guard can be checked live', async () => {
+    const usage = { prompt_tokens: 900, completion_tokens: 500 };
+    const withUsage = makeEnv({}, (m) =>
+      m.includes('whisper')
+        ? { text: WORDS }
+        : { choices: [{ message: { content: JSON.stringify(GOOD) } }], usage },
+    );
+    const a = (await (await worker.fetch(req(), withUsage.env)).json()) as {
+      usageReported: boolean;
+    };
+    expect(a.usageReported).toBe(true);
+    const without = makeEnv();
+    const b = (await (await worker.fetch(req(), without.env)).json()) as { usageReported: boolean };
+    expect(b.usageReported).toBe(false);
   });
 });

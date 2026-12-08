@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { Flinki } from '../../components/mascot/Flinki';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
+import { confetti } from '../../lib/confetti';
 import { NewAchievements } from '../progress/Achievements';
 import { XP_PER_CORRECT } from '../progress/stats';
 import { useDoneAtStart } from '../progress/useAchievements';
@@ -35,6 +36,12 @@ export function Runner({ set, only, onRestart }: Props) {
   useEffect(() => {
     if (done) void attemptsFor(set).then((a) => setWrong(wrongQuestionIds(set, a)));
   }, [done, set]);
+
+  // a good round ends with confetti (skipped under reduced motion)
+  useEffect(() => {
+    if (done && items.length > 0 && score * 2 >= items.length)
+      confetti(useStore.getState().settings.fullMotion);
+  }, [done, items.length, score]);
 
   const answer = (pos: number) => {
     if (!item || picked !== null) return;
@@ -121,7 +128,7 @@ export function Runner({ set, only, onRestart }: Props) {
         aria-label={t('uben.question', { i: idx + 1, n: items.length })}
       >
         <div
-          className="h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2 transition-[width] duration-300"
+          className="shine h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2 transition-[width] duration-300"
           style={{ width: `${((idx + (picked !== null ? 1 : 0)) / items.length) * 100}%` }}
         />
       </div>
@@ -129,26 +136,28 @@ export function Runner({ set, only, onRestart }: Props) {
         {set.level} #{set.number} · {t('uben.question', { i: idx + 1, n: items.length })}
       </p>
       <h1
+        key={idx}
         lang="de"
         dir="ltr"
-        className="mb-4 text-start text-2xl font-extrabold"
+        className="step-in mb-4 text-start text-2xl font-extrabold"
         data-testid="qtext"
       >
         {q.text}
       </h1>
-      <div className="grid gap-2" lang="de" dir="ltr">
+      <div key={idx} className="stagger grid gap-2" lang="de" dir="ltr">
         {item.order.map((orig, pos) => {
           const state =
             picked === null
               ? 'press-soft border-field-border bg-surface'
               : pos === right
-                ? 'pop-in border-good bg-good-bg text-good'
+                ? 'ring-good border-good bg-good-bg text-good'
                 : pos === picked
                   ? 'wiggle border-again bg-again-bg text-again'
                   : 'border-field-border bg-surface opacity-60';
           return (
             <button
               key={orig}
+              style={{ '--i': pos } as React.CSSProperties}
               type="button"
               disabled={picked !== null}
               onClick={() => answer(pos)}
