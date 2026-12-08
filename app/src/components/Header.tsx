@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
@@ -30,6 +30,8 @@ export function Header({ scale, onScaleChange }: Props) {
   const use = useUseMode();
   const teacher = useTeacherMode();
   const gloss = useGloss();
+  // on the home screen in group mode the results are a tile there: keep the header light
+  const onHomeGroup = useLocation().pathname === '/' && use === 'group';
   // group and projector mode are teacher tools: without the teacher code they are off and hidden
   useEffect(() => {
     if (teacher) return;
@@ -47,7 +49,7 @@ export function Header({ scale, onScaleChange }: Props) {
         Flinki
       </Link>
       <div className="flex flex-wrap items-center gap-3">
-        {teacher && (
+        {teacher && !onHomeGroup && (
           <Link
             to="/teacher"
             data-testid="group-results"

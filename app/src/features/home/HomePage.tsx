@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Icon, type IconName } from '../../components/icons';
 import { Flinki } from '../../components/mascot/Flinki';
+import { useTeacherMode } from '../../lib/useTeacherMode';
 import { useUseMode } from '../../lib/useUseMode';
 import { Mascot as Buffel } from '../../styles/buffel/Mascot';
 import { ProfileChip } from '../progress/ProfilePage';
@@ -22,6 +23,7 @@ interface Tile {
 export function HomePage() {
   const { t } = useTranslation();
   const use = useUseMode();
+  const teacher = useTeacherMode();
   const stats = useStats();
   const tiles: Tile[] = [
     {
@@ -75,13 +77,25 @@ export function HomePage() {
       desc: t('home.wheelDesc'),
       color: 'bg-(--color-tile-amber)',
     },
+    {
+      to: '/teacher',
+      icon: 'chart',
+      title: t('tpr.t.groupResults'),
+      desc: t('home.resultsDesc'),
+      color: 'bg-(--color-tile-green)',
+    },
   ];
   // solo: what one student practises alone; group: what the teacher runs for the whole class
-  const solo = ['/uben', '/sprechen-ai', '/lesen', '/hoeren'];
-  const group = ['/sprechen', '/wheel'];
-  const shown = tiles.filter((x) => (use === 'solo' ? solo : group).includes(x.to));
+  // '/sprechen-ai' (Sprechen with AI) is hidden for now: still rough. The route and code stay.
+  const solo = ['/uben', '/lesen', '/hoeren'];
+  const group = ['/sprechen', '/wheel', '/teacher'];
+  const shown = tiles.filter(
+    (x) => (use === 'solo' ? solo : group).includes(x.to) && (x.to !== '/teacher' || teacher),
+  );
+  // a lone last tile would leave a hole: let it span the full row
+  const spanLast = shown.filter((x) => !x.wide).length % 2 === 1;
   return (
-    <main className="mx-auto max-w-3xl p-4 sm:p-6">
+    <main className="mx-auto max-w-3xl p-4 sm:p-8">
       <div className="mb-5 flex items-end gap-3">
         <span className="relative flex-none" data-testid="home-fox">
           <Flinki pose="greeting" size={84} wave rank={stats?.rank ?? 0} />
@@ -106,11 +120,12 @@ export function HomePage() {
         <StatPills />
       </div>
       <div className="grid grid-cols-2 gap-3 sm:gap-4">
-        {shown.map((x) => (
+        {shown.map((x, i) => (
           <Link
             key={x.to}
             to={x.to}
-            className={`press flex flex-col justify-between gap-3 rounded-[1.25rem] p-4 text-white ${x.color} ${x.wide ? 'col-span-2 flex-row items-center' : 'min-h-36'}`}
+            data-testid={x.to === '/teacher' ? 'group-results' : undefined}
+            className={`press flex flex-col justify-between gap-3 rounded-[1.25rem] p-4 text-white sm:p-5 ${x.color} ${x.wide || (spanLast && i === shown.length - 1) ? 'col-span-2 min-h-28 flex-row items-center' : 'min-h-40'}`}
           >
             <span className="grid size-11 flex-none place-items-center rounded-2xl bg-white/25">
               <Icon name={x.icon} />
