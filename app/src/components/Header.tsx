@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { setLanguage } from '../i18n';
@@ -25,6 +26,10 @@ export function Header({ scale, onScaleChange }: Props) {
   const { t, i18n } = useTranslation();
   const projector = scale === 'projector';
   const use = useUseMode();
+  // projector mode is a teacher tool: only in group mode; leaving it switches the big scale off
+  useEffect(() => {
+    if (use === 'solo' && scale === 'projector') onScaleChange('normal');
+  }, [use, scale, onScaleChange]);
   return (
     <header className="flex flex-wrap items-center justify-between gap-3 border-b border-field-border bg-bg px-4 py-3">
       <Link
@@ -53,14 +58,17 @@ export function Header({ scale, onScaleChange }: Props) {
             </button>
           ))}
         </fieldset>
-        <button
-          type="button"
-          aria-pressed={projector}
-          onClick={() => onScaleChange(projector ? 'normal' : 'projector')}
-          className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
-        >
-          {t('nav.projector')}
-        </button>
+        {use === 'group' && (
+          <button
+            type="button"
+            aria-pressed={projector}
+            data-testid="projector"
+            onClick={() => onScaleChange(projector ? 'normal' : 'projector')}
+            className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+          >
+            {t('nav.projector')}
+          </button>
+        )}
         <label className="flex items-center gap-2">
           <span className="sr-only">{t('nav.language')}</span>
           <select
