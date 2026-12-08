@@ -295,6 +295,25 @@ html {
   transform-origin: 50% 85%;
   animation: fx-wave 0.9s ease-in-out 3;
 }
+/* home screen: a wave every ~8 s, not a constant one */
+@keyframes fx-wave-often {
+  0%,
+  14%,
+  100% {
+    transform: rotate(0);
+  }
+  3.5%,
+  10.5% {
+    transform: rotate(-24deg);
+  }
+  7%,
+  14% {
+    transform: rotate(4deg);
+  }
+}
+.fx-svg[data-wave] [data-fx="wave"] {
+  animation: fx-wave-often 8s ease-in-out 1.5s infinite;
+}
 .fx-svg [data-fx="twinkle"] {
   animation: fx-twinkle 1.1s ease-in-out infinite;
 }

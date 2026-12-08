@@ -114,11 +114,14 @@ export function Flinki({
   size = 64,
   title,
   fur: furIndex = 0,
+  wave = false,
 }: {
   pose?: FlinkiPose;
   size?: number;
   /** index into FLINKI_FURS (profile avatar) */
   fur?: number;
+  /** greeting pose only: wave now and then, forever (home screen) */
+  wave?: boolean;
   /** accessible name; without it the picture is decorative */
   title?: string;
 }) {
@@ -133,6 +136,7 @@ export function Flinki({
       aria-label={title}
       aria-hidden={title ? undefined : true}
       data-pose={pose}
+      data-wave={wave && pose === 'greeting' ? '' : undefined}
     >
       <path d="M8 6L28 20L10 31Z" fill={fur} />
       <path d="M56 6L36 20L54 31Z" fill={fur} />
