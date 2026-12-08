@@ -21,6 +21,7 @@ import { SpeakAiHub } from '../features/sprechen-ai/SpeakAiPage';
 import { WheelPage } from '../features/wheel/WheelPage';
 import { motionReduced } from '../lib/confetti';
 import { prefs, type Scale } from '../lib/prefs';
+import { MigratePrompt } from './MigratePrompt';
 import { ShareImport } from './ShareImport';
 import { UpdatePrompt } from './UpdatePrompt';
 
@@ -51,6 +52,7 @@ export function App() {
     <HashRouter>
       <ShareImport />
       <UpdatePrompt />
+      <MigratePrompt />
       <Welcome />
       <HelpTour />
       <Header scale={scale} onScaleChange={setScale} />

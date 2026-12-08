@@ -24,7 +24,7 @@ namespace_id = "1001"
 simple = { limit = 10, period = 60 }
 
 [vars]
-ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"
+ALLOWED_ORIGINS = "https://nebelheym.github.io,https://flinki.pages.dev,http://localhost:5173"
 SPEAK_PER_DEVICE = "5"
 SPEAK_TOTAL = "40"
 SPEAK_PER_IP = "40"

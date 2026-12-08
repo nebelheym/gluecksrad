@@ -686,5 +686,13 @@
   "welcome.later": "Más tarde",
   "welcome.start": "Vamos",
   "welcome.showTour": "Ver un tour corto",
-  "welcome.go": "Empezar a practicar"
+  "welcome.go": "Empezar a practicar",
+  "migrate.title": "Nueva dirección: flinki.pages.dev",
+  "migrate.text": "Flinki se ha mudado. ¿Ya practicaste en la dirección antigua? Trae aquí tus respuestas, tu perfil y tus clases con un toque. Se abrirá un momento una ventana de la dirección antigua.",
+  "migrate.go": "Traer mis datos de la dirección antigua",
+  "migrate.busy": "Transfiriendo…",
+  "migrate.skip": "No, empiezo de cero",
+  "migrate.fail.blocked": "La ventana fue bloqueada. Permite las ventanas emergentes para este sitio y toca de nuevo.",
+  "migrate.fail.timeout": "No llegó nada. Inténtalo de nuevo.",
+  "migrate.fail.error": "La transferencia falló. Inténtalo de nuevo."
 }

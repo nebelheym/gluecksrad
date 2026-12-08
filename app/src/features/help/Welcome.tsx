@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FLINKI_FURS, Flinki } from '../../components/mascot/Flinki';
 import { Sheet } from '../../components/Sheet';
+import { migrationPending } from '../../data/migrate';
 import { NICK_MAX, useProfile } from '../../data/profile';
 import { connect, syncAvailable, useSync } from '../../data/sync/engine';
 import { setLanguage } from '../../i18n';
@@ -26,6 +27,8 @@ export function Welcome() {
 
   useEffect(() => {
     if (isOnboarded()) return;
+    // On the new address the move of old data comes first: it may bring a profile and the onboarded flag.
+    if (migrationPending()) return;
     // Someone who already has a profile, answers, or came through a share link is not new.
     if (profile.updatedAt !== '' || /^#[ce]=/.test(location.hash)) {
       markOnboarded();

@@ -10,4 +10,4 @@ enabled = false
 
 [vars]
 GOOGLE_CLIENT_ID = "780846233679-blod0r5qg3rqf9me5mldcs6bbh2sk6un.apps.googleusercontent.com"
-ALLOWED_ORIGINS = "https://nebelheym.github.io,http://localhost:5173"
+ALLOWED_ORIGINS = "https://nebelheym.github.io,https://flinki.pages.dev,http://localhost:5173"

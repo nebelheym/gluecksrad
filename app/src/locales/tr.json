@@ -686,5 +686,13 @@
   "welcome.later": "Sonra",
   "welcome.start": "Başlayalım",
   "welcome.showTour": "Kısa tur göster",
-  "welcome.go": "Çalışmaya başla"
+  "welcome.go": "Çalışmaya başla",
+  "migrate.title": "Yeni adres: flinki.pages.dev",
+  "migrate.text": "Flinki taşındı. Eski adreste çalıştın mı? Cevaplarını, profilini ve sınıflarını tek dokunuşla buraya getir. Eski adresin bir penceresi kısa süre açılır.",
+  "migrate.go": "Verilerimi eski adresten getir",
+  "migrate.busy": "Aktarılıyor…",
+  "migrate.skip": "Hayır, sıfırdan başlıyorum",
+  "migrate.fail.blocked": "Pencere engellendi. Bu site için açılır pencerelere izin ver ve tekrar dokun.",
+  "migrate.fail.timeout": "Hiçbir şey gelmedi. Lütfen tekrar dene.",
+  "migrate.fail.error": "Aktarım başarısız oldu. Lütfen tekrar dene."
 }
