@@ -46,7 +46,14 @@ function makeEnv(over: Partial<Env> = {}, ai?: () => unknown) {
 }
 
 const req = (
-  o: { text?: string; device?: string; origin?: string; t?: unknown; raw?: string } = {},
+  o: {
+    text?: string;
+    device?: string;
+    origin?: string;
+    t?: unknown;
+    raw?: string;
+    ip?: string;
+  } = {},
 ) =>
   new Request('https://x/check', {
     method: 'POST',
@@ -58,7 +65,11 @@ const req = (
         task: o.t ?? task,
         text: o.text ?? TEXT,
       }),
-    headers: { origin: o.origin ?? ORIGIN, 'content-type': 'application/json' },
+    headers: {
+      origin: o.origin ?? ORIGIN,
+      'content-type': 'application/json',
+      ...(o.ip ? { 'cf-connecting-ip': o.ip } : {}),
+    },
   });
 
 describe('SCH-04 /check', () => {
@@ -95,6 +106,28 @@ describe('SCH-04 /check', () => {
     const r = await worker.fetch(req({ device: 'c' }), env);
     expect(((await r.json()) as { error: string }).error).toBe('limit-total');
     expect(run).toHaveBeenCalledTimes(2);
+  });
+
+  it('SEC-09.9: a fresh device ID does not give a fresh quota to the same network', async () => {
+    const { env, store, run } = makeEnv({ CHECK_PER_IP: '3' });
+    for (let i = 0; i < 3; i++)
+      expect((await worker.fetch(req({ device: `d-${i}`, ip: '203.0.113.7' }), env)).status).toBe(
+        200,
+      );
+    run.mockClear();
+    const r = await worker.fetch(req({ device: 'd-new', ip: '203.0.113.7' }), env);
+    expect(r.status).toBe(429);
+    expect(((await r.json()) as { error: string }).error).toBe('limit-ip');
+    expect(run).not.toHaveBeenCalled();
+    // the IP itself is never stored, only a salted pseudonym
+    for (const [k, v] of store) {
+      expect(k).not.toContain('203.0.113');
+      expect(v).not.toContain('203.0.113');
+    }
+    // another network is not affected
+    expect((await worker.fetch(req({ device: 'd-new', ip: '198.51.100.9' }), env)).status).toBe(
+      200,
+    );
   });
 
   it('shared neuron cap with /speak: refused when the budget cannot cover a worst case', async () => {

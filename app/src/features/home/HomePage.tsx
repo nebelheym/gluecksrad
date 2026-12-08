@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Icon, type IconName } from '../../components/icons';
 import { Flinki } from '../../components/mascot/Flinki';
+import { useUseMode } from '../../lib/useUseMode';
 import { Mascot as Buffel } from '../../styles/buffel/Mascot';
 import { ProfileChip } from '../progress/ProfilePage';
 import { StatPills } from '../progress/StatPills';
@@ -19,6 +20,7 @@ interface Tile {
 
 export function HomePage() {
   const { t } = useTranslation();
+  const use = useUseMode();
   const tiles: Tile[] = [
     {
       to: '/uben',
@@ -33,6 +35,14 @@ export function HomePage() {
       icon: 'mic',
       title: t('home.training'),
       desc: t('home.trainingDesc'),
+      color: 'bg-(--color-tile-blue)',
+      wide: true,
+    },
+    {
+      to: '/sprechen-ai',
+      icon: 'mic',
+      title: t('spa.title'),
+      desc: t('spa.card'),
       color: 'bg-(--color-tile-blue)',
     },
     {
@@ -64,6 +74,10 @@ export function HomePage() {
       color: 'bg-(--color-tile-amber)',
     },
   ];
+  // solo: what one student practises alone; group: what the teacher runs for the whole class
+  const solo = ['/uben', '/sprechen-ai', '/lesen', '/hoeren'];
+  const group = ['/sprechen', '/wheel'];
+  const shown = tiles.filter((x) => (use === 'solo' ? solo : group).includes(x.to));
   return (
     <main className="mx-auto max-w-3xl p-4 sm:p-6">
       <div className="mb-5 flex items-end gap-3">
@@ -79,7 +93,7 @@ export function HomePage() {
         <StatPills />
       </div>
       <div className="grid grid-cols-2 gap-3 sm:gap-4">
-        {tiles.map((x) => (
+        {shown.map((x) => (
           <Link
             key={x.to}
             to={x.to}

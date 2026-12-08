@@ -77,6 +77,7 @@ export type ApiErrorCode =
   | 'too-short'
   | 'limit-device'
   | 'limit-total'
+  | 'limit-ip'
   | 'limit-budget'
   | 'no-speech'
   | 'ai-failed'
@@ -98,6 +99,7 @@ const KNOWN: ApiErrorCode[] = [
   'too-short',
   'limit-device',
   'limit-total',
+  'limit-ip',
   'limit-budget',
   'no-speech',
   'ai-failed',

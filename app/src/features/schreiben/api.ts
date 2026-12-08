@@ -78,6 +78,7 @@ export type ApiErrorCode =
   | 'limit-device'
   | 'limit-total'
   | 'limit-budget'
+  | 'limit-ip'
   | 'ai-failed'
   | 'rate';
 const KNOWN: ApiErrorCode[] = [
@@ -87,6 +88,7 @@ const KNOWN: ApiErrorCode[] = [
   'limit-device',
   'limit-total',
   'limit-budget',
+  'limit-ip',
   'ai-failed',
   'rate',
 ];

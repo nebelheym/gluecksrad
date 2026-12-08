@@ -2,6 +2,7 @@ import type { Env } from './env';
 import {
   charge,
   gate,
+  markIp,
   NEURONS_TEXT_RESERVE,
   spend,
   sttNeurons,
@@ -28,6 +29,7 @@ export type SpeakError =
   | 'too-short'
   | 'limit-device'
   | 'limit-total'
+  | 'limit-ip'
   | 'limit-budget'
   | 'no-speech'
   | 'ai-failed';
@@ -57,6 +59,8 @@ export interface SpeakResult {
   analysis: SpeakAnalysis;
   remaining: number;
   caveats: string[];
+  /** whether the text model reported token usage; a flag only, never content */
+  usageReported: boolean;
 }
 
 export const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -216,7 +220,7 @@ async function analyse(
   for (const format of FORMATS) {
     await budget.reserve();
     try {
-      const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', {
+      const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/mistralai/mistral-small-3.1-24b-instruct', {
         messages: [
           { role: 'system', content: systemPrompt(lang) },
           { role: 'user', content: userPrompt(task, transcript) },
@@ -251,7 +255,12 @@ export function validTask(t: unknown): t is SpeakTask {
 }
 
 /** The whole /speak flow. Audio lives only in this function's memory (SEC-09.1). */
-export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Promise<SpeakResult> {
+export async function speak(
+  env: Env,
+  audio: ArrayBuffer,
+  meta: SpeakMeta,
+  ip: string | null = null,
+): Promise<SpeakResult> {
   if (!meta || !shortStr(meta.deviceId, 64) || !validTask(meta.task))
     throw new SpeakFail('bad-request');
   if (audio.byteLength > MAX_AUDIO_BYTES) throw new SpeakFail('too-large');
@@ -259,17 +268,20 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
   if (!(meta.durationSec >= MIN_SECONDS)) throw new SpeakFail('too-short');
   const duration = Math.min(meta.durationSec, MAX_SECONDS);
 
-  const g = await gate(env, meta.deviceId);
+  const g = await gate(env, meta.deviceId, ip);
   if (!g.ok)
     throw new SpeakFail(
       g.reason === 'device'
         ? 'limit-device'
         : g.reason === 'total'
           ? 'limit-total'
-          : 'limit-budget',
+          : g.reason === 'ip'
+            ? 'limit-ip'
+            : 'limit-budget',
     );
 
   let transcript = '';
+  await markIp(env, g);
   await spend(env, g, sttNeurons(duration));
   try {
     const stt = (await env.AI.run(env.SPEECH_MODEL ?? '@cf/openai/whisper-large-v3-turbo', {
@@ -282,11 +294,13 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
   }
   if (wordCount(transcript) < MIN_WORDS) throw new SpeakFail('no-speech');
 
+  let usageReported = false;
   const analysis = await analyse(env, meta.lang, meta.task, transcript, {
     reserve: () => spend(env, g, NEURONS_TEXT_RESERVE),
     settle: async (usage) => {
       const u = usage as { prompt_tokens?: number; completion_tokens?: number } | undefined;
       if (typeof u?.prompt_tokens !== 'number' || typeof u?.completion_tokens !== 'number') return;
+      usageReported = true;
       const real = textNeurons(u.prompt_tokens, u.completion_tokens);
       if (real < NEURONS_TEXT_RESERVE) await spend(env, g, real - NEURONS_TEXT_RESERVE);
     },
@@ -298,5 +312,6 @@ export async function speak(env: Env, audio: ArrayBuffer, meta: SpeakMeta): Prom
     analysis,
     remaining: g.remaining,
     caveats: ['no-pronunciation', 'transcript-cleaned'],
+    usageReported,
   };
 }

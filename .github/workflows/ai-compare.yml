@@ -1,12 +1,10 @@
 # SCH-03: compare Workers AI models on own sample letters (worker/compare/).
-# Runs on push to claude/** only when the samples or the runner change (each run spends ~600-2000 of the 10 000 free daily neurons shared with /speak and /check), or manually.
+# Manual start only (workflow_dispatch): each run spends ~600-2000 of the 10 000 free daily neurons shared
+# with /speak and /check of the whole group. Never run it on a school day; weekends or holidays only.
 # Result is pushed to the orphan branch `ai-compare-output` (report.md + results.json); letters are own samples, no student data.
 name: ai-compare
 on:
   workflow_dispatch:
-  push:
-    branches: ['claude/**']
-    paths: ['worker/compare/samples.json', 'worker/compare/run.mjs']
 permissions:
   contents: write
 concurrency:

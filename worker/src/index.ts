@@ -10,6 +10,7 @@ const STATUS: Record<string, number> = {
   'no-speech': 422,
   'limit-device': 429,
   'limit-total': 429,
+  'limit-ip': 429,
   'limit-budget': 429,
   'ai-failed': 502,
 };
@@ -53,7 +54,7 @@ export default {
         const body = (await req.json().catch(() => {
           throw new CheckFail('bad-request');
         })) as CheckBody;
-        return json(await check(env, body), 200, h);
+        return json(await check(env, body, req.headers.get('cf-connecting-ip')), 200, h);
       } catch (e) {
         const code = e instanceof CheckFail ? e.code : 'ai-failed';
         const detail = e instanceof CheckFail ? e.detail : undefined;
@@ -78,7 +79,11 @@ export default {
       } catch {
         throw new SpeakFail('bad-request');
       }
-      return json(await speak(env, await file.arrayBuffer(), meta), 200, h);
+      return json(
+        await speak(env, await file.arrayBuffer(), meta, req.headers.get('cf-connecting-ip')),
+        200,
+        h,
+      );
     } catch (e) {
       const code = e instanceof SpeakFail ? e.code : 'ai-failed';
       const detail = e instanceof SpeakFail ? e.detail : undefined;

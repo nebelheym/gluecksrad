@@ -1,5 +1,5 @@
 import type { Env } from './env';
-import { add, berlinDay, count, sha256Hex } from './limits';
+import { add, berlinDay, count, IP_TTL, ipPseudonym, sha256Hex } from './limits';
 import {
   CHECK_KEYS,
   CHECK_SCHEMA,
@@ -50,6 +50,7 @@ export type CheckError =
   | 'limit-device'
   | 'limit-total'
   | 'limit-budget'
+  | 'limit-ip'
   | 'ai-failed';
 
 export class CheckFail extends Error {
@@ -144,7 +145,11 @@ const num = (v: string | undefined, d: number) => {
 };
 
 /** The whole /check flow. The letter lives only in this function's memory (SCH-04.7). */
-export async function check(env: Env, body: CheckBody): Promise<CheckResult> {
+export async function check(
+  env: Env,
+  body: CheckBody,
+  ip: string | null = null,
+): Promise<CheckResult> {
   if (
     !body ||
     !shortStr(body.deviceId, 64) ||
@@ -168,6 +173,13 @@ export async function check(env: Env, body: CheckBody): Promise<CheckResult> {
   if ((await count(env, totalKey)) >= num(env.CHECK_TOTAL, 200)) throw new CheckFail('limit-total');
   const used = await count(env, deviceKey);
   if (used >= perDevice) throw new CheckFail('limit-device');
+  // second barrier: a new device ID is free, a new network is not (SEC-09.9, same as /speak)
+  if (ip) {
+    const ipKey = `day:${day}:ipchk:${await ipPseudonym(env, ip, day)}`;
+    if ((await count(env, ipKey)) >= num(env.CHECK_PER_IP, 200)) throw new CheckFail('limit-ip');
+    // counted before the AI call: failed calls burn neurons too
+    await add(env, ipKey, 1, IP_TTL);
+  }
 
   const notes: string[] = [];
   for (const format of FORMATS) {

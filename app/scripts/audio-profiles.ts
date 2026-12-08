@@ -92,17 +92,16 @@ export const GENRES: Record<Genre, GenreSpec> = {
     lead: 1.5,
     tail: 1.5,
     ambience: 'station',
-    ambienceDb: 18,
-    // PA hall: narrow band + short echoes
-    filter:
-      'highpass=f=250,lowpass=f=5500,aecho=0.8:0.7:70|140:0.35|0.2,acompressor=threshold=-16dB:ratio=4',
+    ambienceDb: 14,
+    // PA loudspeaker: band-limited and compressed, no echo (a 70 ms echo made the voice sound doubled)
+    filter: 'highpass=f=250,lowpass=f=5500,acompressor=threshold=-16dB:ratio=4',
   },
   'shop-announcement': {
     gap: [0.8, 1.2],
     lead: 1.2,
     tail: 1.2,
     ambience: 'shop',
-    ambienceDb: 20,
+    ambienceDb: 12,
     filter:
       'highpass=f=250,lowpass=f=6000,aecho=0.8:0.6:50:0.25,acompressor=threshold=-16dB:ratio=3',
   },
