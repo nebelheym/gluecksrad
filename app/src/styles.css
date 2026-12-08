@@ -277,10 +277,10 @@ html {
 .fx-svg[data-pose="correct"] {
   animation: fx-hop 0.6s ease-out 1;
 }
-.fx-svg[data-pose="error"] {
-  animation: fx-shake 0.5s ease-in-out 1;
+.fx-svg[data-pose="cheer"] {
+  animation: fx-hop 0.9s ease-out 2;
 }
-.fx-svg[data-pose="waiting"],
+.fx-svg[data-pose="teacher"],
 .fx-svg[data-pose="greeting"] {
   animation: fx-bob 3.6s ease-in-out infinite;
 }
@@ -320,17 +320,21 @@ html {
 .fx-svg [data-fx="twinkle"]:nth-child(2) {
   animation-delay: 0.45s;
 }
-.fx-svg [data-fx="dots"] > circle {
+.fx-svg [data-fx="point"] {
+  transform-origin: 85% 70%;
+  animation: fx-point 1s ease-in-out 0.3s 3;
+}
+@keyframes fx-point {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(-9deg);
+  }
+}
+.fx-svg [data-fx="heart"] {
   animation: fx-twinkle 1.4s ease-in-out infinite;
-}
-.fx-svg [data-fx="dots"] > circle:nth-child(2) {
-  animation-delay: 0.25s;
-}
-.fx-svg [data-fx="dots"] > circle:nth-child(3) {
-  animation-delay: 0.5s;
-}
-.fx-svg [data-fx="tear"] {
-  animation: fx-drop 1.6s ease-in 0.4s 2;
 }
 
 /* Reduced motion: the only things that stay are state changes without movement */
@@ -360,8 +364,9 @@ html[data-timer="on"] :is(.shine::after, .fx-svg, .fx-svg *),
 html[data-scale="projector"]
   :is(
     .shine::after,
-    .fx-svg[data-pose="waiting"],
+    .fx-svg[data-pose="teacher"],
     .fx-svg[data-pose="greeting"],
+    .fx-svg[data-pose="cheer"],
     .fx-svg [data-fx="eyes"],
     .fx-svg [data-fx="twinkle"]
   ) {
