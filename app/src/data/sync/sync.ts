@@ -18,6 +18,8 @@ export interface SyncMemo {
   /** own attempts in the last uploaded file */
   ownCount: number;
   lastSync?: string;
+  /** devices with answers on the Drive after the last round, this one included (SYNC-04.3) */
+  devices?: number;
 }
 
 export const emptyMemo = (): SyncMemo => ({ seen: {}, ownCount: -1 });
@@ -111,7 +113,13 @@ export async function syncOnce(
     await remote.write(mine, body, ownFile?.id);
     uploaded = true;
   }
-  return { added, uploaded, memo: { seen, ownCount: rows.length, lastSync: nowIso() } };
+  const others = files.filter((f) => f.name !== mine && f.name.startsWith(PREFIX)).length;
+  const devices = others + (ownFile || uploaded ? 1 : 0);
+  return {
+    added,
+    uploaded,
+    memo: { seen, ownCount: rows.length, lastSync: nowIso(), devices },
+  };
 }
 
 /** SYNC-05: deletes every file of Flinki from the person's Drive app folder. */

@@ -179,6 +179,7 @@ test('SYNC-01…05: answers from the phone appear on the laptop through Google D
   await expect(l.getByTestId('sync-status')).toContainText('Synchronisiert');
   await expect(l.getByTestId('attempt-count')).toHaveText('5 Antworten gespeichert');
   await expect(l.getByTestId('sync-added')).toContainText('3');
+  await expect(l.getByTestId('sync-devices')).toContainText('2');
 
   // one sign-in: Google gave a code, the Worker keeps nothing, the device keeps the sealed grant
   expect(worker.count('/exchange')).toBe(2);

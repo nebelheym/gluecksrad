@@ -87,6 +87,9 @@ export function SyncPanel() {
               {t('sync.popupHint')}
             </p>
           )}
+          {s.status === 'idle' && s.devices !== undefined && (
+            <p data-testid="sync-devices">{t('sync.devices', { n: s.devices })}</p>
+          )}
           {s.status === 'idle' && s.added > 0 && (
             <p data-testid="sync-added">{t('sync.added', { n: s.added })}</p>
           )}

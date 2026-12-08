@@ -300,6 +300,7 @@
   "sync.deleteOk": "Aus Drive löschen",
   "sync.what": "Synchronisiert werden nur die Antworten in Üben, Lesen und Hören.",
   "sync.added": "Antworten von anderen Geräten: {n}",
+  "sync.devices": "Geräte mit Antworten auf Google Drive: {n}",
   "sync.status.syncing": "Wird synchronisiert …",
   "sync.status.done": "Synchronisiert: {time}",
   "sync.status.waiting": "Verbunden, wartet auf Synchronisierung",
