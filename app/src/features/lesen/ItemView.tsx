@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { Gloss } from '../../components/Gloss';
 import type { LesenItem } from '../../content/lesen';
 
 /** What a task needs to be shown: Lesen and Hören items both fit. */
@@ -68,7 +69,7 @@ export function ItemView({
           <span>{t('lesen.gap', { n: number })}</span>
         ) : (
           <span lang="de" dir="ltr" className="text-start">
-            {item.text}
+            <Gloss text={item.text} />
           </span>
         )}
       </p>

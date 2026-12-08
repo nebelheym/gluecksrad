@@ -1,6 +1,8 @@
 /** LSN-02: one view per exercise type. Each reports its result once; the runner shows feedback. */
+
 import { Fragment, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Gloss } from '../../components/Gloss';
 import { GAP } from '../../content/lessons/types';
 import { cryptoInt } from '../../lib/random';
 import { checkGaps, checkText, isCorrect, joinAnswer, loose, overall, type Verdict } from './check';
@@ -92,7 +94,7 @@ export function ChoiceStep({ step, result, onResult }: Props<Extract<Step, { kin
         className="mb-4 text-start text-2xl font-extrabold"
         data-testid="qtext"
       >
-        {item.text}
+        <Gloss text={item.text} />
       </p>
       <div className="grid gap-2" lang="de" dir="ltr">
         {order.map((orig, pos) => {

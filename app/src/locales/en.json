@@ -627,5 +627,9 @@
   "tpr.t.back": "Back to profile",
   "tpr.newCode": "Enter new group code",
   "tpr.t.rotateGroup": "New group code",
-  "tpr.t.rotatedGroup": "New group code: {code}. The old one no longer works. Pass it on; everyone must enter it in their profile under “Enter new group code”."
+  "tpr.t.rotatedGroup": "New group code: {code}. The old one no longer works. Pass it on; everyone must enter it in their profile under “Enter new group code”.",
+  "gloss.toggle": "Tap a word: translation",
+  "gloss.noTranslation": "No translation in your language yet",
+  "gloss.unknown": "Not in the glossary",
+  "gloss.close": "Close"
 }

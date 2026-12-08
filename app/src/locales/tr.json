@@ -627,5 +627,9 @@
   "tpr.t.back": "Profile dön",
   "tpr.newCode": "Yeni grup kodunu gir",
   "tpr.t.rotateGroup": "Yeni grup kodu",
-  "tpr.t.rotatedGroup": "Yeni grup kodu: {code}. Eskisi artık çalışmıyor. Gruba ilet; herkes profilinde “Yeni grup kodunu gir” ile girmeli."
+  "tpr.t.rotatedGroup": "Yeni grup kodu: {code}. Eskisi artık çalışmıyor. Gruba ilet; herkes profilinde “Yeni grup kodunu gir” ile girmeli.",
+  "gloss.toggle": "Kelimeye dokun: çeviri",
+  "gloss.noTranslation": "Dilinde henüz çeviri yok",
+  "gloss.unknown": "Sözlükte yok",
+  "gloss.close": "Kapat"
 }

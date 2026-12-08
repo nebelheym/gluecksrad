@@ -627,5 +627,9 @@
   "tpr.t.back": "Volver al perfil",
   "tpr.newCode": "Introducir nuevo código del grupo",
   "tpr.t.rotateGroup": "Nuevo código del grupo",
-  "tpr.t.rotatedGroup": "Nuevo código del grupo: {code}. El anterior ya no funciona. Pásalo al grupo; cada uno debe introducirlo en su perfil con «Introducir nuevo código del grupo»."
+  "tpr.t.rotatedGroup": "Nuevo código del grupo: {code}. El anterior ya no funciona. Pásalo al grupo; cada uno debe introducirlo en su perfil con «Introducir nuevo código del grupo».",
+  "gloss.toggle": "Toca una palabra: traducción",
+  "gloss.noTranslation": "Aún no hay traducción en tu idioma",
+  "gloss.unknown": "No está en el glosario",
+  "gloss.close": "Cerrar"
 }

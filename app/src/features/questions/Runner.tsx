@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { Gloss } from '../../components/Gloss';
 import { Flinki, poseForAnswer, poseForScore } from '../../components/mascot/Flinki';
 import { say, sayResult } from '../../components/mascot/say';
 import type { QuestionSet } from '../../content/questions';
@@ -148,7 +149,7 @@ export function Runner({ set, only, onRestart }: Props) {
         className="step-in mb-4 text-start text-2xl font-extrabold"
         data-testid="qtext"
       >
-        {q.text}
+        <Gloss text={q.text} />
       </h1>
       <div key={idx} className="stagger grid gap-2" lang="de" dir="ltr">
         {item.order.map((orig, pos) => {
