@@ -300,6 +300,7 @@
   "sync.deleteOk": "حذف من Drive",
   "sync.what": "تُزامَن إجاباتك في Üben وLesen وHören فقط.",
   "sync.added": "إجابات أُضيفت من أجهزة أخرى: {n}",
+  "sync.devices": "الأجهزة التي لها إجابات على Google Drive: {n}",
   "sync.status.syncing": "جارٍ المزامنة…",
   "sync.status.done": "تمت المزامنة: {time}",
   "sync.status.waiting": "تم الربط، بانتظار المزامنة",

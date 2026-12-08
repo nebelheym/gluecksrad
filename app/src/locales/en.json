@@ -300,6 +300,7 @@
   "sync.deleteOk": "Delete from Drive",
   "sync.what": "Only your answers in Üben, Lesen and Hören are synced.",
   "sync.added": "Answers added from other devices: {n}",
+  "sync.devices": "Devices with answers on Google Drive: {n}",
   "sync.status.syncing": "Syncing…",
   "sync.status.done": "Synced: {time}",
   "sync.status.waiting": "Connected, waiting to sync",

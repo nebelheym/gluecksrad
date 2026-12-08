@@ -300,6 +300,7 @@
   "sync.deleteOk": "Drive'dan sil",
   "sync.what": "Yalnızca Üben, Lesen ve Hören'deki cevapların eşitlenir.",
   "sync.added": "Diğer cihazlardan eklenen cevap: {n}",
+  "sync.devices": "Google Drive'da cevabı olan cihaz sayısı: {n}",
   "sync.status.syncing": "Eşitleniyor…",
   "sync.status.done": "Eşitlendi: {time}",
   "sync.status.waiting": "Bağlandı, eşitleme bekleniyor",

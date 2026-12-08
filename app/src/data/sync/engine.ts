@@ -6,6 +6,7 @@ import {
   CLIENT_ID,
   currentToken,
   dropToken,
+  hasGrant,
   hasToken,
   preloadGis,
   requestToken,
@@ -30,6 +31,8 @@ interface SyncState {
   lastSync?: string;
   /** answers that came from other devices in the last round */
   added: number;
+  /** devices with answers on the Drive (SYNC-04.3) */
+  devices?: number;
   error?: 'offline' | 'denied' | 'other';
 }
 
@@ -91,7 +94,13 @@ export function syncNow(interactive = false): Promise<void> {
         r = await syncOnce(remote, useStore.getState().deviceId, saved, undefined, profileIO);
       }
       save({ ...r.memo, on: load().on });
-      useSync.setState({ status: 'idle', lastSync: r.memo.lastSync, added: r.added });
+      dirty = false;
+      useSync.setState({
+        status: 'idle',
+        lastSync: r.memo.lastSync,
+        added: r.added,
+        devices: r.memo.devices,
+      });
       if (r.added) window.dispatchEvent(new Event('startklar-sync'));
     } catch (e) {
       if (e instanceof TokenError && e.kind === 'blocked') useSync.setState({ status: 'needsTap' });
@@ -128,7 +137,13 @@ export async function connect(): Promise<void> {
 export async function disconnect(): Promise<void> {
   save({ ...emptyMemo(), on: false });
   await revoke();
-  useSync.setState({ status: 'off', lastSync: undefined, added: 0, error: undefined });
+  useSync.setState({
+    status: 'off',
+    lastSync: undefined,
+    added: 0,
+    devices: undefined,
+    error: undefined,
+  });
 }
 
 /** SYNC-05: delete Flinki's files from the Drive, then disconnect. Returns false when it failed. */
@@ -144,11 +159,19 @@ export async function deleteRemote(): Promise<boolean> {
   return true;
 }
 
+/** A new answer is not on the Drive yet. */
+let dirty = false;
+/** Without a Google window: a valid token, or the Worker grant renews it silently (SYNC-06). */
+const canSyncQuietly = () => hasToken() || hasGrant();
+
+/** SYNC-04.1: a few seconds after a new answer, so a burst of answers goes up in one round. */
+const AFTER_ANSWER = 5_000;
 function schedule() {
+  dirty = true;
   clearTimeout(timer);
   timer = setTimeout(() => {
-    if (hasToken()) void syncNow();
-  }, 30_000);
+    if (canSyncQuietly()) void syncNow();
+  }, AFTER_ANSWER);
 }
 
 let started = false;
@@ -158,10 +181,18 @@ export function startSync() {
   started = true;
   const saved = load();
   if (!saved.on) return;
-  useSync.setState({ status: 'idle', lastSync: saved.lastSync });
+  useSync.setState({ status: 'idle', lastSync: saved.lastSync, devices: saved.devices });
   void syncNow();
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState !== 'visible' || !load().on) return;
+    if (!load().on) return;
+    if (document.visibilityState === 'hidden') {
+      // leaving the app: send the last answers now, not on the next visit
+      if (dirty && canSyncQuietly()) {
+        clearTimeout(timer);
+        void syncNow();
+      }
+      return;
+    }
     const last = useSync.getState().lastSync;
     if (!last || Date.now() - Date.parse(last) > 60_000) void syncNow();
   });

@@ -300,6 +300,7 @@
   "sync.deleteOk": "Удалить с Диска",
   "sync.what": "Синхронизируются только ответы в Üben, Lesen и Hören.",
   "sync.added": "С других устройств добавлено ответов: {n}",
+  "sync.devices": "Устройств с ответами на Google Диске: {n}",
   "sync.status.syncing": "Синхронизация…",
   "sync.status.done": "Синхронизировано: {time}",
   "sync.status.waiting": "Подключено, ждёт синхронизации",
