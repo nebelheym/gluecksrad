@@ -219,7 +219,7 @@ test('Sprechen in projector mode: nothing overflows, points and timer are big', 
   page,
 }, testInfo) => {
   await page.goto('./#/sprechen/1');
-  await page.locator('button[aria-pressed]').first().click();
+  await page.getByRole('button', { name: /Beamer-Modus|Режим проектора/ }).click();
   await expect(page.locator('html')).toHaveAttribute('data-scale', 'projector');
   await page
     .getByRole('button', { name: /RAD DREHEN/ })
