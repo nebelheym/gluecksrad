@@ -1,0 +1,32 @@
+{
+  "reviewed": false,
+  "halbformell": {
+    "anrede": [
+      "Sehr geehrte Frau …,",
+      "Sehr geehrter Herr …,",
+      "Liebe Frau …, (wenn Sie die Person gut kennen)"
+    ],
+    "einleitung": ["ich schreibe Ihnen, weil …", "leider muss ich Ihnen mitteilen, dass …"],
+    "bitte": ["Könnten Sie mir bitte … ?", "Ich möchte Sie bitten, …", "Wäre es möglich, dass … ?"],
+    "entschuldigung": ["Es tut mir leid, dass …", "Entschuldigen Sie bitte, dass …"],
+    "schluss": [
+      "Vielen Dank für Ihr Verständnis.",
+      "Ich freue mich auf Ihre Antwort.",
+      "Mit freundlichen Grüßen"
+    ]
+  },
+  "formell": {
+    "anrede": ["Sehr geehrte Damen und Herren,"],
+    "einleitung": ["ich schreibe Ihnen wegen …", "am … habe ich bei Ihnen … bestellt."],
+    "bitte": ["Bitte schicken Sie mir …", "Ich bitte Sie, … zu …", "Bitte teilen Sie mir mit, …"],
+    "entschuldigung": ["Leider …"],
+    "schluss": ["Vielen Dank im Voraus.", "Mit freundlichen Grüßen"]
+  },
+  "informell": {
+    "anrede": ["Liebe …,", "Lieber …,", "Hallo …,"],
+    "einleitung": ["vielen Dank für deine Nachricht!", "wie geht es dir?"],
+    "bitte": ["Kannst du bitte … ?", "Hast du Zeit, … ?"],
+    "entschuldigung": ["Es tut mir echt leid, aber …", "Leider kann ich nicht …, weil …"],
+    "schluss": ["Bis bald!", "Viele Grüße", "Liebe Grüße", "Dein … / Deine …"]
+  }
+}

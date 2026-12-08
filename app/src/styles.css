@@ -277,10 +277,11 @@ html {
 .fx-svg[data-pose="correct"] {
   animation: fx-hop 0.6s ease-out 1;
 }
-.fx-svg[data-pose="error"] {
-  animation: fx-shake 0.5s ease-in-out 1;
+.fx-svg[data-pose="cheer"] {
+  animation: fx-hop 0.9s ease-out 1;
 }
-.fx-svg[data-pose="waiting"],
+.fx-svg[data-pose="teacher"],
+.fx-svg[data-pose="calm"],
 .fx-svg[data-pose="greeting"] {
   animation: fx-bob 3.6s ease-in-out infinite;
 }
@@ -295,23 +296,46 @@ html {
   transform-origin: 50% 85%;
   animation: fx-wave 0.9s ease-in-out 3;
 }
+/* home screen: a wave every ~8 s, not a constant one */
+@keyframes fx-wave-often {
+  0%,
+  14%,
+  100% {
+    transform: rotate(0);
+  }
+  3.5%,
+  10.5% {
+    transform: rotate(-24deg);
+  }
+  7%,
+  14% {
+    transform: rotate(4deg);
+  }
+}
+.fx-svg[data-wave] [data-fx="wave"] {
+  animation: fx-wave-often 8s ease-in-out 1.5s infinite;
+}
 .fx-svg [data-fx="twinkle"] {
   animation: fx-twinkle 1.1s ease-in-out infinite;
 }
 .fx-svg [data-fx="twinkle"]:nth-child(2) {
   animation-delay: 0.45s;
 }
-.fx-svg [data-fx="dots"] > circle {
+.fx-svg [data-fx="point"] {
+  transform-origin: 85% 70%;
+  animation: fx-point 1s ease-in-out 0.3s 3;
+}
+@keyframes fx-point {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(-9deg);
+  }
+}
+.fx-svg [data-fx="heart"] {
   animation: fx-twinkle 1.4s ease-in-out infinite;
-}
-.fx-svg [data-fx="dots"] > circle:nth-child(2) {
-  animation-delay: 0.25s;
-}
-.fx-svg [data-fx="dots"] > circle:nth-child(3) {
-  animation-delay: 0.5s;
-}
-.fx-svg [data-fx="tear"] {
-  animation: fx-drop 1.6s ease-in 0.4s 2;
 }
 
 /* Reduced motion: the only things that stay are state changes without movement */
@@ -341,8 +365,9 @@ html[data-timer="on"] :is(.shine::after, .fx-svg, .fx-svg *),
 html[data-scale="projector"]
   :is(
     .shine::after,
-    .fx-svg[data-pose="waiting"],
+    .fx-svg[data-pose="teacher"],
     .fx-svg[data-pose="greeting"],
+    .fx-svg[data-pose="cheer"],
     .fx-svg [data-fx="eyes"],
     .fx-svg [data-fx="twinkle"]
   ) {

@@ -27,6 +27,9 @@ describe('SYNC-03 merging through the Drive app folder', () => {
     let mp = (await syncOnce(drive, 'phone', emptyMemo(), phone)).memo;
     const rl = await syncOnce(drive, 'laptop', emptyMemo(), laptop);
     expect(rl.added).toBe(20);
+    // SYNC-04.3: the laptop sees both devices on the Drive
+    expect(rl.memo.devices).toBe(2);
+    expect(mp.devices).toBe(1);
     const rp = await syncOnce(drive, 'phone', mp, phone);
     expect(rp.added).toBe(10);
     mp = rp.memo;

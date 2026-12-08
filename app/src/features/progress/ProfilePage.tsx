@@ -20,7 +20,7 @@ export function ProfilePage() {
   return (
     <main className="mx-auto max-w-2xl p-6">
       <div className="mb-4 flex items-center gap-4">
-        <Flinki pose="greeting" size={96} fur={profile.avatar} />
+        <Flinki pose="greeting" size={96} fur={profile.avatar} rank={stats?.rank ?? 0} />
         <div className="min-w-0">
           <h1 className="text-3xl font-extrabold" data-testid="profile-nick">
             {profile.nick.trim() || t('profile.defaultNick')}

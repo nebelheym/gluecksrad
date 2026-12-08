@@ -35,6 +35,12 @@ test('language switch changes the UI and is remembered; projector mode scales', 
     () => localStorage.getItem('startklar_lang') ?? localStorage.setItem('startklar_lang', 'de'),
   );
   await page.goto('./');
+  // students see neither group mode nor projector mode; they appear after the teacher code was entered
+  await expect(page.getByTestId('use-group')).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /Beamer-Modus|Режим проектора/ })).toHaveCount(0);
+  await page.evaluate(() => localStorage.setItem('startklar_teacher_mode', '1'));
+  await page.reload();
+  await page.getByTestId('use-group').click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Was möchtest du tun?');
   await page.getByRole('combobox').selectOption('ru');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Что будем делать?');
@@ -44,7 +50,7 @@ test('language switch changes the UI and is remembered; projector mode scales', 
 
   const before = await page.evaluate(() => getComputedStyle(document.documentElement).fontSize);
   expect(before).toBe('14px');
-  await page.locator('button[aria-pressed]').click();
+  await page.getByRole('button', { name: /Beamer-Modus|Режим проектора/ }).click();
   await expect(page.locator('html')).toHaveAttribute('data-scale', 'projector');
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize)).toBe(
     '21px',

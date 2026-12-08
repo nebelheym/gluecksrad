@@ -55,7 +55,7 @@ export function TrackPlayer({ trackId, mode, used = false, onStart, onEnd }: Pro
   if (src === 'loading')
     return (
       <p className="flex items-center gap-2 text-sm text-muted">
-        <Flinki pose="waiting" size={28} />
+        <Flinki pose="wink" size={28} />
         {t('hoeren.loading')}
       </p>
     );

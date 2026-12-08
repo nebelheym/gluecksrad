@@ -13,6 +13,7 @@ import { ProfilePage } from '../features/progress/ProfilePage';
 import { TeacherPage } from '../features/progress/TeacherPage';
 import { useAutoPush } from '../features/progress/useAutoPush';
 import { UbenHub, UbenSet } from '../features/questions/UbenPage';
+import { SchreibenHub } from '../features/schreiben/SchreibenPage';
 import { SprechenHub, SprechenPage } from '../features/sprechen/SprechenPage';
 import { SpeakAiHub } from '../features/sprechen-ai/SpeakAiPage';
 import { WheelPage } from '../features/wheel/WheelPage';
@@ -55,6 +56,7 @@ export function App() {
           <Route path="/wheel" element={<WheelPage />} />
           <Route path="/sprechen" element={<SprechenHub />} />
           <Route path="/sprechen-ai" element={<SpeakAiHub />} />
+          <Route path="/schreiben" element={<SchreibenHub />} />
           <Route path="/sprechen/:part" element={<SprechenPage />} />
           <Route path="/flinki" element={<FlinkiPage />} />
           <Route path="/hoeren" element={<HoerenHub />} />

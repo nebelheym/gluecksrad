@@ -1,0 +1,35 @@
+{
+  "note": "Own sample tasks and letters for SCH-03 model comparison (not from Modelltests). expected = Claude's estimate, to be confirmed by Сергей. reviewed: false",
+  "tasks": {
+    "kurs": {
+      "register": "halbformell",
+      "recipient": "Ihre Kursleiterin, Frau Berger",
+      "situation": "Sie besuchen einen Deutschkurs. Nächste Woche können Sie nicht zum Kurs kommen. Schreiben Sie Ihrer Kursleiterin eine E-Mail.",
+      "leitpunkte": ["Grund für Ihr Schreiben", "Wie lange Sie fehlen", "Bitte um Unterlagen", "Wann Sie wieder kommen"]
+    },
+    "wohnung": {
+      "register": "halbformell",
+      "recipient": "Ihr Vermieter, Herr Klein",
+      "situation": "In Ihrer Wohnung ist seit drei Tagen die Heizung kaputt. Schreiben Sie Ihrem Vermieter eine E-Mail.",
+      "leitpunkte": ["Was ist kaputt", "Seit wann", "Welche Probleme Sie deshalb haben", "Bitte um einen Termin für die Reparatur"]
+    },
+    "freund": {
+      "register": "informell",
+      "recipient": "Ihr Freund Paul",
+      "situation": "Ihr Freund Paul hat Sie zu seinem Geburtstag am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Paul eine Nachricht.",
+      "leitpunkte": ["Dank für die Einladung", "Warum Sie nicht kommen können", "Geschenk", "Vorschlag für ein Treffen"]
+    }
+  },
+  "letters": [
+    {"id": "L01", "task": "kurs", "expected": "B1", "text": "Sehr geehrte Frau Berger,\n\nich schreibe Ihnen, weil ich nächste Woche leider nicht am Kurs teilnehmen kann. Meine Tochter muss operiert werden und ich möchte bei ihr im Krankenhaus bleiben. Ich werde von Montag bis Freitag fehlen.\n\nKönnten Sie mir bitte die Arbeitsblätter und die Hausaufgaben per E-Mail schicken? Dann kann ich zu Hause weiterlernen und verpasse nicht so viel.\n\nAm Montag in zwei Wochen komme ich wieder in den Kurs. Vielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nAmina Haddad"},
+    {"id": "L02", "task": "kurs", "expected": "A2", "text": "Liebe Frau Berger,\n\nich kann nächste Woche nicht kommen. Ich bin krank, ich habe Fieber. Ich komme eine Woche nicht.\n\nBitte schicken sie mir die Hausaufgabe. Ich komme am nächste Montag wieder.\n\nViele Grüße\nOmar"},
+    {"id": "L03", "task": "kurs", "expected": "A2", "text": "Sehr geehrte Frau Berger,\n\nich schreibe Ihnen weil ich nächste Woche nicht kommen kann. Mein Mutter ist krank in Syrien und ich muss fliegen. Ich bin zwei Wochen weg.\n\nIch komme wieder am 15. Januar. Ich freue mich auf den Kurs.\n\nMit freundlichen Grüßen\nKhaled"},
+    {"id": "L04", "task": "kurs", "expected": "unter A2", "text": "hallo frau berger ich nicht kommen nachste woche. krank. danke\nali"},
+    {"id": "L05", "task": "wohnung", "expected": "B1", "text": "Sehr geehrter Herr Klein,\n\nleider muss ich Ihnen mitteilen, dass in meiner Wohnung die Heizung nicht mehr funktioniert. Seit Montag, also seit drei Tagen, bleiben alle Heizkörper kalt.\n\nDas ist ein großes Problem, weil es draußen sehr kalt ist. In der Wohnung sind nur 15 Grad und meine kleinen Kinder sind schon erkältet. Wir können auch nicht richtig duschen, weil das Wasser nicht warm wird.\n\nKönnten Sie bitte so schnell wie möglich einen Handwerker schicken? Ich bin jeden Tag ab 14 Uhr zu Hause. Bitte rufen Sie mich an, damit wir einen Termin vereinbaren können.\n\nMit freundlichen Grüßen\nOlena Kovalenko"},
+    {"id": "L06", "task": "wohnung", "expected": "A2", "text": "Sehr geehrter Herr Klein,\n\ndie Heizung in meine Wohnung ist kaputt. Seit drei Tage ist es kalt. Meine Kinder sind krank, wir haben kein warmes Wasser.\n\nWann können Sie kommen? Ich bin am Nachmittag zu Hause.\n\nMit freundliche Grüße\nMehmet Yilmaz"},
+    {"id": "L07", "task": "wohnung", "expected": "A2", "text": "Hallo Herr Klein,\n\nich möchte Ihnen sagen, dass ich eine neue Arbeit gefunden habe. Ich arbeite jetzt in einem Restaurant in der Stadt und ich bin sehr zufrieden. Die Kollegen sind nett und der Chef ist auch freundlich.\n\nDie Heizung ist auch kaputt.\n\nViele Grüße\nSamir"},
+    {"id": "L08", "task": "freund", "expected": "B1", "text": "Lieber Paul,\n\nvielen Dank für deine Einladung zu deinem Geburtstag! Ich habe mich sehr gefreut. Leider kann ich am Samstag nicht kommen, weil meine Schwester an diesem Tag heiratet und ich natürlich auf der Hochzeit sein muss.\n\nIch habe aber schon ein kleines Geschenk für dich gekauft: ein Buch über Fußball, weil du dich so sehr dafür interessierst. Ich hoffe, es gefällt dir.\n\nWollen wir uns nächste Woche treffen? Wir könnten am Mittwochabend zusammen essen gehen, ich lade dich ein.\n\nViele Grüße\nDein Tarek"},
+    {"id": "L09", "task": "freund", "expected": "A2", "text": "Hallo Paul,\n\ndanke für die Einladung. Am Samstag ich muss arbeiten, ich kann nicht kommen. Das ist schade.\n\nIch habe ein Geschenk für dich. Wir können am Sonntag Kaffee trinken?\n\nLiebe Grüße\nFatima"},
+    {"id": "L10", "task": "freund", "expected": "unter A2", "text": "Дорогой Пауль, спасибо за приглашение, но я не смогу прийти в субботу. Давай встретимся на следующей неделе."}
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "id": "a2-05",
+  "number": 5,
+  "level": "A2",
+  "version": 1,
+  "title": "Perfekt und Präteritum: haben/sein, Partizip II",
+  "description": "Perfekt mit haben oder sein, Partizip II (regelmäßig, unregelmäßig, trennbar, untrennbar), Präteritum von sein, haben und Modalverben. Einfach gut! A2.1–A2.2",
+  "blooketMode": "Gold Quest",
+  "source": "Einfach gut! A2.1–A2.2",
+  "frozen": null,
+  "questions": [
+    {
+      "id": "a2-05-01",
+      "text": "Gestern ___ ich ins Kino gegangen.",
+      "answers": ["bin", "war", "wurde", "habe"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„gehen“ ist eine Bewegung. Im Perfekt steht dann „sein“: „ich bin gegangen“.",
+        "en": "“gehen” is a movement, so the Perfekt uses “sein”: “ich bin gegangen”.",
+        "ru": "gehen — движение, поэтому в Perfekt нужен sein: ich bin gegangen.",
+        "tr": "“gehen” bir hareket fiilidir; bu yüzden Perfekt’te “sein” kullanılır: “ich bin gegangen”.",
+        "ar": "⁨gehen⁩ فعل حركة، لذلك يأتي في ⁨Perfekt⁩ مع ⁨sein⁩: ⁨ich bin gegangen⁩.",
+        "es": "«gehen» es un verbo de movimiento; en Perfekt lleva «sein»: «ich bin gegangen»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-02",
+      "text": "Ich habe gestern einen Brief ___.",
+      "answers": ["geschrieb", "geschrieben", "schreiben", "geschreibt"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„schreiben“ ist unregelmäßig. Das Partizip II ist „geschrieben“.",
+        "en": "“schreiben” is irregular. The Partizip II is “geschrieben”.",
+        "ru": "schreiben — неправильный глагол. Partizip II: geschrieben.",
+        "tr": "“schreiben” düzensiz bir fiildir. Partizip II: “geschrieben”.",
+        "ar": "⁨schreiben⁩ فعل شاذ. صيغة ⁨Partizip II⁩ هي ⁨geschrieben⁩.",
+        "es": "«schreiben» es irregular. El Partizip II es «geschrieben»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-03",
+      "text": "Letzte Woche ___ wir im Urlaub.",
+      "answers": ["haben", "wurden", "hatten", "waren"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "Für „sein“ benutzt man im Präteritum meistens „waren“: „wir waren“.",
+        "en": "For “sein”, people usually use the Präteritum: “wir waren”.",
+        "ru": "Для sein в прошедшем обычно используют Präteritum: wir waren.",
+        "tr": "“sein” için geçmişte genelde Präteritum kullanılır: “wir waren”.",
+        "ar": "مع ⁨sein⁩ نستخدم غالبًا ⁨Präteritum⁩ في الماضي: ⁨wir waren⁩.",
+        "es": "Para «sein» se usa normalmente el Präteritum: «wir waren»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-04",
+      "text": "Wir ___ am Sonntag Fußball gespielt.",
+      "answers": ["werden", "sind", "haben", "waren"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„spielen“ ist keine Bewegung zu einem Ort. Darum: „haben“ + Partizip II.",
+        "en": "“spielen” is not a movement to a place, so: “haben” + Partizip II.",
+        "ru": "spielen — не движение к цели, поэтому haben + Partizip II.",
+        "tr": "“spielen” bir yere hareket değildir; bu yüzden “haben” + Partizip II.",
+        "ar": "⁨spielen⁩ ليس حركة نحو مكان، لذلك: ⁨haben⁩ + ⁨Partizip II⁩.",
+        "es": "«spielen» no es un movimiento hacia un lugar; por eso: «haben» + Partizip II."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-05",
+      "text": "Der Zug ___ um 8 Uhr abgefahren.",
+      "answers": ["wird", "ist", "hat", "sind"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„abfahren“ ist eine Bewegung: „sein“. Trennbar: „ab-ge-fahren“.",
+        "en": "“abfahren” is a movement: “sein”. It is separable: “ab-ge-fahren”.",
+        "ru": "abfahren — движение, поэтому sein. Приставка отделяется: ab-ge-fahren.",
+        "tr": "“abfahren” bir hareket fiilidir: “sein”. Ayrılabilir fiil: “ab-ge-fahren”.",
+        "ar": "⁨abfahren⁩ حركة: ⁨sein⁩. فعل منفصل: ⁨ab-ge-fahren⁩.",
+        "es": "«abfahren» es movimiento: «sein». Es separable: «ab-ge-fahren»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-06",
+      "text": "Er hat das Fenster ___.",
+      "answers": ["aufgemachen", "gemacht auf", "aufgemacht", "geaufmacht"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "Bei trennbaren Verben steht „ge“ in der Mitte: „auf-ge-macht“.",
+        "en": "With separable verbs, “ge” goes in the middle: “auf-ge-macht”.",
+        "ru": "У отделяемых глаголов ge стоит посередине: auf-ge-macht.",
+        "tr": "Ayrılabilir fiillerde “ge” ortada durur: “auf-ge-macht”.",
+        "ar": "في الأفعال المنفصلة تأتي ⁨ge⁩ في الوسط: ⁨auf-ge-macht⁩.",
+        "es": "En los verbos separables, «ge» va en medio: «auf-ge-macht»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-07",
+      "text": "Als Kind ___ ich einen Hund.",
+      "answers": ["war", "bin", "wurde", "hatte"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "Vergangenheit von „haben“: „ich hatte“ einen Hund.",
+        "en": "Past of “haben”: “ich hatte” einen Hund.",
+        "ru": "Прошедшее от haben: ich hatte einen Hund.",
+        "tr": "“haben” fiilinin geçmişi: “ich hatte” einen Hund.",
+        "ar": "ماضي ⁨haben⁩ هو: ⁨ich hatte einen Hund⁩.",
+        "es": "Pasado de «haben»: «ich hatte» einen Hund."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-08",
+      "text": "Sie ___ nach dem Kurs nach Hause gelaufen.",
+      "answers": ["ist", "haben", "wird", "hat"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„laufen“ mit Ziel („nach Hause“) ist eine Bewegung: „sie ist gelaufen“.",
+        "en": "“laufen” with a destination (“nach Hause”) is a movement: “sie ist gelaufen”.",
+        "ru": "laufen с целью (nach Hause) — движение: sie ist gelaufen.",
+        "tr": "Hedefi olan “laufen” (“nach Hause”) bir harekettir: “sie ist gelaufen”.",
+        "ar": "⁨laufen⁩ مع وجهة (⁨nach Hause⁩) حركة: ⁨sie ist gelaufen⁩.",
+        "es": "«laufen» con destino («nach Hause») es movimiento: «sie ist gelaufen»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-09",
+      "text": "Ich habe das Wort nicht ___.",
+      "answers": ["verstehnt", "geverstanden", "verstehen", "verstanden"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "Verben mit „ver-“ haben kein „ge-“: „verstanden“.",
+        "en": "Verbs with “ver-” have no “ge-”: “verstanden”.",
+        "ru": "У глаголов с ver- нет ge-: verstanden.",
+        "tr": "“ver-” ile başlayan fiillerde “ge-” olmaz: “verstanden”.",
+        "ar": "الأفعال التي تبدأ بـ ⁨ver-⁩ لا تأخذ ⁨ge-⁩: ⁨verstanden⁩.",
+        "es": "Los verbos con «ver-» no llevan «ge-»: «verstanden»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-10",
+      "text": "Wir ___ den Bus verpasst.",
+      "answers": ["haben", "waren", "werden", "sind"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„verpassen“ hat ein Objekt (den Bus), keine Bewegung: „haben“. Kein „ge-“.",
+        "en": "“verpassen” has an object (den Bus) and is no movement: “haben”. No “ge-”.",
+        "ru": "verpassen с объектом (den Bus), не движение: haben. Без ge-.",
+        "tr": "“verpassen” nesne alır (den Bus), hareket değildir: “haben”. “ge-” yok.",
+        "ar": "⁨verpassen⁩ له مفعول (⁨den Bus⁩) وليس حركة: ⁨haben⁩. بدون ⁨ge-⁩.",
+        "es": "«verpassen» lleva objeto (den Bus) y no es movimiento: «haben». Sin «ge-»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-11",
+      "text": "Am Montag ___ ich lange geschlafen.",
+      "answers": ["wurde", "habe", "war", "bin"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„schlafen“ ist ein Zustand, keine Bewegung: „ich habe geschlafen“.",
+        "en": "“schlafen” is a state, not a movement: “ich habe geschlafen”.",
+        "ru": "schlafen — состояние, не движение: ich habe geschlafen.",
+        "tr": "“schlafen” bir durumdur, hareket değil: “ich habe geschlafen”.",
+        "ar": "⁨schlafen⁩ حالة وليس حركة: ⁨ich habe geschlafen⁩.",
+        "es": "«schlafen» es un estado, no un movimiento: «ich habe geschlafen»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-12",
+      "text": "Wo ___ du gestern Abend? Ich habe dich angerufen.",
+      "answers": ["bist", "hattest", "warst", "wurdest"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "Frage nach dem Ort im Präteritum: „du warst“.",
+        "en": "A question about place in the Präteritum: “du warst”.",
+        "ru": "Вопрос о месте в Präteritum: du warst.",
+        "tr": "Yer sorusu, Präteritum: “du warst”.",
+        "ar": "سؤال عن المكان في ⁨Präteritum⁩: ⁨du warst⁩.",
+        "es": "Pregunta por el lugar en Präteritum: «du warst»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-13",
+      "text": "Sie hat mir ein Buch ___.",
+      "answers": ["geschenken", "geschenkt", "gegeschenkt", "geschenkte"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„schenken“ ist regelmäßig: „ge-schenk-t“.",
+        "en": "“schenken” is regular: “ge-schenk-t”.",
+        "ru": "schenken — правильный глагол: ge-schenk-t.",
+        "tr": "“schenken” düzenli bir fiildir: “ge-schenk-t”.",
+        "ar": "⁨schenken⁩ فعل منتظم: ⁨ge-schenk-t⁩.",
+        "es": "«schenken» es regular: «ge-schenk-t»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-14",
+      "text": "Er ___ im Urlaub viel gelesen.",
+      "answers": ["hat", "war", "wird", "ist"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„lesen“ hat ein Objekt, keine Bewegung: „er hat gelesen“.",
+        "en": "“lesen” is no movement: “er hat gelesen”.",
+        "ru": "lesen — не движение: er hat gelesen.",
+        "tr": "“lesen” hareket değildir: “er hat gelesen”.",
+        "ar": "⁨lesen⁩ ليس حركة: ⁨er hat gelesen⁩.",
+        "es": "«lesen» no es movimiento: «er hat gelesen»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-15",
+      "text": "Ich ___ das Paket gestern abgeholt.",
+      "answers": ["bin", "wurde", "habe", "war"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„abholen“ hat ein Objekt (das Paket): „haben“. Trennbar: „abgeholt“.",
+        "en": "“abholen” has an object (das Paket): “haben”. Separable: “abgeholt”.",
+        "ru": "abholen с объектом (das Paket): haben. Отделяемая приставка: abgeholt.",
+        "tr": "“abholen” nesne alır (das Paket): “haben”. Ayrılabilir: “abgeholt”.",
+        "ar": "⁨abholen⁩ له مفعول (⁨das Paket⁩): ⁨haben⁩. منفصل: ⁨abgeholt⁩.",
+        "es": "«abholen» lleva objeto (das Paket): «haben». Separable: «abgeholt»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-16",
+      "text": "Früher ___ ich keine Zeit für Sport.",
+      "answers": ["war", "bin", "wurde", "hatte"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "Vergangenheit von „haben“: „ich hatte“ keine Zeit.",
+        "en": "Past of “haben”: “ich hatte” keine Zeit.",
+        "ru": "Прошедшее от haben: ich hatte keine Zeit.",
+        "tr": "“haben” fiilinin geçmişi: “ich hatte” keine Zeit.",
+        "ar": "ماضي ⁨haben⁩: ⁨ich hatte keine Zeit⁩.",
+        "es": "Pasado de «haben»: «ich hatte» keine Zeit."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-17",
+      "text": "Wir ___ mit dem Taxi zum Bahnhof gefahren.",
+      "answers": ["hatten", "werden", "sind", "haben"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "Fahren mit Ziel (zum Bahnhof) ist eine Bewegung: „sein“.",
+        "en": "Going somewhere (zum Bahnhof) is a movement: “sein”.",
+        "ru": "fahren с целью (zum Bahnhof) — движение: sein.",
+        "tr": "Hedefi olan gitme (zum Bahnhof) bir harekettir: “sein”.",
+        "ar": "الذهاب إلى وجهة (⁨zum Bahnhof⁩) حركة: ⁨sein⁩.",
+        "es": "Ir a un destino (zum Bahnhof) es movimiento: «sein»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-18",
+      "text": "Hast du die Hausaufgaben schon ___?",
+      "answers": ["gemacht", "macht", "gemachen", "gemachte"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„machen“ ist regelmäßig: „ge-mach-t“.",
+        "en": "“machen” is regular: “ge-mach-t”.",
+        "ru": "machen — правильный глагол: ge-mach-t.",
+        "tr": "“machen” düzenli bir fiildir: “ge-mach-t”.",
+        "ar": "⁨machen⁩ فعل منتظم: ⁨ge-mach-t⁩.",
+        "es": "«machen» es regular: «ge-mach-t»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-19",
+      "text": "Er ___ gestern seine Eltern besucht.",
+      "answers": ["war", "hat", "wird", "ist"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„besuchen“ hat ein Objekt: „haben“. Untrennbar: kein „ge-“: „besucht“.",
+        "en": "“besuchen” has an object: “haben”. Inseparable: no “ge-”: “besucht”.",
+        "ru": "besuchen с объектом: haben. Неотделяемая приставка — без ge-: besucht.",
+        "tr": "“besuchen” nesne alır: “haben”. Ayrılmaz fiil: “ge-” yok: “besucht”.",
+        "ar": "⁨besuchen⁩ له مفعول: ⁨haben⁩. غير منفصل: بدون ⁨ge-⁩: ⁨besucht⁩.",
+        "es": "«besuchen» lleva objeto: «haben». Inseparable: sin «ge-»: «besucht»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-20",
+      "text": "Wir sind gestern früh ___.",
+      "answers": ["aufgestehen", "geaufgestanden", "aufgestandet", "aufgestanden"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„aufstehen“ ist trennbar und unregelmäßig: „auf-ge-stand-en“.",
+        "en": "“aufstehen” is separable and irregular: “auf-ge-stand-en”.",
+        "ru": "aufstehen — отделяемый и неправильный: auf-ge-stand-en.",
+        "tr": "“aufstehen” ayrılabilir ve düzensizdir: “auf-ge-stand-en”.",
+        "ar": "⁨aufstehen⁩ منفصل وشاذ: ⁨auf-ge-stand-en⁩.",
+        "es": "«aufstehen» es separable e irregular: «auf-ge-stand-en»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-21",
+      "text": "Das Kind ___ vom Stuhl gefallen.",
+      "answers": ["war", "ist", "hat", "wird"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„fallen“ zeigt eine Veränderung (oben → unten): „sein“.",
+        "en": "“fallen” shows a change of place (up → down): “sein”.",
+        "ru": "fallen показывает перемещение (сверху вниз): sein.",
+        "tr": "“fallen” yer değişimini gösterir (yukarıdan aşağıya): “sein”.",
+        "ar": "⁨fallen⁩ يدل على تغيّر المكان (من أعلى إلى أسفل): ⁨sein⁩.",
+        "es": "«fallen» indica cambio de lugar (arriba → abajo): «sein»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-22",
+      "text": "Gestern ___ wir leider keinen Hunger.",
+      "answers": ["waren", "wurden", "hatten", "haben"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "„Hunger haben“ im Präteritum: „wir hatten“.",
+        "en": "“Hunger haben” in the Präteritum: “wir hatten”.",
+        "ru": "Hunger haben в Präteritum: wir hatten.",
+        "tr": "“Hunger haben” Präteritum’da: “wir hatten”.",
+        "ar": "⁨Hunger haben⁩ في ⁨Präteritum⁩: ⁨wir hatten⁩.",
+        "es": "«Hunger haben» en Präteritum: «wir hatten»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-23",
+      "text": "Ich ___ gestern lange Deutsch gelernt.",
+      "answers": ["habe", "bin", "war", "wurde"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„lernen“ ist keine Bewegung: „ich habe gelernt“.",
+        "en": "“lernen” is no movement: “ich habe gelernt”.",
+        "ru": "lernen — не движение: ich habe gelernt.",
+        "tr": "“lernen” hareket değildir: “ich habe gelernt”.",
+        "ar": "⁨lernen⁩ ليس حركة: ⁨ich habe gelernt⁩.",
+        "es": "«lernen» no es movimiento: «ich habe gelernt»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-24",
+      "text": "Sie ___ den Termin vergessen.",
+      "answers": ["wird", "ist", "war", "hat"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„vergessen“ hat ein Objekt: „haben“. Kein „ge-“ bei „ver-“.",
+        "en": "“vergessen” has an object: “haben”. No “ge-” after “ver-”.",
+        "ru": "vergessen с объектом: haben. У ver- нет ge-.",
+        "tr": "“vergessen” nesne alır: “haben”. “ver-” ile “ge-” olmaz.",
+        "ar": "⁨vergessen⁩ له مفعول: ⁨haben⁩. مع ⁨ver-⁩ لا توجد ⁨ge-⁩.",
+        "es": "«vergessen» lleva objeto: «haben». Con «ver-» no hay «ge-»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-25",
+      "text": "Hast du schon gegessen? – Ja, ich habe ___.",
+      "answers": ["gegessen", "essen", "geessen", "gegesst"],
+      "correct": 1,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„essen“ ist unregelmäßig: „ge-gess-en“.",
+        "en": "“essen” is irregular: “ge-gess-en”.",
+        "ru": "essen — неправильный глагол: ge-gess-en.",
+        "tr": "“essen” düzensizdir: “ge-gess-en”.",
+        "ar": "⁨essen⁩ شاذ: ⁨ge-gess-en⁩.",
+        "es": "«essen» es irregular: «ge-gess-en»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-26",
+      "text": "Am Wochenende ___ wir Freunde getroffen.",
+      "answers": ["werden", "sind", "waren", "haben"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„treffen“ hat ein Objekt (Freunde): „haben“.",
+        "en": "“treffen” has an object (Freunde): “haben”.",
+        "ru": "treffen с объектом (Freunde): haben.",
+        "tr": "“treffen” nesne alır (Freunde): “haben”.",
+        "ar": "⁨treffen⁩ له مفعول (⁨Freunde⁩): ⁨haben⁩.",
+        "es": "«treffen» lleva objeto (Freunde): «haben»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-27",
+      "text": "Vor zwei Jahren ___ ich noch nicht gut sprechen.",
+      "answers": ["wurde", "kann", "konnte", "hatte"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Präteritum: sein/haben/Modalverben",
+      "explanation": {
+        "de": "Modalverb im Präteritum: „ich konnte“ (nicht: „ich habe gekonnt“).",
+        "en": "Modal verb in the Präteritum: “ich konnte”.",
+        "ru": "Модальный глагол в Präteritum: ich konnte.",
+        "tr": "Kip fiili Präteritum’da: “ich konnte”.",
+        "ar": "الفعل المساعد في ⁨Präteritum⁩: ⁨ich konnte⁩.",
+        "es": "Verbo modal en Präteritum: «ich konnte»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-28",
+      "text": "Er ist schnell nach Hause ___.",
+      "answers": ["gekomen", "gekommen", "kommen", "gekommt"],
+      "correct": 2,
+      "timeLimit": 20,
+      "topic": "Partizip II",
+      "explanation": {
+        "de": "„kommen“ ist unregelmäßig: „ge-komm-en“ (zwei m).",
+        "en": "“kommen” is irregular: “ge-komm-en” (two m).",
+        "ru": "kommen — неправильный: ge-komm-en (две m).",
+        "tr": "“kommen” düzensizdir: “ge-komm-en” (iki m).",
+        "ar": "⁨kommen⁩ شاذ: ⁨ge-komm-en⁩ (حرفان ⁨mm⁩).",
+        "es": "«kommen» es irregular: «ge-komm-en» (dos m)."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-29",
+      "text": "Wie lange ___ du in der Schweiz gelebt?",
+      "answers": ["bist", "warst", "wirst", "hast"],
+      "correct": 4,
+      "timeLimit": 20,
+      "topic": "Perfekt: haben oder sein",
+      "explanation": {
+        "de": "„leben“ ist ein Zustand: „du hast gelebt“.",
+        "en": "“leben” is a state: “du hast gelebt”.",
+        "ru": "leben — состояние: du hast gelebt.",
+        "tr": "“leben” bir durumdur: “du hast gelebt”.",
+        "ar": "⁨leben⁩ حالة: ⁨du hast gelebt⁩.",
+        "es": "«leben» es un estado: «du hast gelebt»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    },
+    {
+      "id": "a2-05-30",
+      "text": "Ich ___ am Bahnhof umgestiegen.",
+      "answers": ["habe", "wurde", "bin", "hatte"],
+      "correct": 3,
+      "timeLimit": 20,
+      "topic": "Perfekt: trennbar/untrennbar",
+      "explanation": {
+        "de": "„umsteigen“ ist eine Bewegung: „sein“. Trennbar: „um-ge-stiegen“.",
+        "en": "“umsteigen” is a movement: “sein”. Separable: “um-ge-stiegen”.",
+        "ru": "umsteigen — движение: sein. Отделяемый: um-ge-stiegen.",
+        "tr": "“umsteigen” bir harekettir: “sein”. Ayrılabilir: “um-ge-stiegen”.",
+        "ar": "⁨umsteigen⁩ حركة: ⁨sein⁩. منفصل: ⁨um-ge-stiegen⁩.",
+        "es": "«umsteigen» es movimiento: «sein». Separable: «um-ge-stiegen»."
+      },
+      "explanationReviewed": [],
+      "reviewed": true
+    }
+  ]
+}

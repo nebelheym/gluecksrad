@@ -10,6 +10,8 @@ import {
   type TeacherCreds,
   type TeacherView,
 } from '../../data/tpr';
+import { setTeacherMode } from '../../lib/useTeacherMode';
+import { estimateLevel, levelRows } from './level';
 import { errKey } from './SharePanel';
 
 const titleOf = new Map(questionSets.map((s) => [s.id, s.title]));
@@ -48,8 +50,10 @@ export function TeacherPage() {
   const load = useCallback(
     async (c: TeacherCreds) => {
       const v = await run(() => call<TeacherView>('/teacher/view', c));
-      if (v) setView(v);
-      else setView(null);
+      if (v) {
+        setView(v);
+        setTeacherMode(true); // valid teacher code: group and projector mode appear on this device
+      } else setView(null);
     },
     [run],
   );
@@ -68,6 +72,7 @@ export function TeacherPage() {
   };
   const forget = () => {
     saveTeacher(null);
+    setTeacherMode(false);
     setCreds(null);
     setView(null);
     setNote('');
@@ -169,6 +174,22 @@ export function TeacherPage() {
           >
             {t('tpr.t.rotate')}
           </button>
+          <button
+            type="button"
+            className={btn}
+            onClick={async () => {
+              const r = await run(() =>
+                call<{ groupCode: string }>('/teacher/rotate-group', creds),
+              );
+              if (!r) return;
+              const next = { ...creds, groupCode: r.groupCode };
+              if (loadTeacher()) saveTeacher(next);
+              setCreds(next);
+              setNote(t('tpr.t.rotatedGroup', { code: r.groupCode }));
+            }}
+          >
+            {t('tpr.t.rotateGroup')}
+          </button>
           <button type="button" className={`${btn} text-again`} onClick={() => setDelGroup(true)}>
             {t('tpr.t.deleteGroup')}
           </button>
@@ -197,6 +218,19 @@ export function TeacherPage() {
                     {t('tpr.t.active', { day: day(m.active) })}
                   </span>
                 </div>
+                <p className="mt-1 font-bold" data-testid="tpr-level">
+                  {t('tpr.t.level')}:{' '}
+                  {estimateLevel(m.topics) ?? (
+                    <span className="text-muted">{t('tpr.t.levelNone')}</span>
+                  )}
+                </p>
+                <ul className="mt-1 text-sm text-muted">
+                  {levelRows(m.topics).map((r) => (
+                    <li key={r.level}>
+                      {t('tpr.t.byLevel', { level: r.level, n: r.answers, pct: r.avg })}
+                    </li>
+                  ))}
+                </ul>
                 {m.topics.length === 0 ? (
                   <p className="text-sm text-muted">{t('tpr.t.noTopics')}</p>
                 ) : (

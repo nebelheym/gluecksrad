@@ -76,7 +76,7 @@ function toBase64(buf: ArrayBuffer): string {
 const KEYS = ['task', 'vocabulary', 'correctness', 'fluency'] as const;
 
 /** JSON out of a model reply: an object, a string, or a string with fences / chatter around the object. */
-function toObject(raw: unknown): Record<string, unknown> | null {
+export function toObject(raw: unknown): Record<string, unknown> | null {
   if (raw && typeof raw === 'object' && !Array.isArray(raw)) return raw as Record<string, unknown>;
   if (Array.isArray(raw)) {
     // content as a list of parts: [{type:'text', text:'...'}]
@@ -104,9 +104,9 @@ function toObject(raw: unknown): Record<string, unknown> | null {
   return i >= 0 && j > i ? tryParse(t.slice(i, j + 1)) : null;
 }
 
-const str = (v: unknown) => (typeof v === 'string' ? v : v == null ? '' : String(v));
+export const str = (v: unknown) => (typeof v === 'string' ? v : v == null ? '' : String(v));
 
-function status(v: unknown): 'yes' | 'partly' | 'no' | null {
+export function status(v: unknown): 'yes' | 'partly' | 'no' | null {
   const t = str(v).toLowerCase().trim();
   if (['yes', 'ja', 'да', 'true', 'covered', 'ok'].includes(t)) return 'yes';
   if (/^(part|teil|частично)/.test(t)) return 'partly';
@@ -114,7 +114,7 @@ function status(v: unknown): 'yes' | 'partly' | 'no' | null {
   return null;
 }
 
-function level(v: unknown): Level | null {
+export function level(v: unknown): Level | null {
   const t = str(v)
     .toLowerCase()
     .replace(/[\s_-]/g, '');

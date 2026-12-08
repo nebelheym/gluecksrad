@@ -1,0 +1,124 @@
+{
+  "id": "b1-1-l03",
+  "level": "b1-1",
+  "lesson": 3,
+  "title": "Schulprojekt und Umweltschutz",
+  "source": "Einfach gut! B1.1, Lektion 3",
+  "notes": "Thema der Lektion: Schulprojekt und Umweltschutz (Mülltrennung, Elternabend, Ausflüge, Kinderbetreuung, Sorgen von Eltern, Umwelt in verschiedenen Ländern). Grammatik der Lektion: um/ohne/(an)statt … zu, Nebensätze mit da, Futur I. Kein Passiv, kein falls, kein damit-Satz außer als falsche Option.",
+  "topics": [
+    {
+      "id": "um-ohne-statt",
+      "title": "um … zu, ohne … zu, statt … zu",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "uz-1",
+          "type": "choice",
+          "count": 5,
+          "focus": "um, ohne, statt + Infinitiv mit zu; auch trennbare Verben (wegzuwerfen, mitzubringen). Der Kontext macht die Bedeutung eindeutig."
+        },
+        {
+          "id": "uz-2",
+          "type": "match",
+          "count": 5,
+          "focus": "Linke Hälfte ist ein Hauptsatz, rechte Hälfte beginnt mit um/ohne/statt … zu."
+        },
+        {
+          "id": "uz-3",
+          "type": "gap_bank",
+          "count": 6,
+          "focus": "Welches Wort leitet den Infinitivsatz ein? Bedeutung (Ziel, ohne etwas, Alternative) muss eindeutig sein.",
+          "bank": ["um", "ohne", "statt", "weil"]
+        },
+        {
+          "id": "uz-4",
+          "type": "transform",
+          "count": 4,
+          "focus": "Zwei Sätze zu einem Satz mit um/ohne/statt … zu verbinden. Gleiches Subjekt.",
+          "example": "Er geht zum Elternabend. Er will die Lehrerin kennenlernen. [um … zu] → Er geht zum Elternabend, um die Lehrerin kennenzulernen."
+        }
+      ]
+    },
+    {
+      "id": "da-saetze",
+      "title": "Nebensätze mit da",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "da-1",
+          "type": "choice",
+          "count": 5,
+          "focus": "Begründungen mit \"da\": Konjunktion wählen oder Verbstellung (Verb am Ende). Falsche Optionen eindeutig falsch (z. B. \"deshalb\", \"obwohl\", \"trotzdem\"). Nicht \"da\" gegen \"weil\" als Optionen, beide wären richtig."
+        },
+        {
+          "id": "da-2",
+          "type": "build",
+          "count": 4,
+          "focus": "Kurzer Satz mit Hauptsatz und da-Satz; Reihenfolge der Teile innerhalb jedes Satzes ist fest."
+        },
+        {
+          "id": "da-3",
+          "type": "transform",
+          "count": 4,
+          "focus": "Zwei Sätze zu einer Begründung mit \"da\" verbinden; der Grund ist der erste Satz.",
+          "example": "Es regnet. Der Ausflug fällt aus. [da] → Da es regnet, fällt der Ausflug aus."
+        }
+      ]
+    },
+    {
+      "id": "futur",
+      "title": "Futur I",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "fu-1",
+          "type": "choice",
+          "count": 5,
+          "focus": "Formen von werden + Infinitiv am Ende (Vorhersagen, Pläne, Versprechen)."
+        },
+        {
+          "id": "fu-2",
+          "type": "gap_free",
+          "count": 6,
+          "focus": "Nur die Form von \"werden\" fehlt; der Infinitiv steht schon am Satzende. \"hint\" ist immer \"(werden)\". Präsens-Formen, kein würde."
+        },
+        {
+          "id": "fu-3",
+          "type": "build",
+          "count": 4,
+          "focus": "Einfache Futur-Sätze mit werden und Infinitiv."
+        }
+      ]
+    },
+    {
+      "id": "wortschatz-umwelt",
+      "title": "Wortschatz: Umwelt und Schule",
+      "kind": "vocab",
+      "exercises": [
+        {
+          "id": "wu-1",
+          "type": "match",
+          "count": 6,
+          "focus": "Wort (mit Artikel) links, kurze einfache Erklärung rechts: Mülltrennung, Elternabend, Ausflug, Pfandflasche, Betreuung, Umweltschutz usw.",
+          "instruction": "Was bedeutet das? Ordnen Sie zu."
+        },
+        {
+          "id": "wu-2",
+          "type": "gap_bank",
+          "count": 6,
+          "focus": "Passendes Nomen im Satz.",
+          "bank": [
+            "Müll",
+            "Pfand",
+            "Elternabend",
+            "Ausflug",
+            "Strom",
+            "Umwelt",
+            "Betreuung",
+            "Zeugnis"
+          ]
+        }
+      ]
+    }
+  ]
+}

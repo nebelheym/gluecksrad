@@ -218,8 +218,12 @@ test('Sprechen works offline after the first visit; viewed photos stay available
 test('Sprechen in projector mode: nothing overflows, points and timer are big', async ({
   page,
 }, testInfo) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('startklar_teacher_mode', '1');
+    localStorage.setItem('startklar_use', 'group');
+  });
   await page.goto('./#/sprechen/1');
-  await page.locator('button[aria-pressed]').first().click();
+  await page.getByRole('button', { name: /Beamer-Modus|Режим проектора/ }).click();
   await expect(page.locator('html')).toHaveAttribute('data-scale', 'projector');
   await page
     .getByRole('button', { name: /RAD DREHEN/ })
