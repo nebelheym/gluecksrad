@@ -165,29 +165,54 @@ function Scarf() {
   );
 }
 
-function Cap() {
+/** Level 6 outfit: a knitted blue beanie with a pom-pom (not the academic cap: that one is the teacher's). */
+function Beanie() {
   return (
     <g>
-      <path d="M22 17L32 11L42 17L32 22Z" fill="#2B2118" />
-      <path d="M26 20V24Q32 27 38 24V20L32 23Z" fill="#2B2118" />
-      <path d="M42 17V25" stroke="#F5B800" strokeWidth="1.400" strokeLinecap="round" />
-      <circle cx="42" cy="26" r="1.600" fill="#F5B800" />
+      <path
+        d="M18 21C18 9 26 8 32 8C38 8 46 9 46 21C40 18 24 18 18 21Z"
+        fill="#3A7BD5"
+        stroke="#2859A0"
+        strokeWidth="1"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M18.500 19.500C25 16.500 39 16.500 45.500 19.500"
+        stroke="#F5F0E6"
+        strokeWidth="3"
+        fill="none"
+      />
+      <circle cx="32" cy="7" r="3" fill="#F5F0E6" />
     </g>
   );
 }
 
-/** Teacher outfit: a burgundy beret with a gold button and round glasses; unlike the level cap it is not black and square. */
+/** Teacher outfit: the classic black academic mortarboard with a gold tassel, plus glasses. */
 function TeacherHat() {
   return (
     <g>
+      <path d="M24 19V25Q32 29 40 25V19L32 22Z" fill="#2B2118" />
       <path
-        d="M17 20C17 10 26 7 34 8C43 9 48 14 47 20C42 17 24 17 17 20Z"
-        fill="#9B2335"
-        stroke="#6E1424"
+        d="M12 15L32 6L52 15L32 24Z"
+        fill="#2B2118"
+        stroke="#4A3B2E"
         strokeWidth="1"
         strokeLinejoin="round"
       />
-      <circle cx="33" cy="7.500" r="1.800" fill="#F5B800" />
+      <circle cx="32" cy="15" r="1.600" fill="#F5B800" />
+      <path
+        d="M32 15L48 16.500V26"
+        stroke="#F5B800"
+        strokeWidth="1.400"
+        fill="none"
+        strokeLinecap="round"
+      />
+      <path
+        d="M48 25L46.500 31M48 25L48 31.500M48 25L49.500 31"
+        stroke="#F5B800"
+        strokeWidth="1.600"
+        strokeLinecap="round"
+      />
     </g>
   );
 }
@@ -275,7 +300,7 @@ export function Flinki({
       <Extras pose={pose} fur={fur} dark={dark} />
       {teacher && <Glasses />}
       {rank >= 1 && <Scarf />}
-      {teacher ? <TeacherHat /> : rank === 2 ? <Cap /> : rank === 3 ? <Crown /> : null}
+      {teacher ? <TeacherHat /> : rank === 2 ? <Beanie /> : rank === 3 ? <Crown /> : null}
     </svg>
   );
 }
