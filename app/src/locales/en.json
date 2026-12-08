@@ -685,5 +685,13 @@
   "welcome.later": "Later",
   "welcome.start": "Let’s go",
   "welcome.showTour": "Show a short tour",
-  "welcome.go": "Start practising"
+  "welcome.go": "Start practising",
+  "migrate.title": "New address: flinki.pages.dev",
+  "migrate.text": "Flinki has moved. Did you already practise at the old address? Bring your answers, profile and classes here with one tap. A window of the old address opens for a moment.",
+  "migrate.go": "Bring my data from the old address",
+  "migrate.busy": "Transferring…",
+  "migrate.skip": "No, I'm starting fresh",
+  "migrate.fail.blocked": "The window was blocked. Allow pop-ups for this site and tap again.",
+  "migrate.fail.timeout": "Nothing arrived. Please try again.",
+  "migrate.fail.error": "The transfer did not work. Please try again."
 }

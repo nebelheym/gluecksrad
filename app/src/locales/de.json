@@ -685,5 +685,13 @@
   "welcome.later": "Später",
   "welcome.start": "Los geht’s",
   "welcome.showTour": "Kurze Tour zeigen",
-  "welcome.go": "Zum Üben"
+  "welcome.go": "Zum Üben",
+  "migrate.title": "Neue Adresse: flinki.pages.dev",
+  "migrate.text": "Flinki ist umgezogen. Hast du auf der alten Adresse schon geübt? Dann hol deine Antworten, dein Profil und deine Klassen mit einem Tipp hierher. Es öffnet sich kurz ein Fenster der alten Adresse.",
+  "migrate.go": "Daten von der alten Adresse holen",
+  "migrate.busy": "Übertrage …",
+  "migrate.skip": "Nein, ich fange neu an",
+  "migrate.fail.blocked": "Das Fenster wurde blockiert. Erlaube Pop-ups für diese Seite und tippe noch einmal.",
+  "migrate.fail.timeout": "Es kam nichts an. Versuche es noch einmal.",
+  "migrate.fail.error": "Das Übertragen hat nicht geklappt. Versuche es noch einmal."
 }

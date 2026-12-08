@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Flinki</title>
+    <style>
+      body { font-family: system-ui, sans-serif; text-align: center; padding: 3rem 1rem; color: #222; }
+    </style>
+  </head>
+  <body>
+    <p id="msg">Daten werden übertragen … / Перенос данных …</p>
+    <script>
+      // One-time data bridge to the new address (docs/decisions.md 08.12.2026). Opened as a pop-up by the new
+      // site; reads this origin's own storage and posts it back to the opener, to ONE fixed origin only.
+      (() => {
+        var ALLOWED = ['https://flinki.pages.dev'];
+        var msg = document.getElementById('msg');
+        var target = new URLSearchParams(location.search).get('o');
+        if (!window.opener || ALLOWED.indexOf(target) < 0) {
+          msg.textContent = 'Nicht verfügbar / Недоступно';
+          return;
+        }
+        var PREFIX = /^(startklar_|gluecksrad_)/;
+        function readLs() {
+          var out = {};
+          for (var i = 0; i < localStorage.length; i++) {
+            var k = localStorage.key(i);
+            if (PREFIX.test(k)) out[k] = localStorage.getItem(k);
+          }
+          return out;
+        }
+        function readStore(db, name) {
+          return new Promise((resolve) => {
+            if (!db.objectStoreNames.contains(name)) return resolve([]);
+            var req = db.transaction(name, 'readonly').objectStore(name).getAll();
+            req.onsuccess = () => { resolve(req.result || []); };
+            req.onerror = () => { resolve([]); };
+          });
+        }
+        function readDb() {
+          // never create an empty database here: only open one that exists
+          var has = indexedDB.databases
+            ? indexedDB.databases().then((l) => l.some((d) => d.name === 'startklar'))
+            : Promise.resolve(true);
+          return has.then((yes) => {
+            if (!yes) return { attempts: [], photos: [] };
+            return new Promise((resolve) => {
+              var open = indexedDB.open('startklar');
+              open.onerror = () => { resolve({ attempts: [], photos: [] }); };
+              open.onupgradeneeded = () => { open.transaction.abort(); };
+              open.onsuccess = () => {
+                var db = open.result;
+                Promise.all([readStore(db, 'attempts'), readStore(db, 'userPhotos')]).then((r) => {
+                  db.close();
+                  resolve({ attempts: r[0], photos: r[1] });
+                });
+              };
+            });
+          });
+        }
+        window.addEventListener('message', (e) => {
+          if (e.origin === target && e.data && e.data.type === 'flinki-bridge-ack') {
+            msg.textContent = 'Fertig / Готово ✓';
+            setTimeout(() => { window.close(); }, 600);
+          }
+        });
+        readDb().then((d) => {
+          window.opener.postMessage(
+            { type: 'flinki-bridge', v: 1, ls: readLs(), attempts: d.attempts, photos: d.photos },
+            target
+          );
+        }).catch(() => { msg.textContent = 'Fehler / Ошибка'; });
+      })();
+    </script>
+  </body>
+</html>

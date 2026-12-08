@@ -47,6 +47,41 @@ jobs:
           path: app/dist
           if-no-files-found: error
 
+  pages-cf:
+    # Cloudflare Pages (https://flinki.pages.dev, decisions.md 08.12.2026): the same app built for the root base.
+    # Independent of GitHub Pages: a failure here never blocks the old address.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run build
+        env:
+          BASE: /
+          VITE_SYNC_URL: ${{ vars.SYNC_WORKER_URL }}
+          # Offers to bring the data from the old address (src/data/migrate.ts)
+          VITE_MIGRATE_FROM: https://nebelheym.github.io
+      - name: Add photos to the root
+        run: cp -r ../images dist/images
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          BRANCH: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'main' }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::no Cloudflare token - skipped"; exit 0; fi
+          npx --yes wrangler@4 pages project create flinki --production-branch=main || true
+          npx --yes wrangler@4 pages deploy dist --project-name=flinki --branch="$BRANCH" --commit-dirty=true
+
   worker:
     # Red Worker never blocks the site (SPA-04, as in E3).
     runs-on: ubuntu-latest
