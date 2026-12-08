@@ -5,7 +5,7 @@ export const XP_PER_LEVEL = 100;
 /** Daily goal: correct answers per local day (PRF gamification). */
 export const DAILY_GOAL = 10;
 
-/** Fox rank by level: 0 plain, 1 scarf (level 3), 2 + graduation cap (level 6), 3 + crown (level 10). */
+/** Fox rank by level: 0 plain, 1 scarf (level 3), 2 + beanie (level 6), 3 + crown (level 10). */
 export type FoxRank = 0 | 1 | 2 | 3;
 export const rankForLevel = (level: number): FoxRank =>
   level >= 10 ? 3 : level >= 6 ? 2 : level >= 3 ? 1 : 0;
