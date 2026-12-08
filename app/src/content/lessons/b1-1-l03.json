@@ -1,0 +1,1145 @@
+{
+  "id": "b1-1-l03",
+  "level": "b1-1",
+  "lesson": 3,
+  "version": 1,
+  "title": "Schulprojekt und Umweltschutz",
+  "source": "Einfach gut! B1.1, Lektion 3",
+  "topics": [
+    {
+      "id": "um-ohne-statt",
+      "title": "um … zu, ohne … zu, statt … zu",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "uz-1",
+          "instruction": "Kreuzen Sie an.",
+          "type": "choice",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "تعبّر «⁨um … zu⁩» عن الهدف: لماذا نطفئ الضوء؟ ومع صيغة «⁨zu + Infinitiv⁩» نستخدم «⁨um⁩» فقط، وليس «⁨damit⁩».",
+                "de": "„um … zu“ nennt ein Ziel: Warum machen wir das Licht aus? Mit „zu + Infinitiv“ passt nur „um“, nicht „damit“.",
+                "en": "\"um … zu\" expresses a purpose: why do we turn off the light? With \"zu + Infinitiv\", only \"um\" works, not \"damit\".",
+                "es": "\"um … zu\" expresa un objetivo: ¿por qué apagamos la luz? Con \"zu + Infinitiv\" solo se usa \"um\", no \"damit\".",
+                "ru": "«um … zu» обозначает цель: зачем мы выключаем свет? С «zu + Infinitiv» используется только «um», а не «damit».",
+                "tr": "\"um … zu\" bir amaç bildirir: Işığı neden kapatıyoruz? \"zu + Infinitiv\" ile sadece \"um\" kullanılır, \"damit\" değil."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In der Klasse machen wir das Licht aus, ___ Strom zu sparen.",
+              "options": ["um", "ohne", "statt", "damit"],
+              "correct": 1
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "بعد «⁨statt⁩» نحتاج إلى «⁨zu + Infinitiv⁩». وفي الفعل المنفصل «⁨wegwerfen⁩» نضع «⁨zu⁩» في الوسط: «⁨wegzuwerfen⁩».",
+                "de": "Nach „statt“ braucht man „zu + Infinitiv“. Bei dem trennbaren Verb „wegwerfen“ steht „zu“ in der Mitte: „wegzuwerfen“.",
+                "en": "After \"statt\", you need \"zu + Infinitiv\". With the separable verb \"wegwerfen\", \"zu\" goes in the middle: \"wegzuwerfen\".",
+                "es": "Después de \"statt\" se necesita \"zu + Infinitiv\". En el verbo separable \"wegwerfen\", \"zu\" va en medio: \"wegzuwerfen\".",
+                "ru": "После «statt» нужен «zu + Infinitiv». В отделяемом глаголе «wegwerfen» частица «zu» ставится посередине: «wegzuwerfen».",
+                "tr": "\"statt\" bağlacından sonra \"zu + Infinitiv\" gerekir. Ayrılabilen \"wegwerfen\" fiilinde \"zu\" ortaya gelir: \"wegzuwerfen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder sammeln leere Flaschen, statt sie ___.",
+              "options": ["zu wegwerfen", "wegzuwerfen", "wegwerfen", "zu wegzuwerfen"],
+              "correct": 2
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "بعد «⁨ohne⁩» نستخدم «⁨zu + Infinitiv⁩». وبما أن «⁨mitbringen⁩» فعل منفصل، نضع «⁨zu⁩» بين «⁨mit⁩» و«⁨bringen⁩»: «⁨mitzubringen⁩».",
+                "de": "Nach „ohne“ steht „zu + Infinitiv“. Das Verb „mitbringen“ ist trennbar, deshalb steht „zu“ zwischen „mit“ und „bringen“: „mitzubringen“.",
+                "en": "After \"ohne\", we use \"zu + Infinitiv\". Since \"mitbringen\" is separable, \"zu\" goes between \"mit\" and \"bringen\": \"mitzubringen\".",
+                "es": "Después de \"ohne\" se usa \"zu + Infinitiv\". Como \"mitbringen\" es separable, \"zu\" va entre \"mit\" y \"bringen\": \"mitzubringen\".",
+                "ru": "После «ohne» используется «zu + Infinitiv». Глагол «mitbringen» отделяемый, поэтому «zu» ставится между «mit» и «bringen»: «mitzubringen».",
+                "tr": "\"ohne\" ile \"zu + Infinitiv\" kullanılır. \"mitbringen\" ayrılabilen bir fiildir, bu yüzden \"zu\" araya gelir: \"mitzubringen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Paul kommt zum Ausflug, ohne seine Trinkflasche ___.",
+              "options": ["zu mitbringen", "mitbringen", "mitzubringen", "bringt mit"],
+              "correct": 3
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تعبّر «⁨anstatt … zu⁩» عن بديل: نحن نختار الدراجة بدلاً من السيارة. وتوضّح كلمة «⁨lieber⁩» هذا التفضيل بوضوح.",
+                "de": "„anstatt … zu“ nennt eine Alternative: Wir wählen das Fahrrad und nicht das Auto. Das Wort „lieber“ zeigt diesen Vergleich klar.",
+                "en": "\"anstatt … zu\" expresses an alternative: we choose the bicycle rather than the car. The word \"lieber\" makes this choice clear.",
+                "es": "\"anstatt … zu\" expresa una alternativa: elegimos la bicicleta y no el coche. La palabra \"lieber\" deja clara esta preferencia.",
+                "ru": "«anstatt … zu» обозначает альтернативу: мы выбираем велосипед, а не машину. Слово «lieber» ясно указывает на этот выбор.",
+                "tr": "\"anstatt … zu\" bir alternatif bildirir: Araba yerine bisikleti seçiyoruz. \"lieber\" kelimesi bu tercihi açıkça gösterir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Zur Schule fahren wir lieber Fahrrad, ___ das Auto zu nehmen.",
+              "options": ["um", "ohne", "damit", "anstatt"],
+              "correct": 4
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "للتعبير عن الهدف نستخدم «⁨um … zu + Infinitiv⁩»: «⁨um die Umwelt zu schützen⁩». وبدون «⁨zu⁩» أو مع «⁨damit⁩» تكون الجملة خاطئة نحوياً.",
+                "de": "Für ein Ziel benutzt man „um … zu + Infinitiv“: „um die Umwelt zu schützen“. Ohne „zu“ oder mit „damit“ ist der Satz grammatisch falsch.",
+                "en": "For a purpose, we use \"um … zu + Infinitiv\": \"um die Umwelt zu schützen\". Without \"zu\" or with \"damit\", the sentence is grammatically wrong.",
+                "es": "Para expresar un objetivo se usa \"um … zu + Infinitiv\": \"um die Umwelt zu schützen\". Sin \"zu\" o con \"damit\", la frase es gramaticalmente incorrecta.",
+                "ru": "Для выражения цели используется «um … zu + Infinitiv»: «um die Umwelt zu schützen». Без «zu» или с «damit» предложение грамматически неверно.",
+                "tr": "Amaç belirtmek için \"um … zu + Infinitiv\" kullanılır: \"um die Umwelt zu schützen\". \"zu\" olmadan veya \"damit\" ile cümle dilbilgisi açısından yanlıştır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In vielen Ländern sparen Menschen Wasser, ___.",
+              "options": [
+                "um die Umwelt zu schützen",
+                "damit die Umwelt zu schützen",
+                "um die Umwelt schützen",
+                "ohne die Umwelt zu schützen"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "uz-2",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "نستخدم \"⁨ohne … zu⁩\" للتعبير عمّا لا يفعله الشخص: ⁨Herr Brandt⁩ لا يفصل النفايات. كلا الجزأين يتناسبان مع موضوع فصل النفايات ولهما نفس الفاعل (\"⁨Herr Brandt⁩\").",
+                "de": "Mit „ohne … zu“ sagen wir, was jemand nicht tut: Herr Brandt trennt den Müll nicht. Beide Teile passen zum Thema Mülltrennung und haben dasselbe Subjekt („Herr Brandt“).",
+                "en": "We use \"ohne … zu\" to say what someone does not do: Herr Brandt does not sort the waste. Both halves match the topic of waste sorting and share the same subject (\"Herr Brandt\").",
+                "es": "Con «ohne … zu» expresamos lo que alguien no hace: Herr Brandt no separa la basura. Ambas mitades encajan con el tema de separar la basura y tienen el mismo sujeto («Herr Brandt»).",
+                "ru": "Конструкция «ohne … zu» показывает, чего человек не делает: Herr Brandt не сортирует мусор. Обе части подходят по смыслу к теме сортировки мусора и имеют общее подлежащее («Herr Brandt»).",
+                "tr": "\"ohne … zu\" yapısı bir kişinin yapmadığı şeyi anlatır: Herr Brandt çöpleri ayırmıyor. İki bölüm de çöp ayrıştırma konusuna uyar ve aynı özneye (\"Herr Brandt\") sahiptir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Herr Brandt wirft den ganzen Müll aus seiner Küche in eine einzige Tonne,",
+              "answer": "ohne Glas, Papier und Plastik vorher zu trennen."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "نستخدم \"⁨um … zu⁩\" لبيان هدف ⁨Frau Kaya⁩: فهي تريد العمل بدوام جزئي بعد الظهر. مع الفعل المساعد تأتي \"⁨zu⁩\" مباشرة قبل الفعل المساعد (\"⁨arbeiten zu können⁩\").",
+                "de": "Mit „um … zu“ nennen wir das Ziel von Frau Kaya: Sie möchte nachmittags in Teilzeit arbeiten. Bei einem Modalverb steht „zu“ direkt vor dem Modalverb („arbeiten zu können“).",
+                "en": "We use \"um … zu\" to state Frau Kaya's goal: she wants to work part-time in the afternoon. With a modal verb, \"zu\" comes directly before the modal verb (\"arbeiten zu können\").",
+                "es": "Con «um … zu» indicamos el objetivo de Frau Kaya: quiere trabajar a tiempo parcial por la tarde. Con un verbo modal, «zu» se coloca justo antes del verbo modal («arbeiten zu können»).",
+                "ru": "Конструкция «um … zu» называет цель Frau Kaya: она хочет работать на полставки во второй половине дня. С модальным глаголом частица «zu» ставится прямо перед ним («arbeiten zu können»).",
+                "tr": "\"um … zu\" yapısı Frau Kaya'nın amacını belirtir: öğleden sonraları yarı zamanlı çalışmak istiyor. Bir modal fiil olduğunda \"zu\" doğrudan modal fiilden önce gelir (\"arbeiten zu können\")."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Frau Kaya meldet ihren kleinen Sohn in der Kinderbetreuung an,",
+              "answer": "um jeden Nachmittag in Teilzeit arbeiten zu können."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "نستخدم \"⁨um … zu⁩\" لتوضيح هدف الرحلة إلى المحمية الطبيعية. كلا الجزأين لهما نفس الفاعل (\"⁨die vierte Klasse⁩\") ويتوافقان في المعنى مع موضوع الطبيعة.",
+                "de": "Mit „um … zu“ erklären wir das Ziel des Ausflugs in den Naturpark. Beide Teile haben dasselbe Subjekt („die vierte Klasse“) und passen inhaltlich zum Thema Natur.",
+                "en": "We use \"um … zu\" to explain the purpose of the trip to the nature park. Both halves share the same subject (\"die vierte Klasse\") and fit the nature topic.",
+                "es": "Con «um … zu» explicamos el objetivo de la excursión al parque natural. Ambas partes tienen el mismo sujeto («die vierte Klasse») y encajan con el tema de la naturaleza.",
+                "ru": "Конструкция «um … zu» объясняет цель поездки в природный парк. Обе части имеют общее подлежащее («die vierte Klasse») и связаны по смыслу с природой.",
+                "tr": "\"um … zu\" yapısı doğa parkına yapılan gezinin amacını açıklar. İki bölümün de öznesi aynıdır (\"die vierte Klasse\") ve anlam olarak doğa konusuna uyar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Die vierte Klasse fährt am Freitag mit dem Bus in den Naturpark,",
+              "answer": "um im Wald gemeinsam junge Bäume zu pflanzen."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "نستخدم \"⁨ohne … zu⁩\" لبيان أن ⁨Lukas⁩ لم يقم بأمر مهم: فهو لم يتصل. مع الفعل المنفصل \"⁨anrufen⁩\" تأتي \"⁨zu⁩\" في الوسط (\"⁨anzurufen⁩\")، وكلمة \"⁨seine⁩\" تطابق \"⁨Lukas⁩\".",
+                "de": "Mit „ohne … zu“ sagen wir, dass Lukas etwas Wichtiges nicht tut: Er ruft nicht an. Bei dem trennbaren Verb „anrufen“ steht „zu“ in der Mitte („anzurufen“), und „seine“ passt zu „Lukas“.",
+                "en": "We use \"ohne … zu\" to say that Lukas fails to do something important: he does not call. With the separable verb \"anrufen\", \"zu\" goes in the middle (\"anzurufen\"), and \"seine\" matches \"Lukas\".",
+                "es": "Con «ohne … zu» decimos que Lukas no hace algo importante: no llama por teléfono. En el verbo separable «anrufen», «zu» va en el medio («anzurufen») y «seine» concuerda con «Lukas».",
+                "ru": "Конструкция «ohne … zu» показывает, что Lukas не делает важного действия: он не звонит. У отделяемого глагола «anrufen» частица «zu» стоит в середине («anzurufen»), а «seine» согласуется с «Lukas».",
+                "tr": "\"ohne … zu\" yapısı Lukas'ın önemli bir şeyi yapmadığını anlatır: ailesini aramaz. Ayrılabilen \"anrufen\" fiilinde \"zu\" ortaya gelir (\"anzurufen\") ve \"seine\" kelimesi \"Lukas\" ile uyumludur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Lukas kommt erst eine Stunde nach Schulschluss nach Hause,",
+              "answer": "ohne seine besorgten Eltern kurz anzurufen."
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "نستخدم \"⁨statt … zu⁩\" للبديل الذي يتجنبه ⁨Amir⁩: فهو لا يستخدم البلاستيك. يشير الضمير \"⁨es⁩\" إلى \"⁨sein Pausenbrot⁩\"، وفي الفعل المنفصل \"⁨einpacken⁩\" تأتي \"⁨zu⁩\" في الوسط (\"⁨einzupacken⁩\").",
+                "de": "Mit „statt … zu“ nennen wir die Alternative, die Amir vermeidet: Er benutzt kein Plastik. Das Pronomen „es“ passt zu „sein Pausenbrot“, und bei „einpacken“ steht „zu“ in der Mitte („einzupacken“).",
+                "en": "We use \"statt … zu\" for the alternative Amir avoids: he does not use plastic. The pronoun \"es\" refers to \"sein Pausenbrot\", and in the separable verb \"einpacken\", \"zu\" goes in the middle (\"einzupacken\").",
+                "es": "Con «statt … zu» indicamos la alternativa que Amir evita: no usa plástico. El pronombre «es» se refiere a «sein Pausenbrot» y en el verbo separable «einpacken», «zu» va en el medio («einzupacken»).",
+                "ru": "Конструкция «statt … zu» называет вариант, от которого Amir отказывается: он не использует пластик. Местоимение «es» относится к «sein Pausenbrot», а у глагола «einpacken» частица «zu» ставится в середине («einzupacken»).",
+                "tr": "\"statt … zu\" yapısı Amir'in yapmadığı alternatifi belirtir: plastik kullanmaz. \"es\" zamiri \"sein Pausenbrot\" kelimesine karşılık gelir ve ayrılabilen \"einpacken\" fiilinde \"zu\" ortaya gelir (\"einzupacken\")."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Amir legt sein Pausenbrot jeden Morgen in eine feste Dose,",
+              "answer": "statt es jedes Mal in Plastik einzupacken."
+            }
+          ]
+        },
+        {
+          "id": "uz-3",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["um", "ohne", "statt", "weil"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "تُعبّر \"⁨um … zu⁩\" عن الهدف أو الغاية. يجمع التلاميذ القمامة بهدف حماية البيئة.",
+                "de": "„um … zu“ zeigt ein Ziel. Die Schüler sammeln Müll mit dem Ziel, die Umwelt zu schützen.",
+                "en": "\"um … zu\" expresses a goal or purpose. The students collect trash in order to protect the environment.",
+                "es": "\"um … zu\" expresa un objetivo o finalidad. Los alumnos recogen basura para proteger el medio ambiente.",
+                "ru": "Конструкция «um … zu» обозначает цель. Ученики собирают мусор, чтобы защитить окружающую среду.",
+                "tr": "\"um … zu\" bir amaç bildirir. Öğrenciler çevreyi korumak amacıyla çöp topluyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Nächste Woche werden die Schüler im Park Müll sammeln, ___ die Umwelt zu schützen.",
+              "answers": [["um"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "تدل \"⁨ohne … zu⁩\" على أن شيئًا ما لا يحدث. يرمي الناس البلاستيك في الغابة دون أن يفكروا في الحيوانات.",
+                "de": "„ohne … zu“ zeigt, dass etwas nicht passiert. Die Menschen werfen Plastik weg und denken dabei nicht an die Tiere.",
+                "en": "\"ohne … zu\" shows that something does not happen. People throw plastic away without thinking about the animals.",
+                "es": "\"ohne … zu\" indica que algo no ocurre. La gente tira plástico al bosque sin pensar en los animales.",
+                "ru": "Конструкция «ohne … zu» показывает, что какое-то действие не происходит. Люди бросают пластик в лесу, не думая о животных.",
+                "tr": "\"ohne … zu\" bir şeyin yapılmadığını gösterir. İnsanlar hayvanları düşünmeden plastiği ormana atıyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In vielen Ländern werfen manche Menschen noch immer Plastik in den Wald, ___ an die Tiere zu denken.",
+              "answers": [["ohne"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "تُعبّر \"⁨statt … zu⁩\" عن بديل. تبقى ميا في رعاية الأطفال بدلًا من الجلوس وحدها في المنزل.",
+                "de": "„statt … zu“ zeigt eine Alternative. Mia bleibt in der Kinderbetreuung und sitzt nicht allein zu Hause.",
+                "en": "\"statt … zu\" expresses an alternative. Mia stays in childcare instead of sitting at home alone.",
+                "es": "\"statt … zu\" expresa una alternativa. Mia se queda en el cuidado infantil en lugar de estar sola en casa.",
+                "ru": "Конструкция «statt … zu» указывает на альтернативу. Миа остаётся в группе продлённого дня вместо того, чтобы сидеть дома одна.",
+                "tr": "\"statt … zu\" bir alternatifi belirtir. Mia evde yalnız oturmak yerine çocuk bakımında kalıyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Da beide Eltern lange arbeiten, bleibt Mia am Nachmittag in der Kinderbetreuung, ___ allein zu Hause zu sitzen.",
+              "answers": [["statt"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تُبيّن \"⁨um … zu⁩\" هدف الاجتماع. يلتقي الآباء للتخطيط معًا للرحلة المدرسية القادمة.",
+                "de": "„um … zu“ nennt das Ziel des Treffens. Die Eltern treffen sich, denn sie wollen zusammen den Ausflug planen.",
+                "en": "\"um … zu\" states the purpose of the meeting. The parents are meeting in order to plan the next school trip together.",
+                "es": "\"um … zu\" indica el propósito de la reunión. Los padres se reúnen para planificar juntos la próxima excursión escolar.",
+                "ru": "Конструкция «um … zu» называет цель встречи. Родители встречаются, чтобы вместе спланировать следующую школьную экскурсию.",
+                "tr": "\"um … zu\" buluşmanın amacını belirtir. Veliler bir sonraki okul gezisini birlikte planlamak için buluşuyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Am Dienstag treffen sich die Eltern im Klassenzimmer, ___ gemeinsam den nächsten Schulausflug zu planen.",
+              "answers": [["um"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "تعني \"⁨ohne … zu⁩\" أن شيئًا ما لم يحدث. يغادر السيد يلماز الفصل دون أن يلاحظ الورقة على طاولته.",
+                "de": "„ohne … zu“ bedeutet, dass etwas nicht passiert. Herr Yilmaz geht hinaus und bemerkt den Zettel nicht.",
+                "en": "\"ohne … zu\" means that something does not happen. Mr. Yilmaz leaves the room without noticing the note on his desk.",
+                "es": "\"ohne … zu\" significa que algo no sucede. El señor Yilmaz sale del aula sin darse cuenta de la nota en su mesa.",
+                "ru": "Конструкция «ohne … zu» означает, что какое-то действие не происходит. Господин Йылмаз выходит из класса, не заметив листок на столе.",
+                "tr": "\"ohne … zu\" bir eylemin gerçekleşmediğini gösterir. Bay Yılmaz masadaki kâğıdı fark etmeden sınıftan çıkıyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Nach dem Elternabend verlässt Herr Yilmaz schnell das Klassenzimmer, ___ den Zettel auf seinem Tisch zu bemerken.",
+              "answers": [["ohne"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "تُبيّن \"⁨um … zu⁩\" الهدف. تُقدّم المدرسة الابتدائية رعاية الأطفال بعد الظهر من أجل مساعدة العائلات.",
+                "de": "„um … zu“ zeigt das Ziel. Die Grundschule hat ein klares Ziel: Sie will den Familien helfen.",
+                "en": "\"um … zu\" shows the purpose. The primary school offers afternoon childcare in order to help the families.",
+                "es": "\"um … zu\" indica la finalidad. La escuela primaria ofrece cuidado infantil por la tarde para ayudar a las familias.",
+                "ru": "Конструкция «um … zu» обозначает цель. Начальная школа предлагает присмотр за детьми после обеда, чтобы помочь семьям.",
+                "tr": "\"um … zu\" amacı belirtir. İlkokul, ailelere yardım etmek için öğleden sonra çocuk bakımı sunuyor."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Da sich viele Eltern Sorgen machen, bietet die Grundschule am Nachmittag eine Kinderbetreuung an, ___ den Familien zu helfen.",
+              "answers": [["um"]]
+            }
+          ]
+        },
+        {
+          "id": "uz-4",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Er geht zum Elternabend. Er will die Lehrerin kennenlernen. [um … zu] → Er geht zum Elternabend, um die Lehrerin kennenzulernen.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "عندما يكون الفاعل نفسه، تعبّر «⁨um … zu⁩» عن الهدف وتحلّ محل «⁨wollen⁩». وتأتي «⁨zu besprechen⁩» في نهاية الجزء الخاص بـ «⁨um … zu⁩».",
+                "de": "Bei gleichem Subjekt nennt „um … zu“ ein Ziel und ersetzt „wollen“. „zu besprechen“ steht am Ende des Satzteils mit „um … zu“.",
+                "en": "With the same subject, \"um … zu\" expresses a goal and replaces \"wollen\". \"zu besprechen\" goes at the end of the \"um … zu\" clause.",
+                "es": "Con el mismo sujeto, «um … zu» expresa un objetivo y sustituye a «wollen». «zu besprechen» va al final de la parte con «um … zu».",
+                "ru": "При одинаковом подлежащем «um … zu» выражает цель и заменяет «wollen». «zu besprechen» стоит в конце части с «um … zu».",
+                "tr": "Aynı özneyle „um … zu“ bir amacı bildirir ve „wollen“ fiilinin yerini alır. „zu besprechen“, „um … zu“ bölümünün sonunda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Eltern kommen zum Elternabend. Sie wollen das Schulprojekt besprechen.",
+              "cue": "um … zu",
+              "answers": [
+                "Die Eltern kommen zum Elternabend, um das Schulprojekt zu besprechen.",
+                "Um das Schulprojekt zu besprechen, kommen die Eltern zum Elternabend."
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "تعبّر «⁨um … zu⁩» عن الهدف مع الفاعل نفسه وتحلّ محل «⁨wollen⁩». وفي الفعل المنفصل «⁨einsammeln⁩» توضع «⁨zu⁩» بين البادئة والفعل: «⁨einzusammeln⁩».",
+                "de": "„um … zu“ nennt bei gleichem Subjekt das Ziel und ersetzt „wollen“. Beim trennbaren Verb „einsammeln“ steht „zu“ zwischen Vorsilbe und Verb: „einzusammeln“.",
+                "en": "With the same subject, \"um … zu\" states the goal and replaces \"wollen\". With the separable verb \"einsammeln\", \"zu\" goes between the prefix and the verb: \"einzusammeln\".",
+                "es": "Con el mismo sujeto, «um … zu» expresa el objetivo y sustituye a «wollen». En el verbo separable «einsammeln», «zu» se coloca entre el prefijo y el verbo: «einzusammeln».",
+                "ru": "При одинаковом подлежащем «um … zu» указывает цель и заменяет «wollen». У глагола с отделяемой приставкой «einsammeln» частица «zu» ставится между приставкой и основой: «einzusammeln».",
+                "tr": "Aynı özneyle „um … zu“ amacı bildirir ve „wollen“ fiilinin yerini alır. Ayrılabilen „einsammeln“ fiilinde „zu“, ön ek ile fiilin arasına gelir: „einzusammeln“."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Schüler gehen in den Park. Sie wollen den Müll einsammeln.",
+              "cue": "um … zu",
+              "answers": [
+                "Die Schüler gehen in den Park, um den Müll einzusammeln.",
+                "Um den Müll einzusammeln, gehen die Schüler in den Park."
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "تربط «⁨ohne … zu⁩» مع الفاعل نفسه فعلًا لم يحدث وتحلّ محل «⁨nicht⁩». وتُفصل بفاصلة وتأتي «⁨zu informieren⁩» في نهاية هذا الجزء.",
+                "de": "„ohne … zu“ verbindet bei gleichem Subjekt eine fehlende Handlung und ersetzt „nicht“. Nach einem Komma steht „zu informieren“ am Ende dieses Satzteils.",
+                "en": "With the same subject, \"ohne … zu\" expresses a missing action and replaces \"nicht\". Separated by a comma, \"zu informieren\" stands at the end of that clause.",
+                "es": "Con el mismo sujeto, «ohne … zu» indica una acción que no se realiza y sustituye a «nicht». Separada por una coma, «zu informieren» va al final de esa parte.",
+                "ru": "При одинаковом подлежащем «ohne … zu» обозначает отсутствующее действие и заменяет «nicht». Часть с «ohne … zu» отделяется запятой, а «zu informieren» стоит в её конце.",
+                "tr": "Aynı özneyle „ohne … zu“ yapılmayan bir eylemi bağlar ve „nicht“ kelimesinin yerini alır. Virgülle ayrılan bu bölümün sonunda „zu informieren“ bulunur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Schule verschiebt den Ausflug. Sie informiert die Eltern nicht.",
+              "cue": "ohne … zu",
+              "answers": [
+                "Die Schule verschiebt den Ausflug, ohne die Eltern zu informieren.",
+                "Ohne die Eltern zu informieren, verschiebt die Schule den Ausflug."
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تعبّر «⁨statt … zu⁩» مع الفاعل نفسه عن بديل وتحلّ محل النفي «⁨keine⁩». وتأتي «⁨zu kaufen⁩» في نهاية الجزء الخاص بـ «⁨statt … zu⁩».",
+                "de": "„statt … zu“ nennt bei gleichem Subjekt eine Alternative und ersetzt die Verneinung „keine“. „zu kaufen“ steht am Ende des Satzteils mit „statt … zu“.",
+                "en": "With the same subject, \"statt … zu\" expresses an alternative and replaces the negation \"keine\". \"zu kaufen\" goes at the end of the \"statt … zu\" clause.",
+                "es": "Con el mismo sujeto, «statt … zu» indica una alternativa y sustituye a la negación «keine». «zu kaufen» va al final de la parte con «statt … zu».",
+                "ru": "При одинаковом подлежащем «statt … zu» указывает на альтернативу и заменяет отрицание «keine». «zu kaufen» стоит в конце части с «statt … zu».",
+                "tr": "Aynı özneyle „statt … zu“ bir alternatifi bildirir ve „keine“ olumsuzluğunun yerini alır. „zu kaufen“, „statt … zu“ bölümünün sonunda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder benutzen eigene Trinkflaschen. Sie kaufen keine Plastikflaschen.",
+              "cue": "statt … zu",
+              "answers": [
+                "Die Kinder benutzen eigene Trinkflaschen, statt Plastikflaschen zu kaufen.",
+                "Statt Plastikflaschen zu kaufen, benutzen die Kinder eigene Trinkflaschen."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-saetze",
+      "title": "Nebensätze mit da",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "da-1",
+          "instruction": "Kreuzen Sie an.",
+          "type": "choice",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "أداة الربط «⁨Da⁩» تذكر السبب: بسبب المطر تؤجّل المدرسة الرحلة. مع «⁨Da⁩» يأتي الفعل «⁨regnet⁩» في نهاية الجملة الجانبية.",
+                "de": "„Da“ nennt den Grund: Wegen des Regens verschiebt die Schule den Ausflug. „Obwohl“, „Trotzdem“ und „Deshalb“ passen hier vom Sinn oder von der Satzstellung her nicht.",
+                "en": "\"Da\" introduces a reason: the school postpones the trip because it is raining heavily. \"Obwohl\", \"Trotzdem\", and \"Deshalb\" do not fit the meaning or sentence structure here.",
+                "es": "«Da» introduce la causa: la escuela pospone la excursión porque llueve fuerte. «Obwohl», «Trotzdem» y «Deshalb» no encajan aquí por significado o por orden de palabras.",
+                "ru": "Союз «Da» указывает на причину: школа переносит экскурсию из-за сильного дождя. «Obwohl», «Trotzdem» и «Deshalb» не подходят здесь по смыслу или порядку слов.",
+                "tr": "\"Da\" bağlacı nedeni belirtir: Okul şiddetli yağmur yüzünden geziyi erteliyor. \"Obwohl\", \"Trotzdem\" ve \"Deshalb\" buraya anlam veya cümle yapısı bakımından uymaz."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ es stark regnet, verschiebt die Schule den Ausflug.",
+              "options": ["Da", "Obwohl", "Trotzdem", "Deshalb"],
+              "correct": 1
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "أداة الربط «⁨da⁩» تشرح السبب: نحن نفرز النفايات لأننا نريد حماية البيئة. الكلمات الأخرى لا تناسب المعنى أو ترتيب الفعل في النهاية.",
+                "de": "„da“ erklärt den Grund: Wir trennen den Müll, weil wir die Umwelt schützen wollen. „obwohl“ drückt einen Gegensatz aus, und bei „trotzdem“ und „deshalb“ steht das Verb nicht am Ende.",
+                "en": "\"da\" gives the reason why we sort the waste. \"obwohl\" expresses a contrast, and after \"trotzdem\" or \"deshalb\" the verb cannot go at the end.",
+                "es": "«da» explica el motivo por el que separamos la basura. «obwohl» expresa oposición, y con «trotzdem» y «deshalb» el verbo no va al final.",
+                "ru": "Союз «da» объясняет причину, почему мы сортируем мусор. «obwohl» выражает уступку, а после «trotzdem» и «deshalb» глагол не ставится в конец.",
+                "tr": "\"da\" bağlacı çöpü neden ayırdığımızı açıklar. \"obwohl\" zıtlık bildirir; \"trotzdem\" ve \"deshalb\" ile fiil cümle sonunda yer almaz."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir trennen in der Klasse den Müll, ___ wir die Umwelt schützen wollen.",
+              "options": ["obwohl", "da", "trotzdem", "deshalb"],
+              "correct": 2
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "تعبّر أداة الربط «⁨da⁩» عن السبب: الناس يوفّرون الماء لأن الجو جاف جداً هناك. أما «⁨obwohl⁩» و«⁨deshalb⁩» و«⁨damit⁩» فلا تناسب المعنى أو البنية.",
+                "de": "„da“ nennt den Grund für das Wassersparen: Dort ist es sehr trocken. „obwohl“, „deshalb“ und „damit“ passen hier vom Sinn oder von der Grammatik her nicht.",
+                "en": "\"da\" gives the reason for saving water: it is very dry there. \"obwohl\", \"deshalb\", and \"damit\" do not fit the meaning or grammar here.",
+                "es": "«da» indica la causa del ahorro de agua: allí hace mucho calor y sequedad. «obwohl», «deshalb» y «damit» no encajan por sentido ni gramática.",
+                "ru": "Союз «da» называет причину экономии воды: там очень сухо. «obwohl», «deshalb» и «damit» не подходят здесь по смыслу или грамматике.",
+                "tr": "\"da\" bağlacı su tasarrufunun nedenini belirtir: Orada hava çok kuraktır. \"obwohl\", \"deshalb\" ve \"damit\" buraya anlam veya dil bilgisi açısından uymaz."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In vielen Ländern sparen Menschen Wasser, ___ es dort sehr trocken ist.",
+              "options": ["obwohl", "deshalb", "da", "damit"],
+              "correct": 3
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "في الجملة الجانبية مع «⁨Da⁩» يأتي الفعل المصرّف «⁨organisiert⁩» في نهاية الجملة تماماً. لذلك الصيغة الصحيحة هي «⁨die Schule eine Kinderbetreuung organisiert⁩».",
+                "de": "„Da“ leitet einen Nebensatz ein. Im Nebensatz steht das konjugierte Verb „organisiert“ ganz am Ende.",
+                "en": "\"Da\" introduces a subordinate clause. In a subordinate clause, the conjugated verb \"organisiert\" goes at the very end.",
+                "es": "«Da» introduce una oración subordinada. En la subordinada, el verbo conjugado «organisiert» va al final de todo.",
+                "ru": "«Da» вводит придаточное предложение. В придаточном предложении спрягаемый глагол «organisiert» стоит в самом конце.",
+                "tr": "\"Da\" bir yan cümle başlatır. Yan cümlede çekimli fiil \"organisiert\" en sonda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Da ___, können beide Eltern zum Elternabend kommen.",
+              "options": [
+                "die Schule organisiert eine Kinderbetreuung",
+                "eine Kinderbetreuung organisiert die Schule",
+                "organisiert die Schule eine Kinderbetreuung",
+                "die Schule eine Kinderbetreuung organisiert"
+              ],
+              "correct": 4
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "في الجملة الجانبية مع «⁨da⁩» يأتي الفعل الناقص المصرّف «⁨müssen⁩» في النهاية تماماً بعد المصدر «⁨gehen⁩». لذلك الصيغة الصحيحة هي «⁨allein zur Schule gehen müssen⁩».",
+                "de": "Im Nebensatz mit „da“ steht das konjugierte Modalverb „müssen“ ganz am Ende, direkt hinter dem Infinitiv „gehen“.",
+                "en": "In a subordinate clause with \"da\", the conjugated modal verb \"müssen\" goes at the very end, right after the infinitive \"gehen\".",
+                "es": "En una subordinada con «da», el verbo modal conjugado «müssen» va al final de todo, justo después del infinitivo «gehen».",
+                "ru": "В придаточном предложении с «da» спрягаемый модальный глагол «müssen» стоит в самом конце, сразу после инфинитива «gehen».",
+                "tr": "\"da\" yan cümlesinde çekimli yardımcı fiil \"müssen\" en sonda, mastar \"gehen\" fiilinin hemen arkasında yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Viele Eltern machen sich Sorgen, da ihre Kinder ___.",
+              "options": [
+                "allein zur Schule gehen müssen",
+                "allein zur Schule müssen gehen",
+                "müssen allein zur Schule gehen",
+                "gehen allein zur Schule müssen"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "da-2",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "بعد «⁨da⁩» يأتي الفعل «⁨macht⁩» في نهاية الجملة الجانبية. وعندما تأتي جملة «⁨da⁩» في البداية، تبدأ الجملة الرئيسية بعد الفاصلة مباشرةً بالفعل «⁨trennen⁩».",
+                "de": "Nach „da“ steht das Verb „macht“ am Ende des Nebensatzes. Steht der „da“-Satz am Anfang, beginnt der Hauptsatz direkt nach dem Komma mit dem Verb „trennen“.",
+                "en": "After \"da\", the verb \"macht\" goes to the end of the subordinate clause. When the \"da\"-clause comes first, the main clause starts right after the comma with the verb \"trennen\".",
+                "es": "Después de «da», el verbo «macht» va al final de la oración subordinada. Cuando la oración con «da» va primero, la oración principal empieza justo después de la coma con el verbo «trennen».",
+                "ru": "После союза «da» глагол «macht» стоит в конце придаточного предложения. Если предложение с «da» стоит в начале, главное предложение сразу после запятой начинается с глагола «trennen».",
+                "tr": "\"da\" bağlacından sonra fiil (\"macht\") yan cümlenin sonunda yer alır. \"da\" cümlesi başta olduğunda, ana cümle virgülden hemen sonra fiille (\"trennen\") başlar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Da",
+                "unsere Klasse",
+                "ein Umweltprojekt",
+                "macht,",
+                "trennen",
+                "wir",
+                "den Müll"
+              ],
+              "answers": ["Wir trennen den Müll, da unsere Klasse ein Umweltprojekt macht"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "تأتي الجملة الرئيسية أولاً مع الفعل «⁨kommen⁩» في الموقع الثاني. وبعد الفاصلة تُقدّم «⁨da⁩» السبب، ويأتي الفعل «⁨haben⁩» في النهاية.",
+                "de": "Zuerst steht der Hauptsatz mit dem Verb „kommen“ auf Position 2. Nach dem Komma nennt „da“ den Grund, und das Verb „haben“ steht am Ende.",
+                "en": "The main clause comes first with the verb \"kommen\" in second position. After the comma, \"da\" introduces the reason, and the verb \"haben\" goes to the end.",
+                "es": "Primero va la oración principal con el verbo «kommen» en segunda posición. Después de la coma, «da» introduce el motivo y el verbo «haben» va al final.",
+                "ru": "Сначала стоит главное предложение с глаголом «kommen» на втором месте. После запятой союз «da» вводит причину, и глагол «haben» уходит в конец.",
+                "tr": "Önce fiilin (\"kommen\") ikinci sırada olduğu ana cümle gelir. Virgülden sonra \"da\" nedeni belirtir ve \"haben\" fiili sona gider."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Viele Eltern",
+                "kommen",
+                "zum Elternabend,",
+                "da",
+                "sie",
+                "wichtige Fragen",
+                "haben"
+              ],
+              "answers": ["Da sie wichtige Fragen haben, kommen viele Eltern zum Elternabend"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "بعد «⁨da⁩» تأتي الأفعال في نهاية الجملة الجانبية. ويقع الفعل الناقص المصرّف «⁨muss⁩» في النهاية تماماً بعد المصدر «⁨arbeiten⁩».",
+                "de": "Nach „da“ stehen die Verben am Ende des Nebensatzes. Das konjugierte Modalverb „muss“ steht ganz am Ende hinter dem Infinitiv „arbeiten“.",
+                "en": "After \"da\", the verbs go to the end of the subordinate clause. The conjugated modal verb \"muss\" stands at the very end after the infinitive \"arbeiten\".",
+                "es": "Después de «da», los verbos van al final de la oración subordinada. El verbo modal conjugado «muss» va al final de todo, detrás del infinitivo «arbeiten».",
+                "ru": "После «da» глаголы стоят в конце придаточного предложения. Спрягаемый модальный глагол «muss» стоит в самом конце после инфинитива «arbeiten».",
+                "tr": "\"da\" bağlacından sonra fiiller yan cümlenin sonunda yer alır. Çekimli yardımcı fiil \"muss\", mastar \"arbeiten\" fiilinden sonra en sonda durur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Frau Kaya",
+                "braucht",
+                "eine Kinderbetreuung,",
+                "da",
+                "sie",
+                "arbeiten",
+                "muss"
+              ],
+              "answers": ["Da sie arbeiten muss, braucht Frau Kaya eine Kinderbetreuung"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تُبيّن «⁨da⁩» السبب وتضع الفعل «⁨hat⁩» في نهاية الجملة الجانبية. وبعد الفاصلة تبدأ الجملة الرئيسية مباشرةً بالفعل «⁨machen⁩» ويليه الفاعل «⁨wir⁩».",
+                "de": "„da“ nennt den Grund und schickt das Verb „hat“ ans Ende des Nebensatzes. Danach beginnt der Hauptsatz direkt mit dem Verb „machen“, gefolgt vom Subjekt „wir“.",
+                "en": "\"da\" introduces the reason and sends the verb \"hat\" to the end of the subordinate clause. Then the main clause starts directly with the verb \"machen\", followed by the subject \"wir\".",
+                "es": "«da» indica el motivo y lleva el verbo «hat» al final de la oración subordinada. Después de la coma, la oración principal empieza directamente con el verbo «machen», seguido del sujeto «wir».",
+                "ru": "Союз «da» указывает причину и ставит глагол «hat» в конец придаточного предложения. После запятой главное предложение сразу начинается с глагола «machen», за которым идёт подлежащее «wir».",
+                "tr": "\"da\" nedeni belirtir ve \"hat\" fiilini yan cümlenin sonuna gönderir. Ardından ana cümle doğrudan \"machen\" fiiliyle başlar ve onu \"wir\" öznesi takip eder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Da", "der Schulbus", "Verspätung", "hat,", "machen", "wir", "uns Sorgen"],
+              "answers": ["Wir machen uns Sorgen, da der Schulbus Verspätung hat"]
+            }
+          ]
+        },
+        {
+          "id": "da-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Es regnet. Der Ausflug fällt aus. [da] → Da es regnet, fällt der Ausflug aus.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "تُستخدَم \"⁨da⁩\" لبيان السبب، لذا يأتي الفعل \"⁨kennen⁩\" في نهاية الجملة الجانبية. وإذا جاءت جملة \"⁨da⁩\" أولاً، يتبعها الفعل \"⁨erklärt⁩\" مباشرة بعد الفاصلة.",
+                "de": "Mit \"da\" nennt man den Grund, und das Verb \"kennen\" steht am Ende des Nebensatzes. Steht der \"da\"-Satz zuerst, folgt nach dem Komma direkt das Verb \"erklärt\".",
+                "en": "\"da\" introduces the reason, so the verb \"kennen\" moves to the end of the subordinate clause. When the \"da\"-clause comes first, the main clause starts directly with the verb \"erklärt\" after the comma.",
+                "es": "Con \"da\" se indica la causa y el verbo \"kennen\" va al final de la oración subordinada. Si la oración con \"da\" va primero, después de la coma sigue directamente el verbo \"erklärt\".",
+                "ru": "Союз \"da\" вводит причину, поэтому глагол \"kennen\" ставится в конец придаточного предложения. Если предложение с \"da\" стоит первым, после запятой сразу идёт глагол \"erklärt\".",
+                "tr": "\"da\" bağlacı nedeni belirtir ve \"kennen\" fiili yan cümlenin sonuna gider. \"da\" cümlesi başa geldiğinde, virgülden sonra doğrudan \"erklärt\" fiili gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder kennen die Mülltrennung nicht. Die Lehrerin erklärt alle Regeln.",
+              "cue": "da",
+              "answers": [
+                "Da die Kinder die Mülltrennung nicht kennen, erklärt die Lehrerin alle Regeln.",
+                "Die Lehrerin erklärt alle Regeln, da die Kinder die Mülltrennung nicht kennen."
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "في الجملة الجانبية مع \"⁨da⁩\" يجتمع الفعل المنفصل \"⁨anbietet⁩\" ويأتي في النهاية. وعندما تبدأ الجملة بـ \"⁨da⁩\"، يأتي الفعل \"⁨besuchen⁩\" مباشرة بعد الفاصلة.",
+                "de": "Im Nebensatz mit \"da\" steht das trennbare Verb \"anbietet\" zusammen am Ende. Beginnt der Satz mit \"da\", steht im Hauptsatz nach dem Komma sofort das Verb \"besuchen\".",
+                "en": "In a subordinate clause with \"da\", the separable verb \"anbietet\" stays together at the end. When the sentence starts with \"da\", the verb \"besuchen\" follows immediately after the comma.",
+                "es": "En la oración subordinada con \"da\", el verbo separable \"anbietet\" va unido al final. Si la oración empieza con \"da\", el verbo \"besuchen\" sigue justo después de la coma.",
+                "ru": "В придаточном предложении с \"da\" отделяемая приставка соединяется с глаголом, и \"anbietet\" стоит в конце. Если предложение начинается с \"da\", после запятой сразу стоит глагол \"besuchen\".",
+                "tr": "\"da\" ile kurulan yan cümlede ayrılabilen fiil \"anbietet\" birleşerek cümlenin sonuna gider. Cümle \"da\" ile başlarsa, virgülden hemen sonra \"besuchen\" fiili gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Schule bietet eine Kinderbetreuung an. Viele Eltern besuchen den Elternabend.",
+              "cue": "da",
+              "answers": [
+                "Da die Schule eine Kinderbetreuung anbietet, besuchen viele Eltern den Elternabend.",
+                "Viele Eltern besuchen den Elternabend, da die Schule eine Kinderbetreuung anbietet."
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "الجملة الأولى هي السبب، لذلك تبدأ بـ \"⁨da⁩\" ويأتي الفعل \"⁨bekommt⁩\" في النهاية. وإذا جاءت جملة \"⁨da⁩\" في البداية، يبدأ الجزء الرئيسي بعد الفاصلة بـ \"⁨mache⁩\" ثم \"⁨ich mir Sorgen⁩\".",
+                "de": "Der erste Satz ist der Grund, deshalb beginnt er mit \"da\" und das Verb \"bekommt\" steht am Ende. Steht der \"da\"-Satz vorne, kommt nach dem Komma zuerst \"mache\" und dann \"ich mir Sorgen\".",
+                "en": "The first sentence is the reason, so it starts with \"da\" and the verb \"bekommt\" moves to the end. When the \"da\"-clause comes first, the main clause starts with \"mache\" followed by \"ich mir Sorgen\".",
+                "es": "La primera oración indica la causa, por eso empieza con \"da\" y el verbo \"bekommt\" va al final. Si la oración con \"da\" va delante, la oración principal empieza tras la coma con \"mache\" seguido de \"ich mir Sorgen\".",
+                "ru": "Первое предложение выражает причину, поэтому оно начинается с \"da\", а глагол \"bekommt\" уходит в конец. Если придаточное с \"da\" стоит впереди, после запятой идёт \"mache\", а затем \"ich mir Sorgen\".",
+                "tr": "İlk cümle nedeni belirttiği için \"da\" ile başlar ve \"bekommt\" fiili sona gider. \"da\" cümlesi önde olduğunda, ana cümle virgülden sonra \"mache\" ile başlar ve ardından \"ich mir Sorgen\" gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mein Sohn bekommt schlechte Noten. Ich mache mir Sorgen.",
+              "cue": "da",
+              "answers": [
+                "Da mein Sohn schlechte Noten bekommt, mache ich mir Sorgen.",
+                "Ich mache mir Sorgen, da mein Sohn schlechte Noten bekommt."
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "مع الفعل الناقص في جملة \"⁨da⁩\" يأتي الفعل \"⁨müssen⁩\" في النهاية تماماً بعد \"⁨schützen⁩\". وفي الجملة الرئيسية يبقى الفعل المنفصل \"⁨arbeiten ... zusammen⁩\" منفصلاً، ويأتي \"⁨arbeiten⁩\" مباشرة بعد الفاصلة عندما تسبق جملة \"⁨da⁩\".",
+                "de": "Mit einem Modalverb steht im \"da\"-Satz das Verb \"müssen\" ganz am Ende nach \"schützen\". Im Hauptsatz bleibt \"arbeiten ... zusammen\" getrennt, und nach dem Komma steht zuerst \"arbeiten\".",
+                "en": "With a modal verb, \"müssen\" goes to the very end of the \"da\"-clause after \"schützen\". In the main clause, the separable verb \"arbeiten ... zusammen\" stays split, starting with \"arbeiten\" right after the comma when the \"da\"-clause comes first.",
+                "es": "Con un verbo modal, \"müssen\" va al final de la oración con \"da\", después de \"schützen\". En la oración principal, el verbo separable \"arbeiten ... zusammen\" sigue separado, y tras la coma va primero \"arbeiten\" si la oración con \"da\" está al principio.",
+                "ru": "С модальным глаголом в предложении с \"da\" глагол \"müssen\" стоит в самом конце после \"schützen\". В главном предложении отделяемая приставка у \"arbeiten ... zusammen\" отделяется, а после запятой сразу стоит \"arbeiten\".",
+                "tr": "Modal fiilli \"da\" yan cümlesinde \"müssen\" fiili \"schützen\" fiilinden sonra en sona gider. Ana cümlede ayrılabilen \"arbeiten ... zusammen\" fiili ayrı kalır ve \"da\" cümlesi baştaysa virgülden sonra hemen \"arbeiten\" gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Alle Länder müssen die Umwelt schützen. Viele Staaten arbeiten zusammen.",
+              "cue": "da",
+              "answers": [
+                "Da alle Länder die Umwelt schützen müssen, arbeiten viele Staaten zusammen.",
+                "Viele Staaten arbeiten zusammen, da alle Länder die Umwelt schützen müssen."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "futur",
+      "title": "Futur I",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "fu-1",
+          "instruction": "Kreuzen Sie an.",
+          "type": "choice",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "يتكوّن زمن ⁨Futur I⁩ من تصريف الفعل «⁨werden⁩» والمصدر في نهاية الجملة. مع الضمير «⁨ich⁩» تكون الصيغة الصحيحة «⁨werde⁩» للتعبير عن وعد.",
+                "de": "Für das Futur I braucht man eine Form von „werden“ und den Infinitiv am Ende. Bei „ich“ heißt die richtige Form „werde“ (Versprechen).",
+                "en": "Futur I is formed with a form of \"werden\" plus the infinitive at the end. With \"ich\", the correct form is \"werde\" (a promise).",
+                "es": "El Futur I se forma con una forma de «werden» y el infinitivo al final. Con «ich», la forma correcta es «werde» (una promesa).",
+                "ru": "Futur I образуется с помощью формы глагола «werden» и инфинитива в конце. С «ich» правильная форма — «werde» (обещание).",
+                "tr": "Futur I, \"werden\" fiilinin çekimli hali ve sonda mastar (Infinitiv) ile kurulur. \"ich\" öznesiyle doğru çekim \"werde\" olur (söz verme)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Keine Sorge, ich ___ morgen nach der Schule auf dein Kind aufpassen.",
+              "options": ["werde", "wirst", "wird", "werden"],
+              "correct": 1
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "في زمن ⁨Futur I⁩ يأتي بعد «⁨werden⁩» في نهاية الجملة دائمًا المصدر من دون «⁨zu⁩». لذلك فإن «⁨trennen⁩» هي الإجابة الصحيحة.",
+                "de": "Im Futur I steht nach „werden“ am Satzende immer der Infinitiv ohne „zu“. Deshalb ist „trennen“ richtig.",
+                "en": "In Futur I, \"werden\" is always followed by the infinitive without \"zu\" at the end of the sentence. Therefore, \"trennen\" is correct.",
+                "es": "En Futur I, después de «werden» siempre va el infinitivo sin «zu» al final de la oración. Por eso, «trennen» es correcto.",
+                "ru": "В Futur I после «werden» в конце предложения всегда стоит инфинитив без «zu». Поэтому правильно «trennen».",
+                "tr": "Futur I zamanında \"werden\" fiilinden sonra cümle sonunda her zaman \"zu\" olmadan mastar (Infinitiv) gelir. Bu yüzden \"trennen\" doğrudur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Nächste Woche werden die Kinder im Schulprojekt den Müll richtig ___.",
+              "options": ["trennt", "trennen", "zu trennen", "trennte"],
+              "correct": 2
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "في زمن ⁨Futur I⁩ يوضع المصدر في نهاية الجملة من دون «⁨zu⁩». وفي الأفعال القابلة للفصل يبقى المصدر متصلًا: «⁨mitbringen⁩».",
+                "de": "Im Futur I steht am Ende der Infinitiv ohne „zu“. Bei trennbaren Verben bleibt der Infinitiv zusammen: „mitbringen“.",
+                "en": "In Futur I, the infinitive without \"zu\" goes at the end. Separable verbs stay together in the infinitive: \"mitbringen\".",
+                "es": "En Futur I, al final va el infinitivo sin «zu». En los verbos separables, el infinitivo se escribe junto: «mitbringen».",
+                "ru": "В Futur I в конце стоит инфинитив без «zu». У глаголов с отделяемой приставкой инфинитив пишется слитно: «mitbringen».",
+                "tr": "Futur I zamanında sonda \"zu\" olmadan mastar yer alır. Ayrılabilen fiiller mastar halinde birleşik yazılır: \"mitbringen\"."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Zum Elternabend wird die Lehrerin alle Informationen zum Ausflug ___.",
+              "options": ["bringt mit", "mitbringt", "mitbringen", "mitzubringen"],
+              "correct": 3
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "يعبّر زمن ⁨Futur I⁩ هنا عن توقّع. الفعل «⁨werden⁩» غير منتظم، وصيغته مع الضمير «⁨du⁩» هي «⁨wirst⁩».",
+                "de": "Das Futur I drückt hier eine Vorhersage aus. Das Verb „werden“ ist unregelmäßig: bei „du“ heißt es „wirst“.",
+                "en": "Here, Futur I expresses a prediction. The verb \"werden\" is irregular: with \"du\", the correct form is \"wirst\".",
+                "es": "Aquí el Futur I expresa una predicción. El verbo «werden» es irregular: con «du», la forma correcta es «wirst».",
+                "ru": "Здесь Futur I выражает прогноз. Глагол «werden» неправильный: с «du» используется форма «wirst».",
+                "tr": "Burada Futur I bir tahmini ifade eder. \"werden\" düzensiz bir fiildir ve \"du\" ile \"wirst\" şeklinde çekilir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin sicher, du ___ bald eine gute Kinderbetreuung finden.",
+              "options": ["wird", "werde", "werdet", "wirst"],
+              "correct": 4
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "الفاعل «⁨die Menschen⁩» في صيغة الجمع. لذلك نحتاج في زمن ⁨Futur I⁩ إلى صيغة الجمع «⁨werden⁩».",
+                "de": "Das Subjekt „die Menschen“ steht im Plural. Deshalb braucht man für das Futur I die Pluralform „werden“.",
+                "en": "The subject \"die Menschen\" is plural. Therefore, Futur I requires the plural form \"werden\".",
+                "es": "El sujeto «die Menschen» está en plural. Por eso, para el Futur I se necesita la forma plural «werden».",
+                "ru": "Подлежащее «die Menschen» стоит во множественном числе. Поэтому для Futur I нужна форма «werden».",
+                "tr": "\"die Menschen\" öznesi çoğuldur. Bu yüzden Futur I için çoğul çekim olan \"werden\" gerekir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In vielen Ländern ___ die Menschen bald weniger Plastik benutzen.",
+              "options": ["werden", "werdet", "wird", "werde"],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "fu-2",
+          "instruction": "Ergänzen Sie.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "الفاعل هو «⁨ich⁩»، لذلك تصريف الفعل «⁨werden⁩» في المضارع هو «⁨werde⁩». ومع المصدر «⁨trennen⁩» في نهاية الجملة يتكوّن زمن المستقبل (⁨Futur I⁩).",
+                "de": "Das Subjekt ist „ich“, deshalb heißt die Form von „werden“ im Präsens „werde“. Zusammen mit dem Infinitiv „trennen“ am Satzende entsteht das Futur I.",
+                "en": "The subject is „ich“, so the present-tense form of „werden“ is „werde“. Together with the infinitive „trennen“ at the end of the sentence, it forms the Futur I.",
+                "es": "El sujeto es «ich», por eso la forma de presente de «werden» es «werde». Junto con el infinitivo «trennen» al final de la oración, forma el Futur I.",
+                "ru": "Подлежащее — «ich», поэтому форма глагола «werden» в настоящем времени — «werde». Вместе с инфинитивом «trennen» в конце предложения она образует Futur I.",
+                "tr": "Özne „ich“ olduğu için „werden“ fiilinin şimdiki zaman çekimi „werde“ olur. Cümle sonundaki „trennen“ mastarıyla birlikte Futur I oluşur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ab morgen ___ ich unseren Müll zu Hause besser trennen.",
+              "hint": "(werden)",
+              "answers": [["werde"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "مع «⁨du⁩» يتغيّر حرف العلة في الفعل «⁨werden⁩» إلى «⁨i⁩» ويُحذف حرف «⁨d⁩»: «⁨du wirst⁩». ومع المصدر «⁨kennenlernen⁩» في النهاية تعبّر الجملة عن توقّع في زمن ⁨Futur I⁩.",
+                "de": "Bei „du“ wechselt der Vokal von „werden“ zu „i“ und das „d“ fällt weg: „du wirst“. Mit dem Infinitiv „kennenlernen“ am Ende drückt der Satz eine Vermutung im Futur I aus.",
+                "en": "With „du“, the vowel in „werden“ changes to „i“ and the „d“ is dropped: „du wirst“. With the infinitive „kennenlernen“ at the end, the sentence expresses an assumption in Futur I.",
+                "es": "Con «du», la vocal de «werden» cambia a «i» y desaparece la «d»: «du wirst». Con el infinitivo «kennenlernen» al final, la oración expresa una suposición en Futur I.",
+                "ru": "С «du» гласная в глаголе «werden» меняется на «i», а буква «d» выпадает: «du wirst». С инфинитивом «kennenlernen» в конце предложение выражает предположение в Futur I.",
+                "tr": "„du“ öznesinde „werden“ fiilindeki ünlü „i“ olur ve „d“ harfi düşer: „du wirst“. Sondaki „kennenlernen“ mastarıyla cümle Futur I zamanında bir tahmin bildirir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ beim Elternabend sicher viele nette Eltern aus der Klasse kennenlernen.",
+              "hint": "(werden)",
+              "answers": [["wirst"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "الفاعل هو «⁨wir⁩» (المتكلم الجمع)، لذلك الصيغة الصحيحة هي «⁨werden⁩». ومع «⁨sammeln⁩» في نهاية الجملة تتكوّن صيغة ⁨Futur I⁩.",
+                "de": "Das Subjekt ist „wir“ (1. Person Plural), deshalb lautet die richtige Form „werden“. Zusammen mit „sammeln“ am Satzende bildet sie das Futur I.",
+                "en": "The subject is „wir“ (1st person plural), so the correct form is „werden“. Together with „sammeln“ at the end of the sentence, it forms the Futur I.",
+                "es": "El sujeto es «wir» (1.ª persona del plural), por eso la forma correcta es «werden». Junto con «sammeln» al final de la oración, forma el Futur I.",
+                "ru": "Подлежащее — «wir» (1-е лицо множественного числа), поэтому правильная форма — «werden». Вместе с «sammeln» в конце предложения она образует Futur I.",
+                "tr": "Özne „wir“ (1. çoğul şahıs) olduğu için doğru çekim „werden“ olur. Cümle sonundaki „sammeln“ ile birlikte Futur I oluşturur."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Beim Schulprojekt ___ wir zuerst Papier, Plastik und Glas auf dem Schulhof sammeln.",
+              "hint": "(werden)",
+              "answers": [["werden"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "مع «⁨ihr⁩» (المخاطب الجمع) يبقى حرف «⁨e⁩» في «⁨werden⁩» وتُضاف النهاية «⁨-et⁩»: «⁨ihr werdet⁩». ومع المصدر «⁨sprechen⁩» في النهاية تكون الجملة في زمن ⁨Futur I⁩.",
+                "de": "Bei „ihr“ (2. Person Plural) bleibt das „e“ in „werden“ und man hängt „-et“ an: „ihr werdet“. Mit dem Infinitiv „sprechen“ am Ende steht der Satz im Futur I.",
+                "en": "With „ihr“ (2nd person plural), the „e“ in „werden“ stays and you add „-et“: „ihr werdet“. With the infinitive „sprechen“ at the end, the sentence is in Futur I.",
+                "es": "Con «ihr» (2.ª persona del plural), se mantiene la «e» de «werden» y se añade «-et»: «ihr werdet». Con el infinitivo «sprechen» al final, la oración está en Futur I.",
+                "ru": "С «ihr» (2-е лицо множественного числа) гласная «e» в «werden» сохраняется и добавляется окончание «-et»: «ihr werdet». С инфинитивом «sprechen» в конце предложение стоит в Futur I.",
+                "tr": "„ihr“ (2. çoğul şahıs) öznesinde „werden“ fiilindeki „e“ kalır ve „-et“ eki gelir: „ihr werdet“. Sondaki „sprechen“ mastarıyla cümle Futur I zamanındadır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Im Unterricht ___ ihr morgen über den Umweltschutz in verschiedenen Ländern sprechen.",
+              "hint": "(werden)",
+              "answers": [["werdet"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "الضمير «⁨Sie⁩» بحرف كبير هو صيغة الاحترام ويأخذ دائماً «⁨werden⁩». ومع «⁨machen⁩» في النهاية تعبّر الجملة عن توقّع في زمن ⁨Futur I⁩.",
+                "de": "Das großgeschriebene „Sie“ ist die Höflichkeitsform und braucht immer „werden“. Zusammen mit „machen“ am Ende drückt der Satz eine Vermutung im Futur I aus.",
+                "en": "Capitalized „Sie“ is the formal form and always takes „werden“. Together with „machen“ at the end, the sentence expresses an assumption in Futur I.",
+                "es": "«Sie» con mayúscula es la forma de cortesía y siempre lleva «werden». Junto con «machen» al final, la oración expresa una suposición en Futur I.",
+                "ru": "«Sie» с заглавной буквы — это вежливая форма, с которой всегда используется «werden». Вместе с «machen» в конце предложение выражает предположение в Futur I.",
+                "tr": "Büyük harfle yazılan „Sie“ nezaket biçimidir ve her zaman „werden“ alır. Sondaki „machen“ ile birlikte cümle Futur I zamanında bir tahmin bildirir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Nach dem Elternabend ___ Sie sich bestimmt weniger Sorgen um den Ausflug machen.",
+              "hint": "(werden)",
+              "answers": [["werden"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "في الجملة الرئيسية الفاعل هو «⁨die Grundschule⁩» (الغائب المفرد)، لذلك نحتاج إلى «⁨wird⁩». وبعد الجملة الفرعية مع «⁨da⁩» يأتي «⁨wird⁩» مباشرة في الموقع الثاني و«⁨anbieten⁩» في نهاية الجملة.",
+                "de": "Im Hauptsatz ist „die Grundschule“ das Subjekt (3. Person Singular), deshalb braucht man „wird“. Nach dem „da“-Nebensatz steht „wird“ direkt auf Position 2 und „anbieten“ am Satzende.",
+                "en": "In the main clause, „die Grundschule“ is the subject (3rd person singular), so you need „wird“. After the „da“ clause, „wird“ stands directly in position 2 and „anbieten“ at the end.",
+                "es": "En la oración principal el sujeto es «die Grundschule» (3.ª persona del singular), por eso se necesita «wird». Después de la subordinada con «da», «wird» va en la posición 2 y «anbieten» al final.",
+                "ru": "В главном предложении подлежащее — «die Grundschule» (3-е лицо ед. ч.), поэтому нужна форма «wird». После придаточного с «da» глагол «wird» стоит сразу на 2-м месте, а «anbieten» — в конце предложения.",
+                "tr": "Ana cümlede özne „die Grundschule“ (3. tekil şahıs) olduğu için „wird“ gerekir. „da“ yan cümlesinden sonra „wird“ hemen 2. sırada, „anbieten“ ise cümle sonunda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Da viele Eltern lange arbeiten, ___ die Grundschule ab Herbst eine Kinderbetreuung anbieten.",
+              "hint": "(werden)",
+              "answers": [["wird"]]
+            }
+          ]
+        },
+        {
+          "id": "fu-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "في زمن المستقبل (⁨Futur I⁩) يأتي الفعل المصرّف «⁨werden⁩» (مع «⁨wir⁩») في الموقع الثاني. ويأتي المصدر «⁨starten⁩» في نهاية الجملة.",
+                "de": "Im Futur I steht das konjugierte Verb „werden“ (zu „wir“) auf Position 2. Der Infinitiv „starten“ steht am Satzende.",
+                "en": "In Futur I, the conjugated verb \"werden\" (matching \"wir\") is in position 2. The infinitive \"starten\" goes at the end of the sentence.",
+                "es": "En Futur I, el verbo conjugado «werden» (para «wir») va en segunda posición. El infinitivo «starten» va al final de la oración.",
+                "ru": "В Futur I спрягаемый глагол «werden» (для «wir») стоит на 2-м месте. Инфинитив «starten» стоит в конце предложения.",
+                "tr": "Futur I zamanında çekimlenmiş \"werden\" fiili (\"wir\" öznesine göre) 2. sırada yer alır. Mastar halindeki \"starten\" cümlenin sonuna gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Wir",
+                "werden",
+                "nächste Woche",
+                "ein Projekt zur Mülltrennung",
+                "starten"
+              ],
+              "answers": [
+                "Nächste Woche werden wir ein Projekt zur Mülltrennung starten",
+                "Ein Projekt zur Mülltrennung werden wir nächste Woche starten"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "عندما تأتي «⁨Heute Abend⁩» في الموقع الأول، يبقى الفعل «⁨werde⁩» (مع «⁨ich⁩») في الموقع الثاني ويتبعه «⁨ich⁩» مباشرة. ويأتي المصدر «⁨teilnehmen⁩» متصلًا في نهاية الجملة.",
+                "de": "Mit „Heute Abend“ auf Position 1 bleibt „werde“ (zu „ich“) auf Position 2, und „ich“ steht direkt danach. Der Infinitiv „teilnehmen“ steht zusammen am Satzende.",
+                "en": "With \"Heute Abend\" in position 1, \"werde\" (matching \"ich\") stays in position 2, followed directly by \"ich\". The infinitive \"teilnehmen\" stays together at the end of the sentence.",
+                "es": "Con «Heute Abend» en primera posición, «werde» (para «ich») se mantiene en segunda posición y «ich» va justo después. El infinitivo «teilnehmen» va unido al final de la oración.",
+                "ru": "Когда «Heute Abend» стоит на 1-м месте, «werde» (для «ich») остаётся на 2-м месте, а «ich» идёт сразу после него. Инфинитив «teilnehmen» стоит слитно в конце предложения.",
+                "tr": "\"Heute Abend\" 1. sırada olduğunda \"werde\" (\"ich\" öznesine göre) 2. sırada kalır ve \"ich\" hemen ardından gelir. Mastar halindeki \"teilnehmen\" ayrılmadan cümlenin sonunda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Heute Abend", "werde", "ich", "am Elternabend", "teilnehmen"],
+              "answers": [
+                "Ich werde heute Abend am Elternabend teilnehmen",
+                "Am Elternabend werde ich heute Abend teilnehmen"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "في زمن المستقبل (⁨Futur I⁩) يأتي الفعل «⁨wirst⁩» (مع «⁨du⁩») في الموقع الثاني والمصدر «⁨finden⁩» في نهاية الجملة. وتأتي كلمة «⁨bald⁩» قبل المفعول به «⁨eine gute Kinderbetreuung⁩».",
+                "de": "Im Futur I steht „wirst“ (zu „du“) auf Position 2, und der Infinitiv „finden“ steht am Satzende. „bald“ steht vor dem Objekt „eine gute Kinderbetreuung“.",
+                "en": "In Futur I, \"wirst\" (matching \"du\") is in position 2, and the infinitive \"finden\" is at the end of the sentence. \"bald\" comes before the object \"eine gute Kinderbetreuung\".",
+                "es": "En Futur I, «wirst» (para «du») va en segunda posición y el infinitivo «finden» al final de la oración. «bald» va antes del objeto «eine gute Kinderbetreuung».",
+                "ru": "В Futur I форма «wirst» (для «du») стоит на 2-м месте, а инфинитив «finden» — в конце предложения. Слово «bald» стоит перед дополнением «eine gute Kinderbetreuung».",
+                "tr": "Futur I zamanında \"wirst\" (\"du\" öznesine göre) 2. sırada, mastar \"finden\" ise cümlenin sonunda yer alır. \"bald\" zarfı \"eine gute Kinderbetreuung\" nesnesinden önce gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Du", "wirst", "bald", "eine gute Kinderbetreuung", "finden"],
+              "answers": [
+                "Bald wirst du eine gute Kinderbetreuung finden",
+                "Eine gute Kinderbetreuung wirst du bald finden"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "عندما تأتي «⁨Nach dem Gespräch⁩» في الموقع الأول، يتبعها الفعل «⁨werdet⁩» (مع «⁨ihr⁩») في الموقع الثاني ثم «⁨ihr⁩». ويأتي المصدر «⁨haben⁩» في النهاية.",
+                "de": "Wenn „Nach dem Gespräch“ auf Position 1 steht, folgt das Verb „werdet“ (zu „ihr“) auf Position 2 und danach „ihr“. Der Infinitiv „haben“ steht am Ende.",
+                "en": "When \"Nach dem Gespräch\" is in position 1, the verb \"werdet\" (matching \"ihr\") follows in position 2 and then \"ihr\". The infinitive \"haben\" goes at the end.",
+                "es": "Cuando «Nach dem Gespräch» está en primera posición, le sigue el verbo «werdet» (para «ihr») en segunda posición y después «ihr». El infinitivo «haben» va al final.",
+                "ru": "Когда «Nach dem Gespräch» стоит на 1-м месте, на 2-м месте идёт глагол «werdet» (для «ihr»), а затем «ihr». Инфинитив «haben» стоит в конце.",
+                "tr": "\"Nach dem Gespräch\" 1. sırada olduğunda 2. sırada \"werdet\" (\"ihr\" öznesine göre) ve ardından \"ihr\" gelir. Mastar halindeki \"haben\" cümlenin sonunda yer alır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Nach dem Gespräch", "werdet", "ihr", "weniger Sorgen", "haben"],
+              "answers": [
+                "Ihr werdet nach dem Gespräch weniger Sorgen haben",
+                "Weniger Sorgen werdet ihr nach dem Gespräch haben"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wortschatz-umwelt",
+      "title": "Wortschatz: Umwelt und Schule",
+      "kind": "vocab",
+      "exercises": [
+        {
+          "id": "wu-1",
+          "instruction": "Was bedeutet das? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "تتكون كلمة \"⁨die Mülltrennung⁩\" من \"⁨Müll⁩\" (قمامة) و\"⁨trennen⁩\" (يفصل). وتعني فرز النفايات حسب نوع المادة في حاويات مختلفة.",
+                "de": "„Die Mülltrennung“ kommt von „Müll“ und „trennen“. Man wirft nicht alles zusammen weg, sondern sortiert den Abfall nach Material in verschiedene Tonnen.",
+                "en": "\"Die Mülltrennung\" combines \"Müll\" (trash) and \"trennen\" (to separate). It means sorting waste by material into different bins instead of throwing everything together.",
+                "es": "\"Die Mülltrennung\" une \"Müll\" (basura) y \"trennen\" (separar). Significa clasificar los residuos por material en distintos contenedores.",
+                "ru": "Слово «die Mülltrennung» состоит из «Müll» (мусор) и «trennen» (разделять). Оно означает сортировку отходов по материалам в разные контейнеры.",
+                "tr": "\"Die Mülltrennung\" kelimesi \"Müll\" (çöp) ve \"trennen\" (ayırmak) sözcüklerinden oluşur. Atıkları malzemelerine göre farklı çöp kutularına ayırmak anlamına gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Mülltrennung",
+              "answer": "Das Sortieren von Abfall in verschiedene Tonnen für Papier, Glas, Plastik und Essensreste"
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "تتكون كلمة \"⁨der Elternabend⁩\" من \"⁨Eltern⁩\" (الأهل) و\"⁨Abend⁩\" (المساء). وهي اجتماع في المدرسة يتحدث فيه المعلمون مع الأهل عن الصف الدراسي.",
+                "de": "„Der Elternabend“ besteht aus „Eltern“ und „Abend“. Die Schule lädt Mütter und Väter nach Feierabend ein, um über Unterricht, Termine und Fragen zur Klasse zu sprechen.",
+                "en": "\"Der Elternabend\" combines \"Eltern\" (parents) and \"Abend\" (evening). It is a meeting at school where teachers talk with parents about the class.",
+                "es": "\"Der Elternabend\" combina \"Eltern\" (padres) y \"Abend\" (tarde-noche). Es una reunión en la escuela donde los profesores hablan con los padres sobre la clase.",
+                "ru": "Слово «der Elternabend» состоит из «Eltern» (родители) и «Abend» (вечер). Это собрание в школе, на котором учителя обсуждают с родителями дела класса.",
+                "tr": "\"Der Elternabend\" kelimesi \"Eltern\" (ebeveynler) ve \"Abend\" (akşam) sözcüklerinden gelir. Öğretmenlerin velilerle sınıf hakkında konuştuğu okul toplantısıdır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "der Elternabend",
+              "answer": "Ein Treffen in der Schule, bei dem Lehrer mit Müttern und Vätern über die Klasse sprechen"
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "عند شراء مشروب في \"⁨die Pfandflasche⁩\" يدفع الشخص مبلغ تأمين إضافيًا يُسمى \"⁨Pfand⁩\". وعند إعادة الزجاجة الفارغة إلى المتجر يسترد هذا المال.",
+                "de": "Für „die Pfandflasche“ bezahlt man beim Kauf extra Geld, das „Pfand“. Wenn man die leere Flasche im Laden zurückgibt, bekommt man dieses Geld wieder.",
+                "en": "For \"die Pfandflasche\", you pay a small deposit (\"Pfand\") when buying a drink. When you return the empty bottle to the store, you get that money back.",
+                "es": "Por \"die Pfandflasche\" se paga un pequeño depósito (\"Pfand\") al comprar la bebida. Al devolver la botella vacía en la tienda, te devuelven ese dinero.",
+                "ru": "За «die Pfandflasche» при покупке напитка платят небольшой залог («Pfand»). Когда пустую бутылку сдают обратно в магазин, эти деньги возвращают.",
+                "tr": "\"Die Pfandflasche\" için içecek alırken \"Pfand\" adlı depozito ödenir. Boş şişeyi mağazaya geri verdiğinizde bu parayı geri alırsınız."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Pfandflasche",
+              "answer": "Eine Flasche für Getränke, für die man im Laden Geld zurückbekommt, wenn man sie leer abgibt"
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "تأتي كلمة \"⁨die Betreuung⁩\" من الفعل \"⁨betreuen⁩\" (يرعى أو يهتم بـ). وفي المدرسة تعني رعاية الأطفال والانتباه لهم بعد الدوام حتى يأتي الأهل لأخذهم.",
+                "de": "„Die Betreuung“ kommt vom Verb „betreuen“ und bedeutet, dass jemand auf Kinder aufpasst und ihnen hilft. In der Schule nutzen viele berufstätige Eltern dieses Angebot am Nachmittag.",
+                "en": "\"Die Betreuung\" comes from the verb \"betreuen\" (to look after). At school, it refers to after-school care where adults watch over children until parents pick them up.",
+                "es": "\"Die Betreuung\" viene del verbo \"betreuen\" (cuidar). En la escuela se refiere al cuidado de los niños después de clase hasta que los padres los recogen.",
+                "ru": "Слово «die Betreuung» происходит от глагола «betreuen» (присматривать, заботиться). В школе это присмотр за детьми после уроков, пока родители на работе.",
+                "tr": "\"Die Betreuung\" kelimesi \"betreuen\" (ilgilenmek, bakmak) fiilinden gelir. Okulda, ebeveynler gelene kadar yetişkinlerin ders sonrası çocuklara göz kulak olmasıdır."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Betreuung",
+              "answer": "Ein Angebot nach dem Unterricht, bei dem Erwachsene auf die Kinder aufpassen, bis die Eltern sie abholen"
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "تجمع كلمة \"⁨das Schulprojekt⁩\" بين \"⁨Schule⁩\" (مدرسة) و\"⁨Projekt⁩\" (مشروع). وهي مهمة مشتركة يعمل عليها الصف الدراسي لعدة أيام حول موضوع معين.",
+                "de": "„Das Schulprojekt“ verbindet „Schule“ und „Projekt“. Eine Klasse arbeitet dabei nicht nur eine Stunde, sondern über mehrere Tage gemeinsam an einem großen Thema.",
+                "en": "\"Das Schulprojekt\" combines \"Schule\" (school) and \"Projekt\" (project). It is a joint task that a class works on over several days to explore one topic.",
+                "es": "\"Das Schulprojekt\" une \"Schule\" (escuela) y \"Projekt\" (proyecto). Es una tarea conjunta en la que una clase trabaja durante varios días sobre un tema.",
+                "ru": "Слово «das Schulprojekt» объединяет «Schule» (школа) и «Projekt» (проект). Это совместная работа класса над одной темой в течение нескольких дней.",
+                "tr": "\"Das Schulprojekt\" kelimesi \"Schule\" (okul) ve \"Projekt\" (proje) sözcüklerini birleştirir. Bir sınıfın belirli bir konu üzerinde birkaç gün boyunca birlikte çalıştığı ortak görevdir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "das Schulprojekt",
+              "answer": "Eine gemeinsame Aufgabe, an der eine Klasse über mehrere Tage zu einem Thema arbeitet"
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "ترتبط كلمة \"⁨die Verpackung⁩\" بالفعل \"⁨verpacken⁩\" (يغلّف). وتشير إلى الكرتون أو البلاستيك المحيط بمنتج من السوبرماركت.",
+                "de": "„Die Verpackung“ gehört zum Verb „verpacken“. Das Wort bezeichnet den Karton oder das Plastik um ein Produkt im Supermarkt.",
+                "en": "\"Die Verpackung\" comes from the verb \"verpacken\" (to wrap or pack). It means the cardboard or plastic material around a product from the supermarket.",
+                "es": "\"Die Verpackung\" viene del verbo \"verpacken\" (envolver o empaquetar). Se refiere al cartón o plástico que rodea un producto del supermercado.",
+                "ru": "Слово «die Verpackung» связано с глаголом «verpacken» (упаковывать). Оно обозначает картон или пластик вокруг товара из супермаркета.",
+                "tr": "\"Die Verpackung\" kelimesi \"verpacken\" (paketlemek) fiilinden gelir. Süpermarketteki bir ürünün etrafındaki karton veya plastik malzemeyi ifade eder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "die Verpackung",
+              "answer": "Das Material aus Karton oder Plastik um ein Produkt aus dem Supermarkt"
+            }
+          ]
+        },
+        {
+          "id": "wu-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": [
+            "Müll",
+            "Pfand",
+            "Elternabend",
+            "Ausflug",
+            "Strom",
+            "Umwelt",
+            "Betreuung",
+            "Zeugnis"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "ar": "في الألمانية نقول «⁨die Umwelt schützen⁩» عندما نحمي الطبيعة. هنا تناسب كلمة «⁨Umwelt⁩» فقط من حيث المعنى وأداة التعريف (مؤنث: «⁨die Umwelt⁩»).",
+                "de": "Man sagt „die Umwelt schützen“, wenn Menschen auf die Natur achten. Hier passt nur „Umwelt“ (feminin: „die Umwelt“).",
+                "en": "In German, you say \"die Umwelt schützen\" when people protect nature. Only \"Umwelt\" (feminine: \"die Umwelt\") fits the meaning and article here.",
+                "es": "En alemán se dice «die Umwelt schützen» cuando se cuida la naturaleza. Solo «Umwelt» (femenino: «die Umwelt») encaja aquí por significado y artículo.",
+                "ru": "По-немецки говорят «die Umwelt schützen», когда берегут природу. По смыслу и артиклю (женский род: «die Umwelt») здесь подходит только «Umwelt».",
+                "tr": "Almancada doğayı korumak için \"die Umwelt schützen\" ifadesi kullanılır. Hem anlam hem de artikel (dişil: \"die Umwelt\") açısından buraya sadece \"Umwelt\" uyar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "In vielen Ländern nutzen immer mehr Menschen Busse und Fahrräder, um die ___ zu schützen.",
+              "answers": [["Umwelt"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "ar": "«⁨Das Pfand⁩» هو مبلغ التأمين الذي نسترده في السوبرماركت عند إرجاع الزجاجات الفارغة. كما أن أداة التعريف «⁨das⁩» تتطلب اسماً محايداً.",
+                "de": "„Das Pfand“ ist das Geld, das man für leere Flaschen im Supermarkt zurückbekommt. Außerdem braucht der Satz nach „das“ ein neutrales Nomen.",
+                "en": "\"Das Pfand\" is the deposit money you get back for empty bottles at the supermarket. In addition, the article \"das\" requires a neuter noun.",
+                "es": "«Das Pfand» es el depósito que te devuelven en el supermercado por las botellas vacías. Además, el artículo «das» requiere un sustantivo neutro.",
+                "ru": "«Das Pfand» — это залог, который возвращают в супермаркете за пустые бутылки. Кроме того, после артикля «das» нужно существительное среднего рода.",
+                "tr": "\"Das Pfand\", boş şişeleri süpermarkete geri verdiğinizde geri aldığınız depozito parasıdır. Ayrıca \"das\" artikelinden sonra nötr bir isim gerekir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Statt leere Flaschen einfach wegzuwerfen, bringe ich sie in den Supermarkt und bekomme dort das ___ zurück.",
+              "answers": [["Pfand"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "ar": "«⁨Die Betreuung⁩» تعني رعاية الأطفال بعد انتهاء الدروس. هذه الكلمة تناسب الجملة لأن الوالدين يعملان حتى الساعة الخامسة مساءً.",
+                "de": "„Die Betreuung“ bedeutet, dass Erwachsene nach dem Unterricht auf die Kinder aufpassen. Das passt hier genau, weil beide Eltern bis 17 Uhr arbeiten.",
+                "en": "\"Die Betreuung\" means childcare where adults look after the children after school. This fits here because both parents work until 5 p.m.",
+                "es": "«Die Betreuung» significa el cuidado de los niños después de las clases. Encaja aquí porque ambos padres trabajan hasta las 17 horas.",
+                "ru": "«Die Betreuung» означает присмотр за детьми после уроков. Это слово подходит по смыслу, так как оба родителя работают до 17 часов.",
+                "tr": "\"Die Betreuung\", dersten sonra çocuklarla ilgilenilmesi ve onlara bakılması anlamına gelir. Her iki ebeveyn de saat 17'ye kadar çalıştığı için buraya tam uyar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Da beide Eltern bis 17 Uhr arbeiten müssen, melden sie ihren Sohn für die ___ am Nachmittag in der Schule an.",
+              "answers": [["Betreuung"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "ar": "نقول بالألمانية «⁨den Müll trennen⁩» عندما نفرز الورق والزجاج والبلاستيك في حاويات مختلفة. بعد «⁨den⁩» يأتي الاسم المذكر «⁨Müll⁩».",
+                "de": "Man sagt „den Müll trennen“, wenn man Papier, Glas und Plastik in verschiedene Tonnen wirft. Nach „den“ steht das maskuline Nomen „Müll“.",
+                "en": "In German, you say \"den Müll trennen\" when sorting paper, glass, and plastic into different bins. After \"den\", the masculine noun \"Müll\" fits.",
+                "es": "En alemán se dice «den Müll trennen» para separar papel, vidrio y plástico en distintos contenedores. Después de «den» va el sustantivo masculino «Müll».",
+                "ru": "Выражение «den Müll trennen» означает сортировать мусор (бумагу, стекло и пластик по разным контейнерам). После «den» стоит существительное мужского рода «Müll».",
+                "tr": "Kâğıt, cam ve plastiği farklı kutulara atmaya Almancada \"den Müll trennen\" denir. \"den\" artikelinden sonra eril isim \"Müll\" gelir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Bei dem Schulprojekt werfen die Kinder Papier, Glas und Plastik in verschiedene Tonnen, um den ___ richtig zu trennen.",
+              "answers": [["Müll"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "ar": "نقول «⁨einen Ausflug machen⁩» عندما يقوم الصف برحلة معاً إلى الطبيعة. هنا يناسب الاسم المذكر «⁨Ausflug⁩» بعد «⁨einen⁩».",
+                "de": "Man sagt „einen Ausflug machen“, wenn eine Klasse gemeinsam in die Natur fährt oder geht. Hier passt das maskuline Nomen „Ausflug“ nach „einen“.",
+                "en": "You say \"einen Ausflug machen\" when a class goes on a trip together into nature. Here the masculine noun \"Ausflug\" fits after \"einen\".",
+                "es": "Se dice «einen Ausflug machen» cuando una clase hace una excursión a la naturaleza. Aquí encaja el sustantivo masculino «Ausflug» después de «einen».",
+                "ru": "Выражение «einen Ausflug machen» означает «совершить экскурсию/поездку», например с классом в лес. После «einen» подходит существительное мужского рода «Ausflug».",
+                "tr": "Bir sınıfın birlikte doğaya gitmesi için \"einen Ausflug machen\" ifadesi kullanılır. \"einen\" artikelinden sonra eril isim \"Ausflug\" uyar."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Nächsten Freitag wird unsere Klasse einen ___ in den Wald machen, um dort Bäume und Tiere kennenzulernen.",
+              "answers": [["Ausflug"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "ar": "الضوء والكمبيوتر يحتاجان إلى الكهرباء، أي «⁨Strom⁩». عند إطفائهما يمكننا توفير الكهرباء («⁨Strom sparen⁩»).",
+                "de": "Licht und Computer brauchen elektrische Energie, also „Strom“. Wenn man sie ausschaltet, kann man „Strom sparen“.",
+                "en": "Lights and computers use electrical energy, which is \"Strom\". Turning them off helps to \"Strom sparen\" (save electricity).",
+                "es": "La luz y el ordenador consumen energía eléctrica, es decir, «Strom». Al apagarlos se puede ahorrar electricidad («Strom sparen»).",
+                "ru": "Для света и компьютера нужна электроэнергия — «Strom». Выключая их, можно экономить электричество («Strom sparen»).",
+                "tr": "Işık ve bilgisayar elektrik enerjisi, yani \"Strom\" kullanır. Bunları kapatarak elektrik tasarrufu yapabilirsiniz (\"Strom sparen\")."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wenn wir das Zimmer verlassen, schalten wir immer das Licht und den Computer aus, um ___ zu sparen.",
+              "answers": [["Strom"]]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

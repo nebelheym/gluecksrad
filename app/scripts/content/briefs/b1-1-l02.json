@@ -1,0 +1,105 @@
+{
+  "id": "b1-1-l02",
+  "level": "b1-1",
+  "lesson": 2,
+  "title": "Nachbarschaft, Wohnen und Miete",
+  "source": "Einfach gut! B1.1, Lektion 2",
+  "notes": "Thema der Lektion: Nachbarschaft, Wohnen und Miete (Hausordnung, Konflikte, Rechte von Mietern, Kündigung, formelle Schreiben). Nur Grammatik bis B1.1 Lektion 2: kein \"um … zu\", kein \"ohne … zu\", kein Futur I, kein Passiv.",
+  "topics": [
+    {
+      "id": "zu-infinitiv",
+      "title": "Infinitiv mit zu",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "zu-infinitiv-2",
+          "type": "gap_free",
+          "count": 6,
+          "focus": "In die Lücke kommt \"zu\" + Infinitiv des Verbs aus dem hint, auch trennbar (auszuziehen). hint: das Verb in Klammern, z. B. \"(ausziehen)\". Genau eine Lösung."
+        },
+        {
+          "id": "zu-infinitiv-3",
+          "type": "transform",
+          "count": 4,
+          "focus": "Satz mit vorgegebenem Anfang zu einem Infinitivsatz umformen; \"cue\" ist der Anfang.",
+          "example": "Ich räume den Keller auf. [Ich habe vor, …] → Ich habe vor, den Keller aufzuräumen."
+        },
+        {
+          "id": "zu-infinitiv-4",
+          "type": "build",
+          "count": 4,
+          "focus": "Sätze mit Infinitiv mit zu."
+        }
+      ]
+    },
+    {
+      "id": "partikeln",
+      "title": "Partikeln: wirklich, ziemlich, total …",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "partikeln-2",
+          "type": "match",
+          "count": 5,
+          "focus": "Links eine Aussage mit einer Gradpartikel (ziemlich, total, gar nicht, nicht besonders, überhaupt nicht, echt), rechts die dazu passende Folge. Jedes Paar eine andere Situation."
+        }
+      ]
+    },
+    {
+      "id": "obwohl",
+      "title": "Nebensätze mit obwohl",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "obwohl-2",
+          "type": "match",
+          "count": 5,
+          "focus": "Hauptsatz links, obwohl-Satz rechts; jede Situation eigen."
+        },
+        {
+          "id": "obwohl-3",
+          "type": "transform",
+          "count": 4,
+          "focus": "Zwei Sätze mit \"obwohl\" verbinden; der obwohl-Teil ist der erste Satz.",
+          "example": "Es ist spät. Die Nachbarn hören laute Musik. [obwohl] → Obwohl es spät ist, hören die Nachbarn laute Musik."
+        },
+        {
+          "id": "obwohl-4",
+          "type": "build",
+          "count": 4,
+          "focus": "Sätze mit obwohl, Verb am Ende."
+        }
+      ]
+    },
+    {
+      "id": "wortschatz-wohnen",
+      "title": "Wortschatz: Wohnen und Miete",
+      "kind": "vocab",
+      "exercises": [
+        {
+          "id": "ww-1",
+          "type": "match",
+          "count": 6,
+          "focus": "Wort (mit Artikel) links, kurze einfache Erklärung rechts: Kaution, Nebenkosten, Hausordnung, Kündigungsfrist, Mietvertrag, Vermieter usw.",
+          "instruction": "Was bedeutet das? Ordnen Sie zu."
+        },
+        {
+          "id": "ww-2",
+          "type": "gap_bank",
+          "count": 6,
+          "focus": "Passendes Nomen im Satz.",
+          "bank": [
+            "Miete",
+            "Kaution",
+            "Hausordnung",
+            "Vermieter",
+            "Nachbarn",
+            "Kündigung",
+            "Nebenkosten",
+            "Mietvertrag"
+          ]
+        }
+      ]
+    }
+  ]
+}

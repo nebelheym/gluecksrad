@@ -67,4 +67,13 @@
 
 **Готовые наборы QST не переписываются:** урок ссылается на их вопросы — `{"type": "choice", "from": {"set": "b1-01", "topic": "Adjektive im Dativ"}}`.
 
-**Проверка:** `npm run check:questions` (раздел «Урок …») и `npm test`. Скрипт `npm run content` пока собирает только наборы QST; генерация уроков через него — следующий шаг (бриф урока: темы урока и для каждой `exercises: [{ "type": "gap_free", "count": 6, "focus": "…" }]`).
+**Генерация урока скриптом.** Бриф `app/scripts/content/briefs/<id урока>.json`: темы урока и для каждой `exercises: [{ "id": "…", "type": "gap_free", "count": 6, "focus": "…" }]`. Из папки `app`:
+
+```
+npm run content:lesson -- generate b1-1-l02
+npm run content:lesson -- assemble b1-1-l02 --reject x031,x072
+```
+
+`generate` просит Gemini задания всех 6 типов с запасом, отдаёт их второй модели решать вслепую и пишет `drafts/<id>.review.txt`. Расхождения с ключом отклоняются; в `transform` и `build` верный порядок слов от проверяющей модели добавляется в `answers`. После просмотра черновика человеком или Claude (в первую очередь допустимые порядки слов в `build`) `assemble` собирает урок. Если урок уже есть, упражнения добавляются в темы по их `id`, старые не меняются. Прерванный `generate` продолжает с сохранённого места.
+
+**Проверка:** `npm run check:questions` (раздел «Урок …») и `npm test`.
