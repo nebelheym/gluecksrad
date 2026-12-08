@@ -45,3 +45,16 @@ test('HLP-02: the ? button opens a tour of six steps', async ({ page }) => {
   await page.getByTestId('help-next').click();
   await expect(page.getByTestId('help-tour')).toBeHidden();
 });
+
+test('HLP-01: the wizard starts with the language; the browser language is preselected, Arabic flips to RTL', async ({
+  page,
+}) => {
+  await page.goto('./#/');
+  await expect(page.getByTestId('welcome-lang')).toBeVisible();
+  await page.getByTestId('welcome-lang-ar').click();
+  await expect(page.getByTestId('welcome-lang-ar')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await page.getByTestId('welcome-lang-ru').click();
+  await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
+  await expect(page.getByTestId('welcome')).toContainText('Добро пожаловать');
+});

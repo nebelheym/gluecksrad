@@ -1,24 +1,14 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { setLanguage } from '../i18n';
-import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
+import { isLanguage, LANGUAGE_NAMES, LANGUAGES } from '../i18n/languages';
 import { useTour } from '../lib/onboarding';
 import type { Scale } from '../lib/prefs';
 import { setGloss, useGloss } from '../lib/useGloss';
 import { useTeacherMode } from '../lib/useTeacherMode';
 import { setUseMode, useUseMode } from '../lib/useUseMode';
 import { Flinki } from './mascot/Flinki';
-
-// Language names are shown in their own language, never translated.
-const NAMES: Record<Language, string> = {
-  de: 'Deutsch',
-  en: 'English',
-  ru: 'Русский',
-  tr: 'Türkçe',
-  ar: 'العربية',
-  es: 'Español',
-};
 
 interface Props {
   scale: Scale;
@@ -31,6 +21,8 @@ export function Header({ scale, onScaleChange }: Props) {
   const use = useUseMode();
   const teacher = useTeacherMode();
   const gloss = useGloss();
+  // on the home screen in group mode the results are a tile there: keep the header light
+  const onHomeGroup = useLocation().pathname === '/' && use === 'group';
   const openTour = useTour((st) => st.setOpen);
   // group and projector mode are teacher tools: without the teacher code they are off and hidden
   useEffect(() => {
@@ -49,7 +41,7 @@ export function Header({ scale, onScaleChange }: Props) {
         Flinki
       </Link>
       <div className="flex flex-wrap items-center gap-3">
-        {teacher && (
+        {teacher && !onHomeGroup && (
           <Link
             to="/teacher"
             data-testid="group-results"
@@ -120,7 +112,7 @@ export function Header({ scale, onScaleChange }: Props) {
           >
             {LANGUAGES.map((l) => (
               <option key={l} value={l}>
-                {NAMES[l]}
+                {LANGUAGE_NAMES[l]}
               </option>
             ))}
           </select>

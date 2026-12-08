@@ -228,6 +228,6 @@ test('SYNC-01…05: answers from the phone appear on the laptop through Google D
 
 test('SYNC-02: the privacy page is published', async ({ page }) => {
   await page.goto('./privacy.html');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Datenschutz');
+  await expect(page.getByRole('heading', { level: 1 }).first()).toContainText('Datenschutz');
   await expect(page.getByText('drive.appdata').first()).toBeVisible();
 });

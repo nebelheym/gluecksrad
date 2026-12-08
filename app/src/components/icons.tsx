@@ -6,6 +6,7 @@ const PATHS = {
   ear: 'M6 9a6 6 0 1 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0M10 9a2 2 0 0 1 4 0',
   check: 'M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 12l3 3 5-6',
   wheel: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4',
+  chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
 } as const;
 export type IconName = keyof typeof PATHS;
 

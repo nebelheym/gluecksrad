@@ -1,3 +1,5 @@
+import { useProfile } from '../../data/profile';
+
 // Flinki, the fox: our own artwork (MIT, like the rest of this repository). Four poses, one 64x64 drawing.
 // The colours are part of the illustration and do not follow the theme tokens.
 export type FlinkiPose = 'greeting' | 'calm' | 'correct' | 'cheer' | 'wink' | 'proud' | 'teacher';
@@ -24,20 +26,10 @@ export function poseForAnswer(correct: boolean, combo = 0): FlinkiPose {
   return correct ? (combo >= 3 ? 'cheer' : 'correct') : 'teacher';
 }
 
-const ORANGE = '#E8590C';
-const ORANGE_DARK = '#B8430A';
+import { FLINKI_FURS, ORANGE, ORANGE_DARK } from './furs';
 
-/** PRF-01: fur colours of the profile avatar, [fur, dark]. 0 = the classic orange Flinki. */
-export const FLINKI_FURS: readonly (readonly [string, string])[] = [
-  [ORANGE, ORANGE_DARK],
-  ['#C0392B', '#8E2A1F'],
-  ['#D4A017', '#9C7610'],
-  ['#8D6E63', '#5D4037'],
-  ['#90A4AE', '#607D8B'],
-  ['#5C6BC0', '#3949AB'],
-  ['#26A69A', '#00796B'],
-  ['#AB47BC', '#7B1FA2'],
-];
+export { FLINKI_FURS };
+
 const CREAM = '#FFF4E8';
 const INK = '#2B2118';
 
@@ -199,7 +191,7 @@ export function Flinki({
   pose = 'greeting',
   size = 64,
   title,
-  fur: furIndex = 0,
+  fur: furProp,
   wave = false,
   rank = 0,
 }: {
@@ -214,6 +206,9 @@ export function Flinki({
   /** accessible name; without it the picture is decorative */
   title?: string;
 }) {
+  // without an explicit fur the fox wears the colour chosen in the profile
+  const profileFur = useProfile((s) => s.profile.avatar);
+  const furIndex = furProp ?? profileFur ?? 0;
   const [fur, dark] = FLINKI_FURS[furIndex] ?? [ORANGE, ORANGE_DARK];
   return (
     <svg

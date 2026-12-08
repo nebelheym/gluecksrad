@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { FLINKI_FURS } from '../components/mascot/Flinki';
+import { FLINKI_FURS } from '../components/mascot/furs';
 
 /** PRF-01: the student's own profile — a nickname and a fox avatar. Nothing else. */
 export interface Profile {

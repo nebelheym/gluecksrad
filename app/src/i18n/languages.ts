@@ -20,3 +20,13 @@ export function pickLanguage(saved: string | null, browser: readonly string[]): 
   }
   return DEFAULT_LANGUAGE;
 }
+
+/** Language names are shown in their own language, never translated. */
+export const LANGUAGE_NAMES: Record<Language, string> = {
+  de: 'Deutsch',
+  en: 'English',
+  ru: 'Русский',
+  tr: 'Türkçe',
+  ar: 'العربية',
+  es: 'Español',
+};
