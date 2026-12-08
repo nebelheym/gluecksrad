@@ -67,7 +67,7 @@ export const GENRES: Record<Genre, GenreSpec> = {
     lead: 1.0,
     tail: 1.5,
     ambience: null,
-    ambienceDb: 24,
+    ambienceDb: 18,
     filter: 'anull',
   },
   monologue: {

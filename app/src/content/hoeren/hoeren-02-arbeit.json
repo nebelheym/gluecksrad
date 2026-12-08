@@ -26,7 +26,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "station-announcement"
         },
         {
           "id": "hoeren-02-t1-2",
@@ -44,7 +45,8 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "answering-machine"
         },
         {
           "id": "hoeren-02-t1-3",
@@ -63,7 +65,8 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "station-announcement"
+          "genre": "station-announcement",
+          "ambience": "street"
         },
         {
           "id": "hoeren-02-t1-4",
@@ -81,7 +84,9 @@
             }
           ],
           "transcriptReviewed": false,
-          "audioReviewed": false
+          "audioReviewed": false,
+          "genre": "shop-announcement",
+          "ambience": "office"
         }
       ],
       "items": [
@@ -402,7 +407,8 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "dialogue"
+          "genre": "dialogue",
+          "ambience": "cafe"
         },
         {
           "id": "hoeren-02-t3-2",
@@ -441,7 +447,8 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "shop-announcement"
+          "genre": "dialogue",
+          "ambience": "shop"
         },
         {
           "id": "hoeren-02-t3-3",
@@ -484,7 +491,7 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "dialogue"
+          "genre": "answering-machine"
         },
         {
           "id": "hoeren-02-t3-4",
