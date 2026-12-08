@@ -2,13 +2,14 @@ import type { Env } from './env';
 
 /**
  * Workers AI prices (Dec 2026): Whisper large-v3-turbo 46.63 neurons per audio minute;
- * Gemma 4 26B 9 091 neurons per M input tokens and 27 273 per M output tokens (reasoning tokens count as output).
+ * Mistral Small 3.1 24B 31 876 neurons per M input tokens and 50 488 per M output tokens
+ * (it does not reason, so the output is the JSON itself; the model comparison of 07.12.2026 chose it).
  */
 export const STT_PER_MINUTE = 46.63;
-const IN_PER_TOKEN = 9091 / 1e6;
-const OUT_PER_TOKEN = 27273 / 1e6;
+const IN_PER_TOKEN = 31876 / 1e6;
+const OUT_PER_TOKEN = 50488 / 1e6;
 /** Output budget of one text attempt (`max_tokens` in speak.ts) and a generous input size. */
-export const TEXT_MAX_OUT_TOKENS = 3000;
+export const TEXT_MAX_OUT_TOKENS = 1200;
 const TEXT_MAX_IN_TOKENS = 2000;
 
 /** Worst case of one text attempt: reserved before the call, refunded to the real usage after it (SEC-07). */

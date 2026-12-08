@@ -220,7 +220,7 @@ async function analyse(
   for (const format of FORMATS) {
     await budget.reserve();
     try {
-      const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', {
+      const out = await env.AI.run(env.TEXT_MODEL ?? '@cf/mistralai/mistral-small-3.1-24b-instruct', {
         messages: [
           { role: 'system', content: systemPrompt(lang) },
           { role: 'user', content: userPrompt(task, transcript) },
