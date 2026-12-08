@@ -405,7 +405,8 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "dialogue"
+          "genre": "dialogue",
+          "ambience": "office"
         },
         {
           "id": "hoeren-01-t3-2",
@@ -495,7 +496,7 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "dialogue"
+          "genre": "answering-machine"
         },
         {
           "id": "hoeren-01-t3-4",
@@ -542,7 +543,8 @@
           ],
           "transcriptReviewed": false,
           "audioReviewed": false,
-          "genre": "dialogue"
+          "genre": "dialogue",
+          "ambience": "street"
         }
       ],
       "items": [
