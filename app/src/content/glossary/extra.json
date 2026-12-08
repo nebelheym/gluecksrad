@@ -1873,6 +1873,5104 @@
       "tr": "bin",
       "ar": "ألف",
       "es": "mil"
+    },
+    "adjektiv": {
+      "lemma": "das Adjektiv",
+      "ru": "прилагательное",
+      "en": "adjective",
+      "tr": "sıfat",
+      "ar": "صفة",
+      "es": "adjetivo"
+    },
+    "adjektivendung": {
+      "lemma": "die Adjektivendung",
+      "ru": "окончание прилагательного",
+      "en": "adjective ending",
+      "tr": "sıfat eki",
+      "ar": "نهاية الصفة",
+      "es": "terminación de adjetivo"
+    },
+    "auto": {
+      "lemma": "das Auto",
+      "ru": "машина, автомобиль",
+      "en": "car",
+      "tr": "araba, otomobil",
+      "ar": "سيارة",
+      "es": "coche, auto"
+    },
+    "bedeutung": {
+      "lemma": "die Bedeutung",
+      "ru": "значение, смысл",
+      "en": "meaning, significance",
+      "tr": "anlam, önem",
+      "ar": "معنى, أهمية",
+      "es": "significado, importancia"
+    },
+    "besonders": {
+      "lemma": "besonders",
+      "ru": "особенно",
+      "en": "especially, particularly",
+      "tr": "özellikle",
+      "ar": "خاصة, خصوصا",
+      "es": "especialmente"
+    },
+    "dativ": {
+      "lemma": "der Dativ",
+      "ru": "дательный падеж",
+      "en": "dative",
+      "tr": "yönelme hali, datif",
+      "ar": "حالة الجر",
+      "es": "dativo"
+    },
+    "demonstrativpronomen": {
+      "lemma": "das Demonstrativpronomen",
+      "ru": "указательное местоимение",
+      "en": "demonstrative pronoun",
+      "tr": "işaret zamiri",
+      "ar": "اسم إشارة",
+      "es": "pronombre demostrativo"
+    },
+    "einfach": {
+      "lemma": "einfach",
+      "ru": "простой, просто",
+      "en": "simple, easy, simply",
+      "tr": "basit, kolay, sadece",
+      "ar": "بسيط, سهل, ببساطة",
+      "es": "fácil, simple, simplemente"
+    },
+    "entweder": {
+      "lemma": "entweder",
+      "ru": "или, либо",
+      "en": "either",
+      "tr": "ya",
+      "ar": "إما",
+      "es": "o, ya sea"
+    },
+    "erdgeschoss": {
+      "lemma": "das Erdgeschoss",
+      "ru": "первый этаж",
+      "en": "ground floor",
+      "tr": "zemin kat",
+      "ar": "الطابق الأرضي",
+      "es": "planta baja"
+    },
+    "ergänzen": {
+      "lemma": "ergänzen",
+      "ru": "дополнять",
+      "en": "to complete, to supplement",
+      "tr": "tamamlamak",
+      "ar": "يكمل, يضيف",
+      "es": "completar"
+    },
+    "fallen": {
+      "lemma": "fallen",
+      "ru": "падать",
+      "en": "to fall",
+      "tr": "düşmek",
+      "ar": "يسقط, يقع",
+      "es": "caer"
+    },
+    "frau": {
+      "lemma": "die Frau",
+      "ru": "женщина, госпожа, жена",
+      "en": "woman, wife, Mrs",
+      "tr": "kadın, eş, bayan",
+      "ar": "امرأة, سيدة, زوجة",
+      "es": "mujer, señora, esposa"
+    },
+    "freitag": {
+      "lemma": "der Freitag",
+      "ru": "пятница",
+      "en": "Friday",
+      "tr": "cuma",
+      "ar": "الجمعة",
+      "es": "viernes"
+    },
+    "funktionieren": {
+      "lemma": "funktionieren",
+      "ru": "работать, функционировать",
+      "en": "to work, to function",
+      "tr": "çalışmak, işlemek",
+      "ar": "يعمل, يشتغل",
+      "es": "funcionar"
+    },
+    "genitiv": {
+      "lemma": "der Genitiv",
+      "ru": "родительный падеж",
+      "en": "genitive",
+      "tr": "tamlayan hali, genitif",
+      "ar": "حالة الإضافة",
+      "es": "genitivo"
+    },
+    "geschlossen": {
+      "lemma": "geschlossen",
+      "ru": "закрытый",
+      "en": "closed",
+      "tr": "kapalı",
+      "ar": "مغلق",
+      "es": "cerrado"
+    },
+    "gold": {
+      "lemma": "das Gold",
+      "ru": "золото",
+      "en": "gold",
+      "tr": "altın",
+      "ar": "ذهب",
+      "es": "oro"
+    },
+    "haus": {
+      "lemma": "das Haus",
+      "ru": "дом",
+      "en": "house, home",
+      "tr": "ev",
+      "ar": "منزل, بيت",
+      "es": "casa"
+    },
+    "imperativ": {
+      "lemma": "der Imperativ",
+      "ru": "повелительное наклонение",
+      "en": "imperative",
+      "tr": "emir kipi",
+      "ar": "صيغة الأمر",
+      "es": "imperativo"
+    },
+    "infinitiv": {
+      "lemma": "der Infinitiv",
+      "ru": "инфинитив, неопределённая форма",
+      "en": "infinitive",
+      "tr": "mastar",
+      "ar": "المصدر",
+      "es": "infinitivo"
+    },
+    "jahr": {
+      "lemma": "das Jahr",
+      "ru": "год",
+      "en": "year",
+      "tr": "yıl, sene",
+      "ar": "سنة, عام",
+      "es": "año"
+    },
+    "kinderbetreuung": {
+      "lemma": "die Kinderbetreuung",
+      "ru": "присмотр за детьми",
+      "en": "childcare",
+      "tr": "çocuk bakımı",
+      "ar": "رعاية الأطفال",
+      "es": "cuidado infantil"
+    },
+    "konjunktion": {
+      "lemma": "die Konjunktion",
+      "ru": "союз",
+      "en": "conjunction",
+      "tr": "bağlaç",
+      "ar": "أداة ربط, حرف عطف",
+      "es": "conjunción"
+    },
+    "konjunktiv": {
+      "lemma": "der Konjunktiv",
+      "ru": "сослагательное наклонение",
+      "en": "subjunctive",
+      "tr": "dilek kipi, konjunktiv",
+      "ar": "صيغة التمني, الشرط",
+      "es": "subjuntivo"
+    },
+    "kreuzen": {
+      "lemma": "kreuzen",
+      "ru": "отмечать, пересекать",
+      "en": "to cross, to tick",
+      "tr": "işaretlemek, kesişmek",
+      "ar": "يؤشر, يعبر",
+      "es": "marcar, cruzar"
+    },
+    "kurz": {
+      "lemma": "kurz",
+      "ru": "короткий, краткий",
+      "en": "short, brief",
+      "tr": "kısa",
+      "ar": "قصير",
+      "es": "corto, breve"
+    },
+    "laut": {
+      "lemma": "laut",
+      "ru": "громкий, шумный",
+      "en": "loud, noisy",
+      "tr": "yüksek sesli, gürültülü",
+      "ar": "عال, صاخب",
+      "es": "alto, ruidoso"
+    },
+    "lektion": {
+      "lemma": "die Lektion",
+      "ru": "урок",
+      "en": "lesson",
+      "tr": "ders",
+      "ar": "درس",
+      "es": "lección"
+    },
+    "modalverb": {
+      "lemma": "das Modalverb",
+      "ru": "модальный глагол",
+      "en": "modal verb",
+      "tr": "modal fiil, yardımcı fiil",
+      "ar": "فعل مساعد",
+      "es": "verbo modal"
+    },
+    "musik": {
+      "lemma": "die Musik",
+      "ru": "музыка",
+      "en": "music",
+      "tr": "müzik",
+      "ar": "موسيقى",
+      "es": "música"
+    },
+    "partikel": {
+      "lemma": "die Partikel",
+      "ru": "частица",
+      "en": "particle",
+      "tr": "edat, parçacık",
+      "ar": "أداة, حرف",
+      "es": "partícula"
+    },
+    "personalpronomen": {
+      "lemma": "das Personalpronomen",
+      "ru": "личное местоимение",
+      "en": "personal pronoun",
+      "tr": "kişi zamiri",
+      "ar": "ضمير شخصي",
+      "es": "pronombre personal"
+    },
+    "possessivartikel": {
+      "lemma": "der Possessivartikel",
+      "ru": "притяжательный артикль",
+      "en": "possessive article",
+      "tr": "iyelik artikeli",
+      "ar": "أداة ملكية",
+      "es": "artículo posesivo"
+    },
+    "präposition": {
+      "lemma": "die Präposition",
+      "ru": "предлог",
+      "en": "preposition",
+      "tr": "edat, ilgeç",
+      "ar": "حرف جر",
+      "es": "preposición"
+    },
+    "relativpronomen": {
+      "lemma": "das Relativpronomen",
+      "ru": "относительное местоимение",
+      "en": "relative pronoun",
+      "tr": "ilgi zamiri",
+      "ar": "اسم موصول",
+      "es": "pronombre relativo"
+    },
+    "satz": {
+      "lemma": "der Satz",
+      "ru": "предложение",
+      "en": "sentence",
+      "tr": "cümle",
+      "ar": "جملة",
+      "es": "oración, frase"
+    },
+    "schön": {
+      "lemma": "schön",
+      "ru": "красивый, прекрасный",
+      "en": "beautiful, nice",
+      "tr": "güzel",
+      "ar": "جميل",
+      "es": "bonito, hermoso"
+    },
+    "sorge": {
+      "lemma": "die Sorge",
+      "ru": "забота, тревога",
+      "en": "worry, concern",
+      "tr": "endişe, kaygı",
+      "ar": "قلق, هم",
+      "es": "preocupación"
+    },
+    "spät": {
+      "lemma": "spät",
+      "ru": "поздний, поздно",
+      "en": "late",
+      "tr": "geç",
+      "ar": "متأخر",
+      "es": "tarde"
+    },
+    "stock": {
+      "lemma": "der Stock",
+      "ru": "этаж, палка",
+      "en": "floor, stick",
+      "tr": "kat, sopa",
+      "ar": "طابق, عصا",
+      "es": "piso, bastón"
+    },
+    "supermarkt": {
+      "lemma": "der Supermarkt",
+      "ru": "супермаркет",
+      "en": "supermarket",
+      "tr": "süpermarket",
+      "ar": "سوبرماركت",
+      "es": "supermercado"
+    },
+    "trennbar": {
+      "lemma": "trennbar",
+      "ru": "отделяемый",
+      "en": "separable",
+      "tr": "ayrılabilen",
+      "ar": "قابل للفصل",
+      "es": "separable"
+    },
+    "verb": {
+      "lemma": "das Verb",
+      "ru": "глагол",
+      "en": "verb",
+      "tr": "fiil",
+      "ar": "فعل",
+      "es": "verbo"
+    },
+    "verbot": {
+      "lemma": "das Verbot",
+      "ru": "запрет",
+      "en": "ban, prohibition",
+      "tr": "yasak",
+      "ar": "منع, حظر",
+      "es": "prohibición"
+    },
+    "wechselpräposition": {
+      "lemma": "die Wechselpräposition",
+      "ru": "предлог двойного управления",
+      "en": "two-way preposition",
+      "tr": "çift halli edat",
+      "ar": "حرف جر مزدوج",
+      "es": "preposición variable"
+    },
+    "woche": {
+      "lemma": "die Woche",
+      "ru": "неделя",
+      "en": "week",
+      "tr": "hafta",
+      "ar": "أسبوع",
+      "es": "semana"
+    },
+    "wortstellung": {
+      "lemma": "die Wortstellung",
+      "ru": "порядок слов",
+      "en": "word order",
+      "tr": "söz dizimi, kelime sırası",
+      "ar": "ترتيب الكلمات",
+      "es": "orden de las palabras"
+    },
+    "zuordnung": {
+      "lemma": "die Zuordnung",
+      "ru": "соотнесение, распределение",
+      "en": "matching, assignment",
+      "tr": "eşleştirme",
+      "ar": "مطابقة, تصنيف",
+      "es": "asignación, correspondencia"
+    },
+    "zwar": {
+      "lemma": "zwar",
+      "ru": "хотя, правда, а именно",
+      "en": "indeed, although, namely",
+      "tr": "gerçi, doğrusu",
+      "ar": "مع أن, في الحقيقة",
+      "es": "aunque, ciertamente"
+    },
+    "zweiteilig": {
+      "lemma": "zweiteilig",
+      "ru": "двусоставной, двойной",
+      "en": "two-part",
+      "tr": "iki parçalı",
+      "ar": "مكون من جزأين, مزدوج",
+      "es": "de dos partes, doble"
+    },
+    "akkusativ": {
+      "lemma": "der Akkusativ",
+      "ru": "винительный падеж",
+      "en": "accusative case",
+      "tr": "belirtme durumu",
+      "ar": "حالة النصب",
+      "es": "acusativo"
+    },
+    "ändern": {
+      "lemma": "ändern",
+      "ru": "менять, изменять",
+      "en": "to change",
+      "tr": "değiştirmek",
+      "ar": "يغير",
+      "es": "cambiar"
+    },
+    "bald": {
+      "lemma": "bald",
+      "ru": "скоро, вскоре",
+      "en": "soon",
+      "tr": "yakında",
+      "ar": "قريبا",
+      "es": "pronto"
+    },
+    "beispiel": {
+      "lemma": "das Beispiel",
+      "ru": "пример",
+      "en": "example",
+      "tr": "örnek",
+      "ar": "مثال",
+      "es": "ejemplo"
+    },
+    "benutzen": {
+      "lemma": "benutzen",
+      "ru": "использовать, пользоваться",
+      "en": "to use",
+      "tr": "kullanmak",
+      "ar": "يستخدم",
+      "es": "usar, utilizar"
+    },
+    "beschwerde": {
+      "lemma": "die Beschwerde",
+      "ru": "жалоба, недуг",
+      "en": "complaint",
+      "tr": "şikayet",
+      "ar": "شكوى",
+      "es": "queja"
+    },
+    "bieten": {
+      "lemma": "bieten",
+      "ru": "предлагать, предоставлять",
+      "en": "to offer",
+      "tr": "sunmak, teklif etmek",
+      "ar": "يقدم, يعرض",
+      "es": "ofrecer"
+    },
+    "bilden": {
+      "lemma": "bilden",
+      "ru": "образовывать, составлять",
+      "en": "to form, to build",
+      "tr": "oluşturmak, kurmak",
+      "ar": "يشكل, يكون",
+      "es": "formar, construir"
+    },
+    "chefin": {
+      "lemma": "die Chefin",
+      "ru": "начальница, руководительница",
+      "en": "female boss, manager",
+      "tr": "kadın patron, müdür",
+      "ar": "مديرة, رئيسة",
+      "es": "jefa"
+    },
+    "ende": {
+      "lemma": "das Ende",
+      "ru": "конец, окончание",
+      "en": "end",
+      "tr": "son",
+      "ar": "نهاية",
+      "es": "fin, final"
+    },
+    "fahrrad": {
+      "lemma": "das Fahrrad",
+      "ru": "велосипед",
+      "en": "bicycle, bike",
+      "tr": "bisiklet",
+      "ar": "دراجة هوائية",
+      "es": "bicicleta"
+    },
+    "feiertag": {
+      "lemma": "der Feiertag",
+      "ru": "праздник, праздничный день",
+      "en": "public holiday",
+      "tr": "resmi tatil, bayram",
+      "ar": "يوم عطلة, عيد",
+      "es": "día festivo"
+    },
+    "frei": {
+      "lemma": "frei",
+      "ru": "свободный, бесплатный",
+      "en": "free, available",
+      "tr": "serbest, boş, özgür",
+      "ar": "حر, فارغ, مجاني",
+      "es": "libre, disponible"
+    },
+    "gar": {
+      "lemma": "gar",
+      "ru": "совсем, вовсе",
+      "en": "at all",
+      "tr": "hiç",
+      "ar": "إطلاقا, أبدا",
+      "es": "en absoluto"
+    },
+    "geld": {
+      "lemma": "das Geld",
+      "ru": "деньги",
+      "en": "money",
+      "tr": "para",
+      "ar": "مال, نقود",
+      "es": "dinero"
+    },
+    "gespräch": {
+      "lemma": "das Gespräch",
+      "ru": "разговор, беседа",
+      "en": "conversation, talk",
+      "tr": "konuşma, görüşme",
+      "ar": "محادثة, حديث",
+      "es": "conversación, charla"
+    },
+    "glas": {
+      "lemma": "das Glas",
+      "ru": "стакан, стекло",
+      "en": "glass",
+      "tr": "bardak, cam",
+      "ar": "كوب, زجاج",
+      "es": "vaso, vidrio"
+    },
+    "halten": {
+      "lemma": "halten",
+      "ru": "держать, останавливаться, считать",
+      "en": "to hold, to stop, to keep",
+      "tr": "tutmak, durmak",
+      "ar": "يمسك, يتوقف",
+      "es": "sostener, parar, mantener"
+    },
+    "herr": {
+      "lemma": "der Herr",
+      "ru": "господин, мужчина",
+      "en": "Mr, gentleman, sir",
+      "tr": "bay, beyefendi",
+      "ar": "سيد",
+      "es": "señor"
+    },
+    "hilfe": {
+      "lemma": "die Hilfe",
+      "ru": "помощь",
+      "en": "help",
+      "tr": "yardım",
+      "ar": "مساعدة",
+      "es": "ayuda"
+    },
+    "hund": {
+      "lemma": "der Hund",
+      "ru": "собака",
+      "en": "dog",
+      "tr": "köpek",
+      "ar": "كلب",
+      "es": "perro"
+    },
+    "kaputt": {
+      "lemma": "kaputt",
+      "ru": "сломанный, разбитый",
+      "en": "broken",
+      "tr": "bozuk, kırık",
+      "ar": "مكسور, معطل",
+      "es": "roto, estropeado"
+    },
+    "karte": {
+      "lemma": "die Karte",
+      "ru": "карта, билет, открытка",
+      "en": "card, ticket, map",
+      "tr": "kart, bilet, harita",
+      "ar": "بطاقة, تذكرة, خريطة",
+      "es": "tarjeta, entrada, mapa"
+    },
+    "kopfschmerz": {
+      "lemma": "der Kopfschmerz",
+      "ru": "головная боль",
+      "en": "headache",
+      "tr": "baş ağrısı",
+      "ar": "صداع",
+      "es": "dolor de cabeza"
+    },
+    "kostenlos": {
+      "lemma": "kostenlos",
+      "ru": "бесплатный",
+      "en": "free of charge",
+      "tr": "ücretsiz, bedava",
+      "ar": "مجاني",
+      "es": "gratis, gratuito"
+    },
+    "leer": {
+      "lemma": "leer",
+      "ru": "пустой",
+      "en": "empty",
+      "tr": "boş",
+      "ar": "فارغ",
+      "es": "vacío"
+    },
+    "leise": {
+      "lemma": "leise",
+      "ru": "тихий, тихо",
+      "en": "quiet, softly",
+      "tr": "sessiz, alçak sesle",
+      "ar": "هادئ, خافت",
+      "es": "bajo, silencioso"
+    },
+    "märz": {
+      "lemma": "der März",
+      "ru": "март",
+      "en": "March",
+      "tr": "mart",
+      "ar": "مارس",
+      "es": "marzo"
+    },
+    "mensch": {
+      "lemma": "der Mensch",
+      "ru": "человек",
+      "en": "person, human",
+      "tr": "insan",
+      "ar": "إنسان, شخص",
+      "es": "persona, ser humano"
+    },
+    "montag": {
+      "lemma": "der Montag",
+      "ru": "понедельник",
+      "en": "Monday",
+      "tr": "pazartesi",
+      "ar": "الاثنين",
+      "es": "lunes"
+    },
+    "nächste": {
+      "lemma": "nächste",
+      "ru": "следующий, ближайший",
+      "en": "next, nearest",
+      "tr": "gelecek, sonraki",
+      "ar": "التالي, القادم",
+      "es": "próximo, siguiente"
+    },
+    "nachmittag": {
+      "lemma": "der Nachmittag",
+      "ru": "вторая половина дня, после полудня",
+      "en": "afternoon",
+      "tr": "öğleden sonra",
+      "ar": "بعد الظهر",
+      "es": "tarde"
+    },
+    "nebensatz": {
+      "lemma": "der Nebensatz",
+      "ru": "придаточное предложение",
+      "en": "subordinate clause",
+      "tr": "yan cümle",
+      "ar": "جملة فرعية",
+      "es": "oración subordinada"
+    },
+    "ordnen": {
+      "lemma": "ordnen",
+      "ru": "упорядочивать, расставлять",
+      "en": "to arrange, to order, to sort",
+      "tr": "sıralamak, düzenlemek",
+      "ar": "يرتب, ينظم",
+      "es": "ordenar, organizar"
+    },
+    "papier": {
+      "lemma": "das Papier",
+      "ru": "бумага",
+      "en": "paper",
+      "tr": "kağıt",
+      "ar": "ورق",
+      "es": "papel"
+    },
+    "park": {
+      "lemma": "der Park",
+      "ru": "парк",
+      "en": "park",
+      "tr": "park",
+      "ar": "حديقة, منتزه",
+      "es": "parque"
+    },
+    "pass": {
+      "lemma": "der Pass",
+      "ru": "паспорт",
+      "en": "passport",
+      "tr": "pasaport",
+      "ar": "جواز سفر",
+      "es": "pasaporte"
+    },
+    "pension": {
+      "lemma": "die Pension",
+      "ru": "пансион, гостевой дом, пенсия",
+      "en": "guesthouse, pension",
+      "tr": "pansiyon, emekli maaşı",
+      "ar": "نزل, تقاعد",
+      "es": "pensión, hostal"
+    },
+    "position": {
+      "lemma": "die Position",
+      "ru": "позиция, положение, должность",
+      "en": "position",
+      "tr": "pozisyon, konum",
+      "ar": "موقع, منصب",
+      "es": "posición, puesto"
+    },
+    "rad": {
+      "lemma": "das Rad",
+      "ru": "колесо, велосипед",
+      "en": "wheel, bike",
+      "tr": "tekerlek, bisiklet",
+      "ar": "عجلة, دراجة",
+      "es": "rueda, bicicleta"
+    },
+    "regel": {
+      "lemma": "die Regel",
+      "ru": "правило",
+      "en": "rule",
+      "tr": "kural",
+      "ar": "قاعدة",
+      "es": "regla"
+    },
+    "regnen": {
+      "lemma": "regnen",
+      "ru": "идти дождю",
+      "en": "to rain",
+      "tr": "yağmur yağmak",
+      "ar": "يمطر",
+      "es": "llover"
+    },
+    "reparieren": {
+      "lemma": "reparieren",
+      "ru": "чинить, ремонтировать",
+      "en": "to repair, to fix",
+      "tr": "tamir etmek, onarmak",
+      "ar": "يصلح",
+      "es": "reparar, arreglar"
+    },
+    "ruhig": {
+      "lemma": "ruhig",
+      "ru": "спокойный, тихий",
+      "en": "quiet, calm",
+      "tr": "sakin, sessiz",
+      "ar": "هادئ, ساكن",
+      "es": "tranquilo, calmado"
+    },
+    "samstag": {
+      "lemma": "der Samstag",
+      "ru": "суббота",
+      "en": "Saturday",
+      "tr": "cumartesi",
+      "ar": "السبت",
+      "es": "sábado"
+    },
+    "sauber": {
+      "lemma": "sauber",
+      "ru": "чистый",
+      "en": "clean",
+      "tr": "temiz",
+      "ar": "نظيف",
+      "es": "limpio"
+    },
+    "schriftlich": {
+      "lemma": "schriftlich",
+      "ru": "письменный, письменно",
+      "en": "written, in writing",
+      "tr": "yazılı",
+      "ar": "كتابي, خطيا",
+      "es": "escrito, por escrito"
+    },
+    "schulprojekt": {
+      "lemma": "das Schulprojekt",
+      "ru": "школьный проект",
+      "en": "school project",
+      "tr": "okul projesi",
+      "ar": "مشروع مدرسي",
+      "es": "proyecto escolar"
+    },
+    "sonntag": {
+      "lemma": "der Sonntag",
+      "ru": "воскресенье",
+      "en": "Sunday",
+      "tr": "pazar",
+      "ar": "الأحد",
+      "es": "domingo"
+    },
+    "sowohl": {
+      "lemma": "sowohl",
+      "ru": "как, так и",
+      "en": "both",
+      "tr": "hem",
+      "ar": "كل من, سواء",
+      "es": "tanto"
+    },
+    "stadt": {
+      "lemma": "die Stadt",
+      "ru": "город",
+      "en": "city, town",
+      "tr": "şehir, kent",
+      "ar": "مدينة",
+      "es": "ciudad"
+    },
+    "steigen": {
+      "lemma": "steigen",
+      "ru": "подниматься, расти",
+      "en": "to rise, to climb",
+      "tr": "çıkmak, yükselmek, artmak",
+      "ar": "يصعد, يرتفع",
+      "es": "subir, aumentar"
+    },
+    "straße": {
+      "lemma": "die Straße",
+      "ru": "улица, дорога",
+      "en": "street, road",
+      "tr": "sokak, cadde",
+      "ar": "شارع, طريق",
+      "es": "calle, carretera"
+    },
+    "streik": {
+      "lemma": "der Streik",
+      "ru": "забастовка",
+      "en": "strike",
+      "tr": "grev",
+      "ar": "إضراب",
+      "es": "huelga"
+    },
+    "tennis": {
+      "lemma": "das Tennis",
+      "ru": "теннис",
+      "en": "tennis",
+      "tr": "tenis",
+      "ar": "تنس",
+      "es": "tenis"
+    },
+    "text": {
+      "lemma": "der Text",
+      "ru": "текст",
+      "en": "text",
+      "tr": "metin",
+      "ar": "نص",
+      "es": "texto"
+    },
+    "tonne": {
+      "lemma": "die Tonne",
+      "ru": "мусорный бак, тонна, бочка",
+      "en": "bin, ton, barrel",
+      "tr": "çöp kutusu, ton, varil",
+      "ar": "حاوية, طن, برميل",
+      "es": "contenedor, tonelada, barril"
+    },
+    "total": {
+      "lemma": "total",
+      "ru": "полный, совершенно, совсем",
+      "en": "total, totally",
+      "tr": "tamamen, büsbütün",
+      "ar": "تماما, كلي",
+      "es": "total, totalmente"
+    },
+    "tragen": {
+      "tr": "taşımak, giymek",
+      "ar": "يحمل, يرتدي",
+      "es": "llevar, cargar"
+    },
+    "trennen": {
+      "lemma": "trennen",
+      "ru": "разделять, сортировать",
+      "en": "to separate, to sort",
+      "tr": "ayırmak",
+      "ar": "يفصل, يفرز",
+      "es": "separar, clasificar"
+    },
+    "überhaupt": {
+      "lemma": "überhaupt",
+      "ru": "вообще, совсем",
+      "en": "at all, in general",
+      "tr": "hiç, genel olarak",
+      "ar": "إطلاقا, عموما",
+      "es": "en absoluto, en general"
+    },
+    "untergeschoss": {
+      "lemma": "das Untergeschoss",
+      "ru": "подвальный этаж, цокольный этаж",
+      "en": "basement, lower ground floor",
+      "tr": "bodrum katı, alt kat",
+      "ar": "قبو, طابق سفلي",
+      "es": "sótano, planta baja inferior"
+    },
+    "vermieterin": {
+      "lemma": "die Vermieterin",
+      "ru": "арендодательница, хозяйка квартиры",
+      "en": "landlady",
+      "tr": "kadın ev sahibi",
+      "ar": "مؤجرة, صاحبة البيت",
+      "es": "casera, arrendadora"
+    },
+    "zeitpräposition": {
+      "lemma": "die Zeitpräposition",
+      "ru": "предлог времени",
+      "en": "preposition of time",
+      "tr": "zaman edatı",
+      "ar": "حرف جر زمني",
+      "es": "preposición de tiempo"
+    },
+    "ziemlich": {
+      "lemma": "ziemlich",
+      "ru": "довольно, достаточно",
+      "en": "quite, fairly",
+      "tr": "oldukça",
+      "ar": "نسبيا, إلى حد ما",
+      "es": "bastante"
+    },
+    "zurück": {
+      "lemma": "zurück",
+      "ru": "назад, обратно",
+      "en": "back",
+      "tr": "geri",
+      "ar": "إلى الوراء, عائدا",
+      "es": "de vuelta, atrás"
+    },
+    "schüler": {
+      "lemma": "der Schüler",
+      "ru": "ученик, школьник",
+      "en": "pupil, student",
+      "tr": "öğrenci",
+      "ar": "تلميذ، طالب",
+      "es": "alumno, estudiante"
+    },
+    "dienstag": {
+      "lemma": "der Dienstag",
+      "ru": "вторник",
+      "en": "Tuesday",
+      "tr": "salı",
+      "ar": "الثلاثاء",
+      "es": "martes"
+    },
+    "verschieben": {
+      "lemma": "verschieben",
+      "ru": "переносить, откладывать, сдвигать",
+      "en": "to postpone, to move",
+      "tr": "ertelemek, kaydırmak",
+      "ar": "يؤجل، يحرك",
+      "es": "posponer, desplazar"
+    },
+    "wegweiser": {
+      "lemma": "der Wegweiser",
+      "ru": "указатель, путеводитель",
+      "en": "signpost, guide",
+      "tr": "yön tabelası, rehber",
+      "ar": "لافتة، دليل",
+      "es": "señal, guía"
+    },
+    "situation": {
+      "lemma": "die Situation",
+      "ru": "ситуация, положение",
+      "en": "situation",
+      "tr": "durum",
+      "ar": "موقف، حالة",
+      "es": "situación"
+    },
+    "anzeige": {
+      "lemma": "die Anzeige",
+      "ru": "объявление, заявление",
+      "en": "advertisement, notice, report",
+      "tr": "ilan, ihbar",
+      "ar": "إعلان، بلاغ",
+      "es": "anuncio, denuncia"
+    },
+    "selbst": {
+      "lemma": "selbst",
+      "ru": "сам, даже",
+      "en": "self, even",
+      "tr": "kendi, bile",
+      "ar": "نفسه، حتى",
+      "es": "mismo, incluso"
+    },
+    "pro": {
+      "lemma": "pro",
+      "ru": "за, на",
+      "en": "per",
+      "tr": "başına",
+      "ar": "لكل",
+      "es": "por"
+    },
+    "möbel": {
+      "lemma": "das Möbel",
+      "ru": "мебель",
+      "en": "furniture",
+      "tr": "mobilya",
+      "ar": "أثاث",
+      "es": "mueble, muebles"
+    },
+    "aussage": {
+      "lemma": "die Aussage",
+      "ru": "высказывание, утверждение",
+      "en": "statement, assertion",
+      "tr": "ifade, beyan",
+      "ar": "عبارة، تصريح",
+      "es": "afirmación, declaración"
+    },
+    "mitteilung": {
+      "lemma": "die Mitteilung",
+      "ru": "сообщение, уведомление",
+      "en": "message, notice",
+      "tr": "bildirim, mesaj",
+      "ar": "رسالة، إشعار",
+      "es": "mensaje, aviso"
+    },
+    "liebe": {
+      "lemma": "die Liebe",
+      "ru": "любовь",
+      "en": "love",
+      "tr": "aşk, sevgi",
+      "ar": "حب",
+      "es": "amor"
+    },
+    "lücke": {
+      "lemma": "die Lücke",
+      "ru": "пробел, пропуск",
+      "en": "gap, blank",
+      "tr": "boşluk",
+      "ar": "فراغ، فجوة",
+      "es": "hueco, espacio"
+    },
+    "mantel": {
+      "lemma": "der Mantel",
+      "ru": "пальто",
+      "en": "coat",
+      "tr": "palto, manto",
+      "ar": "معطف",
+      "es": "abrigo"
+    },
+    "job": {
+      "lemma": "der Job",
+      "ru": "работа",
+      "en": "job",
+      "tr": "iş",
+      "ar": "وظيفة، عمل",
+      "es": "trabajo, empleo"
+    },
+    "dritte": {
+      "lemma": "dritte",
+      "ru": "третий",
+      "en": "third",
+      "tr": "üçüncü",
+      "ar": "ثالث",
+      "es": "tercero"
+    },
+    "rufen": {
+      "lemma": "rufen",
+      "ru": "звать, кричать",
+      "en": "to call, to shout",
+      "tr": "çağırmak, seslenmek",
+      "ar": "ينادي، يتصل",
+      "es": "llamar, gritar"
+    },
+    "rauchen": {
+      "lemma": "rauchen",
+      "ru": "курить",
+      "en": "to smoke",
+      "tr": "sigara içmek",
+      "ar": "يدخن",
+      "es": "fumar"
+    },
+    "genau": {
+      "lemma": "genau",
+      "ru": "точно, точный",
+      "en": "exact, exactly",
+      "tr": "tam, kesin",
+      "ar": "دقيق، بالضبط",
+      "es": "exacto, exactamente"
+    },
+    "räumen": {
+      "lemma": "räumen",
+      "ru": "убирать, освобождать",
+      "en": "to clear, to vacate",
+      "tr": "boşaltmak, temizlemek",
+      "ar": "يخلي، ينظف",
+      "es": "despejar, desalojar"
+    },
+    "aufräumen": {
+      "lemma": "aufräumen",
+      "ru": "убирать, наводить порядок",
+      "en": "to tidy up, to clean up",
+      "tr": "toplamak, düzenlemek",
+      "ar": "يرتب، ينظف",
+      "es": "ordenar, recoger"
+    },
+    "brille": {
+      "lemma": "die Brille",
+      "ru": "очки",
+      "en": "glasses",
+      "tr": "gözlük",
+      "ar": "نظارة",
+      "es": "gafas, lentes"
+    },
+    "zahlen": {
+      "lemma": "zahlen",
+      "ru": "платить",
+      "en": "to pay",
+      "tr": "ödemek",
+      "ar": "يدفع",
+      "es": "pagar"
+    },
+    "schaufenster": {
+      "lemma": "das Schaufenster",
+      "ru": "витрина",
+      "en": "shop window",
+      "tr": "vitrin",
+      "ar": "واجهة محل",
+      "es": "escaparate"
+    },
+    "teuer": {
+      "tr": "pahalı",
+      "ar": "غالي",
+      "es": "caro"
+    },
+    "kaffeemaschine": {
+      "lemma": "die Kaffeemaschine",
+      "ru": "кофеварка, кофемашина",
+      "en": "coffee maker, coffee machine",
+      "tr": "kahve makinesi",
+      "ar": "آلة قهوة",
+      "es": "cafetera"
+    },
+    "dank": {
+      "lemma": "der Dank",
+      "ru": "благодарность",
+      "en": "thanks, gratitude",
+      "tr": "teşekkür, minnet",
+      "ar": "شكر، امتنان",
+      "es": "agradecimiento, gracias"
+    },
+    "lager": {
+      "lemma": "das Lager",
+      "ru": "склад, лагерь",
+      "en": "warehouse, camp, stock",
+      "tr": "depo, kamp",
+      "ar": "مستودع، مخيم",
+      "es": "almacén, campamento"
+    },
+    "ferienwohnung": {
+      "lemma": "die Ferienwohnung",
+      "ru": "квартира для отдыха",
+      "en": "holiday apartment, vacation rental",
+      "tr": "tatil dairesi",
+      "ar": "شقة عطلات",
+      "es": "apartamento de vacaciones"
+    },
+    "stark": {
+      "lemma": "stark",
+      "ru": "сильный, крепкий",
+      "en": "strong",
+      "tr": "güçlü, sert",
+      "ar": "قوي",
+      "es": "fuerte"
+    },
+    "haustür": {
+      "lemma": "die Haustür",
+      "ru": "входная дверь",
+      "en": "front door",
+      "tr": "dış kapı, ev kapısı",
+      "ar": "باب المنزل",
+      "es": "puerta principal"
+    },
+    "abschließen": {
+      "lemma": "abschließen",
+      "ru": "запирать, завершать, заключать",
+      "en": "to lock, to complete, to conclude",
+      "tr": "kilitlemek, tamamlamak",
+      "ar": "يقفل، ينهي، يبرم",
+      "es": "cerrar con llave, concluir"
+    },
+    "abstellen": {
+      "lemma": "abstellen",
+      "ru": "ставить, парковать, выключать",
+      "en": "to park, to put down, to turn off",
+      "tr": "park etmek, bırakmak, kapatmak",
+      "ar": "يركن، يضع، يوقف",
+      "es": "aparcar, dejar, apagar"
+    },
+    "entschuldigen": {
+      "lemma": "entschuldigen",
+      "ru": "извинять, прощать",
+      "en": "to excuse, to apologize",
+      "tr": "affetmek, özür dilemek",
+      "ar": "يعذر، يعتذر",
+      "es": "disculpar, perdonar"
+    },
+    "freundlich": {
+      "lemma": "freundlich",
+      "ru": "дружелюбный, приветливый",
+      "en": "friendly, kind",
+      "tr": "arkadaş canlısı, nazik",
+      "ar": "ودود، لطيف",
+      "es": "amable, simpático"
+    },
+    "koffer": {
+      "lemma": "der Koffer",
+      "ru": "чемодан",
+      "en": "suitcase",
+      "tr": "bavul, valiz",
+      "ar": "حقيبة سفر",
+      "es": "maleta"
+    },
+    "rezeption": {
+      "lemma": "die Rezeption",
+      "ru": "ресепшн, стойка регистрации",
+      "en": "reception, front desk",
+      "tr": "resepsiyon",
+      "ar": "استقبال",
+      "es": "recepción"
+    },
+    "recht": {
+      "lemma": "das Recht",
+      "ru": "право, закон",
+      "en": "right, law",
+      "tr": "hak, hukuk",
+      "ar": "حق، قانون",
+      "es": "derecho, ley"
+    },
+    "rechtzeitig": {
+      "lemma": "rechtzeitig",
+      "ru": "вовремя, своевременно",
+      "en": "on time, in time",
+      "tr": "zamanında, vaktinde",
+      "ar": "في الوقت المناسب",
+      "es": "a tiempo, puntualmente"
+    },
+    "treppenhaus": {
+      "lemma": "das Treppenhaus",
+      "ru": "лестничная клетка, подъезд",
+      "en": "staircase, stairwell",
+      "tr": "merdiven boşluğu",
+      "ar": "درج البناية",
+      "es": "escalera, hueco de escalera"
+    },
+    "genug": {
+      "lemma": "genug",
+      "ru": "достаточно, хватит",
+      "en": "enough",
+      "tr": "yeterli, yeter",
+      "ar": "كافي، يكفي",
+      "es": "suficiente, bastante"
+    },
+    "dafür": {
+      "lemma": "dafür",
+      "ru": "для этого, за это",
+      "en": "for it, for that",
+      "tr": "bunun için, ona karşılık",
+      "ar": "لهذا، مقابل ذلك",
+      "es": "para ello, por eso"
+    },
+    "haustier": {
+      "lemma": "das Haustier",
+      "ru": "домашнее животное",
+      "en": "pet",
+      "tr": "evcil hayvan",
+      "ar": "حيوان أليف",
+      "es": "mascota"
+    },
+    "lösung": {
+      "lemma": "die Lösung",
+      "ru": "решение",
+      "en": "solution",
+      "tr": "çözüm",
+      "ar": "حل",
+      "es": "solución"
+    },
+    "wort": {
+      "lemma": "das Wort",
+      "ru": "слово",
+      "en": "word",
+      "tr": "kelime, sözcük",
+      "ar": "كلمة",
+      "es": "palabra"
+    },
+    "kasten": {
+      "lemma": "der Kasten",
+      "ru": "ящик, коробка, рамка",
+      "en": "box, crate",
+      "tr": "kutu, sandık",
+      "ar": "صندوق",
+      "es": "caja"
+    },
+    "handwerker": {
+      "lemma": "der Handwerker",
+      "ru": "мастер, ремесленник",
+      "en": "craftsman, tradesperson",
+      "tr": "usta, zanaatkar",
+      "ar": "حرفي، فني",
+      "es": "artesano, operario"
+    },
+    "vorher": {
+      "lemma": "vorher",
+      "ru": "раньше, до этого, заранее",
+      "en": "before, beforehand",
+      "tr": "önceden, daha önce",
+      "ar": "سابقا، من قبل",
+      "es": "antes, previamente"
+    },
+    "sammeln": {
+      "lemma": "sammeln",
+      "ru": "собирать, коллекционировать",
+      "en": "to collect, to gather",
+      "tr": "toplamak, biriktirmek",
+      "ar": "يجمع",
+      "es": "recoger, coleccionar"
+    },
+    "flasche": {
+      "lemma": "die Flasche",
+      "ru": "бутылка",
+      "en": "bottle",
+      "tr": "şişe",
+      "ar": "زجاجة",
+      "es": "botella"
+    },
+    "wegwerfen": {
+      "lemma": "wegwerfen",
+      "ru": "выбрасывать",
+      "en": "to throw away",
+      "tr": "atmak, çöpe atmak",
+      "ar": "يرمي",
+      "es": "tirar, desechar"
+    },
+    "wald": {
+      "lemma": "der Wald",
+      "ru": "лес",
+      "en": "forest, woods",
+      "tr": "orman",
+      "ar": "غابة",
+      "es": "bosque"
+    },
+    "mal": {
+      "lemma": "das Mal",
+      "ru": "раз",
+      "en": "time, occasion",
+      "tr": "kez, defa",
+      "ar": "مرة",
+      "es": "vez"
+    },
+    "werfen": {
+      "lemma": "werfen",
+      "ru": "бросать, кидать",
+      "en": "to throw",
+      "tr": "atmak, fırlatmak",
+      "ar": "يرمي",
+      "es": "lanzar, tirar"
+    },
+    "beide": {
+      "lemma": "beide",
+      "ru": "оба, обе",
+      "en": "both",
+      "tr": "her ikisi, ikisi",
+      "ar": "كلاهما",
+      "es": "ambos"
+    },
+    "besprechen": {
+      "lemma": "besprechen",
+      "ru": "обсуждать",
+      "en": "to discuss",
+      "tr": "görüşmek, tartışmak",
+      "ar": "يناقش",
+      "es": "discutir, hablar sobre"
+    },
+    "trinkflasche": {
+      "lemma": "die Trinkflasche",
+      "ru": "бутылка для воды, фляга",
+      "en": "water bottle, drinking bottle",
+      "tr": "matara, su şişesi",
+      "ar": "زجاجة ماء",
+      "es": "botella de agua, cantimplora"
+    },
+    "plastikflasche": {
+      "lemma": "die Plastikflasche",
+      "ru": "пластиковая бутылка",
+      "en": "plastic bottle",
+      "tr": "plastik şişe",
+      "ar": "زجاجة بلاستيكية",
+      "es": "botella de plástico"
+    },
+    "erklären": {
+      "lemma": "erklären",
+      "ru": "объяснять",
+      "en": "to explain",
+      "tr": "açıklamak",
+      "ar": "يشرح",
+      "es": "explicar"
+    },
+    "staat": {
+      "lemma": "der Staat",
+      "ru": "государство, штат",
+      "en": "state, country",
+      "tr": "devlet",
+      "ar": "دولة، ولاية",
+      "es": "estado"
+    },
+    "starten": {
+      "lemma": "starten",
+      "ru": "начинать, запускать, стартовать",
+      "en": "to start, to launch",
+      "tr": "başlamak, başlatmak",
+      "ar": "يبدأ",
+      "es": "empezar, iniciar"
+    },
+    "rathaus": {
+      "lemma": "das Rathaus",
+      "ru": "ратуша, мэрия",
+      "en": "town hall, city hall",
+      "tr": "belediye binası",
+      "ar": "مبنى البلدية",
+      "es": "ayuntamiento"
+    },
+    "abholung": {
+      "lemma": "die Abholung",
+      "ru": "вывоз, самовывоз, получение",
+      "en": "pickup, collection",
+      "tr": "teslim alma, toplama",
+      "ar": "استلام، جمع",
+      "es": "recogida"
+    },
+    "stadtbibliothek": {
+      "lemma": "die Stadtbibliothek",
+      "ru": "городская библиотека",
+      "en": "city library, public library",
+      "tr": "şehir kütüphanesi",
+      "ar": "مكتبة المدينة",
+      "es": "biblioteca municipal"
+    },
+    "prozent": {
+      "lemma": "das Prozent",
+      "ru": "процент",
+      "en": "percent",
+      "tr": "yüzde",
+      "ar": "بالمئة",
+      "es": "por ciento"
+    },
+    "radweg": {
+      "lemma": "der Radweg",
+      "ru": "велодорожка",
+      "en": "cycle path, bike lane",
+      "tr": "bisiklet yolu",
+      "ar": "مسار دراجات",
+      "es": "carril bici"
+    },
+    "andere": {
+      "lemma": "andere",
+      "ru": "другой, иной",
+      "en": "other, different",
+      "tr": "diğer, başka",
+      "ar": "آخر",
+      "es": "otro"
+    },
+    "sekretariat": {
+      "lemma": "das Sekretariat",
+      "ru": "секретариат, приёмная",
+      "en": "secretariat, office",
+      "tr": "sekreterlik",
+      "ar": "سكرتارية",
+      "es": "secretaría"
+    },
+    "pullover": {
+      "lemma": "der Pullover",
+      "ru": "свитер, пуловер",
+      "en": "sweater, pullover",
+      "tr": "kazak",
+      "ar": "كنزة",
+      "es": "jersey, suéter"
+    },
+    "rucksack": {
+      "lemma": "der Rucksack",
+      "ru": "рюкзак",
+      "en": "backpack, rucksack",
+      "tr": "sırt çantası",
+      "ar": "حقيبة ظهر",
+      "es": "mochila"
+    },
+    "freundin": {
+      "lemma": "die Freundin",
+      "ru": "подруга, девушка",
+      "en": "friend, girlfriend",
+      "tr": "kız arkadaş",
+      "ar": "صديقة",
+      "es": "amiga, novia"
+    },
+    "müde": {
+      "lemma": "müde",
+      "ru": "усталый",
+      "en": "tired",
+      "tr": "yorgun",
+      "ar": "متعب",
+      "es": "cansado"
+    },
+    "nett": {
+      "lemma": "nett",
+      "ru": "милый, приятный, любезный",
+      "en": "nice, kind",
+      "tr": "hoş, nazik, sevimli",
+      "ar": "لطيف",
+      "es": "amable, simpático"
+    },
+    "grund": {
+      "lemma": "der Grund",
+      "ru": "причина, основание",
+      "en": "reason, ground",
+      "tr": "sebep, neden",
+      "ar": "سبب",
+      "es": "razón, motivo"
+    },
+    "bild": {
+      "lemma": "das Bild",
+      "ru": "картина, фотография, изображение",
+      "en": "picture, image",
+      "tr": "resim, fotoğraf",
+      "ar": "صورة",
+      "es": "imagen, cuadro, foto"
+    },
+    "wand": {
+      "lemma": "die Wand",
+      "ru": "стена",
+      "en": "wall",
+      "tr": "duvar",
+      "ar": "جدار، حائط",
+      "es": "pared"
+    },
+    "katze": {
+      "lemma": "die Katze",
+      "ru": "кошка, кот",
+      "en": "cat",
+      "tr": "kedi",
+      "ar": "قطة",
+      "es": "gato"
+    },
+    "schenken": {
+      "lemma": "schenken",
+      "ru": "дарить",
+      "en": "to give as a gift",
+      "tr": "hediye etmek",
+      "ar": "يهدي",
+      "es": "regalar"
+    },
+    "kühlschrank": {
+      "lemma": "der Kühlschrank",
+      "ru": "холодильник",
+      "en": "fridge, refrigerator",
+      "tr": "buzdolabı",
+      "ar": "ثلاجة",
+      "es": "nevera, refrigerador"
+    },
+    "schlüssel": {
+      "lemma": "der Schlüssel",
+      "ru": "ключ",
+      "en": "key",
+      "tr": "anahtar",
+      "ar": "مفتاح",
+      "es": "llave"
+    },
+    "fangen": {
+      "lemma": "fangen",
+      "ru": "ловить, поймать",
+      "en": "to catch",
+      "tr": "yakalamak",
+      "ar": "يمسك، يصطاد",
+      "es": "atrapar, coger"
+    },
+    "bürgeramt": {
+      "lemma": "das Bürgeramt",
+      "ru": "ведомство по делам граждан",
+      "en": "citizens' office, registry office",
+      "tr": "nüfus müdürlüğü, vatandaşlık dairesi",
+      "ar": "مكتب شؤون المواطنين",
+      "es": "oficina de atención al ciudadano"
+    },
+    "füllen": {
+      "lemma": "füllen",
+      "ru": "наполнять, заполнять",
+      "en": "to fill",
+      "tr": "doldurmak",
+      "ar": "يملأ",
+      "es": "llenar"
+    },
+    "verboten": {
+      "lemma": "verboten",
+      "ru": "запрещённый, запрещено",
+      "en": "forbidden, prohibited",
+      "tr": "yasak",
+      "ar": "ممنوع",
+      "es": "prohibido"
+    },
+    "traurig": {
+      "lemma": "traurig",
+      "ru": "грустный, печальный",
+      "en": "sad",
+      "tr": "üzgün",
+      "ar": "حزين",
+      "es": "triste"
+    },
+    "holen": {
+      "lemma": "holen",
+      "ru": "приносить, забирать",
+      "en": "to fetch, to get",
+      "tr": "getirmek, almak",
+      "ar": "يحضر، يجلب",
+      "es": "traer, recoger"
+    },
+    "gleich": {
+      "lemma": "gleich",
+      "ru": "одинаковый, сразу",
+      "en": "same, right away",
+      "tr": "aynı, hemen",
+      "ar": "متشابه, حالا",
+      "es": "igual, enseguida"
+    },
+    "artikel": {
+      "lemma": "der Artikel",
+      "ru": "артикль, статья, товар",
+      "en": "article, item",
+      "tr": "artikel, makale, ürün",
+      "ar": "أداة تعريف, مقال, منتج",
+      "es": "artículo"
+    },
+    "nominativ": {
+      "lemma": "der Nominativ",
+      "ru": "именительный падеж",
+      "en": "nominative",
+      "tr": "yalın hal",
+      "ar": "حالة الرفع",
+      "es": "nominativo"
+    },
+    "braun": {
+      "lemma": "braun",
+      "ru": "коричневый",
+      "en": "brown",
+      "tr": "kahverengi",
+      "ar": "بني",
+      "es": "marrón"
+    },
+    "fernseher": {
+      "lemma": "der Fernseher",
+      "ru": "телевизор",
+      "en": "television, TV",
+      "tr": "televizyon",
+      "ar": "تلفاز",
+      "es": "televisor"
+    },
+    "endlich": {
+      "lemma": "endlich",
+      "ru": "наконец",
+      "en": "finally, at last",
+      "tr": "nihayet, sonunda",
+      "ar": "أخيرا",
+      "es": "finalmente, por fin"
+    },
+    "laden": {
+      "lemma": "der Laden",
+      "ru": "магазин, лавка",
+      "en": "shop, store",
+      "tr": "dükkan, mağaza",
+      "ar": "متجر, دكان",
+      "es": "tienda"
+    },
+    "t-shirt": {
+      "lemma": "das T-Shirt",
+      "ru": "футболка",
+      "en": "T-shirt",
+      "tr": "tişört",
+      "ar": "تي شيرت, قميص",
+      "es": "camiseta"
+    },
+    "höflich": {
+      "lemma": "höflich",
+      "ru": "вежливый",
+      "en": "polite",
+      "tr": "kibar, nazik",
+      "ar": "مهذب, مؤدب",
+      "es": "educado, cortés"
+    },
+    "kollegin": {
+      "lemma": "die Kollegin",
+      "ru": "коллега",
+      "en": "colleague",
+      "tr": "meslektaş",
+      "ar": "زميلة",
+      "es": "colega"
+    },
+    "mitarbeiter": {
+      "lemma": "der Mitarbeiter",
+      "ru": "сотрудник, работник",
+      "en": "employee, co-worker",
+      "tr": "çalışan, personel",
+      "ar": "موظف, عامل",
+      "es": "empleado, colaborador"
+    },
+    "antwort": {
+      "lemma": "die Antwort",
+      "ru": "ответ",
+      "en": "answer, reply",
+      "tr": "cevap, yanıt",
+      "ar": "إجابة, رد",
+      "es": "respuesta"
+    },
+    "gast": {
+      "lemma": "der Gast",
+      "ru": "гость",
+      "en": "guest",
+      "tr": "misafir, konuk",
+      "ar": "ضيف",
+      "es": "invitado, huésped"
+    },
+    "abendessen": {
+      "lemma": "das Abendessen",
+      "ru": "ужин",
+      "en": "dinner, supper",
+      "tr": "akşam yemeği",
+      "ar": "عشاء",
+      "es": "cena"
+    },
+    "zufrieden": {
+      "lemma": "zufrieden",
+      "ru": "довольный",
+      "en": "satisfied, content",
+      "tr": "memnun",
+      "ar": "راض, مقتنع",
+      "es": "satisfecho, contento"
+    },
+    "reisebüro": {
+      "lemma": "das Reisebüro",
+      "ru": "турагентство",
+      "en": "travel agency",
+      "tr": "seyahat acentesi",
+      "ar": "وكالة سفر",
+      "es": "agencia de viajes"
+    },
+    "kaum": {
+      "lemma": "kaum",
+      "ru": "едва, почти не",
+      "en": "hardly, barely",
+      "tr": "neredeyse hiç, zar zor",
+      "ar": "بالكاد",
+      "es": "apenas"
+    },
+    "bahn": {
+      "lemma": "die Bahn",
+      "ru": "поезд, железная дорога",
+      "en": "train, railway",
+      "tr": "tren, demiryolu",
+      "ar": "قطار, سكة حديد",
+      "es": "tren, ferrocarril"
+    },
+    "landen": {
+      "lemma": "landen",
+      "ru": "приземляться",
+      "en": "to land",
+      "tr": "inmek, iniş yapmak",
+      "ar": "يهبط",
+      "es": "aterrizar"
+    },
+    "reservieren": {
+      "lemma": "reservieren",
+      "ru": "бронировать, заказывать",
+      "en": "to reserve, to book",
+      "tr": "rezerve etmek, yer ayırtmak",
+      "ar": "يحجز",
+      "es": "reservar"
+    },
+    "versuchen": {
+      "lemma": "versuchen",
+      "ru": "пытаться, пробовать",
+      "en": "to try, to attempt",
+      "tr": "denemek, çalışmak",
+      "ar": "يحاول, يجرب",
+      "es": "intentar, probar"
+    },
+    "lösen": {
+      "lemma": "lösen",
+      "ru": "решать, развязывать",
+      "en": "to solve, to loosen",
+      "tr": "çözmek",
+      "ar": "يحل, يفك",
+      "es": "resolver, solucionar"
+    },
+    "hoch": {
+      "lemma": "hoch",
+      "ru": "высокий",
+      "en": "high, tall",
+      "tr": "yüksek",
+      "ar": "عال, مرتفع",
+      "es": "alto"
+    },
+    "streichen": {
+      "lemma": "streichen",
+      "ru": "красить, вычёркивать",
+      "en": "to paint, to cancel",
+      "tr": "boyamak, iptal etmek",
+      "ar": "يدهن, يلغي",
+      "es": "pintar, cancelar"
+    },
+    "abgeben": {
+      "tr": "teslim etmek, vermek",
+      "ar": "يسلم, يعطي",
+      "es": "entregar, dar"
+    },
+    "problem": {
+      "lemma": "das Problem",
+      "ru": "проблема",
+      "en": "problem",
+      "tr": "sorun, problem",
+      "ar": "مشكلة",
+      "es": "problema"
+    },
+    "planen": {
+      "lemma": "planen",
+      "ru": "планировать",
+      "en": "to plan",
+      "tr": "planlamak",
+      "ar": "يخطط",
+      "es": "planear, planificar"
+    },
+    "ziehen": {
+      "lemma": "ziehen",
+      "ru": "тянуть, переезжать",
+      "en": "to pull, to move",
+      "tr": "çekmek, taşınmak",
+      "ar": "يسحب, ينتقل",
+      "es": "tirar, mudarse"
+    },
+    "umziehen": {
+      "tr": "taşınmak, üstünü değiştirmek",
+      "ar": "ينتقل, يغير ملابسه",
+      "es": "mudarse, cambiarse"
+    },
+    "verkehr": {
+      "lemma": "der Verkehr",
+      "ru": "транспорт, движение",
+      "en": "traffic, transport",
+      "tr": "trafik, ulaşım",
+      "ar": "حركة المرور, نقل",
+      "es": "tráfico, transporte"
+    },
+    "einhalten": {
+      "lemma": "einhalten",
+      "ru": "соблюдать, придерживаться",
+      "en": "to keep, to observe, to comply with",
+      "tr": "uymak, riayet etmek",
+      "ar": "يلتزم, يحترم",
+      "es": "cumplir, respetar"
+    },
+    "nötig": {
+      "lemma": "nötig",
+      "ru": "нужный, необходимый",
+      "en": "necessary",
+      "tr": "gerekli",
+      "ar": "ضروري, لازم",
+      "es": "necesario"
+    },
+    "verlangen": {
+      "lemma": "verlangen",
+      "ru": "требовать",
+      "en": "to demand, to require",
+      "tr": "talep etmek, istemek",
+      "ar": "يطالب, يطلب",
+      "es": "exigir, pedir"
+    },
+    "nachbarin": {
+      "lemma": "die Nachbarin",
+      "ru": "соседка",
+      "en": "neighbor",
+      "tr": "komşu",
+      "ar": "جارة",
+      "es": "vecina"
+    },
+    "abschicken": {
+      "lemma": "abschicken",
+      "ru": "отправлять, отсылать",
+      "en": "to send off, to dispatch",
+      "tr": "göndermek, yollamak",
+      "ar": "يرسل",
+      "es": "enviar, mandar"
+    },
+    "formell": {
+      "lemma": "formell",
+      "ru": "официальный, формальный",
+      "en": "formal",
+      "tr": "resmi",
+      "ar": "رسمي",
+      "es": "formal"
+    },
+    "gitarre": {
+      "lemma": "die Gitarre",
+      "ru": "гитара",
+      "en": "guitar",
+      "tr": "gitar",
+      "ar": "غيتار",
+      "es": "guitarra"
+    },
+    "platz": {
+      "lemma": "der Platz",
+      "ru": "место, площадь",
+      "en": "place, seat, square",
+      "tr": "yer, meydan",
+      "ar": "مكان, ساحة, مقعد",
+      "es": "lugar, plaza, sitio"
+    },
+    "bedeuten": {
+      "lemma": "bedeuten",
+      "ru": "означать, значить",
+      "en": "to mean",
+      "tr": "anlamına gelmek",
+      "ar": "يعني",
+      "es": "significar"
+    },
+    "auszug": {
+      "lemma": "der Auszug",
+      "ru": "выезд, выписка",
+      "en": "moving out, extract",
+      "tr": "taşınma, özet",
+      "ar": "انتقال, مقتطف",
+      "es": "mudanza, extracto"
+    },
+    "zurückbekommen": {
+      "lemma": "zurückbekommen",
+      "ru": "получать обратно",
+      "en": "to get back",
+      "tr": "geri almak",
+      "ar": "يسترد, يستعيد",
+      "es": "recuperar, recibir de vuelta"
+    },
+    "gebäude": {
+      "lemma": "das Gebäude",
+      "ru": "здание, постройка",
+      "en": "building",
+      "tr": "bina",
+      "ar": "مبنى",
+      "es": "edificio"
+    },
+    "licht": {
+      "lemma": "das Licht",
+      "ru": "свет",
+      "en": "light",
+      "tr": "ışık",
+      "ar": "ضوء, نور",
+      "es": "luz"
+    },
+    "gemeinsam": {
+      "lemma": "gemeinsam",
+      "ru": "совместный, вместе",
+      "en": "common, together",
+      "tr": "ortak, birlikte",
+      "ar": "مشترك, معا",
+      "es": "común, juntos"
+    },
+    "baum": {
+      "lemma": "der Baum",
+      "ru": "дерево",
+      "en": "tree",
+      "tr": "ağaç",
+      "ar": "شجرة",
+      "es": "árbol"
+    },
+    "tier": {
+      "lemma": "das Tier",
+      "ru": "животное",
+      "en": "animal",
+      "tr": "hayvan",
+      "ar": "حيوان",
+      "es": "animal"
+    },
+    "klassenzimmer": {
+      "lemma": "das Klassenzimmer",
+      "ru": "класс, учебный класс",
+      "en": "classroom",
+      "tr": "sınıf, derslik",
+      "ar": "فصل دراسي",
+      "es": "aula, salón de clases"
+    },
+    "kennenlernen": {
+      "lemma": "kennenlernen",
+      "ru": "знакомиться, узнавать",
+      "en": "to get to know, to meet",
+      "tr": "tanımak, tanışmak",
+      "ar": "يتعرف",
+      "es": "conocer"
+    },
+    "einsammeln": {
+      "lemma": "einsammeln",
+      "ru": "собирать",
+      "en": "to collect, to gather",
+      "tr": "toplamak",
+      "ar": "يجمع",
+      "es": "recoger, recolectar"
+    },
+    "umweltprojekt": {
+      "lemma": "das Umweltprojekt",
+      "ru": "экологический проект",
+      "en": "environmental project",
+      "tr": "çevre projesi",
+      "ar": "مشروع بيئي",
+      "es": "proyecto medioambiental"
+    },
+    "schulbus": {
+      "lemma": "der Schulbus",
+      "ru": "школьный автобус",
+      "en": "school bus",
+      "tr": "okul otobüsü, okul servisi",
+      "ar": "حافلة مدرسية",
+      "es": "autobús escolar"
+    },
+    "anbieten": {
+      "lemma": "anbieten",
+      "ru": "предлагать",
+      "en": "to offer",
+      "tr": "sunmak, teklif etmek",
+      "ar": "يعرض, يقدم",
+      "es": "ofrecer"
+    },
+    "aufpassen": {
+      "lemma": "aufpassen",
+      "ru": "быть внимательным, присматривать",
+      "en": "to pay attention, to watch out",
+      "tr": "dikkat etmek, göz kulak olmak",
+      "ar": "ينتبه, يراقب",
+      "es": "prestar atención, cuidar"
+    },
+    "sicher": {
+      "lemma": "sicher",
+      "ru": "безопасный, уверенный, наверняка",
+      "en": "safe, sure, certainly",
+      "tr": "güvenli, emin, kesinlikle",
+      "ar": "آمن, متأكد, بالتأكيد",
+      "es": "seguro, ciertamente"
+    },
+    "verschieden": {
+      "lemma": "verschieden",
+      "ru": "разный, различный",
+      "en": "different, various",
+      "tr": "farklı, çeşitli",
+      "ar": "مختلف, متنوع",
+      "es": "diferente, diverso"
+    },
+    "erwachsene": {
+      "lemma": "der Erwachsene",
+      "ru": "взрослый",
+      "en": "adult",
+      "tr": "yetişkin",
+      "ar": "بالغ, راشد",
+      "es": "adulto"
+    },
+    "pfand": {
+      "lemma": "das Pfand",
+      "ru": "залог",
+      "en": "deposit, pledge",
+      "tr": "depozito, rehin",
+      "ar": "تأمين, رهن",
+      "es": "depósito, fianza"
+    },
+    "wohngeld": {
+      "lemma": "das Wohngeld",
+      "ru": "жилищное пособие",
+      "en": "housing benefit",
+      "tr": "kira yardımı, konut yardımı",
+      "ar": "إعانة سكن",
+      "es": "subsidio de vivienda"
+    },
+    "café": {
+      "lemma": "das Café",
+      "ru": "кафе",
+      "en": "café, coffee shop",
+      "tr": "kafe",
+      "ar": "مقهى",
+      "es": "cafetería, café"
+    },
+    "passend": {
+      "lemma": "passend",
+      "ru": "подходящий",
+      "en": "suitable, appropriate",
+      "tr": "uygun",
+      "ar": "مناسب, ملائم",
+      "es": "adecuado, apropiado"
+    },
+    "anzeigen": {
+      "lemma": "anzeigen",
+      "ru": "показывать, заявлять в полицию",
+      "en": "to show, to display, to report",
+      "tr": "göstermek, ihbar etmek",
+      "ar": "يعرض, يبلغ",
+      "es": "mostrar, denunciar"
+    },
+    "volkshochschule": {
+      "lemma": "die Volkshochschule",
+      "ru": "народный университет, вечерняя школа",
+      "en": "adult education center",
+      "tr": "halk eğitim merkezi",
+      "ar": "مركز تعليم الكبار",
+      "es": "escuela para adultos"
+    },
+    "studentin": {
+      "lemma": "die Studentin",
+      "ru": "студентка",
+      "en": "student",
+      "tr": "üniversite öğrencisi",
+      "ar": "طالبة جامعية",
+      "es": "estudiante"
+    },
+    "montags": {
+      "lemma": "montags",
+      "ru": "по понедельникам",
+      "en": "on Mondays",
+      "tr": "pazartesileri",
+      "ar": "أيام الاثنين",
+      "es": "los lunes"
+    },
+    "vormittags": {
+      "lemma": "vormittags",
+      "ru": "до полудня, в первой половине дня",
+      "en": "in the mornings, before noon",
+      "tr": "öğleden önceleri",
+      "ar": "قبل الظهر",
+      "es": "por las mañanas"
+    },
+    "zeitungstext": {
+      "lemma": "der Zeitungstext",
+      "ru": "газетный текст",
+      "en": "newspaper text",
+      "tr": "gazete metni",
+      "ar": "نص صحفي",
+      "es": "texto periodístico"
+    },
+    "bibliothek": {
+      "lemma": "die Bibliothek",
+      "ru": "библиотека",
+      "en": "library",
+      "tr": "kütüphane",
+      "ar": "مكتبة",
+      "es": "biblioteca"
+    },
+    "zeitungsartikel": {
+      "lemma": "der Zeitungsartikel",
+      "ru": "газетная статья",
+      "en": "newspaper article",
+      "tr": "gazete makalesi",
+      "ar": "مقال صحفي",
+      "es": "artículo de periódico"
+    },
+    "radfahrer": {
+      "lemma": "der Radfahrer",
+      "ru": "велосипедист",
+      "en": "cyclist",
+      "tr": "bisikletçi",
+      "ar": "راكب دراجة",
+      "es": "ciclista"
+    },
+    "abstellplatz": {
+      "lemma": "der Abstellplatz",
+      "ru": "парковочное место, стоянка",
+      "en": "parking space",
+      "tr": "park yeri",
+      "ar": "موقف, مكان ركن",
+      "es": "plaza de aparcamiento"
+    },
+    "beleuchtung": {
+      "lemma": "die Beleuchtung",
+      "ru": "освещение",
+      "en": "lighting",
+      "tr": "aydınlatma",
+      "ar": "إضاءة",
+      "es": "iluminación"
+    },
+    "april": {
+      "lemma": "der April",
+      "ru": "апрель",
+      "en": "April",
+      "tr": "nisan",
+      "ar": "أبريل",
+      "es": "abril"
+    },
+    "leeren": {
+      "lemma": "leeren",
+      "ru": "опустошать, очищать",
+      "en": "to empty",
+      "tr": "boşaltmak",
+      "ar": "يفرغ",
+      "es": "vaciar"
+    },
+    "biotonne": {
+      "lemma": "die Biotonne",
+      "ru": "контейнер для биоотходов",
+      "en": "organic waste bin",
+      "tr": "organik atık kutusu",
+      "ar": "حاوية النفايات العضوية",
+      "es": "contenedor orgánico"
+    },
+    "informationsbroschüre": {
+      "lemma": "die Informationsbroschüre",
+      "ru": "информационная брошюра",
+      "en": "information brochure",
+      "tr": "bilgi broşürü",
+      "ar": "كتيب معلوماتي",
+      "es": "folleto informativo"
+    },
+    "broschüre": {
+      "lemma": "die Broschüre",
+      "ru": "брошюра",
+      "en": "brochure, booklet",
+      "tr": "broşür",
+      "ar": "كتيب, نشرة",
+      "es": "folleto"
+    },
+    "persönlich": {
+      "lemma": "persönlich",
+      "ru": "личный, лично",
+      "en": "personal, personally",
+      "tr": "kişisel, şahsen",
+      "ar": "شخصي, شخصيا",
+      "es": "personal, personalmente"
+    },
+    "kinderärztin": {
+      "lemma": "die Kinderärztin",
+      "ru": "детский врач, педиатр",
+      "en": "pediatrician",
+      "tr": "çocuk doktoru",
+      "ar": "طبيبة أطفال",
+      "es": "pediatra"
+    },
+    "reinigungskraft": {
+      "lemma": "die Reinigungskraft",
+      "ru": "уборщик, уборщица",
+      "en": "cleaner, cleaning staff",
+      "tr": "temizlik görevlisi",
+      "ar": "عامل نظافة",
+      "es": "personal de limpieza"
+    },
+    "nachhilfe": {
+      "lemma": "die Nachhilfe",
+      "ru": "репетиторство, дополнительные занятия",
+      "en": "tutoring, private lessons",
+      "tr": "özel ders, etüt",
+      "ar": "دروس خصوصية",
+      "es": "clases particulares"
+    },
+    "erste": {
+      "lemma": "erste",
+      "ru": "первый",
+      "en": "first",
+      "tr": "ilk, birinci",
+      "ar": "أول",
+      "es": "primero"
+    },
+    "donnerstag": {
+      "lemma": "der Donnerstag",
+      "ru": "четверг",
+      "en": "Thursday",
+      "tr": "perşembe",
+      "ar": "الخميس",
+      "es": "jueves"
+    },
+    "filiale": {
+      "lemma": "die Filiale",
+      "ru": "филиал, отделение",
+      "en": "branch",
+      "tr": "şube",
+      "ar": "فرع",
+      "es": "sucursal"
+    },
+    "gruß": {
+      "lemma": "der Gruß",
+      "ru": "привет, приветствие",
+      "en": "greeting, regards",
+      "tr": "selam",
+      "ar": "تحية",
+      "es": "saludo"
+    },
+    "stadtwerke": {
+      "lemma": "die Stadtwerke",
+      "ru": "городские коммунальные службы",
+      "en": "municipal utilities",
+      "tr": "belediye hizmetleri",
+      "ar": "المرافق البلدية",
+      "es": "servicios municipales"
+    },
+    "leitung": {
+      "lemma": "die Leitung",
+      "ru": "руководство, провод, труба",
+      "en": "management, line, pipe",
+      "tr": "yönetim, hat, boru",
+      "ar": "إدارة, خط, أنبوب",
+      "es": "dirección, línea, tubería"
+    },
+    "laufen": {
+      "lemma": "laufen",
+      "ru": "бежать, идти, ходить",
+      "en": "to run, to walk",
+      "tr": "koşmak, yürümek",
+      "ar": "يجري, يمشي",
+      "es": "correr, caminar"
+    },
+    "gelb": {
+      "lemma": "gelb",
+      "ru": "жёлтый",
+      "en": "yellow",
+      "tr": "sarı",
+      "ar": "أصفر",
+      "es": "amarillo"
+    },
+    "zweimal": {
+      "lemma": "zweimal",
+      "ru": "дважды, два раза",
+      "en": "twice",
+      "tr": "iki kez, iki defa",
+      "ar": "مرتين",
+      "es": "dos veces"
+    },
+    "possessiv": {
+      "lemma": "das Possessiv",
+      "ru": "притяжательное местоимение",
+      "en": "possessive",
+      "tr": "iyelik",
+      "ar": "ملكية",
+      "es": "posesivo"
+    },
+    "rock": {
+      "lemma": "der Rock",
+      "ru": "юбка, рок",
+      "en": "skirt, rock",
+      "tr": "etek, rock",
+      "ar": "تنورة، روك",
+      "es": "falda, rock"
+    },
+    "grün": {
+      "lemma": "grün",
+      "ru": "зелёный",
+      "en": "green",
+      "tr": "yeşil",
+      "ar": "أخضر",
+      "es": "verde"
+    },
+    "interessant": {
+      "lemma": "interessant",
+      "ru": "интересный",
+      "en": "interesting",
+      "tr": "ilginç",
+      "ar": "مثير للاهتمام، شيق",
+      "es": "interesante"
+    },
+    "kreditkarte": {
+      "lemma": "die Kreditkarte",
+      "ru": "кредитная карта",
+      "en": "credit card",
+      "tr": "kredi kartı",
+      "ar": "بطاقة ائتمان",
+      "es": "tarjeta de crédito"
+    },
+    "test": {
+      "lemma": "der Test",
+      "ru": "тест, проверка",
+      "en": "test",
+      "tr": "test, sınav",
+      "ar": "اختبار",
+      "es": "prueba, test"
+    },
+    "konnektor": {
+      "lemma": "der Konnektor",
+      "ru": "союз, связка",
+      "en": "connector, conjunction",
+      "tr": "bağlaç",
+      "ar": "أداة ربط",
+      "es": "conector"
+    },
+    "team": {
+      "lemma": "das Team",
+      "ru": "команда",
+      "en": "team",
+      "tr": "takım, ekip",
+      "ar": "فريق",
+      "es": "equipo"
+    },
+    "beamte": {
+      "lemma": "der Beamte",
+      "ru": "чиновник, госслужащий",
+      "en": "civil servant, official",
+      "tr": "memur",
+      "ar": "موظف حكومي",
+      "es": "funcionario"
+    },
+    "satzanfang": {
+      "lemma": "der Satzanfang",
+      "ru": "начало предложения",
+      "en": "beginning of a sentence",
+      "tr": "cümle başı",
+      "ar": "بداية الجملة",
+      "es": "inicio de oración"
+    },
+    "stattfinden": {
+      "lemma": "stattfinden",
+      "ru": "проходить, состояться",
+      "en": "to take place, to happen",
+      "tr": "gerçekleşmek, yapılmak",
+      "ar": "يحدث، يقام",
+      "es": "tener lugar, celebrarse"
+    },
+    "satzende": {
+      "lemma": "das Satzende",
+      "ru": "конец предложения",
+      "en": "end of a sentence",
+      "tr": "cümle sonu",
+      "ar": "نهاية الجملة",
+      "es": "final de oración"
+    },
+    "wenn-satz": {
+      "lemma": "der wenn-Satz",
+      "ru": "условное придаточное",
+      "en": "if-clause",
+      "tr": "koşul cümlesi",
+      "ar": "جملة شرطية",
+      "es": "oración condicional"
+    },
+    "subjekt": {
+      "lemma": "das Subjekt",
+      "ru": "подлежащее, субъект",
+      "en": "subject",
+      "tr": "özne",
+      "ar": "فاعل، مبتدأ",
+      "es": "sujeto"
+    },
+    "objekt": {
+      "lemma": "das Objekt",
+      "ru": "дополнение, объект",
+      "en": "object",
+      "tr": "nesne",
+      "ar": "مفعول به، شيء",
+      "es": "objeto, complemento"
+    },
+    "negation": {
+      "lemma": "die Negation",
+      "ru": "отрицание",
+      "en": "negation",
+      "tr": "olumsuzlama",
+      "ar": "نفي",
+      "es": "negación"
+    },
+    "hoffen": {
+      "lemma": "hoffen",
+      "ru": "надеяться",
+      "en": "to hope",
+      "tr": "ummak",
+      "ar": "يأمل",
+      "es": "esperar"
+    },
+    "erkältet": {
+      "lemma": "erkältet",
+      "ru": "простуженный",
+      "en": "having a cold",
+      "tr": "nezleli, üşütmüş",
+      "ar": "مصاب بنزلة برد",
+      "es": "resfriado"
+    },
+    "wofür": {
+      "lemma": "wofür",
+      "ru": "для чего, за что",
+      "en": "what for, for what",
+      "tr": "ne için",
+      "ar": "لماذا، لأي شيء",
+      "es": "para qué, por qué"
+    },
+    "ziel": {
+      "lemma": "das Ziel",
+      "ru": "цель, пункт назначения",
+      "en": "goal, destination",
+      "tr": "hedef, amaç",
+      "ar": "هدف، وجهة",
+      "es": "meta, objetivo, destino"
+    },
+    "ja/nein-frage": {
+      "lemma": "die Ja/Nein-Frage",
+      "ru": "общий вопрос",
+      "en": "yes/no question",
+      "tr": "evet/hayır sorusu",
+      "ar": "سؤال بنعم أو لا",
+      "es": "pregunta de sí o no"
+    },
+    "gegensatz": {
+      "lemma": "der Gegensatz",
+      "ru": "противоположность, контраст",
+      "en": "contrast, opposite",
+      "tr": "zıtlık, karşıtlık",
+      "ar": "تضاد، تناقض",
+      "es": "contraste, oposición"
+    },
+    "folge": {
+      "lemma": "die Folge",
+      "ru": "следствие, серия",
+      "en": "consequence, episode",
+      "tr": "sonuç, bölüm",
+      "ar": "نتيجة، حلقة",
+      "es": "consecuencia, episodio"
+    },
+    "wechsel": {
+      "lemma": "der Wechsel",
+      "ru": "смена, изменение, обмен",
+      "en": "change, switch, exchange",
+      "tr": "değişim, değişiklik",
+      "ar": "تغيير، تبديل",
+      "es": "cambio"
+    },
+    "monat": {
+      "lemma": "der Monat",
+      "ru": "месяц",
+      "en": "month",
+      "tr": "ay",
+      "ar": "شهر",
+      "es": "mes"
+    },
+    "schlafen": {
+      "lemma": "schlafen",
+      "ru": "спать",
+      "en": "to sleep",
+      "tr": "uyumak",
+      "ar": "ينام",
+      "es": "dormir"
+    },
+    "fußball": {
+      "lemma": "der Fußball",
+      "ru": "футбол, футбольный мяч",
+      "en": "football, soccer",
+      "tr": "futbol",
+      "ar": "كرة القدم",
+      "es": "fútbol"
+    },
+    "laptop": {
+      "lemma": "der Laptop",
+      "ru": "ноутбук",
+      "en": "laptop",
+      "tr": "dizüstü bilgisayar",
+      "ar": "حاسوب محمول",
+      "es": "portátil"
+    },
+    "sessel": {
+      "lemma": "der Sessel",
+      "ru": "кресло",
+      "en": "armchair",
+      "tr": "koltuk",
+      "ar": "كرسي بذراعين",
+      "es": "sillón"
+    },
+    "unterhalten": {
+      "lemma": "unterhalten",
+      "ru": "беседовать, развлекать",
+      "en": "to converse, to entertain",
+      "tr": "sohbet etmek, eğlendirmek",
+      "ar": "يتحدث، يسلي",
+      "es": "conversar, entretener"
+    },
+    "bushaltestelle": {
+      "lemma": "die Bushaltestelle",
+      "ru": "автобусная остановка",
+      "en": "bus stop",
+      "tr": "otobüs durağı",
+      "ar": "موقف الحافلات",
+      "es": "parada de autobús"
+    },
+    "pronomen": {
+      "lemma": "das Pronomen",
+      "ru": "местоимение",
+      "en": "pronoun",
+      "tr": "zamir",
+      "ar": "ضمير",
+      "es": "pronombre"
+    },
+    "personal": {
+      "lemma": "das Personal",
+      "ru": "персонал, сотрудники",
+      "en": "staff, personnel",
+      "tr": "personel",
+      "ar": "طاقم العمل، موظفون",
+      "es": "personal"
+    },
+    "relativ": {
+      "lemma": "relativ",
+      "ru": "относительный, относительно",
+      "en": "relative, relatively",
+      "tr": "göreceli, nispeten",
+      "ar": "نسبي، نسبيا",
+      "es": "relativo, relativamente"
+    },
+    "mann": {
+      "lemma": "der Mann",
+      "ru": "мужчина, муж",
+      "en": "man, husband",
+      "tr": "adam, koca",
+      "ar": "رجل، زوج",
+      "es": "hombre, marido"
+    },
+    "hunger": {
+      "lemma": "der Hunger",
+      "ru": "голод",
+      "en": "hunger",
+      "tr": "açlık",
+      "ar": "جوع",
+      "es": "hambre"
+    },
+    "gratulieren": {
+      "lemma": "gratulieren",
+      "ru": "поздравлять",
+      "en": "to congratulate",
+      "tr": "tebrik etmek, kutlamak",
+      "ar": "يهنئ",
+      "es": "felicitar"
+    },
+    "briefmarke": {
+      "lemma": "die Briefmarke",
+      "ru": "почтовая марка",
+      "en": "postage stamp",
+      "tr": "posta pulu",
+      "ar": "طابع بريد",
+      "es": "sello"
+    },
+    "klar": {
+      "lemma": "klar",
+      "ru": "ясный, понятный, конечно",
+      "en": "clear, sure",
+      "tr": "açık, net, elbette",
+      "ar": "واضح، بالطبع",
+      "es": "claro"
+    },
+    "vorne": {
+      "lemma": "vorne",
+      "ru": "впереди, спереди",
+      "en": "in front, at the front",
+      "tr": "önde",
+      "ar": "في الأمام",
+      "es": "delante, al frente"
+    },
+    "präsens": {
+      "lemma": "das Präsens",
+      "ru": "настоящее время",
+      "en": "present tense",
+      "tr": "şimdiki zaman",
+      "ar": "المضارع",
+      "es": "presente"
+    },
+    "einkaufszettel": {
+      "lemma": "der Einkaufszettel",
+      "ru": "список покупок",
+      "en": "shopping list",
+      "tr": "alışveriş listesi",
+      "ar": "قائمة التسوق",
+      "es": "lista de la compra"
+    },
+    "krankenhaus": {
+      "lemma": "das Krankenhaus",
+      "ru": "больница",
+      "en": "hospital",
+      "tr": "hastane",
+      "ar": "مستشفى",
+      "es": "hospital"
+    },
+    "oma": {
+      "lemma": "die Oma",
+      "ru": "бабушка",
+      "en": "grandma",
+      "tr": "büyükanne, nine",
+      "ar": "جدة",
+      "es": "abuela"
+    },
+    "schokolade": {
+      "lemma": "die Schokolade",
+      "ru": "шоколад",
+      "en": "chocolate",
+      "tr": "çikolata",
+      "ar": "شوكولاتة",
+      "es": "chocolate"
+    },
+    "draußen": {
+      "lemma": "draußen",
+      "ru": "снаружи, на улице",
+      "en": "outside",
+      "tr": "dışarıda",
+      "ar": "في الخارج",
+      "es": "afuera, fuera"
+    },
+    "besuch": {
+      "lemma": "der Besuch",
+      "ru": "визит, посещение, гости",
+      "en": "visit, visitor",
+      "tr": "ziyaret, misafir",
+      "ar": "زيارة، ضيف",
+      "es": "visita"
+    },
+    "freund": {
+      "lemma": "der Freund",
+      "ru": "друг, парень",
+      "en": "friend, boyfriend",
+      "tr": "arkadaş, erkek arkadaş",
+      "ar": "صديق",
+      "es": "amigo, novio"
+    },
+    "zurückrufen": {
+      "lemma": "zurückrufen",
+      "ru": "перезванивать",
+      "en": "to call back",
+      "tr": "geri aramak",
+      "ar": "يعاود الاتصال",
+      "es": "devolver la llamada"
+    },
+    "weg": {
+      "lemma": "weg",
+      "ru": "прочь, далеко, нет",
+      "en": "away, gone",
+      "tr": "uzakta, gitmiş",
+      "ar": "بعيدا، غير موجود",
+      "es": "fuera, lejos"
+    },
+    "wunsch": {
+      "lemma": "der Wunsch",
+      "ru": "желание, пожелание",
+      "en": "wish, desire",
+      "tr": "dilek, istek",
+      "ar": "أمنية، رغبة",
+      "es": "deseo"
+    },
+    "bestimmt": {
+      "lemma": "bestimmt",
+      "ru": "определённый, наверняка",
+      "en": "certain, specific, definitely",
+      "tr": "belirli, kesinlikle",
+      "ar": "محدد، بالتأكيد",
+      "es": "determinado, seguro"
+    },
+    "unbestimmt": {
+      "lemma": "unbestimmt",
+      "ru": "неопределённый",
+      "en": "indefinite, uncertain",
+      "tr": "belirsiz",
+      "ar": "غير محدد، نكرة",
+      "es": "indeterminado, indefinido"
+    },
+    "modern": {
+      "lemma": "modern",
+      "ru": "современный",
+      "en": "modern",
+      "tr": "modern, çağdaş",
+      "ar": "حديث، عصري",
+      "es": "moderno"
+    },
+    "drucken": {
+      "lemma": "drucken",
+      "ru": "печатать",
+      "en": "to print",
+      "tr": "yazdırmak, basmak",
+      "ar": "يطبع",
+      "es": "imprimir"
+    },
+    "beraten": {
+      "lemma": "beraten",
+      "ru": "консультировать, советовать",
+      "en": "to advise, to consult",
+      "tr": "danışmanlık yapmak, tavsiye vermek",
+      "ar": "ينصح، يستشير",
+      "es": "asesorar, aconsejar"
+    },
+    "probieren": {
+      "lemma": "probieren",
+      "ru": "пробовать, примерять",
+      "en": "to try, to taste",
+      "tr": "denemek",
+      "ar": "يجرب",
+      "es": "probar"
+    },
+    "holz": {
+      "lemma": "das Holz",
+      "ru": "дерево, древесина",
+      "en": "wood",
+      "tr": "ahşap, odun",
+      "ar": "خشب",
+      "es": "madera"
+    },
+    "toll": {
+      "lemma": "toll",
+      "ru": "отличный, классный",
+      "en": "great, awesome",
+      "tr": "harika, müthiş",
+      "ar": "رائع",
+      "es": "genial, estupendo"
+    },
+    "rund": {
+      "lemma": "rund",
+      "ru": "круглый, примерно",
+      "en": "round, approximately",
+      "tr": "yuvarlak, yaklaşık",
+      "ar": "دائري، حوالي",
+      "es": "redondo, aproximadamente"
+    },
+    "schauen": {
+      "lemma": "schauen",
+      "ru": "смотреть, глядеть",
+      "en": "to look, to watch",
+      "tr": "bakmak",
+      "ar": "ينظر",
+      "es": "mirar"
+    },
+    "tasche": {
+      "lemma": "die Tasche",
+      "ru": "сумка, карман",
+      "en": "bag, pocket",
+      "tr": "çanta, cep",
+      "ar": "حقيبة",
+      "es": "bolso, bolsillo"
+    },
+    "handschuh": {
+      "lemma": "der Handschuh",
+      "ru": "перчатка",
+      "en": "glove",
+      "tr": "eldiven",
+      "ar": "قفاز",
+      "es": "guante"
+    },
+    "perfekt": {
+      "lemma": "perfekt",
+      "ru": "идеальный, отличный",
+      "en": "perfect",
+      "tr": "mükemmel",
+      "ar": "مثالي",
+      "es": "perfecto"
+    },
+    "verneinung": {
+      "lemma": "die Verneinung",
+      "ru": "отрицание",
+      "en": "negation",
+      "tr": "olumsuzluk",
+      "ar": "نفي",
+      "es": "negación"
+    },
+    "ratschlag": {
+      "lemma": "der Ratschlag",
+      "ru": "совет, рекомендация",
+      "en": "advice, recommendation",
+      "tr": "tavsiye, öğüt",
+      "ar": "نصيحة",
+      "es": "consejo"
+    },
+    "possessivpronomen": {
+      "lemma": "das Possessivpronomen",
+      "ru": "притяжательное местоимение",
+      "en": "possessive pronoun",
+      "tr": "iyelik zamiri",
+      "ar": "ضمير ملكية",
+      "es": "pronombre posesivo"
+    },
+    "privat": {
+      "lemma": "privat",
+      "ru": "личный, частный",
+      "en": "private, personal",
+      "tr": "özel, kişisel",
+      "ar": "خاص",
+      "es": "privado, personal"
+    },
+    "firmenparkplatz": {
+      "lemma": "der Firmenparkplatz",
+      "ru": "служебная парковка, парковка фирмы",
+      "en": "company parking lot",
+      "tr": "şirket otoparkı",
+      "ar": "موقف سيارات الشركة",
+      "es": "aparcamiento de la empresa"
+    },
+    "parken": {
+      "lemma": "parken",
+      "ru": "парковать, парковаться",
+      "en": "to park",
+      "tr": "park etmek",
+      "ar": "يركن",
+      "es": "aparcar, estacionar"
+    },
+    "danken": {
+      "lemma": "danken",
+      "ru": "благодарить",
+      "en": "to thank",
+      "tr": "teşekkür etmek",
+      "ar": "يشكر",
+      "es": "agradecer"
+    },
+    "feuer": {
+      "lemma": "das Feuer",
+      "ru": "огонь, пожар",
+      "en": "fire",
+      "tr": "ateş, yangın",
+      "ar": "نار",
+      "es": "fuego, incendio"
+    },
+    "gefährlich": {
+      "lemma": "gefährlich",
+      "ru": "опасный",
+      "en": "dangerous",
+      "tr": "tehlikeli",
+      "ar": "خطير",
+      "es": "peligroso"
+    },
+    "spätschicht": {
+      "lemma": "die Spätschicht",
+      "ru": "вечерняя смена, поздняя смена",
+      "en": "late shift, evening shift",
+      "tr": "akşam vardiyası, geç vardiya",
+      "ar": "نوبة مسائية",
+      "es": "turno de tarde"
+    },
+    "früh": {
+      "lemma": "früh",
+      "ru": "ранний, рано",
+      "en": "early",
+      "tr": "erken",
+      "ar": "مبكر",
+      "es": "temprano"
+    },
+    "dienstplan": {
+      "lemma": "der Dienstplan",
+      "ru": "график работы, расписание смен",
+      "en": "duty roster, shift schedule",
+      "tr": "çalışma çizelgesi, vardiya planı",
+      "ar": "جدول المناوبات",
+      "es": "horario de turnos, cuadrante"
+    },
+    "froh": {
+      "lemma": "froh",
+      "ru": "радостный, довольный",
+      "en": "glad, happy",
+      "tr": "memnun, mutlu",
+      "ar": "سعيد",
+      "es": "contento, alegre"
+    },
+    "arbeitsschuh": {
+      "lemma": "der Arbeitsschuh",
+      "ru": "рабочий ботинок, рабочая обувь",
+      "en": "work shoe, safety shoe",
+      "tr": "iş ayakkabısı",
+      "ar": "حذاء عمل",
+      "es": "zapato de trabajo, calzado de trabajo"
+    },
+    "anzug": {
+      "lemma": "der Anzug",
+      "ru": "костюм",
+      "en": "suit",
+      "tr": "takım elbise",
+      "ar": "بدلة",
+      "es": "traje"
+    },
+    "firmenauto": {
+      "lemma": "das Firmenauto",
+      "ru": "служебный автомобиль",
+      "en": "company car",
+      "tr": "şirket arabası",
+      "ar": "سيارة الشركة",
+      "es": "coche de empresa"
+    },
+    "berg": {
+      "lemma": "der Berg",
+      "ru": "гора",
+      "en": "mountain",
+      "tr": "dağ",
+      "ar": "جبل",
+      "es": "montaña"
+    },
+    "alkohol": {
+      "lemma": "der Alkohol",
+      "ru": "алкоголь, спиртное",
+      "en": "alcohol",
+      "tr": "alkol",
+      "ar": "كحول",
+      "es": "alcohol"
+    },
+    "kantine": {
+      "lemma": "die Kantine",
+      "ru": "столовая",
+      "en": "canteen, cafeteria",
+      "tr": "kantin, yemekhane",
+      "ar": "مقصف",
+      "es": "comedor, cantina"
+    },
+    "mittagspause": {
+      "lemma": "die Mittagspause",
+      "ru": "обеденный перерыв",
+      "en": "lunch break",
+      "tr": "öğle arası",
+      "ar": "استراحة الغداء",
+      "es": "pausa para comer, descanso del mediodía"
+    },
+    "hotelzimmer": {
+      "lemma": "das Hotelzimmer",
+      "ru": "гостиничный номер",
+      "en": "hotel room",
+      "tr": "otel odası",
+      "ar": "غرفة فندق",
+      "es": "habitación de hotel"
+    },
+    "ankommen": {
+      "tr": "varmak, ulaşmak",
+      "ar": "يصل",
+      "es": "llegar"
+    },
+    "aktuell": {
+      "lemma": "aktuell",
+      "ru": "актуальный, текущий",
+      "en": "current, up-to-date",
+      "tr": "güncel, şimdiki",
+      "ar": "حالي",
+      "es": "actual"
+    },
+    "erreichen": {
+      "lemma": "erreichen",
+      "ru": "достигать, добираться",
+      "en": "to reach, to achieve",
+      "tr": "ulaşmak, erişmek",
+      "ar": "يصل",
+      "es": "alcanzar, llegar a"
+    },
+    "region": {
+      "lemma": "die Region",
+      "ru": "регион, область",
+      "en": "region, area",
+      "tr": "bölge",
+      "ar": "منطقة",
+      "es": "región"
+    },
+    "wanderweg": {
+      "lemma": "der Wanderweg",
+      "ru": "туристическая тропа, пешеходный маршрут",
+      "en": "hiking trail",
+      "tr": "yürüyüş yolu",
+      "ar": "مسار مشي",
+      "es": "sendero, ruta de senderismo"
+    },
+    "träumen": {
+      "lemma": "träumen",
+      "ru": "мечтать, видеть сны",
+      "en": "to dream",
+      "tr": "hayal kurmak, rüya görmek",
+      "ar": "يحلم",
+      "es": "soñar"
+    },
+    "insel": {
+      "lemma": "die Insel",
+      "ru": "остров",
+      "en": "island",
+      "tr": "ada",
+      "ar": "جزيرة",
+      "es": "isla"
+    },
+    "süden": {
+      "lemma": "der Süden",
+      "ru": "юг",
+      "en": "south",
+      "tr": "güney",
+      "ar": "جنوب",
+      "es": "sur"
+    },
+    "sonnig": {
+      "lemma": "sonnig",
+      "ru": "солнечный",
+      "en": "sunny",
+      "tr": "güneşli",
+      "ar": "مشمس",
+      "es": "soleado"
+    },
+    "nebenan": {
+      "lemma": "nebenan",
+      "ru": "по соседству, рядом",
+      "en": "next door, nearby",
+      "tr": "yan tarafta, bitişikte",
+      "ar": "بالجوار",
+      "es": "al lado, contiguo"
+    },
+    "autobahn": {
+      "lemma": "die Autobahn",
+      "ru": "автобан, автомагистраль",
+      "en": "highway, motorway",
+      "tr": "otoban, otoyol",
+      "ar": "طريق سريع",
+      "es": "autopista"
+    },
+    "stornieren": {
+      "lemma": "stornieren",
+      "ru": "отменять, аннулировать",
+      "en": "to cancel",
+      "tr": "iptal etmek",
+      "ar": "يلغي",
+      "es": "cancelar, anular"
+    },
+    "reiseleiter": {
+      "lemma": "der Reiseleiter",
+      "ru": "гид, руководитель группы",
+      "en": "tour guide",
+      "tr": "tur rehberi",
+      "ar": "مرشد سياحي",
+      "es": "guía turístico"
+    },
+    "wanderung": {
+      "lemma": "die Wanderung",
+      "ru": "поход, пешая прогулка",
+      "en": "hike, hiking trip",
+      "tr": "doğa yürüyüşü",
+      "ar": "رحلة مشي",
+      "es": "excursión, caminata"
+    },
+    "sturm": {
+      "lemma": "der Sturm",
+      "ru": "шторм, буря",
+      "en": "storm",
+      "tr": "fırtına",
+      "ar": "عاصفة",
+      "es": "tormenta"
+    },
+    "absagen": {
+      "lemma": "absagen",
+      "ru": "отменять, отказываться",
+      "en": "to cancel, to decline",
+      "tr": "iptal etmek",
+      "ar": "يلغي",
+      "es": "cancelar"
+    },
+    "lage": {
+      "lemma": "die Lage",
+      "ru": "расположение, положение, ситуация",
+      "en": "location, situation, position",
+      "tr": "konum, durum",
+      "ar": "موقع",
+      "es": "ubicación, situación"
+    },
+    "august": {
+      "lemma": "der August",
+      "ru": "август",
+      "en": "August",
+      "tr": "ağustos",
+      "ar": "أغسطس",
+      "es": "agosto"
+    },
+    "gradpartikel": {
+      "lemma": "die Gradpartikel",
+      "ru": "частица степени",
+      "en": "degree particle, intensifier",
+      "tr": "derece edatı",
+      "ar": "أداة تدرج",
+      "es": "partícula de grado"
+    },
+    "konflikt": {
+      "lemma": "der Konflikt",
+      "ru": "конфликт",
+      "en": "conflict",
+      "tr": "çatışma, anlaşmazlık",
+      "ar": "نزاع",
+      "es": "conflicto"
+    },
+    "glück": {
+      "lemma": "das Glück",
+      "ru": "счастье, удача",
+      "en": "luck, happiness",
+      "tr": "şans, mutluluk",
+      "ar": "حظ",
+      "es": "suerte, felicidad"
+    },
+    "extrem": {
+      "lemma": "extrem",
+      "ru": "крайний, чрезвычайно",
+      "en": "extreme, extremely",
+      "tr": "aşırı, son derece",
+      "ar": "شديد",
+      "es": "extremo, extremadamente"
+    },
+    "vergessen": {
+      "tr": "unutmak",
+      "ar": "ينسى",
+      "es": "olvidar"
+    },
+    "bisschen": {
+      "lemma": "bisschen",
+      "ru": "немного, чуть-чуть",
+      "en": "a bit, a little",
+      "tr": "biraz",
+      "ar": "قليلا",
+      "es": "un poco"
+    },
+    "grillen": {
+      "lemma": "grillen",
+      "ru": "жарить на гриле",
+      "en": "to grill, to barbecue",
+      "tr": "ızgara yapmak, mangal yapmak",
+      "ar": "يشوي",
+      "es": "asar a la parrilla"
+    },
+    "echt": {
+      "lemma": "echt",
+      "ru": "настоящий, действительно",
+      "en": "real, really",
+      "tr": "gerçek, gerçekten",
+      "ar": "حقيقي",
+      "es": "auténtico, realmente"
+    },
+    "lust": {
+      "lemma": "die Lust",
+      "ru": "желание, охота",
+      "en": "desire, inclination",
+      "tr": "istek, heves",
+      "ar": "رغبة",
+      "es": "ganas, deseo"
+    },
+    "streiten": {
+      "lemma": "streiten",
+      "ru": "ссориться, спорить",
+      "en": "to argue, to quarrel",
+      "tr": "tartışmak, kavga etmek",
+      "ar": "يتشاجر",
+      "es": "discutir, pelear"
+    },
+    "schimpfen": {
+      "lemma": "schimpfen",
+      "ru": "ругаться, ворчать",
+      "en": "to scold, to grumble",
+      "tr": "azarlamak, söylenmek",
+      "ar": "يوبخ",
+      "es": "regañar, quejarse"
+    },
+    "mitbewohner": {
+      "lemma": "der Mitbewohner",
+      "ru": "сосед по квартире",
+      "en": "roommate, flatmate",
+      "tr": "ev arkadaşı",
+      "ar": "زميل سكن",
+      "es": "compañero de piso"
+    },
+    "schaffen": {
+      "lemma": "schaffen",
+      "ru": "справляться, успевать, создавать",
+      "en": "to manage, to make it, to create",
+      "tr": "başarmak, yetiştirmek",
+      "ar": "ينجز",
+      "es": "lograr, conseguir"
+    },
+    "unfreundlich": {
+      "lemma": "unfreundlich",
+      "ru": "недружелюбный, неприветливый",
+      "en": "unfriendly, unkind",
+      "tr": "kaba, soğuk",
+      "ar": "غير ودود",
+      "es": "antipático, poco amable"
+    },
+    "unterschreiben": {
+      "tr": "imzalamak",
+      "ar": "يوقع",
+      "es": "firmar"
+    },
+    "juli": {
+      "lemma": "der Juli",
+      "ru": "июль",
+      "en": "July",
+      "tr": "temmuz",
+      "ar": "يوليو",
+      "es": "julio"
+    },
+    "erhöhen": {
+      "lemma": "erhöhen",
+      "ru": "повышать, увеличивать",
+      "en": "to increase, to raise",
+      "tr": "artırmak, yükseltmek",
+      "ar": "يرفع",
+      "es": "aumentar, subir"
+    },
+    "putzen": {
+      "lemma": "putzen",
+      "ru": "убирать, чистить",
+      "en": "to clean",
+      "tr": "temizlemek",
+      "ar": "ينظف",
+      "es": "limpiar"
+    },
+    "behalten": {
+      "lemma": "behalten",
+      "ru": "сохранять, оставлять себе",
+      "en": "to keep, to retain",
+      "tr": "saklamak, tutmak",
+      "ar": "يحتفظ",
+      "es": "conservar, quedarse con"
+    },
+    "kommunikation": {
+      "lemma": "die Kommunikation",
+      "ru": "общение, коммуникация",
+      "en": "communication",
+      "tr": "iletişim",
+      "ar": "تواصل",
+      "es": "comunicación"
+    },
+    "unterwegs": {
+      "lemma": "unterwegs",
+      "ru": "в пути, в дороге",
+      "en": "on the way, out and about",
+      "tr": "yolda, dışarıda",
+      "ar": "في الطريق",
+      "es": "de camino, en camino"
+    },
+    "lokal": {
+      "lemma": "lokal",
+      "ru": "местный, локальный",
+      "en": "local",
+      "tr": "yerel",
+      "ar": "محلي",
+      "es": "local"
+    },
+    "zeitangabe": {
+      "lemma": "die Zeitangabe",
+      "ru": "указание времени, обозначение времени",
+      "en": "time expression, time reference",
+      "tr": "zaman ifadesi",
+      "ar": "تحديد الوقت",
+      "es": "expresión temporal, indicación de tiempo"
+    },
+    "arbeitssuche": {
+      "lemma": "die Arbeitssuche",
+      "ru": "поиск работы",
+      "en": "job search",
+      "tr": "iş arama",
+      "ar": "البحث عن عمل",
+      "es": "búsqueda de empleo"
+    },
+    "reflexiv": {
+      "lemma": "reflexiv",
+      "ru": "возвратный",
+      "en": "reflexive",
+      "tr": "dönüşlü",
+      "ar": "انعكاسي",
+      "es": "reflexivo"
+    },
+    "bildungssystem": {
+      "lemma": "das Bildungssystem",
+      "ru": "система образования",
+      "en": "education system",
+      "tr": "eğitim sistemi",
+      "ar": "نظام التعليم",
+      "es": "sistema educativo"
+    },
+    "selbstfürsorge": {
+      "lemma": "die Selbstfürsorge",
+      "ru": "забота о себе",
+      "en": "self-care",
+      "tr": "öz bakım",
+      "ar": "الرعاية الذاتية",
+      "es": "autocuidado"
+    },
+    "bankgeschäft": {
+      "lemma": "das Bankgeschäft",
+      "ru": "банковская операция",
+      "en": "banking transaction",
+      "tr": "bankacılık işlemi",
+      "ar": "معاملة بنكية",
+      "es": "operación bancaria"
+    },
+    "indirekt": {
+      "lemma": "indirekt",
+      "ru": "косвенный, непрямой",
+      "en": "indirect",
+      "tr": "dolaylı",
+      "ar": "غير مباشر",
+      "es": "indirecto"
+    },
+    "unterhaltung": {
+      "lemma": "die Unterhaltung",
+      "ru": "разговор, развлечение",
+      "en": "conversation, entertainment",
+      "tr": "sohbet, eğlence",
+      "ar": "محادثة",
+      "es": "conversación, entretenimiento"
+    },
+    "endung": {
+      "lemma": "die Endung",
+      "ru": "окончание",
+      "en": "ending",
+      "tr": "ek, son ek",
+      "ar": "نهاية",
+      "es": "terminación"
+    },
+    "aussicht": {
+      "lemma": "die Aussicht",
+      "ru": "вид, перспектива",
+      "en": "view, prospect",
+      "tr": "manzara, beklenti",
+      "ar": "منظر",
+      "es": "vista, perspectiva"
+    },
+    "dorf": {
+      "lemma": "das Dorf",
+      "ru": "деревня, село",
+      "en": "village",
+      "tr": "köy",
+      "ar": "قرية",
+      "es": "pueblo, aldea"
+    },
+    "fliegen": {
+      "lemma": "fliegen",
+      "ru": "летать, лететь",
+      "en": "to fly",
+      "tr": "uçmak",
+      "ar": "يطير",
+      "es": "volar"
+    },
+    "verbinden": {
+      "lemma": "verbinden",
+      "ru": "соединять, связывать",
+      "en": "to connect, to link",
+      "tr": "bağlamak, birleştirmek",
+      "ar": "يربط, يصل",
+      "es": "conectar, unir"
+    },
+    "anschluss": {
+      "lemma": "der Anschluss",
+      "ru": "пересадка, подключение, связь",
+      "en": "connection, transfer",
+      "tr": "aktarma, bağlantı",
+      "ar": "وصلة, اتصال, ربط",
+      "es": "conexión, enlace"
+    },
+    "umweg": {
+      "lemma": "der Umweg",
+      "ru": "объезд, обходной путь",
+      "en": "detour",
+      "tr": "dolambaçlı yol, sapma",
+      "ar": "طريق التفافي, التفاف",
+      "es": "desvío, rodeo"
+    },
+    "gewitter": {
+      "lemma": "das Gewitter",
+      "ru": "гроза",
+      "en": "thunderstorm",
+      "tr": "gök gürültülü fırtına",
+      "ar": "عاصفة رعدية",
+      "es": "tormenta"
+    },
+    "flugzeug": {
+      "lemma": "das Flugzeug",
+      "ru": "самолёт",
+      "en": "airplane",
+      "tr": "uçak",
+      "ar": "طائرة",
+      "es": "avión"
+    },
+    "nebel": {
+      "lemma": "der Nebel",
+      "ru": "туман",
+      "en": "fog",
+      "tr": "sis",
+      "ar": "ضباب",
+      "es": "niebla"
+    },
+    "fähre": {
+      "lemma": "die Fähre",
+      "ru": "паром",
+      "en": "ferry",
+      "tr": "feribot",
+      "ar": "عبارة",
+      "es": "ferri, transbordador"
+    },
+    "sperren": {
+      "lemma": "sperren",
+      "ru": "перекрывать, блокировать",
+      "en": "to block, to close",
+      "tr": "kapatmak, bloke etmek",
+      "ar": "يغلق, يحظر",
+      "es": "bloquear, cerrar"
+    },
+    "drinnen": {
+      "lemma": "drinnen",
+      "ru": "внутри, в помещении",
+      "en": "inside, indoors",
+      "tr": "içeride",
+      "ar": "في الداخل",
+      "es": "dentro, adentro"
+    },
+    "halbpension": {
+      "lemma": "die Halbpension",
+      "ru": "полупансион",
+      "en": "half board",
+      "tr": "yarım pansiyon",
+      "ar": "نصف إقامة",
+      "es": "media pensión"
+    },
+    "packen": {
+      "lemma": "packen",
+      "ru": "упаковывать, собирать вещи",
+      "en": "to pack",
+      "tr": "paketlemek, valiz hazırlamak",
+      "ar": "يحزم, يوضب",
+      "es": "empacar, hacer la maleta"
+    },
+    "zimmerschlüssel": {
+      "lemma": "der Zimmerschlüssel",
+      "ru": "ключ от комнаты, ключ от номера",
+      "en": "room key",
+      "tr": "oda anahtarı",
+      "ar": "مفتاح الغرفة",
+      "es": "llave de la habitación"
+    },
+    "mehrfamilienhaus": {
+      "lemma": "das Mehrfamilienhaus",
+      "ru": "многоквартирный дом",
+      "en": "apartment building",
+      "tr": "apartman",
+      "ar": "مبنى سكني",
+      "es": "edificio de apartamentos"
+    },
+    "ausziehen": {
+      "tr": "taşınmak, çıkarmak",
+      "ar": "ينتقل من السكن, يخلع",
+      "es": "mudarse, quitarse"
+    },
+    "mitteilen": {
+      "lemma": "mitteilen",
+      "ru": "сообщать, уведомлять",
+      "en": "to inform, to notify",
+      "tr": "bildirmek, haber vermek",
+      "ar": "يبلغ, يخبر",
+      "es": "comunicar, informar"
+    },
+    "prüfen": {
+      "lemma": "prüfen",
+      "ru": "проверять",
+      "en": "to check, to examine",
+      "tr": "kontrol etmek, incelemek",
+      "ar": "يفحص, يتحقق",
+      "es": "comprobar, revisar"
+    },
+    "erinnern": {
+      "lemma": "erinnern",
+      "ru": "напоминать, помнить",
+      "en": "to remind, to remember",
+      "tr": "hatırlatmak, hatırlamak",
+      "ar": "يذكر, يتذكر",
+      "es": "recordar"
+    },
+    "bewohner": {
+      "lemma": "der Bewohner",
+      "ru": "житель, жилец",
+      "en": "resident, inhabitant",
+      "tr": "sakin, oturan",
+      "ar": "ساكن, مقيم",
+      "es": "residente, habitante"
+    },
+    "putzplan": {
+      "lemma": "der Putzplan",
+      "ru": "график уборки",
+      "en": "cleaning schedule",
+      "tr": "temizlik planı",
+      "ar": "جدول التنظيف",
+      "es": "plan de limpieza"
+    },
+    "esstisch": {
+      "lemma": "der Esstisch",
+      "ru": "обеденный стол",
+      "en": "dining table",
+      "tr": "yemek masası",
+      "ar": "طاولة الطعام",
+      "es": "mesa de comedor"
+    },
+    "stadtrand": {
+      "lemma": "der Stadtrand",
+      "ru": "окраина города",
+      "en": "outskirts",
+      "tr": "şehir kenarı, banliyö",
+      "ar": "أطراف المدينة",
+      "es": "afueras, periferia"
+    },
+    "garten": {
+      "lemma": "der Garten",
+      "ru": "сад",
+      "en": "garden",
+      "tr": "bahçe",
+      "ar": "حديقة",
+      "es": "jardín"
+    },
+    "heizen": {
+      "lemma": "heizen",
+      "ru": "отапливать, топить",
+      "en": "to heat",
+      "tr": "ısıtmak",
+      "ar": "يدفئ",
+      "es": "calentar"
+    },
+    "februar": {
+      "lemma": "der Februar",
+      "ru": "февраль",
+      "en": "February",
+      "tr": "şubat",
+      "ar": "فبراير",
+      "es": "febrero"
+    },
+    "anfang": {
+      "lemma": "der Anfang",
+      "ru": "начало",
+      "en": "beginning, start",
+      "tr": "başlangıç",
+      "ar": "بداية",
+      "es": "principio, comienzo"
+    },
+    "sicherheit": {
+      "lemma": "die Sicherheit",
+      "ru": "безопасность, уверенность",
+      "en": "safety, security",
+      "tr": "güvenlik",
+      "ar": "أمان, أمن",
+      "es": "seguridad"
+    },
+    "monatlich": {
+      "lemma": "monatlich",
+      "ru": "ежемесячный, ежемесячно",
+      "en": "monthly",
+      "tr": "aylık",
+      "ar": "شهري",
+      "es": "mensual"
+    },
+    "betrag": {
+      "lemma": "der Betrag",
+      "ru": "сумма",
+      "en": "amount, sum",
+      "tr": "tutar, miktar",
+      "ar": "مبلغ",
+      "es": "importe, cantidad"
+    },
+    "zusätzlich": {
+      "lemma": "zusätzlich",
+      "ru": "дополнительный, дополнительно",
+      "en": "additional, additionally",
+      "tr": "ek, ilave",
+      "ar": "إضافي",
+      "es": "adicional, adicionalmente"
+    },
+    "normal": {
+      "lemma": "normal",
+      "ru": "обычный, нормальный",
+      "en": "normal, regular",
+      "tr": "normal",
+      "ar": "عادي, طبيعي",
+      "es": "normal"
+    },
+    "liste": {
+      "lemma": "die Liste",
+      "ru": "список",
+      "en": "list",
+      "tr": "liste",
+      "ar": "قائمة",
+      "es": "lista"
+    },
+    "zusammenleben": {
+      "lemma": "das Zusammenleben",
+      "ru": "совместная жизнь, сосуществование",
+      "en": "living together, coexistence",
+      "tr": "birlikte yaşam",
+      "ar": "التعايش, العيش المشترك",
+      "es": "convivencia"
+    },
+    "hof": {
+      "lemma": "der Hof",
+      "ru": "двор",
+      "en": "courtyard, yard",
+      "tr": "avlu, bahçe",
+      "ar": "فناء, ساحة",
+      "es": "patio"
+    },
+    "tür": {
+      "lemma": "die Tür",
+      "ru": "дверь",
+      "en": "door",
+      "tr": "kapı",
+      "ar": "باب",
+      "es": "puerta"
+    },
+    "technik": {
+      "lemma": "die Technik",
+      "ru": "техника, технология",
+      "en": "technology, equipment",
+      "tr": "teknoloji, teknik",
+      "ar": "تقنية, تكنولوجيا",
+      "es": "tecnología, técnica"
+    },
+    "kümmern": {
+      "lemma": "kümmern",
+      "ru": "заботиться, заниматься",
+      "en": "to care, to look after",
+      "tr": "ilgilenmek, bakmak",
+      "ar": "يهتم, يعتني",
+      "es": "ocuparse, cuidar"
+    },
+    "nachtruhe": {
+      "lemma": "die Nachtruhe",
+      "ru": "ночной покой, тишина ночью",
+      "en": "nighttime quiet hours",
+      "tr": "gece sessizliği",
+      "ar": "الهدوء الليلي",
+      "es": "descanso nocturno"
+    },
+    "wünschen": {
+      "lemma": "wünschen",
+      "ru": "желать, хотеть",
+      "en": "to wish",
+      "tr": "dilemek, istemek",
+      "ar": "يتمنى",
+      "es": "desear"
+    },
+    "per": {
+      "lemma": "per",
+      "ru": "по, через, посредством",
+      "en": "by, via",
+      "tr": "ile, aracılığıyla",
+      "ar": "عبر, بواسطة",
+      "es": "por, mediante"
+    },
+    "einzug": {
+      "lemma": "der Einzug",
+      "ru": "въезд, заселение",
+      "en": "moving in",
+      "tr": "taşınma, yerleşme",
+      "ar": "الانتقال إلى سكن",
+      "es": "mudanza, entrada"
+    },
+    "anstatt": {
+      "lemma": "anstatt",
+      "ru": "вместо",
+      "en": "instead of",
+      "tr": "yerine",
+      "ar": "بدلا من",
+      "es": "en lugar de"
+    },
+    "einzig": {
+      "lemma": "einzig",
+      "ru": "единственный",
+      "en": "only, single",
+      "tr": "tek, biricik",
+      "ar": "وحيد",
+      "es": "único"
+    },
+    "vierte": {
+      "lemma": "vierte",
+      "ru": "четвёртый",
+      "en": "fourth",
+      "tr": "dördüncü",
+      "ar": "رابع",
+      "es": "cuarto"
+    },
+    "naturpark": {
+      "lemma": "der Naturpark",
+      "ru": "природный парк",
+      "en": "nature park",
+      "tr": "doğa parkı",
+      "ar": "حديقة طبيعية, محمية طبيعية",
+      "es": "parque natural"
+    },
+    "jung": {
+      "lemma": "jung",
+      "ru": "молодой",
+      "en": "young",
+      "tr": "genç",
+      "ar": "شاب, صغير السن",
+      "es": "joven"
+    },
+    "pflanzen": {
+      "lemma": "pflanzen",
+      "ru": "сажать",
+      "en": "to plant",
+      "tr": "dikmek, ekmek",
+      "ar": "يزرع, يغرس",
+      "es": "plantar"
+    },
+    "schulschluss": {
+      "lemma": "der Schulschluss",
+      "ru": "конец уроков, окончание занятий",
+      "en": "end of school day",
+      "tr": "okul çıkışı, ders bitimi",
+      "ar": "نهاية الدوام المدرسي",
+      "es": "salida del colegio, fin de las clases"
+    },
+    "besorgt": {
+      "lemma": "besorgt",
+      "ru": "обеспокоенный, встревоженный",
+      "en": "worried, anxious",
+      "tr": "endişeli, kaygılı",
+      "ar": "قلق",
+      "es": "preocupado"
+    },
+    "pausenbrot": {
+      "lemma": "das Pausenbrot",
+      "ru": "бутерброд на перемену, перекус в школу",
+      "en": "school lunch, packed sandwich",
+      "tr": "okul sandviçi, beslenme sandviçi",
+      "ar": "شطيرة الاستراحة",
+      "es": "bocadillo del recreo, merienda"
+    },
+    "dose": {
+      "lemma": "die Dose",
+      "ru": "контейнер, жестяная банка, коробка",
+      "en": "box, container, can",
+      "tr": "kutu, konserve kutusu",
+      "ar": "علبة",
+      "es": "caja, lata, recipiente"
+    },
+    "einpacken": {
+      "lemma": "einpacken",
+      "ru": "упаковывать, складывать",
+      "en": "to pack, to wrap",
+      "tr": "paketlemek, yerleştirmek",
+      "ar": "يحزم, يغلف",
+      "es": "empacar, envolver"
+    },
+    "schulausflug": {
+      "lemma": "der Schulausflug",
+      "ru": "школьная экскурсия",
+      "en": "school trip",
+      "tr": "okul gezisi",
+      "ar": "رحلة مدرسية",
+      "es": "excursión escolar"
+    },
+    "verlassen": {
+      "lemma": "verlassen",
+      "ru": "покидать, оставлять, полагаться",
+      "en": "to leave, to rely on",
+      "tr": "terk etmek, ayrılmak",
+      "ar": "يغادر, يترك",
+      "es": "abandonar, dejar"
+    },
+    "zettel": {
+      "lemma": "der Zettel",
+      "ru": "записка, листок бумаги",
+      "en": "note, slip of paper",
+      "tr": "not kağıdı, pusula",
+      "ar": "ورقة, قصاصة ورق",
+      "es": "nota, papelito"
+    },
+    "bemerken": {
+      "lemma": "bemerken",
+      "ru": "замечать",
+      "en": "to notice",
+      "tr": "fark etmek",
+      "ar": "يلاحظ",
+      "es": "notar, darse cuenta"
+    },
+    "trocken": {
+      "lemma": "trocken",
+      "ru": "сухой",
+      "en": "dry",
+      "tr": "kuru",
+      "ar": "جاف",
+      "es": "seco"
+    },
+    "futur": {
+      "lemma": "das Futur",
+      "ru": "будущее время",
+      "en": "future tense",
+      "tr": "gelecek zaman",
+      "ar": "زمن المستقبل",
+      "es": "futuro"
+    },
+    "schulhof": {
+      "lemma": "der Schulhof",
+      "ru": "школьный двор",
+      "en": "schoolyard",
+      "tr": "okul bahçesi",
+      "ar": "ساحة المدرسة",
+      "es": "patio del colegio"
+    },
+    "sortieren": {
+      "lemma": "sortieren",
+      "ru": "сортировать",
+      "en": "to sort",
+      "tr": "ayırmak, sınıflandırmak",
+      "ar": "يفرز, يصنف",
+      "es": "clasificar, ordenar"
+    },
+    "abfall": {
+      "lemma": "der Abfall",
+      "ru": "мусор, отходы",
+      "en": "waste, trash",
+      "tr": "çöp, atık",
+      "ar": "نفايات, قمامة",
+      "es": "basura, residuo"
+    },
+    "essensrest": {
+      "lemma": "der Essensrest",
+      "ru": "остатки еды",
+      "en": "food scraps, leftovers",
+      "tr": "yemek artığı",
+      "ar": "بقايا طعام",
+      "es": "restos de comida"
+    },
+    "pfandflasche": {
+      "lemma": "die Pfandflasche",
+      "ru": "бутылка с залогом",
+      "en": "deposit bottle, returnable bottle",
+      "tr": "depozitolu şişe",
+      "ar": "زجاجة قابلة للإرجاع",
+      "es": "botella retornable"
+    },
+    "getränk": {
+      "lemma": "das Getränk",
+      "ru": "напиток",
+      "en": "drink, beverage",
+      "tr": "içecek",
+      "ar": "مشروب",
+      "es": "bebida"
+    },
+    "mehrere": {
+      "lemma": "mehrere",
+      "ru": "несколько",
+      "en": "several",
+      "tr": "birkaç",
+      "ar": "عدة, العديد من",
+      "es": "varios"
+    },
+    "thema": {
+      "lemma": "das Thema",
+      "ru": "тема",
+      "en": "topic, theme",
+      "tr": "konu",
+      "ar": "موضوع",
+      "es": "tema"
+    },
+    "material": {
+      "lemma": "das Material",
+      "ru": "материал",
+      "en": "material",
+      "tr": "malzeme, materyal",
+      "ar": "مادة",
+      "es": "material"
+    },
+    "karton": {
+      "lemma": "der Karton",
+      "ru": "картон, картонная коробка",
+      "en": "cardboard, cardboard box",
+      "tr": "karton, karton kutu",
+      "ar": "كرتون, صندوق كرتون",
+      "es": "cartón, caja de cartón"
+    },
+    "produkt": {
+      "lemma": "das Produkt",
+      "ru": "продукт, товар",
+      "en": "product",
+      "tr": "ürün",
+      "ar": "منتج",
+      "es": "producto"
+    },
+    "nutzen": {
+      "lemma": "nutzen",
+      "ru": "использовать, пользоваться",
+      "en": "to use, to utilize",
+      "tr": "kullanmak, yararlanmak",
+      "ar": "يستخدم, يستفيد",
+      "es": "usar, utilizar"
+    },
+    "schalten": {
+      "lemma": "schalten",
+      "ru": "переключать, включать",
+      "en": "to switch",
+      "tr": "değiştirmek, bağlamak",
+      "ar": "يحول, يشغل",
+      "es": "cambiar, conectar"
+    },
+    "bürgerbüro": {
+      "lemma": "das Bürgerbüro",
+      "ru": "бюро по делам граждан, центр госуслуг",
+      "en": "citizens' office",
+      "tr": "vatandaşlık bürosu, nüfus dairesi",
+      "ar": "مكتب شؤون المواطنين",
+      "es": "oficina de atención al ciudadano"
+    },
+    "stadtkasse": {
+      "lemma": "die Stadtkasse",
+      "ru": "городская касса",
+      "en": "city treasury",
+      "tr": "belediye veznesi",
+      "ar": "خزينة المدينة",
+      "es": "tesorería municipal"
+    },
+    "steuer": {
+      "lemma": "die Steuer",
+      "ru": "налог",
+      "en": "tax",
+      "tr": "vergi",
+      "ar": "ضريبة",
+      "es": "impuesto"
+    },
+    "bauamt": {
+      "lemma": "das Bauamt",
+      "ru": "ведомство по строительству",
+      "en": "building authority",
+      "tr": "imar müdürlüğü",
+      "ar": "مكتب البناء",
+      "es": "oficina de urbanismo"
+    },
+    "sozialamt": {
+      "lemma": "das Sozialamt",
+      "ru": "ведомство по социальным вопросам",
+      "en": "social welfare office",
+      "tr": "sosyal yardım dairesi",
+      "ar": "مكتب الشؤون الاجتماعية",
+      "es": "oficina de asuntos sociales"
+    },
+    "jugendamt": {
+      "lemma": "das Jugendamt",
+      "ru": "ведомство по делам молодёжи",
+      "en": "youth welfare office",
+      "tr": "gençlik dairesi",
+      "ar": "مكتب رعاية الشباب",
+      "es": "oficina de menores y juventud"
+    },
+    "standesamt": {
+      "lemma": "das Standesamt",
+      "ru": "ЗАГС",
+      "en": "registry office",
+      "tr": "nüfus ve evlendirme dairesi",
+      "ar": "مكتب الأحوال المدنية",
+      "es": "registro civil"
+    },
+    "führerscheinstelle": {
+      "lemma": "die Führerscheinstelle",
+      "ru": "отдел выдачи водительских прав",
+      "en": "driver's license office",
+      "tr": "ehliyet dairesi",
+      "ar": "مكتب رخص القيادة",
+      "es": "oficina de permisos de conducir"
+    },
+    "abmeldung": {
+      "lemma": "die Abmeldung",
+      "ru": "снятие с регистрации, отписка",
+      "en": "deregistration, cancellation",
+      "tr": "kayıt silme, çıkış bildirimi",
+      "ar": "إلغاء التسجيل",
+      "es": "baja, cancelación de registro"
+    },
+    "wohnsitz": {
+      "lemma": "der Wohnsitz",
+      "ru": "место жительства",
+      "en": "place of residence",
+      "tr": "ikametgah",
+      "ar": "محل الإقامة",
+      "es": "domicilio, residencia"
+    },
+    "fundbüro": {
+      "lemma": "das Fundbüro",
+      "ru": "бюро находок",
+      "en": "lost and found office",
+      "tr": "kayıp eşya bürosu",
+      "ar": "مكتب المفقودات",
+      "es": "oficina de objetos perdidos"
+    },
+    "toilette": {
+      "lemma": "die Toilette",
+      "ru": "туалет",
+      "en": "toilet, restroom",
+      "tr": "tuvalet",
+      "ar": "مرحاض, دورة مياه",
+      "es": "baño, aseo"
+    },
+    "fahrradraum": {
+      "lemma": "der Fahrradraum",
+      "ru": "помещение для велосипедов",
+      "en": "bicycle storage room",
+      "tr": "bisiklet odası",
+      "ar": "غرفة الدراجات",
+      "es": "cuarto de bicicletas"
+    },
+    "schirm": {
+      "lemma": "der Schirm",
+      "ru": "зонт",
+      "en": "umbrella",
+      "tr": "şemsiye",
+      "ar": "مظلة",
+      "es": "paraguas"
+    },
+    "verlieren": {
+      "tr": "kaybetmek",
+      "ar": "يفقد, يخسر",
+      "es": "perder"
+    },
+    "muttersprachler": {
+      "lemma": "der Muttersprachler",
+      "ru": "носитель языка",
+      "en": "native speaker",
+      "tr": "ana dili konuşuru",
+      "ar": "متحدث أصلي",
+      "es": "hablante nativo"
+    },
+    "fahrrad-werkstatt": {
+      "lemma": "die Fahrrad-Werkstatt",
+      "ru": "веломастерская",
+      "en": "bicycle repair shop",
+      "tr": "bisiklet tamirhanesi",
+      "ar": "ورشة تصليح الدراجات",
+      "es": "taller de bicicletas"
+    },
+    "werkzeug": {
+      "lemma": "das Werkzeug",
+      "ru": "инструмент",
+      "en": "tool",
+      "tr": "alet, araç gereç",
+      "ar": "أداة",
+      "es": "herramienta"
+    },
+    "samstags": {
+      "lemma": "samstags",
+      "ru": "по субботам",
+      "en": "on Saturdays",
+      "tr": "cumartesileri",
+      "ar": "أيام السبت",
+      "es": "los sábados"
+    },
+    "jugendzentrum": {
+      "lemma": "das Jugendzentrum",
+      "ru": "молодёжный центр",
+      "en": "youth center",
+      "tr": "gençlik merkezi",
+      "ar": "مركز الشباب",
+      "es": "centro juvenil"
+    },
+    "nähkurs": {
+      "lemma": "der Nähkurs",
+      "ru": "курс шитья",
+      "en": "sewing course",
+      "tr": "dikiş kursu",
+      "ar": "دورة خياطة",
+      "es": "curso de costura"
+    },
+    "mittwochs": {
+      "lemma": "mittwochs",
+      "ru": "по средам",
+      "en": "on Wednesdays",
+      "tr": "çarşambaları",
+      "ar": "أيام الأربعاء",
+      "es": "los miércoles"
+    },
+    "materialkosten": {
+      "lemma": "die Materialkosten",
+      "ru": "расходы на материалы",
+      "en": "material costs",
+      "tr": "malzeme masrafları",
+      "ar": "تكاليف المواد",
+      "es": "costes de material"
+    },
+    "telefon": {
+      "lemma": "das Telefon",
+      "ru": "телефон",
+      "en": "telephone, phone",
+      "tr": "telefon",
+      "ar": "هاتف",
+      "es": "teléfono"
+    },
+    "nachmittags": {
+      "lemma": "nachmittags",
+      "ru": "после обеда, во второй половине дня",
+      "en": "in the afternoon, afternoons",
+      "tr": "öğleden sonraları",
+      "ar": "بعد الظهر",
+      "es": "por las tardes"
+    },
+    "schwimmkurs": {
+      "lemma": "der Schwimmkurs",
+      "ru": "курс плавания",
+      "en": "swimming course",
+      "tr": "yüzme kursu",
+      "ar": "دورة سباحة",
+      "es": "curso de natación"
+    },
+    "hallenbad": {
+      "lemma": "das Hallenbad",
+      "ru": "крытый бассейн",
+      "en": "indoor swimming pool",
+      "tr": "kapalı yüzme havuzu",
+      "ar": "مسبح داخلي",
+      "es": "piscina cubierta"
+    },
+    "vorkenntnis": {
+      "lemma": "die Vorkenntnis",
+      "ru": "предварительные знания",
+      "en": "prior knowledge",
+      "tr": "ön bilgi",
+      "ar": "معرفة مسبقة",
+      "es": "conocimientos previos"
+    },
+    "gebraucht": {
+      "lemma": "gebraucht",
+      "ru": "подержанный, бывший в употреблении",
+      "en": "used, second-hand",
+      "tr": "ikinci el, kullanılmış",
+      "ar": "مستعمل",
+      "es": "usado, de segunda mano"
+    },
+    "stadtteil": {
+      "lemma": "der Stadtteil",
+      "ru": "район города",
+      "en": "city district, neighborhood",
+      "tr": "semt, mahalle",
+      "ar": "حي, منطقة سكنية",
+      "es": "barrio, distrito"
+    },
+    "nord": {
+      "lemma": "Nord",
+      "ru": "север",
+      "en": "north",
+      "tr": "kuzey",
+      "ar": "شمال",
+      "es": "norte"
+    },
+    "computerkurs": {
+      "lemma": "der Computerkurs",
+      "ru": "компьютерный курс",
+      "en": "computer course",
+      "tr": "bilgisayar kursu",
+      "ar": "دورة حاسوب",
+      "es": "curso de informática"
+    },
+    "senior": {
+      "lemma": "der Senior",
+      "ru": "пожилой человек, пенсионер",
+      "en": "senior citizen, elderly person",
+      "tr": "yaşlı, kıdemli vatandaş",
+      "ar": "كبير السن, مسن",
+      "es": "persona mayor, anciano"
+    },
+    "grundlage": {
+      "lemma": "die Grundlage",
+      "ru": "основа, база",
+      "en": "foundation, basis",
+      "tr": "temel, esas",
+      "ar": "أساس",
+      "es": "base, fundamento"
+    },
+    "schwimmen": {
+      "lemma": "schwimmen",
+      "ru": "плавать",
+      "en": "to swim",
+      "tr": "yüzmek",
+      "ar": "يسبح",
+      "es": "nadar"
+    },
+    "verbessern": {
+      "lemma": "verbessern",
+      "ru": "улучшать",
+      "en": "to improve",
+      "tr": "iyileştirmek, geliştirmek",
+      "ar": "يحسن",
+      "es": "mejorar"
+    },
+    "leserin": {
+      "lemma": "die Leserin",
+      "ru": "читательница",
+      "en": "reader",
+      "tr": "kadın okur, okuyucu",
+      "ar": "قارئة",
+      "es": "lectora"
+    },
+    "leser": {
+      "lemma": "der Leser",
+      "ru": "читатель",
+      "en": "reader",
+      "tr": "okur, okuyucu",
+      "ar": "قارئ",
+      "es": "lector"
+    },
+    "umbauarbeit": {
+      "lemma": "die Umbauarbeit",
+      "ru": "ремонтная работа, перестройка",
+      "en": "renovation work, remodeling work",
+      "tr": "tadilat çalışması",
+      "ar": "أعمال تجديد",
+      "es": "obra de reforma"
+    },
+    "rückgabekasten": {
+      "lemma": "der Rückgabekasten",
+      "ru": "ящик для возврата",
+      "en": "return box, drop box",
+      "tr": "iade kutusu",
+      "ar": "صندوق الإرجاع",
+      "es": "buzón de devolución"
+    },
+    "eingang": {
+      "lemma": "der Eingang",
+      "ru": "вход",
+      "en": "entrance",
+      "tr": "giriş",
+      "ar": "مدخل",
+      "es": "entrada"
+    },
+    "leihfrist": {
+      "lemma": "die Leihfrist",
+      "ru": "срок выдачи, срок проката",
+      "en": "loan period",
+      "tr": "ödünç alma süresi",
+      "ar": "مدة الاستعارة",
+      "es": "plazo de préstamo"
+    },
+    "automatisch": {
+      "lemma": "automatisch",
+      "ru": "автоматический, автоматически",
+      "en": "automatic, automatically",
+      "tr": "otomatik",
+      "ar": "تلقائي",
+      "es": "automático"
+    },
+    "verlängern": {
+      "lemma": "verlängern",
+      "ru": "продлевать",
+      "en": "to extend, to prolong",
+      "tr": "uzatmak",
+      "ar": "يمدد",
+      "es": "prolongar, renovar"
+    },
+    "gewohnt": {
+      "lemma": "gewohnt",
+      "ru": "привычный, обычный",
+      "en": "usual, accustomed",
+      "tr": "alışılmış, her zamanki",
+      "ar": "معتاد",
+      "es": "habitual, acostumbrado"
+    },
+    "lesecafé": {
+      "lemma": "das Lesecafé",
+      "ru": "кафе-читальня",
+      "en": "reading café",
+      "tr": "okuma kafesi",
+      "ar": "مقهى قراءة",
+      "es": "café de lectura"
+    },
+    "umfrage": {
+      "lemma": "die Umfrage",
+      "ru": "опрос",
+      "en": "survey, poll",
+      "tr": "anket",
+      "ar": "استطلاع",
+      "es": "encuesta"
+    },
+    "bauen": {
+      "lemma": "bauen",
+      "ru": "строить",
+      "en": "to build",
+      "tr": "inşa etmek, yapmak",
+      "ar": "يبني",
+      "es": "construir"
+    },
+    "million": {
+      "lemma": "die Million",
+      "ru": "миллион",
+      "en": "million",
+      "tr": "milyon",
+      "ar": "مليون",
+      "es": "millón"
+    },
+    "außerdem": {
+      "lemma": "außerdem",
+      "ru": "кроме того, к тому же",
+      "en": "besides, furthermore",
+      "tr": "ayrıca, bunun yanı sıra",
+      "ar": "بالإضافة إلى ذلك",
+      "es": "además"
+    },
+    "müllabfuhr": {
+      "lemma": "die Müllabfuhr",
+      "ru": "вывоз мусора",
+      "en": "garbage collection, waste disposal",
+      "tr": "çöp toplama",
+      "ar": "جمع القمامة",
+      "es": "recogida de basura"
+    },
+    "abholzeit": {
+      "lemma": "die Abholzeit",
+      "ru": "время вывоза, время выдачи",
+      "en": "pickup time, collection time",
+      "tr": "alma saati, toplama saati",
+      "ar": "وقت الاستلام",
+      "es": "horario de recogida"
+    },
+    "restmülltonne": {
+      "lemma": "die Restmülltonne",
+      "ru": "бак для остаточных отходов",
+      "en": "residual waste bin",
+      "tr": "evsel atık bidonu, çöp bidonu",
+      "ar": "حاوية النفايات المتبقية",
+      "es": "contenedor de residuos"
+    },
+    "donnerstags": {
+      "lemma": "donnerstags",
+      "ru": "по четвергам",
+      "en": "on Thursdays",
+      "tr": "perşembeleri",
+      "ar": "أيام الخميس",
+      "es": "los jueves"
+    },
+    "weiterhin": {
+      "lemma": "weiterhin",
+      "ru": "по-прежнему, и дальше",
+      "en": "still, furthermore",
+      "tr": "bundan sonra da, hâlâ",
+      "ar": "لا يزال",
+      "es": "aún, todavía"
+    },
+    "freitags": {
+      "lemma": "freitags",
+      "ru": "по пятницам",
+      "en": "on Fridays",
+      "tr": "cumaları",
+      "ar": "أيام الجمعة",
+      "es": "los viernes"
+    },
+    "sack": {
+      "lemma": "der Sack",
+      "ru": "мешок",
+      "en": "bag, sack",
+      "tr": "çuval, torba",
+      "ar": "كيس",
+      "es": "saco, bolsa"
+    },
+    "umbau": {
+      "lemma": "der Umbau",
+      "ru": "перестройка, ремонт",
+      "en": "renovation, remodeling",
+      "tr": "tadilat, yeniden yapılandırma",
+      "ar": "إعادة بناء",
+      "es": "reforma, remodelación"
+    },
+    "ausleihen": {
+      "lemma": "ausleihen",
+      "ru": "брать напрокат, одалживать",
+      "en": "to borrow, to lend",
+      "tr": "ödünç almak, ödünç vermek",
+      "ar": "يستعير",
+      "es": "tomar prestado, prestar"
+    },
+    "zurückbringen": {
+      "lemma": "zurückbringen",
+      "ru": "возвращать, приносить обратно",
+      "en": "to bring back, to return",
+      "tr": "geri getirmek",
+      "ar": "يعيد",
+      "es": "devolver, traer de vuelta"
+    },
+    "doppelt": {
+      "lemma": "doppelt",
+      "ru": "двойной, вдвое",
+      "en": "double, twice",
+      "tr": "iki kat, çift",
+      "ar": "مضاعف",
+      "es": "doble"
+    },
+    "u-bahn-linie": {
+      "lemma": "die U-Bahn-Linie",
+      "ru": "линия метро",
+      "en": "subway line, metro line",
+      "tr": "metro hattı",
+      "ar": "خط مترو",
+      "es": "línea de metro"
+    },
+    "deutschkurs": {
+      "lemma": "der Deutschkurs",
+      "ru": "курс немецкого языка",
+      "en": "German course",
+      "tr": "Almanca kursu",
+      "ar": "دورة لغة ألمانية",
+      "es": "curso de alemán"
+    },
+    "gruppe": {
+      "lemma": "die Gruppe",
+      "ru": "группа",
+      "en": "group",
+      "tr": "grup",
+      "ar": "مجموعة",
+      "es": "grupo"
+    },
+    "höchstens": {
+      "lemma": "höchstens",
+      "ru": "самое большее, максимум",
+      "en": "at most, maximum",
+      "tr": "en fazla, en çok",
+      "ar": "على الأكثر",
+      "es": "como máximo"
+    },
+    "teilnehmende": {
+      "lemma": "der Teilnehmende",
+      "ru": "участник",
+      "en": "participant",
+      "tr": "katılımcı",
+      "ar": "مشارك",
+      "es": "participante"
+    },
+    "abendkurs": {
+      "lemma": "der Abendkurs",
+      "ru": "вечерний курс",
+      "en": "evening course",
+      "tr": "akşam kursu",
+      "ar": "دورة مسائية",
+      "es": "curso nocturno, curso de tarde"
+    },
+    "online": {
+      "lemma": "online",
+      "ru": "онлайн, в сети",
+      "en": "online",
+      "tr": "çevrimiçi, online",
+      "ar": "عبر الإنترنت",
+      "es": "en línea, online"
+    },
+    "kursgebühr": {
+      "lemma": "die Kursgebühr",
+      "ru": "плата за курс",
+      "en": "course fee",
+      "tr": "kurs ücreti",
+      "ar": "رسوم الدورة",
+      "es": "tasa del curso, matrícula del curso"
+    },
+    "ermäßigung": {
+      "lemma": "die Ermäßigung",
+      "ru": "скидка, льгота",
+      "en": "discount, reduction",
+      "tr": "indirim",
+      "ar": "خصم",
+      "es": "descuento, reducción"
+    },
+    "dazu": {
+      "lemma": "dazu",
+      "ru": "к этому, для этого",
+      "en": "to it, in addition",
+      "tr": "buna, bunun için",
+      "ar": "لذلك",
+      "es": "para ello, además"
+    },
+    "nachweis": {
+      "lemma": "der Nachweis",
+      "ru": "справка, подтверждение, доказательство",
+      "en": "proof, certificate",
+      "tr": "belge, kanıt",
+      "ar": "إثبات",
+      "es": "comprobante, certificado"
+    },
+    "dreimal": {
+      "lemma": "dreimal",
+      "ru": "трижды, три раза",
+      "en": "three times",
+      "tr": "üç kez",
+      "ar": "ثلاث مرات",
+      "es": "tres veces"
+    },
+    "teilnahmebescheinigung": {
+      "lemma": "die Teilnahmebescheinigung",
+      "ru": "свидетельство об участии",
+      "en": "certificate of attendance",
+      "tr": "katılım belgesi",
+      "ar": "شهادة حضور",
+      "es": "certificado de asistencia"
+    },
+    "freiwillig": {
+      "lemma": "freiwillig",
+      "ru": "добровольный, добровольно",
+      "en": "voluntary, optional",
+      "tr": "gönüllü, isteğe bağlı",
+      "ar": "تطوعي",
+      "es": "voluntario"
+    },
+    "prüfungsgebühr": {
+      "lemma": "die Prüfungsgebühr",
+      "ru": "плата за экзамен",
+      "en": "exam fee",
+      "tr": "sınav ücreti",
+      "ar": "رسوم الامتحان",
+      "es": "tasa de examen"
+    },
+    "kurspreis": {
+      "lemma": "der Kurspreis",
+      "ru": "стоимость курса",
+      "en": "course price",
+      "tr": "kurs fiyatı",
+      "ar": "سعر الدورة",
+      "es": "precio del curso"
+    },
+    "enthalten": {
+      "lemma": "enthalten",
+      "ru": "содержать, включать в себя",
+      "en": "to contain, to include",
+      "tr": "içermek, kapsamak",
+      "ar": "يحتوي",
+      "es": "contener, incluir"
+    },
+    "person": {
+      "lemma": "die Person",
+      "ru": "человек, лицо, персона",
+      "en": "person",
+      "tr": "kişi",
+      "ar": "شخص",
+      "es": "persona"
+    },
+    "kursende": {
+      "lemma": "das Kursende",
+      "ru": "окончание курса",
+      "en": "end of the course",
+      "tr": "kurs sonu",
+      "ar": "نهاية الدورة",
+      "es": "fin del curso"
+    },
+    "extra": {
+      "lemma": "extra",
+      "ru": "дополнительно, отдельно",
+      "en": "extra, separately",
+      "tr": "ekstra, ayrıca",
+      "ar": "إضافي",
+      "es": "extra, aparte"
+    },
+    "kuchen": {
+      "lemma": "der Kuchen",
+      "ru": "пирог, торт",
+      "en": "cake",
+      "tr": "kek, pasta",
+      "ar": "كعكة",
+      "es": "pastel, tarta"
+    },
+    "wiedersehen": {
+      "lemma": "das Wiedersehen",
+      "ru": "свидание, новая встреча",
+      "en": "reunion, seeing again",
+      "tr": "tekrar görüşme",
+      "ar": "لقاء مجدد",
+      "es": "reencuentro"
+    },
+    "klappen": {
+      "lemma": "klappen",
+      "ru": "получаться, удаваться",
+      "en": "to work out, to succeed",
+      "tr": "yolunda gitmek, olmak",
+      "ar": "ينجح",
+      "es": "salir bien, funcionar"
+    },
+    "stattdessen": {
+      "lemma": "stattdessen",
+      "ru": "вместо этого",
+      "en": "instead",
+      "tr": "bunun yerine",
+      "ar": "بدلا من ذلك",
+      "es": "en lugar de eso"
+    },
+    "ärztehaus": {
+      "lemma": "das Ärztehaus",
+      "ru": "медицинский центр, поликлиника",
+      "en": "medical center",
+      "tr": "tıp merkezi",
+      "ar": "مركز طبي",
+      "es": "centro médico"
+    },
+    "mitte": {
+      "lemma": "die Mitte",
+      "ru": "середина, центр",
+      "en": "middle, center",
+      "tr": "orta, merkez",
+      "ar": "وسط",
+      "es": "centro, medio"
+    },
+    "zahnarzt": {
+      "lemma": "der Zahnarzt",
+      "ru": "стоматолог, зубной врач",
+      "en": "dentist",
+      "tr": "diş hekimi",
+      "ar": "طبيب أسنان",
+      "es": "dentista"
+    },
+    "physiotherapie": {
+      "lemma": "die Physiotherapie",
+      "ru": "физиотерапия",
+      "en": "physiotherapy",
+      "tr": "fizyoterapi",
+      "ar": "علاج طبيعي",
+      "es": "fisioterapia"
+    },
+    "frauenärztin": {
+      "lemma": "die Frauenärztin",
+      "ru": "гинеколог",
+      "en": "gynecologist",
+      "tr": "kadın doğum uzmanı",
+      "ar": "طبيبة نسائية",
+      "es": "ginecóloga"
+    },
+    "augenarzt": {
+      "lemma": "der Augenarzt",
+      "ru": "окулист, офтальмолог",
+      "en": "eye doctor, ophthalmologist",
+      "tr": "göz doktoru",
+      "ar": "طبيب عيون",
+      "es": "oftalmólogo, oculista"
+    },
+    "labor": {
+      "lemma": "das Labor",
+      "ru": "лаборатория",
+      "en": "laboratory, lab",
+      "tr": "laboratuvar",
+      "ar": "مختبر",
+      "es": "laboratorio"
+    },
+    "röntgen": {
+      "lemma": "das Röntgen",
+      "ru": "рентген",
+      "en": "X-ray",
+      "tr": "röntgen",
+      "ar": "أشعة سينية",
+      "es": "radiografía, rayos X"
+    },
+    "parkgarage": {
+      "lemma": "die Parkgarage",
+      "ru": "крытая парковка, паркинг",
+      "en": "parking garage",
+      "tr": "kapalı otopark",
+      "ar": "مرآب سيارات",
+      "es": "aparcamiento cubierto, garaje"
+    },
+    "zahnschmerz": {
+      "lemma": "der Zahnschmerz",
+      "ru": "зубная боль",
+      "en": "toothache",
+      "tr": "diş ağrısı",
+      "ar": "ألم الأسنان",
+      "es": "dolor de muelas"
+    },
+    "verschreiben": {
+      "tr": "reçete etmek, yazmak",
+      "ar": "يصف",
+      "es": "recetar"
+    },
+    "rückenschmerz": {
+      "lemma": "der Rückenschmerz",
+      "ru": "боль в спине",
+      "en": "back pain, backache",
+      "tr": "sırt ağrısı",
+      "ar": "ألم الظهر",
+      "es": "dolor de espalda"
+    },
+    "krankengymnastik": {
+      "lemma": "die Krankengymnastik",
+      "ru": "лечебная гимнастика, физиотерапия",
+      "en": "physiotherapy, remedial gymnastics",
+      "tr": "fizik tedavi, tıbbi jimnastik",
+      "ar": "علاج طبيعي",
+      "es": "fisioterapia, gimnasia terapéutica"
+    },
+    "beratung": {
+      "lemma": "die Beratung",
+      "ru": "консультация, совет",
+      "en": "advice, consultation",
+      "tr": "danışmanlık, tavsiye",
+      "ar": "استشارة",
+      "es": "asesoramiento, consulta"
+    },
+    "willkommen": {
+      "lemma": "willkommen",
+      "ru": "желанный, добро пожаловать",
+      "en": "welcome",
+      "tr": "hoş geldiniz, memnuniyetle karşılanan",
+      "ar": "مرحب به",
+      "es": "bienvenido"
+    },
+    "familienzentrum": {
+      "lemma": "das Familienzentrum",
+      "ru": "семейный центр",
+      "en": "family center",
+      "tr": "aile merkezi",
+      "ar": "مركز عائلي",
+      "es": "centro familiar"
+    },
+    "süd": {
+      "lemma": "der Süd",
+      "ru": "юг",
+      "en": "south",
+      "tr": "güney",
+      "ar": "جنوب",
+      "es": "sur"
+    },
+    "mai": {
+      "lemma": "der Mai",
+      "ru": "май",
+      "en": "May",
+      "tr": "mayıs",
+      "ar": "مايو",
+      "es": "mayo"
+    },
+    "pizzeria": {
+      "lemma": "die Pizzeria",
+      "ru": "пиццерия",
+      "en": "pizzeria",
+      "tr": "pizzacı",
+      "ar": "مطعم بيتزا",
+      "es": "pizzería"
+    },
+    "mathematik": {
+      "lemma": "die Mathematik",
+      "ru": "математика",
+      "en": "mathematics, math",
+      "tr": "matematik",
+      "ar": "رياضيات",
+      "es": "matemáticas"
+    },
+    "flohmarkt": {
+      "lemma": "der Flohmarkt",
+      "ru": "блошиный рынок",
+      "en": "flea market",
+      "tr": "bitpazarı",
+      "ar": "سوق السلع المستعملة",
+      "es": "mercadillo, rastro"
+    },
+    "marktplatz": {
+      "lemma": "der Marktplatz",
+      "ru": "рыночная площадь",
+      "en": "market square",
+      "tr": "pazar meydanı",
+      "ar": "ساحة السوق",
+      "es": "plaza del mercado"
+    },
+    "standgebühr": {
+      "lemma": "die Standgebühr",
+      "ru": "плата за торговое место",
+      "en": "stall fee, stand fee",
+      "tr": "tezgâh ücreti, stant ücreti",
+      "ar": "رسوم الكشك",
+      "es": "tasa de puesto"
+    },
+    "rechtsberatung": {
+      "lemma": "die Rechtsberatung",
+      "ru": "юридическая консультация",
+      "en": "legal advice",
+      "tr": "hukuki danışmanlık",
+      "ar": "استشارة قانونية",
+      "es": "asesoramiento legal"
+    },
+    "migrant": {
+      "lemma": "der Migrant",
+      "ru": "мигрант",
+      "en": "migrant",
+      "tr": "göçmen",
+      "ar": "مهاجر",
+      "es": "migrante"
+    },
+    "kochkurs": {
+      "lemma": "der Kochkurs",
+      "ru": "кулинарный курс",
+      "en": "cooking course, cooking class",
+      "tr": "yemek kursu",
+      "ar": "دورة طبخ",
+      "es": "curso de cocina"
+    },
+    "italienisch": {
+      "lemma": "italienisch",
+      "ru": "итальянский",
+      "en": "Italian",
+      "tr": "İtalyan, İtalyanca",
+      "ar": "إيطالي",
+      "es": "italiano"
+    },
+    "freitagabends": {
+      "lemma": "freitagabends",
+      "ru": "по пятницам вечером",
+      "en": "on Friday evenings",
+      "tr": "cuma akşamları",
+      "ar": "مساء أيام الجمعة",
+      "es": "los viernes por la noche"
+    },
+    "vormittag": {
+      "lemma": "der Vormittag",
+      "ru": "первая половина дня, утро",
+      "en": "morning, forenoon",
+      "tr": "öğleden önce, kuşluk vakti",
+      "ar": "قبل الظهر",
+      "es": "mañana"
+    },
+    "sportverein": {
+      "lemma": "der Sportverein",
+      "ru": "спортивный клуб",
+      "en": "sports club",
+      "tr": "spor kulübü",
+      "ar": "ناد رياضي",
+      "es": "club deportivo"
+    },
+    "aufenthaltsrecht": {
+      "lemma": "das Aufenthaltsrecht",
+      "ru": "право на пребывание",
+      "en": "right of residence",
+      "tr": "oturma hakkı",
+      "ar": "حق الإقامة",
+      "es": "derecho de residencia"
+    },
+    "frischmarkt": {
+      "lemma": "der Frischmarkt",
+      "ru": "рынок свежих продуктов, продуктовый магазин",
+      "en": "fresh market",
+      "tr": "taze ürünler pazarı",
+      "ar": "سوق المنتجات الطازجة",
+      "es": "mercado de productos frescos"
+    },
+    "juni": {
+      "lemma": "der Juni",
+      "ru": "июнь",
+      "en": "June",
+      "tr": "haziran",
+      "ar": "يونيو",
+      "es": "junio"
+    },
+    "nähe": {
+      "lemma": "die Nähe",
+      "ru": "близость, окрестность",
+      "en": "vicinity, proximity",
+      "tr": "yakınlık, civar",
+      "ar": "قرب",
+      "es": "cercanía, proximidad"
+    },
+    "discounter": {
+      "lemma": "der Discounter",
+      "ru": "дискаунтер",
+      "en": "discount store",
+      "tr": "indirim marketi",
+      "ar": "متجر تخفيضات",
+      "es": "supermercado de descuento"
+    },
+    "mitarbeiterin": {
+      "lemma": "die Mitarbeiterin",
+      "ru": "сотрудница",
+      "en": "employee, staff member",
+      "tr": "kadın çalışan",
+      "ar": "موظفة",
+      "es": "empleada"
+    },
+    "anwohner": {
+      "lemma": "der Anwohner",
+      "ru": "местный житель, жилец",
+      "en": "resident, local resident",
+      "tr": "mahalle sakini, sakin",
+      "ar": "ساكن",
+      "es": "residente, vecino"
+    },
+    "kilometer": {
+      "lemma": "der Kilometer",
+      "ru": "километр",
+      "en": "kilometer",
+      "tr": "kilometre",
+      "ar": "كيلومتر",
+      "es": "kilómetro"
+    },
+    "entfernt": {
+      "lemma": "entfernt",
+      "ru": "удалённый, на расстоянии",
+      "en": "away, distant",
+      "tr": "uzak, mesafede",
+      "ar": "بعيد",
+      "es": "distante, lejos"
+    },
+    "oktober": {
+      "lemma": "der Oktober",
+      "ru": "октябрь",
+      "en": "October",
+      "tr": "ekim",
+      "ar": "أكتوبر",
+      "es": "octubre"
+    },
+    "november": {
+      "lemma": "der November",
+      "ru": "ноябрь",
+      "en": "November",
+      "tr": "kasım",
+      "ar": "نوفمبر",
+      "es": "noviembre"
+    },
+    "nebenraum": {
+      "lemma": "der Nebenraum",
+      "ru": "соседняя комната, смежное помещение",
+      "en": "adjacent room, side room",
+      "tr": "yan oda",
+      "ar": "غرفة مجاورة",
+      "es": "sala contigua, habitación contigua"
+    },
+    "eimer": {
+      "lemma": "der Eimer",
+      "ru": "ведро",
+      "en": "bucket, pail",
+      "tr": "kova",
+      "ar": "دلو",
+      "es": "cubo, balde"
+    },
+    "nummer": {
+      "lemma": "die Nummer",
+      "ru": "номер",
+      "en": "number",
+      "tr": "numara",
+      "ar": "رقم",
+      "es": "número"
+    },
+    "kontrollieren": {
+      "lemma": "kontrollieren",
+      "ru": "проверять, контролировать",
+      "en": "to check, to control",
+      "tr": "kontrol etmek",
+      "ar": "يفحص، يراقب",
+      "es": "controlar, revisar"
+    },
+    "haushalt": {
+      "lemma": "der Haushalt",
+      "ru": "домашнее хозяйство, семья",
+      "en": "household",
+      "tr": "ev işleri, hane",
+      "ar": "أسرة، منزل",
+      "es": "hogar"
+    },
+    "grau": {
+      "lemma": "grau",
+      "ru": "серый",
+      "en": "gray",
+      "tr": "gri",
+      "ar": "رمادي",
+      "es": "gris"
+    },
+    "restmüll": {
+      "lemma": "der Restmüll",
+      "ru": "остаточный мусор, бытовые отходы",
+      "en": "residual waste",
+      "tr": "evsel atık, geri dönüştürülemeyen çöp",
+      "ar": "نفايات متبقية",
+      "es": "basura residual"
+    },
+    "bioabfall": {
+      "lemma": "der Bioabfall",
+      "ru": "биоотходы, органический мусор",
+      "en": "organic waste, bio-waste",
+      "tr": "organik atık, biyolojik atık",
+      "ar": "نفايات عضوية",
+      "es": "residuos orgánicos"
+    },
+    "metall": {
+      "lemma": "das Metall",
+      "ru": "металл",
+      "en": "metal",
+      "tr": "metal",
+      "ar": "معدن",
+      "es": "metal"
+    },
+    "container": {
+      "lemma": "der Container",
+      "ru": "контейнер",
+      "en": "container, bin",
+      "tr": "konteyner",
+      "ar": "حاوية",
+      "es": "contenedor"
+    },
+    "werktags": {
+      "lemma": "werktags",
+      "ru": "по будням, в рабочие дни",
+      "en": "on weekdays",
+      "tr": "hafta içi günlerde",
+      "ar": "أيام العمل",
+      "es": "en días laborables"
+    },
+    "einwerfen": {
+      "lemma": "einwerfen",
+      "ru": "бросать, опускать",
+      "en": "to throw in, to drop in",
+      "tr": "içine atmak",
+      "ar": "يلقي",
+      "es": "echar, depositar"
+    },
+    "ding": {
+      "lemma": "das Ding",
+      "ru": "вещь, предмет",
+      "en": "thing",
+      "tr": "şey, eşya",
+      "ar": "شيء",
+      "es": "cosa"
+    },
+    "telefonisch": {
+      "lemma": "telefonisch",
+      "ru": "по телефону, телефонный",
+      "en": "by phone, telephone",
+      "tr": "telefonla",
+      "ar": "هاتفيا",
+      "es": "por teléfono, telefónico"
+    },
+    "verwarnung": {
+      "lemma": "die Verwarnung",
+      "ru": "предупреждение, выговор",
+      "en": "warning",
+      "tr": "uyarı, ihtar",
+      "ar": "إنذار",
+      "es": "advertencia, amonestación"
+    },
+    "geehrt": {
+      "lemma": "geehrt",
+      "ru": "уважаемый",
+      "en": "dear, esteemed",
+      "tr": "sayın",
+      "ar": "محترم",
+      "es": "estimado"
     }
   },
   "forms": {
@@ -2149,6 +7247,131 @@
     "wenigen": "wenig",
     "einigen": "einige",
     "mehrere": "einige",
-    "manchen": "manche"
+    "manchen": "manche",
+    "fällt": "fallen",
+    "sätze": "satz",
+    "bietet": "bieten",
+    "nebensätze": "nebensatz",
+    "regnet": "regnen",
+    "trägt": "tragen",
+    "neues": "neu",
+    "teurer": "teuer",
+    "abzuschließen": "abschließen",
+    "fahrräder": "fahrrad",
+    "abgestellt": "abstellen",
+    "wörter": "wort",
+    "wegzuwerfen": "wegwerfen",
+    "sei": "sein",
+    "seien": "sein",
+    "teure": "teuer",
+    "teuren": "teuer",
+    "teures": "teuer",
+    "wärst": "sein",
+    "aufgeräumt": "aufräumen",
+    "aufzuräumen": "aufräumen",
+    "gäste": "gast",
+    "abzugeben": "abgeben",
+    "abgegeben": "abgeben",
+    "umgezogen": "umziehen",
+    "streikes": "streik",
+    "feiertages": "feiertag",
+    "einzuhalten": "einhalten",
+    "leiser": "leise",
+    "abzuschicken": "abschicken",
+    "mitzubringen": "mitbringen",
+    "wirft": "werfen",
+    "bäume": "baum",
+    "kennenzulernen": "kennenlernen",
+    "einzusammeln": "einsammeln",
+    "abstellplätze": "abstellplatz",
+    "bessere": "gut",
+    "geleert": "leeren",
+    "broschuere": "broschüre",
+    "grüßen": "gruß",
+    "eurer": "euer",
+    "gründe": "grund",
+    "gegensätze": "gegensatz",
+    "schläft": "schlafen",
+    "hilfst": "helfen",
+    "gib": "geben",
+    "gibst": "geben",
+    "nimm": "nehmen",
+    "nimmst": "nehmen",
+    "anfängt": "anfangen",
+    "lies": "lesen",
+    "größere": "groß",
+    "aufräum": "aufräumen",
+    "räum": "räumen",
+    "gezeigt": "zeigen",
+    "steig": "steigen",
+    "einzukaufen": "einkaufen",
+    "eingekauft": "einkaufen",
+    "kauf": "kaufen",
+    "angerufen": "anrufen",
+    "berät": "beraten",
+    "siehst": "sehen",
+    "rundes": "rund",
+    "kaputtes": "kaputt",
+    "schau": "schauen",
+    "wünsche": "wunsch",
+    "ratschläge": "ratschlag",
+    "gearbeitet": "arbeiten",
+    "arbeitete": "arbeiten",
+    "kolleginnen": "kollegin",
+    "solltest": "sollen",
+    "solltet": "sollen",
+    "wärt": "sein",
+    "hättest": "haben",
+    "würdest": "werden",
+    "neuem": "neu",
+    "angekommen": "ankommen",
+    "aktuellem": "aktuell",
+    "sonnigem": "sonnig",
+    "langem": "lang",
+    "starkem": "stark",
+    "abgesagt": "absagen",
+    "starkes": "stark",
+    "deines": "dein",
+    "ruhigem": "ruhig",
+    "gelöst": "lösen",
+    "gestrichen": "streichen",
+    "vergiss": "vergessen",
+    "abgeschlossen": "abschließen",
+    "abzustellen": "abstellen",
+    "gestritten": "streiten",
+    "unterschrieben": "unterschreiben",
+    "geputzt": "putzen",
+    "hält": "halten",
+    "umzuziehen": "umziehen",
+    "dörfern": "dorf",
+    "gesperrt": "sperren",
+    "auszuziehen": "ausziehen",
+    "mitzuteilen": "mitteilen",
+    "abgeschickt": "abschicken",
+    "geheizt": "heizen",
+    "beträge": "betrag",
+    "anzurufen": "anrufen",
+    "einzupacken": "einpacken",
+    "verlässt": "verlassen",
+    "abgibt": "abgeben",
+    "pässe": "pass",
+    "verloren": "verlieren",
+    "vorkenntnisse": "vorkenntnis",
+    "leserinnen": "leserin",
+    "verlängert": "verlängern",
+    "geöffnet": "öffnen",
+    "abgeholt": "abholen",
+    "säcke": "sack",
+    "ausgeliehenen": "ausleihen",
+    "länger": "lang",
+    "zurückgebracht": "zurückbringen",
+    "öfter": "oft",
+    "schreib": "schreiben",
+    "grüße": "gruß",
+    "verschrieben": "verschreiben",
+    "mitgeteilt": "mitteilen",
+    "mitarbeiterinnen": "mitarbeiterin",
+    "ältere": "alt",
+    "geklappt": "klappen"
   }
 }
