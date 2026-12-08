@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { setLanguage } from '../i18n';
 import { isLanguage, LANGUAGES, type Language } from '../i18n/languages';
 import type { Scale } from '../lib/prefs';
+import { setGloss, useGloss } from '../lib/useGloss';
 import { setUseMode, useUseMode } from '../lib/useUseMode';
 import { Flinki } from './mascot/Flinki';
 
@@ -26,6 +27,7 @@ export function Header({ scale, onScaleChange }: Props) {
   const { t, i18n } = useTranslation();
   const projector = scale === 'projector';
   const use = useUseMode();
+  const gloss = useGloss();
   // projector mode is a teacher tool: only in group mode; leaving it switches the big scale off
   useEffect(() => {
     if (use === 'solo' && scale === 'projector') onScaleChange('normal');
@@ -69,6 +71,17 @@ export function Header({ scale, onScaleChange }: Props) {
             {t('nav.projector')}
           </button>
         )}
+        <button
+          type="button"
+          aria-pressed={gloss}
+          data-testid="gloss-toggle"
+          title={t('gloss.toggle')}
+          aria-label={t('gloss.toggle')}
+          onClick={() => setGloss(!gloss)}
+          className="rounded-button border border-field-border px-3 py-1.5 font-bold aria-pressed:bg-accent aria-pressed:text-white"
+        >
+          Aa
+        </button>
         <label className="flex items-center gap-2">
           <span className="sr-only">{t('nav.language')}</span>
           <select

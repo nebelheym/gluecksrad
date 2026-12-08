@@ -609,5 +609,9 @@
   "tpr.t.back": "Zurück zum Profil",
   "tpr.newCode": "Neuen Gruppencode eingeben",
   "tpr.t.rotateGroup": "Neuer Gruppencode",
-  "tpr.t.rotatedGroup": "Neuer Gruppencode: {code}. Der alte funktioniert nicht mehr. Gib den neuen an die Gruppe weiter; alle müssen ihn im Profil unter „Neuen Gruppencode eingeben“ eintragen."
+  "tpr.t.rotatedGroup": "Neuer Gruppencode: {code}. Der alte funktioniert nicht mehr. Gib den neuen an die Gruppe weiter; alle müssen ihn im Profil unter „Neuen Gruppencode eingeben“ eintragen.",
+  "gloss.toggle": "Tipp auf ein Wort: Übersetzung",
+  "gloss.noTranslation": "Kein Eintrag in deiner Sprache",
+  "gloss.unknown": "Nicht im Wörterbuch",
+  "gloss.close": "Schließen"
 }

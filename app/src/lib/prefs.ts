@@ -8,6 +8,7 @@ const LANG_KEY = 'startklar_lang';
 const SCALE_KEY = 'startklar_scale';
 const USE_KEY = 'startklar_use';
 const LEVEL_KEY = 'startklar_level';
+const GLOSS_KEY = 'startklar_gloss';
 
 function read(key: string): string | null {
   try {
@@ -32,6 +33,9 @@ export const prefs = {
   setScale: (scale: Scale) => write(SCALE_KEY, scale),
   getUse: (): UseMode => (read(USE_KEY) === 'group' ? 'group' : 'solo'),
   setUse: (m: UseMode) => write(USE_KEY, m),
+  /** tap-a-word translation; on unless switched off */
+  getGloss: () => read(GLOSS_KEY) !== 'off',
+  setGloss: (on: boolean) => write(GLOSS_KEY, on ? 'on' : 'off'),
   getLevel: () => read(LEVEL_KEY),
   setLevel: (id: string) => write(LEVEL_KEY, id),
 };
