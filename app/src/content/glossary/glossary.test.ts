@@ -21,4 +21,15 @@ describe('glossary (tap a word)', () => {
     expect(lookupWord('Handy', 'de')).toMatchObject({ lemma: 'das Handy', text: null });
     expect(lookupWord('Xyzzyq', 'ru')).toBeNull();
   });
+  it('basic function words and forms are in (Wir, mir, ist, im, Bücher-less)', () => {
+    expect(lookupWord('Wir', 'ru')?.text).toBe('мы');
+    expect(lookupWord('mir', 'en')?.lemma).toBe('ich');
+    expect(lookupWord('ist', 'tr')?.text).toBe('olmak');
+    expect(lookupWord('im', 'es')?.lemma).toBe('in');
+    expect(lookupWord('gehst', 'ar')?.text).toBe('يذهب');
+  });
+  it('punctuation around the word is ignored', () => {
+    expect(lookupWord('Wir,', 'ru')?.text).toBe('мы');
+    expect(lookupWord('„Wir?“', 'ru')?.text).toBe('мы');
+  });
 });
