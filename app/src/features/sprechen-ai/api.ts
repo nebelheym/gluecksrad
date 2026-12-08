@@ -1,10 +1,11 @@
 /** Client side of the Sprechen AI check (SPA-01..05, SEC-09). The audio never leaves memory except in the request. */
 
-export const WORKER_URL = 'https://flinki-ai.flinki.workers.dev';
+import { AI_WORKER_URL, aiDeviceId } from '../../lib/aiDevice';
+
+export const WORKER_URL = AI_WORKER_URL;
 export const MIN_SECONDS = 15;
 export const MAX_SECONDS = 90;
 
-const DEVICE_KEY = 'startklar_ai_device_v1';
 const CONSENT_KEY = 'startklar_ai_consent_sprechen_v1';
 const HISTORY_KEY = 'startklar_sprechen_ai_history_v1';
 /** Raise when the consent text changes: everybody is asked again (SPA-02.2). */
@@ -26,15 +27,7 @@ function write(key: string, value: string | null) {
   }
 }
 
-/** Random ID, says nothing about the person; the server only keeps its hash (SCH-04.2). */
-export function aiDeviceId(): string {
-  let id = read(DEVICE_KEY);
-  if (!id) {
-    id = crypto.randomUUID();
-    write(DEVICE_KEY, id);
-  }
-  return id;
-}
+export { aiDeviceId };
 
 export const consent = {
   given(): boolean {

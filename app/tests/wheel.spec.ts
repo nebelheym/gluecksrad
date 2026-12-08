@@ -138,3 +138,24 @@ test('share a class by link and import it (plain and with password)', async ({ p
   await third.getByRole('button', { name: 'OK' }).click();
   await expect(third.getByText(/wird als neue Klasse hinzugefügt/)).toBeVisible();
 });
+
+test('whole class is split into pairs and fours in one slot-machine run', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./#/wheel');
+  await page.getByRole('tab', { name: 'Paare & Gruppen' }).click();
+  await page.getByRole('button', { name: /GANZE GRUPPE/ }).click();
+  await expect(page.getByTestId('split-group')).toHaveCount(2);
+  await page.getByRole('combobox', { name: 'Gruppengröße' }).selectOption('4');
+  await page.getByRole('button', { name: /GANZE GRUPPE/ }).click();
+  await expect(page.getByTestId('split-group')).toHaveCount(1);
+  for (const n of ['Mia', 'Lena', 'Omar', 'Yusuf'])
+    await expect(page.getByTestId('split-group').getByText(n)).toBeVisible();
+});
+
+test('header switch Allein/Gruppe changes the home tiles', async ({ page }) => {
+  await page.goto('./#/');
+  await expect(page.getByRole('link', { name: /Lesen/ }).first()).toBeVisible();
+  await page.getByTestId('use-group').click();
+  await expect(page.getByRole('link', { name: /Lesen/ })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: /Glücksrad|Rad/ }).first()).toBeVisible();
+});

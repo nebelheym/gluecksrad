@@ -5,7 +5,7 @@ import { berlinDay } from './util';
 
 const MAX_BODY = 32_768;
 /** Routes that try a code get the strict per-IP limit (TPR-06.1). */
-const TRIES_CODE = new Set(['/join', '/group/create', '/teacher/view', '/teacher/remove', '/teacher/delete-group', '/teacher/rotate', '/push', '/me/delete']);
+const TRIES_CODE = new Set(['/join', '/group/create', '/teacher/view', '/teacher/remove', '/teacher/delete-group', '/teacher/rotate', '/teacher/rotate-group', '/push', '/me/delete']);
 
 function cors(origin: string | null, env: Env): Record<string, string> | null {
   const allowed = env.ALLOWED_ORIGINS.split(',').map((s) => s.trim());

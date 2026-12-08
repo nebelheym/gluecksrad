@@ -255,6 +255,27 @@ export const handlers: Record<string, Handler> = {
     return { ok: true };
   },
 
+  /**
+   * A new group code (TPR-04.2): members and their results move along, the old code stops working.
+   * Students keep their secret and rejoin with the new code.
+   */
+  async '/teacher/rotate-group'(env, body, now) {
+    const group = await requireTeacher(env, body, now);
+    let next = randomCode(6);
+    for (let i = 0; i < 5; i++) {
+      const taken = await env.DB.prepare('SELECT 1 AS x FROM groups WHERE code = ?').bind(next).first();
+      if (!taken) break;
+      next = randomCode(6);
+    }
+    await env.DB.batch([
+      env.DB.prepare('UPDATE groups SET code = ? WHERE code = ?').bind(next, group),
+      env.DB.prepare('UPDATE members SET group_code = ? WHERE group_code = ?').bind(next, group),
+      env.DB.prepare('UPDATE topics SET group_code = ? WHERE group_code = ?').bind(next, group),
+      env.DB.prepare('DELETE FROM fails WHERE group_code = ?').bind(group),
+    ]);
+    return { groupCode: next };
+  },
+
   /** A new teacher code; the old one stops working at once (threat T9). */
   async '/teacher/rotate'(env, body, now) {
     const group = await requireTeacher(env, body, now);

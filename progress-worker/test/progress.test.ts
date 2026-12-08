@@ -168,6 +168,30 @@ describe('TPR-03/04 teacher view and deletion', () => {
   });
 });
 
+describe('TPR-04.2 new group code', () => {
+  it('members and results move to the new code, the old code is dead, the secret still works', async () => {
+    const g = await makeGroup();
+    const t = { groupCode: g.groupCode, teacherCode: g.teacherCode };
+    const base = { groupCode: g.groupCode, nick: 'Anna', secret: S1 };
+    await call('/join', base);
+    await call('/push', { ...base, topics: [topic('a')] });
+    const r = await call('/teacher/rotate-group', t);
+    expect(r.status).toBe(200);
+    const next = r.body.groupCode as string;
+    expect(next).toMatch(/^[A-Z0-9]{6}$/);
+    expect(next).not.toBe(g.groupCode);
+    expect((await call('/join', { ...base, nick: 'Ben', secret: S2 })).status).toBe(403);
+    expect((await call('/teacher/view', t)).status).toBe(403);
+    expect((await call('/join', { ...base, groupCode: next })).status).toBe(200);
+    const v = await call('/teacher/view', { groupCode: next, teacherCode: g.teacherCode });
+    expect(v.body.members[0].topics).toHaveLength(1);
+  });
+  it('needs the teacher code', async () => {
+    const g = await makeGroup();
+    expect((await call('/teacher/rotate-group', { groupCode: g.groupCode, teacherCode: 'A'.repeat(20) })).status).toBe(403);
+  });
+});
+
 describe('TPR-06.1 guessing is locked per group', () => {
   it('after 20 wrong codes in an hour the group is locked, even for the right code', async () => {
     const g = await makeGroup();

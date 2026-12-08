@@ -131,7 +131,8 @@ export async function joinGroup(groupCode: string, nick: string): Promise<TprSta
   const clean = cleanNick(nick);
   if (!clean) throw new TprError('bad-nick');
   const prev = loadTpr();
-  const secret = prev && prev.groupCode === groupCode.toUpperCase() ? prev.secret : newSecret();
+  // the same nick keeps its secret, also under a new group code (the teacher can change the code)
+  const secret = prev && prev.nick === clean ? prev.secret : newSecret();
   const state: TprState = {
     groupCode: groupCode.trim().toUpperCase(),
     nick: clean,

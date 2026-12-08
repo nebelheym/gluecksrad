@@ -1,19 +1,11 @@
 // "Gemini generates, Claude accepts". See docs/content-generation.md.
 //   npm run content -- generate a2-06            ask Gemini, check, write drafts/
 //   npm run content -- assemble a2-06 --reject q003,q017   write the question set
-import { spawnSync } from 'node:child_process';
-import {
-  existsSync,
-  mkdirSync,
-  mkdtempSync,
-  readdirSync,
-  readFileSync,
-  writeFileSync,
-} from 'node:fs';
-import { tmpdir } from 'node:os';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { checkAll, validateShape } from '../../src/content/questions/rules.ts';
 import type { FrozenLock, QuestionSet } from '../../src/content/questions/types.ts';
+import { askGemini, CHECKER, GENERATOR, passportVocabulary } from './gemini.ts';
 import {
   assemble,
   type Brief,
@@ -23,8 +15,6 @@ import {
   LANGS,
 } from './pipeline.ts';
 
-const GENERATOR = process.env.GEMINI_GENERATOR ?? 'gemini-4-neon-high';
-const CHECKER = process.env.GEMINI_CHECKER ?? 'gemini-4-carbon-medium';
 /** How many more candidates than needed we ask for, to survive rejection. */
 const SPARE = 1.4;
 const ROUNDS = 3;
@@ -33,29 +23,6 @@ const root = join(import.meta.dirname, '../..');
 const questionsDir = join(root, 'src/content/questions');
 const draftsDir = join(root, 'drafts');
 const readJson = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T;
-
-/** One non-interactive Gemini call in an empty folder: it can only read the prompt. */
-function askGemini<T>(model: string, prompt: string, schema: object): T {
-  if (!model.startsWith('gemini-')) throw new Error(`Not a Gemini model: ${model}`);
-  const args = ['-p', prompt, '--model', model, '--output-format', 'json'];
-  args.push('--json-schema', JSON.stringify(schema), '--sandbox', '--print-timeout', '20m');
-  let last = '';
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const cwd = mkdtempSync(join(tmpdir(), 'agy-content-'));
-    const run = spawnSync('agy', args, { cwd, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
-    try {
-      const result = JSON.parse(run.stdout) as { status: string; structured_output?: T };
-      if (result.status === 'SUCCESS' && result.structured_output) return result.structured_output;
-      last = run.stdout.slice(0, 500);
-      // Retrying cannot help until the subscription quota resets.
-      if (/quota reached/i.test(run.stdout)) throw new Error(`Gemini quota is used up.\n${last}`);
-    } catch (error) {
-      if (error instanceof Error && error.message.startsWith('Gemini quota')) throw error;
-      last = run.error?.message ?? `${run.stdout}${run.stderr}`.slice(0, 500);
-    }
-  }
-  throw new Error(`Gemini call failed. Is "agy" installed and signed in?\n${last}`);
-}
 
 const str = { type: 'string' };
 const list = (properties: Record<string, object>) => ({
@@ -70,16 +37,6 @@ const list = (properties: Record<string, object>) => ({
 });
 
 type Generated = Omit<Candidate, 'key' | 'topic' | 'problems'>;
-
-/** Themes and vocabulary from the DTZ style passport; the rest of it is about exam parts. */
-function passportVocabulary(): string {
-  const path = join(root, '../docs/dtz-style-passport.md');
-  if (!existsSync(path)) return '';
-  const section = readFileSync(path, 'utf8').match(/^## 6\.[\s\S]*?(?=^## )/m)?.[0];
-  return section
-    ? `\nThemen und Wortschatz zur Orientierung (kein Pflichtwortschatz):\n${section}`
-    : '';
-}
 
 function generationPrompt(brief: Brief, topic: Brief['topics'][number], n: number, used: string[]) {
   return `Du schreibst Multiple-Choice-Aufgaben zur deutschen Grammatik, Niveau ${brief.level}, für einen Integrationskurs (Vorbereitung auf den DTZ). Benutze keine Werkzeuge.

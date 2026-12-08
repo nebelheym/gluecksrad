@@ -31,3 +31,9 @@ SPEAK_PER_IP = "40"
 NEURON_CAP = "9000"
 SPEECH_MODEL = "@cf/openai/whisper-large-v3-turbo"
 TEXT_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+# Schreiben (SCH-03/04): model chosen by comparison 07.12.2026 (docs/references/schreiben-models.md)
+CHECK_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+CHECK_PER_DEVICE = "5"
+CHECK_TOTAL = "200"
+# second barrier per network (SEC-09.9): as high as the project ceiling, the class shares one school Wi-Fi
+CHECK_PER_IP = "200"
