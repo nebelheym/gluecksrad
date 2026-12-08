@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildShareLink, parseShare } from './share';
+import { buildShareLink, MAX_HASH_CHARS, MAX_UNPACKED_BYTES, parseShare } from './share';
 import { makeClass } from './storage';
 
 const cls = () => {
@@ -30,5 +30,28 @@ describe('share link', () => {
   });
   it('rejects garbage', async () => {
     await expect(parseShare('#c=@@@', 'd')).rejects.toThrow();
+  });
+
+  it('pentest 07.12: a link that is too long is refused before anything is decoded', async () => {
+    const hash = `#c=${'A'.repeat(MAX_HASH_CHARS)}`;
+    await expect(parseShare(hash, 'dev')).rejects.toThrow('too large');
+  });
+
+  it('pentest 07.12: a "zip bomb" (tiny link, huge unpacked) is cut off, not unpacked', async () => {
+    // 20 MB of zeros packs to a few KB
+    const huge = new Uint8Array(20_000_000);
+    const w = new CompressionStream('deflate-raw');
+    const writer = w.writable.getWriter();
+    void writer.write(huge);
+    void writer.close();
+    const packed = new Uint8Array(await new Response(w.readable).arrayBuffer());
+    expect(packed.length).toBeLessThan(MAX_HASH_CHARS);
+    expect(huge.length).toBeGreaterThan(MAX_UNPACKED_BYTES);
+    let s = '';
+    for (const b of packed) s += String.fromCharCode(b);
+    const hash = `#c=${btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
+    const t0 = Date.now();
+    await expect(parseShare(hash, 'dev')).rejects.toThrow('too large');
+    expect(Date.now() - t0).toBeLessThan(3000);
   });
 });
