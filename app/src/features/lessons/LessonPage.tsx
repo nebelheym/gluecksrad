@@ -8,6 +8,7 @@ import { questionSets } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { useSyncTick } from '../../data/sync/useSyncTick';
 import type { Attempt } from '../../data/types';
+import { confetti } from '../../lib/confetti';
 import { NewAchievements } from '../progress/Achievements';
 import { XP_PER_CORRECT } from '../progress/stats';
 import { useDoneAtStart } from '../progress/useAchievements';
@@ -203,6 +204,10 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
         .then((a) => setWrong(onlyWrong(steps, latestByRef(a))));
   }, [done, steps]);
 
+  useEffect(() => {
+    if (done && total > 0 && score * 2 >= total) confetti(useStore.getState().settings.fullMotion);
+  }, [done, total, score]);
+
   const onResult = (r: StepResult) => {
     if (!step || result) return;
     setResult(r);
@@ -325,7 +330,7 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
         aria-label={t('uben.question', { i: idx + 1, n: steps.length })}
       >
         <div
-          className="h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2 transition-[width] duration-300"
+          className="shine h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2 transition-[width] duration-300"
           style={{ width: `${(progressNow / steps.length) * 100}%` }}
         />
       </div>

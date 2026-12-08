@@ -15,14 +15,21 @@ enabled = false
 binding = "DB"
 database_name = "flinki-progress"
 
-# General per-IP limit, 30 requests/minute (TPR-06.1). The IP is not stored.
+# General per-IP limit, 90 requests/minute (a class of 16 behind one school IP joins and pushes at once) (TPR-06.1). The IP is not stored.
 [[unsafe.bindings]]
 name = "RATE"
 type = "ratelimit"
 namespace_id = "1002"
+simple = { limit = 90, period = 60 }
+
+# Joining a group: 30/minute per IP, the whole class sits behind one school Wi-Fi (TPR-06.1).
+[[unsafe.bindings]]
+name = "JOIN_RATE"
+type = "ratelimit"
+namespace_id = "1004"
 simple = { limit = 30, period = 60 }
 
-# Stricter per-IP limit for anything that tries a code: 5/minute (TPR-06.1).
+# Stricter per-IP limit for teacher and creator codes: 5/minute (TPR-06.1).
 [[unsafe.bindings]]
 name = "LOGIN_RATE"
 type = "ratelimit"
