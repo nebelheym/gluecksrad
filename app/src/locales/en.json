@@ -642,5 +642,12 @@
   "tpr.consent.check": "I allow this of my own free will.",
   "tpr.t.level": "Level (estimate)",
   "tpr.t.levelNone": "not enough data yet",
-  "tpr.t.byLevel": "{level}: {n} answers · avg {pct}%"
+  "tpr.t.byLevel": "{level}: {n} answers · avg {pct}%",
+  "tpr.t.tabStudents": "Students",
+  "tpr.t.tabTests": "Tests",
+  "tpr.t.groupResults": "Group results",
+  "tpr.t.testSummary": "{done} of {all} · avg {pct}%",
+  "tpr.t.testRow": "{best}% (latest {last}%, {n} answers)",
+  "tpr.t.notYet": "Not done yet: {names}",
+  "tpr.t.noTests": "No tests done yet."
 }

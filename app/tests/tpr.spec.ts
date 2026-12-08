@@ -97,8 +97,15 @@ test('TPR-03.3: the teacher page lists nicks and topics', async ({ page }) => {
   expect(text).not.toMatch(/b1-1-l01|lesen-01|hoeren-01/);
   expect(text).toContain('Lesen · Satz 1');
   expect(text).toContain('Hören · Set 1');
+  // results per test: who did it, average, who did not
+  await page.getByTestId('tpr-tab-tests').click();
+  await expect(page.getByTestId('tpr-tests')).toContainText('1 von 1');
+  await page.getByTestId('tpr-test').first().locator('summary').click();
+  await expect(page.getByTestId('tpr-tests')).toContainText('Anna');
+  await page.getByTestId('tpr-tab-students').click();
   // a right teacher code unlocks group and projector mode on this device
   await expect(page.getByTestId('use-group')).toBeVisible();
+  await expect(page.getByTestId('group-results')).toBeVisible();
   await page.reload();
   await expect(page.getByTestId('use-group')).toBeVisible();
 });

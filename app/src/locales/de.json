@@ -642,5 +642,12 @@
   "tpr.consent.check": "Ich erlaube das freiwillig.",
   "tpr.t.level": "Niveau (Schätzung)",
   "tpr.t.levelNone": "noch zu wenig Daten",
-  "tpr.t.byLevel": "{level}: {n} Antworten · Ø {pct} %"
+  "tpr.t.byLevel": "{level}: {n} Antworten · Ø {pct} %",
+  "tpr.t.tabStudents": "Schüler",
+  "tpr.t.tabTests": "Tests",
+  "tpr.t.groupResults": "Ergebnisse der Gruppe",
+  "tpr.t.testSummary": "{done} von {all} · Ø {pct} %",
+  "tpr.t.testRow": "{best} % (zuletzt {last} %, {n} Antworten)",
+  "tpr.t.notYet": "Noch nicht gemacht: {names}",
+  "tpr.t.noTests": "Noch keine Tests gemacht."
 }
