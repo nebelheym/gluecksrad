@@ -501,6 +501,7 @@
   "spa.err.too-large": "Die Aufnahme ist zu groß.",
   "spa.err.limit-device": "Heute gibt es keine Aufnahmen mehr. Neue gibt es nach Mitternacht.",
   "spa.err.limit-total": "Heute sind die KI-Prüfungen für alle aufgebraucht. Versuche es morgen noch einmal.",
+  "spa.err.limit-ip": "Von diesem Netzwerk wurden heute zu viele Aufnahmen gesendet. Versuche es morgen oder in einem anderen Netz.",
   "spa.err.limit-budget": "Heute sind die KI-Prüfungen für alle aufgebraucht. Versuche es morgen noch einmal.",
   "spa.err.no-speech": "Es wurde fast nichts erkannt. Sprich auf Deutsch, lauter und näher am Mikrofon.",
   "spa.err.ai-failed": "Die Prüfung ist gerade nicht möglich. Versuche es später noch einmal. Deine Aufnahme bleibt hier.",

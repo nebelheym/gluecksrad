@@ -501,6 +501,7 @@
   "spa.err.too-large": "The recording is too large.",
   "spa.err.limit-device": "No recordings left today. New ones after midnight.",
   "spa.err.limit-total": "Today's AI checks are used up for everyone. Try again tomorrow.",
+  "spa.err.limit-ip": "Too many recordings were sent from this network today. Try again tomorrow or on another network.",
   "spa.err.limit-budget": "Today's AI checks are used up for everyone. Try again tomorrow.",
   "spa.err.no-speech": "Almost nothing was recognised. Speak German, louder and closer to the microphone.",
   "spa.err.ai-failed": "Checking is not available right now. Try again later. Your recording stays here.",

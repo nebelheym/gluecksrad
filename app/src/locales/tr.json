@@ -501,6 +501,7 @@
   "spa.err.too-large": "Kayıt çok büyük.",
   "spa.err.limit-device": "Bugün başka kayıt hakkı yok. Yenileri gece yarısından sonra.",
   "spa.err.limit-total": "Bugünkü yapay zekâ kontrolleri herkes için bitti. Yarın tekrar dene.",
+  "spa.err.limit-ip": "Bu ağdan bugün çok fazla kayıt gönderildi. Yarın veya başka bir ağda tekrar dene.",
   "spa.err.limit-budget": "Bugünkü yapay zekâ kontrolleri herkes için bitti. Yarın tekrar dene.",
   "spa.err.no-speech": "Neredeyse hiçbir şey tanınmadı. Almanca, daha yüksek sesle ve mikrofona yakın konuş.",
   "spa.err.ai-failed": "Kontrol şu an mümkün değil. Daha sonra tekrar dene. Kaydın burada kalır.",
