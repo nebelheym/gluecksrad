@@ -6,6 +6,8 @@ import { useUseMode } from '../../lib/useUseMode';
 import { Mascot as Buffel } from '../../styles/buffel/Mascot';
 import { ProfileChip } from '../progress/ProfilePage';
 import { StatPills } from '../progress/StatPills';
+import { DAILY_GOAL } from '../progress/stats';
+import { useStats } from '../progress/useStats';
 
 const BUFFEL_URL = 'https://buffel.pages.dev/';
 
@@ -21,6 +23,8 @@ interface Tile {
 export function HomePage() {
   const { t } = useTranslation();
   const use = useUseMode();
+  const stats = useStats();
+  const goalDone = (stats?.todayCorrect ?? 0) >= DAILY_GOAL;
   const tiles: Tile[] = [
     {
       to: '/uben',
@@ -81,7 +85,23 @@ export function HomePage() {
   return (
     <main className="mx-auto max-w-3xl p-4 sm:p-6">
       <div className="mb-5 flex items-end gap-3">
-        <Flinki pose="greeting" size={84} wave />
+        <span className="relative flex-none" data-testid="home-fox">
+          <Flinki
+            pose={goalDone ? 'cheer' : 'greeting'}
+            size={84}
+            wave={!goalDone}
+            rank={stats?.rank ?? 0}
+          />
+          {stats && stats.streak >= 2 && (
+            <span
+              className="absolute -bottom-1 -end-3 rounded-full bg-accent px-2 py-0.5 text-sm font-black text-white shadow-card"
+              role="img"
+              aria-label={t('stats.streak', { n: stats.streak })}
+            >
+              🔥{stats.streak}
+            </span>
+          )}
+        </span>
         <h1 className="press-soft rounded-card border-2 border-field-border bg-surface px-4 py-3 text-xl font-extrabold">
           {t('home.choose')}
         </h1>

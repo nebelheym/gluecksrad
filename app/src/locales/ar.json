@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "المهم أنك تتدرب! أنا أؤمن بك.",
   "mascot.say.combo": "{n} إجابات صحيحة متتالية!",
   "home.buffel": "نتعلم الكلمات في Büffel",
+  "goal.label": "هدف اليوم: {c} من {n} صحيحة",
+  "lsn.stars": "نجوم: {n} من 3",
   "stats.streak": "أيام متتالية: {n}",
   "stats.xp": "نقاط الخبرة: {n}، المستوى {l}",
   "levels.pick": "اختر المستوى",
