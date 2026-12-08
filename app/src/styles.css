@@ -278,9 +278,10 @@ html {
   animation: fx-hop 0.6s ease-out 1;
 }
 .fx-svg[data-pose="cheer"] {
-  animation: fx-hop 0.9s ease-out 2;
+  animation: fx-hop 0.9s ease-out 1;
 }
 .fx-svg[data-pose="teacher"],
+.fx-svg[data-pose="calm"],
 .fx-svg[data-pose="greeting"] {
   animation: fx-bob 3.6s ease-in-out infinite;
 }

@@ -7,7 +7,7 @@ test('Flinki: brand name, six kind poses in the gallery, pose follows the verdic
   await page.goto('./#/flinki');
   await expect(page).toHaveTitle('Flinki');
   await expect(page.locator('header a', { hasText: 'Flinki' })).toBeVisible();
-  for (const pose of ['greeting', 'correct', 'cheer', 'wink', 'proud', 'teacher'])
+  for (const pose of ['greeting', 'calm', 'correct', 'cheer', 'wink', 'proud', 'teacher'])
     await expect(page.locator(`main svg[data-pose="${pose}"]`)).toHaveCount(1);
   // no angry, sad, bored or neutral face exists
   await expect(
