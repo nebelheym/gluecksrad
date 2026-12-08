@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "What matters is that you practise! I believe in you.",
   "mascot.say.combo": "{n} correct in a row!",
   "home.buffel": "We learn words in Büffel",
+  "goal.label": "Daily goal: {c} of {n} correct",
+  "lsn.stars": "Stars: {n} of 3",
   "stats.streak": "Days in a row: {n}",
   "stats.xp": "Experience points: {n}, level {l}",
   "levels.pick": "Choose level",

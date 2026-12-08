@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "Önemli olan çalışman! Sana inanıyorum.",
   "mascot.say.combo": "Üst üste {n} doğru!",
   "home.buffel": "Kelimeleri Büffel'de öğreniyoruz",
+  "goal.label": "Günlük hedef: {c}/{n} doğru",
+  "lsn.stars": "Yıldız: 3 üzerinden {n}",
   "stats.streak": "Üst üste gün: {n}",
   "stats.xp": "Deneyim puanı: {n}, seviye {l}",
   "levels.pick": "Seviye seç",

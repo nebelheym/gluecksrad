@@ -25,6 +25,7 @@ import {
   type Progress,
   progressOf,
   type Step,
+  starsOf,
   stepSize,
   topicSteps,
 } from './session';
@@ -139,12 +140,30 @@ export function LessonHome() {
                     : t('lsn.points', { n: p.total })}
                 </p>
                 <Bar p={p} />
+                <Stars n={starsOf(p)} label={t('lsn.stars', { n: starsOf(p) })} />
               </Link>
             </li>
           );
         })}
       </ul>
     </main>
+  );
+}
+
+function Stars({ n, label }: { n: number; label: string }) {
+  return (
+    <span
+      className="mt-1 flex gap-0.5 text-xl"
+      role="img"
+      aria-label={label}
+      data-testid="topic-stars"
+    >
+      {[1, 2, 3].map((i) => (
+        <span key={i} className={i <= n ? 'text-[#f5b800]' : 'text-divider'}>
+          ★
+        </span>
+      ))}
+    </span>
   );
 }
 

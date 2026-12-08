@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { DAILY_GOAL } from './stats';
 import { useStats } from './useStats';
 
 function Flame() {
@@ -45,6 +46,23 @@ export function StatPills() {
           <span
             className="block h-full rounded-full bg-gradient-to-r from-[#f5b800] to-accent-2"
             style={{ width: `${stats.levelXp}%` }}
+          />
+        </span>
+      </span>
+      <span
+        className="press-soft flex items-center gap-2 rounded-full border-2 border-field-border bg-surface px-3 py-1 font-black"
+        data-testid="daily-goal"
+        role="img"
+        aria-label={t('goal.label', { c: Math.min(stats.todayCorrect, DAILY_GOAL), n: DAILY_GOAL })}
+      >
+        {stats.todayCorrect >= DAILY_GOAL ? '🎯✓' : '🎯'}
+        <span className="text-sm">
+          {nf.format(Math.min(stats.todayCorrect, DAILY_GOAL))}/{nf.format(DAILY_GOAL)}
+        </span>
+        <span className="h-2.5 w-16 overflow-hidden rounded-full bg-divider">
+          <span
+            className="block h-full rounded-full bg-good"
+            style={{ width: `${(Math.min(stats.todayCorrect, DAILY_GOAL) / DAILY_GOAL) * 100}%` }}
           />
         </span>
       </span>

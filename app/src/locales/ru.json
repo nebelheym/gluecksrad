@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "Главное – ты занимаешься! Я в тебя верю.",
   "mascot.say.combo": "{n} верных подряд!",
   "home.buffel": "Слова учим в Büffel",
+  "goal.label": "Цель дня: {c} из {n} верных",
+  "lsn.stars": "Звёзд: {n} из 3",
   "stats.streak": "Дней подряд: {n}",
   "stats.xp": "Очки опыта: {n}, уровень {l}",
   "levels.pick": "Выбери уровень",

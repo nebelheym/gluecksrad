@@ -169,12 +169,51 @@ function Extras({ pose, fur, dark }: { pose: FlinkiPose; fur: string; dark: stri
   );
 }
 
+function Scarf() {
+  return (
+    <g>
+      <path d="M13 52Q32 62 51 52L50 57Q32 66 14 57Z" fill="#2F9E44" />
+      <path d="M44 56L48 64L42 63Z" fill="#2F9E44" />
+      <path
+        d="M20 55.500L22 59M28 58L29 61.500M36 58.500L35.500 62M44 56.500L45.500 60"
+        stroke="#F5B800"
+        strokeWidth="1.400"
+        strokeLinecap="round"
+      />
+    </g>
+  );
+}
+
+function Cap() {
+  return (
+    <g>
+      <path d="M22 17L32 11L42 17L32 22Z" fill="#2B2118" />
+      <path d="M26 20V24Q32 27 38 24V20L32 23Z" fill="#2B2118" />
+      <path d="M42 17V25" stroke="#F5B800" strokeWidth="1.400" strokeLinecap="round" />
+      <circle cx="42" cy="26" r="1.600" fill="#F5B800" />
+    </g>
+  );
+}
+
+function Crown() {
+  return (
+    <path
+      d="M23 17L25 8L29 13L32 6L35 13L39 8L41 17Z"
+      fill="#F5B800"
+      stroke="#B8860B"
+      strokeWidth="1"
+      strokeLinejoin="round"
+    />
+  );
+}
+
 export function Flinki({
   pose = 'greeting',
   size = 64,
   title,
   fur: furIndex = 0,
   wave = false,
+  rank = 0,
 }: {
   pose?: FlinkiPose;
   size?: number;
@@ -182,6 +221,8 @@ export function Flinki({
   fur?: number;
   /** greeting pose only: wave now and then, forever (home screen) */
   wave?: boolean;
+  /** 0..3: scarf, graduation cap, crown as the level grows (see rankForLevel) */
+  rank?: 0 | 1 | 2 | 3;
   /** accessible name; without it the picture is decorative */
   title?: string;
 }) {
@@ -216,6 +257,9 @@ export function Flinki({
       <Eyes pose={pose} />
       <Mouth pose={pose} />
       <Extras pose={pose} fur={fur} dark={dark} />
+      {rank >= 1 && <Scarf />}
+      {rank === 2 && <Cap />}
+      {rank === 3 && <Crown />}
     </svg>
   );
 }

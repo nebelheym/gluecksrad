@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "¡Lo importante es que practicas! Creo en ti.",
   "mascot.say.combo": "¡{n} correctas seguidas!",
   "home.buffel": "Las palabras las aprendemos en Büffel",
+  "goal.label": "Objetivo del día: {c} de {n} correctas",
+  "lsn.stars": "Estrellas: {n} de 3",
   "stats.streak": "Días seguidos: {n}",
   "stats.xp": "Puntos de experiencia: {n}, nivel {l}",
   "levels.pick": "Elige el nivel",

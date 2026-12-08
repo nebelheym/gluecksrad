@@ -411,6 +411,8 @@
   "mascot.say.teacher2": "Hauptsache, du übst! Ich glaube an dich.",
   "mascot.say.combo": "{n} richtige in Folge!",
   "home.buffel": "Wörter lernen wir in Büffel",
+  "goal.label": "Tagesziel: {c} von {n} richtig",
+  "lsn.stars": "Sterne: {n} von 3",
   "stats.streak": "Tage in Folge: {n}",
   "stats.xp": "Erfahrungspunkte: {n}, Level {l}",
   "levels.pick": "Niveau wählen",

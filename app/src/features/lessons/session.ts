@@ -219,3 +219,10 @@ export function coveredQuestions(lessons: Lesson[], sets: QuestionSet[]): Set<st
 /** A set is fully used by lessons: Üben shows it only through them (LSN-07.3). */
 export const isCovered = (set: QuestionSet, covered: Set<string>) =>
   set.questions.every((q) => covered.has(`${set.id}#${q.id}`));
+
+/** 0 to 3 stars for a topic: share of its points answered correctly (latest answer counts). */
+export function starsOf(p: Progress): 0 | 1 | 2 | 3 {
+  if (p.total === 0 || p.correct === 0) return 0;
+  const r = p.correct / p.total;
+  return r >= 0.9 ? 3 : r >= 0.6 ? 2 : r >= 0.3 ? 1 : 0;
+}
