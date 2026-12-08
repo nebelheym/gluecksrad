@@ -63,7 +63,7 @@ export function ProfilePage() {
                   : 'border-field-border bg-surface'
               }`}
             >
-              <Flinki size={52} fur={i} />
+              <Flinki size={52} fur={i} teacher={false} />
             </button>
           ))}
         </div>
