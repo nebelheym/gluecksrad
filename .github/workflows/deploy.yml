@@ -123,7 +123,7 @@ jobs:
         run: |
           mkdir -p _site/old _site/next
           cp -r index.html js css images sw.js manifest.webmanifest icon.svg CREDITS.md _site/old/
-          cp deploy/next-stub/index.html deploy/next-stub/sw.js _site/next/
+          cp deploy/next-stub/index.html deploy/next-stub/sw.js deploy/next-stub/bridge.html _site/next/
       - uses: actions/download-artifact@v4
         id: download
         continue-on-error: true
