@@ -78,74 +78,88 @@
     "engine": "gemini"
   },
   "hoeren-01-t4-1": {
-    "hash": "33f12133a4910568",
-    "bytes": 256618,
-    "seconds": 51.2
+    "hash": "2112a136234ceae6",
+    "bytes": 325712,
+    "seconds": 65,
+    "engine": "gemini"
   },
   "hoeren-02-t1-1": {
-    "hash": "1c5e9461de799480",
-    "bytes": 60308,
-    "seconds": 11.9
+    "hash": "c848c4d4119a4094",
+    "bytes": 98054,
+    "seconds": 19.5,
+    "engine": "gemini"
   },
   "hoeren-02-t1-2": {
-    "hash": "6e632257abf34648",
-    "bytes": 72324,
-    "seconds": 14.4
+    "hash": "3895bf396d446c78",
+    "bytes": 95181,
+    "seconds": 18.9,
+    "engine": "gemini"
   },
   "hoeren-02-t1-3": {
-    "hash": "c6478e6a06d36e20",
-    "bytes": 60569,
-    "seconds": 12
+    "hash": "0bfbd8824f67a87d",
+    "bytes": 85385,
+    "seconds": 17,
+    "engine": "gemini"
   },
   "hoeren-02-t1-4": {
-    "hash": "12a89206a07a9dd7",
-    "bytes": 67491,
-    "seconds": 13.4
+    "hash": "6b97ba82151ca8ab",
+    "bytes": 84601,
+    "seconds": 16.8,
+    "engine": "gemini"
   },
   "hoeren-02-t2-1": {
-    "hash": "d75c862941afeb25",
-    "bytes": 69450,
-    "seconds": 13.8
+    "hash": "c94f9785bd33a880",
+    "bytes": 81205,
+    "seconds": 16.1,
+    "engine": "gemini"
   },
   "hoeren-02-t2-2": {
-    "hash": "0c282316af2f06d2",
-    "bytes": 59001,
-    "seconds": 11.7
+    "hash": "df44e05609188d1f",
+    "bytes": 90348,
+    "seconds": 18,
+    "engine": "gemini"
   },
   "hoeren-02-t2-3": {
-    "hash": "b9cea89e1c1881f0",
-    "bytes": 57565,
-    "seconds": 11.4
+    "hash": "e67fbc02d7e02c6e",
+    "bytes": 81467,
+    "seconds": 16.2,
+    "engine": "gemini"
   },
   "hoeren-02-t2-4": {
-    "hash": "82368997f2e79dde",
-    "bytes": 61222,
-    "seconds": 12.1
+    "hash": "a276df7ec6f06ce5",
+    "bytes": 95181,
+    "seconds": 18.9,
+    "engine": "gemini"
   },
   "hoeren-02-t2-5": {
-    "hash": "7b442b799e6d80f1",
-    "bytes": 78332,
-    "seconds": 15.6
+    "hash": "95db2545f53d3537",
+    "bytes": 89956,
+    "seconds": 17.9,
+    "engine": "gemini"
   },
   "hoeren-02-t3-1": {
-    "hash": "eda71d3ef3704cea",
-    "bytes": 119475,
-    "seconds": 23.8
+    "hash": "b93d00beb9a7cc67",
+    "bytes": 114250,
+    "seconds": 22.8,
+    "engine": "gemini"
   },
   "hoeren-02-t3-2": {
-    "hash": "88c121991607854d",
-    "bytes": 111246,
-    "seconds": 22.1
+    "hash": "1d9e7d058ef412cd",
+    "bytes": 104716,
+    "seconds": 20.8,
+    "engine": "gemini"
   },
   "hoeren-02-t3-3": {
-    "hash": "4fac7d07232d0f57",
-    "bytes": 110593,
-    "seconds": 22
+    "hash": "35000c3649cf7360",
+    "bytes": 100667,
+    "seconds": 20,
+    "engine": "gemini"
   },
   "hoeren-02-t3-4": {
-    "hash": "bc385c51819eb7f2",
-    "bytes": 116601,
-    "seconds": 23.2
+    "hash": "376c405a5f5f2324",
+    "bytes": 124569,
+    "seconds": 24.8,
+    "engine": "gemini"
   },
   "hoeren-02-t4-1": {
     "hash": "43ccecc19b363fd7",
