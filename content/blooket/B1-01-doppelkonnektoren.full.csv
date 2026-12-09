@@ -1,0 +1,31 @@
+id,question,answer_1,answer_2,answer_3,answer_4,correct,correct_text,topic,explanation_ru,time_limit_sec,reviewed
+B1-01-01,"___ gehen wir ins Kino, oder wir bleiben zu Hause.",Weder,Sowohl,Zwar,Entweder,4,Entweder,entweder…oder,Выбор из двух: entweder … oder («или … или»).,20,false
+B1-01-02,Ich nehme entweder den Bus ___ die U-Bahn.,und,oder,noch,sondern,2,oder,entweder…oder,"entweder … oder: или то, или другое. Пара — только oder.",20,false
+B1-01-03,"Entweder du lernst jetzt, ___ du fällst durch.",aber,noch,als auch,oder,4,oder,entweder…oder,Вторая часть пары entweder — всегда oder.,20,false
+B1-01-04,"Entweder bleibe ich hier, oder …",gehe ich nach Hause,ich nach Hause gehe,nach Hause ich gehe,ich gehe nach Hause,4,ich gehe nach Hause,entweder…oder,"oder — союз без влияния на порядок слов (позиция 0): подлежащее, затем глагол.",30,false
+B1-01-05,„Entweder … oder“ bedeutet:,beides zusammen,keines von beiden,das eine oder das andere,nicht nur das eine,3,das eine oder das andere,entweder…oder,"entweder … oder — выбор: одно из двух, не оба.",30,false
+B1-01-06,Ich habe ___ Zeit noch Geld.,weder,entweder,sowohl,nicht nur,1,weder,weder…noch,weder … noch — «ни … ни». Первая часть — weder.,20,false
+B1-01-07,Er isst weder Fleisch ___ Fisch.,oder,und,noch,sondern,3,noch,weder…noch,Вторая часть пары weder — noch.,20,false
+B1-01-08,Ich habe weder Hunger noch Durst. Das heißt:,"kein Hunger, kein Durst",Hunger oder Durst,Hunger und Durst,"kein Hunger, aber Durst",1,"kein Hunger, kein Durst",weder…noch,"weder … noch уже содержит отрицание — «ни голода, ни жажды»; keinen/nicht добавлять не нужно.",30,false
+B1-01-09,Welcher Satz ist richtig?,Sie hat weder Auto oder Rad.,Sie hat weder Auto und Rad.,Sie hat weder Auto noch Rad.,Sie hat weder Auto aber Rad.,3,Sie hat weder Auto noch Rad.,weder…noch,"weder … noch: только noch, не oder/und/aber.",30,false
+B1-01-10,Ich bin weder müde ___ hungrig.,oder,und,aber,noch,4,noch,weder…noch,"weder … noch работает и с прилагательными: ни усталый, ни голодный.",20,false
+B1-01-11,Sie spricht sowohl Deutsch ___ auch Englisch.,als,noch,oder,sondern,1,als,sowohl…als auch,sowohl … als auch — «и … и». Вторая часть: als auch.,20,false
+B1-01-12,Ich mag ___ Hunde als auch Katzen.,weder,sowohl,entweder,zwar,2,sowohl,sowohl…als auch,Начало пары — sowohl; в конце — als auch.,20,false
+B1-01-13,Sowohl Anna als auch Tom lernen Deutsch. Das heißt:,keiner lernt Deutsch,beide lernen Deutsch,nur einer lernt Deutsch,einer von beiden lernt,2,beide lernen Deutsch,sowohl…als auch,"sowohl … als auch объединяет обоих: и Анна, и Том.",30,false
+B1-01-14,Was passt zu „sowohl“?,noch,oder,aber,als auch,4,als auch,sowohl…als auch,sowohl … als auch — устойчивая пара.,20,false
+B1-01-15,Ich lerne sowohl abends als auch morgens.,zu beiden Zeiten,nur abends,nur morgens,nie,1,zu beiden Zeiten,sowohl…als auch,"sowohl … als auch: и вечером, и утром.",30,false
+B1-01-16,"Er ist nicht nur nett, ___ auch klug.",sondern,aber,noch,als,1,sondern,nicht nur…sondern auch,"nicht nur … sondern auch — «не только … но и». Нужен sondern, не aber.",20,false
+B1-01-17,"Sie arbeitet nicht ___ im Büro, sondern auch zu Hause.",weder,entweder,nur,sowohl,3,nur,nicht nur…sondern auch,Первая часть пары — nicht nur.,20,false
+B1-01-18,"Ich spreche nicht nur Russisch, sondern ___ Deutsch.",auch,noch,oder,aber,1,auch,nicht nur…sondern auch,Вторая часть пары: sondern auch.,20,false
+B1-01-19,"Nicht nur Anna, sondern auch Tom kommt. Das heißt:",nur Anna kommt,Anna und Tom kommen,nur Tom kommt,keiner kommt,2,Anna und Tom kommen,nicht nur…sondern auch,nicht nur … sondern auch добавляет второе к первому: придут оба.,30,false
+B1-01-20,"Ich trinke nicht Kaffee, ___ Tee.",weder,noch,sondern,oder,3,sondern,nicht nur…sondern auch,"nicht … sondern — «не …, а …» (замена, без auch). Не путать с nicht nur … sondern auch.",20,false
+B1-01-21,"Das Auto ist zwar alt, ___ es fährt gut.",aber,denn,weil,deshalb,1,aber,zwar…aber,zwar … aber — уступка: «хотя … но». Вторая часть — aber.,20,false
+B1-01-22,"Es regnet ___, aber wir gehen spazieren.",weder,zwar,sowohl,entweder,2,zwar,zwar…aber,Начало пары — zwar; потом aber.,20,false
+B1-01-23,"Zwar ist die Wohnung klein, aber …",ist sie sehr schön,sie sehr schön ist,sehr schön sie ist,sie ist sehr schön,4,sie ist sehr schön,zwar…aber,aber — союз на позиции 0: после него обычный порядок «подлежащее — глагол».,30,false
+B1-01-24,"Ich habe zwar Zeit, aber keine Lust.","Zeit nein, Lust ja","keine Zeit, keine Lust",Zeit und Lust,"Zeit ja, Lust nein",4,"Zeit ja, Lust nein",zwar…aber,"zwar … aber: первое верно, но второе противоположно.",30,false
+B1-01-25,"Der Kurs ist zwar teuer, ___ gut.",sondern,aber,noch,denn,2,aber,zwar…aber,"zwar … aber, а не sondern: sondern нужен только после nicht/kein.",20,false
+B1-01-26,"Je mehr ich lerne, ___ besser verstehe ich.",als,noch,desto,auch,3,desto,je…desto,je … desto — «чем … тем». Во второй части desto + сравнительная степень.,20,false
+B1-01-27,"___ früher du kommst, desto mehr Zeit haben wir.",Je,Wenn,Weil,Zwar,1,Je,je…desto,Начало пары — je; ему отвечает desto.,20,false
+B1-01-28,"Je älter er wird, desto ___ wird er.",ruhig,ruhiger,am ruhigsten,ruhigste,2,ruhiger,je…desto,"После je и desto — Komparativ: älter, ruhiger.",20,false
+B1-01-29,"Je länger ich warte, desto mehr …",ich ärgere mich,ich mich ärgere,ärgere ich mich,mich ärgere ich,3,ärgere ich mich,je…desto,je-часть — придаточное (глагол в конце); после desto + слово глагол стоит сразу: ärgere ich.,30,false
+B1-01-30,"Je mehr ich übe, desto besser. Das heißt:","wenig Übung, gutes Ergebnis","mehr Übung, besseres Ergebnis","keine Übung, kein Ergebnis",immer gleich gut,2,"mehr Übung, besseres Ergebnis",je…desto,je mehr … desto besser: растёт одно — растёт и другое.,30,false
