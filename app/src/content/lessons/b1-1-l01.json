@@ -514,6 +514,753 @@
               "reviewed": false
             }
           ]
+        },
+        {
+          "id": "wg-5",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Wegen ___ kommen wir zu spät.",
+              "options": ["der Stau", "dem Stau", "des Staus"],
+              "correct": 3,
+              "explanation": {
+                "de": "Nach wegen steht der Genitiv: der Stau → des Staus.",
+                "ru": "После wegen — Genitiv: der Stau → des Staus."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wegen ___ hat der Zug Verspätung.",
+              "options": ["der Störung", "die Störung"],
+              "correct": 1,
+              "explanation": {
+                "de": "die Störung (feminin) → Genitiv: der Störung.",
+                "ru": "die Störung (ж. р.) → Genitiv: der Störung."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wegen ___ ist das Hotel ausgebucht.",
+              "options": ["das Festival", "dem Festival", "des Festivals"],
+              "correct": 3,
+              "explanation": {
+                "de": "das Festival (neutral) → Genitiv: des Festivals.",
+                "ru": "das Festival (ср. р.) → Genitiv: des Festivals."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Wegen der ___ fällt der Zug aus.",
+              "options": ["Bauarbeiten", "Bauarbeitens"],
+              "correct": 1,
+              "explanation": {
+                "de": "Plural im Genitiv: der Bauarbeiten. Das Nomen bekommt kein -s.",
+                "ru": "Мн. ч. в Genitiv: der Bauarbeiten. Существительное без -s."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Wegen ___ Kinder bleiben wir im Hotel.",
+              "options": ["die", "den", "der"],
+              "correct": 3,
+              "explanation": {
+                "de": "Plural im Genitiv: der Kinder.",
+                "ru": "Мн. ч. в Genitiv: der Kinder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Wegen des ___ Wetters fällt das Fest aus.",
+              "options": ["schlechtes", "schlechte", "schlechten"],
+              "correct": 3,
+              "explanation": {
+                "de": "Nach des im Genitiv: Adjektiv mit -en: des schlechten Wetters.",
+                "ru": "После des в Genitiv: прилагательное на -en: des schlechten Wetters."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-6",
+          "type": "gap_bank",
+          "instruction": "Ergänzen Sie den Artikel im Genitiv.",
+          "bank": ["des", "der", "eines", "einer", "dem", "den"],
+          "items": [
+            {
+              "id": "1",
+              "text": "Wegen ___ Staus kommen wir zu spät.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "der Stau (maskulin) → des/eines Staus.",
+                "ru": "der Stau (м. р.) → des/eines Staus."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wegen ___ Krankheit fehlt Frau Weber heute.",
+              "answers": [["der", "einer"]],
+              "explanation": {
+                "de": "die Krankheit (feminin) → der/einer Krankheit.",
+                "ru": "die Krankheit (ж. р.) → der/einer Krankheit."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wegen ___ Lärms können wir nicht schlafen.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "der Lärm (maskulin) → des/eines Lärms.",
+                "ru": "der Lärm (м. р.) → des/eines Lärms."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Wegen ___ Hitze gehen wir früh an den Strand.",
+              "answers": [["der"]],
+              "explanation": {
+                "de": "die Hitze (feminin) → der Hitze.",
+                "ru": "die Hitze (ж. р.) → der Hitze."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Wegen ___ Kinder fahren wir nicht ins Ausland.",
+              "answers": [["der"]],
+              "explanation": {
+                "de": "Plural im Genitiv: der Kinder (Plural hat nur den Artikel der).",
+                "ru": "Мн. ч. в Genitiv: der Kinder (во мн. ч. артикль только der)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Wegen ___ Flughafens ist die Straße gesperrt.",
+              "answers": [["des", "eines"]],
+              "explanation": {
+                "de": "der Flughafen (maskulin) → des/eines Flughafens.",
+                "ru": "der Flughafen (м. р.) → des/eines Flughafens."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-7",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie die Endung im Genitiv.",
+          "example": "Wegen des Regen_s_ bleiben wir zu Hause.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Wegen des Lärm___ können wir nicht schlafen.",
+              "answers": [["s"]],
+              "explanation": {
+                "de": "der Lärm → des Lärms.",
+                "ru": "der Lärm → des Lärms."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wegen d___ Verspätung verpassen wir den Bus.",
+              "answers": [["er"]],
+              "explanation": {
+                "de": "die Verspätung (feminin) → der Verspätung.",
+                "ru": "die Verspätung (ж. р.) → der Verspätung."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wegen ein___ Unfalls ist die Autobahn gesperrt.",
+              "answers": [["es"]],
+              "explanation": {
+                "de": "der Unfall (maskulin) → eines Unfalls.",
+                "ru": "der Unfall (м. р.) → eines Unfalls."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Wegen d___ Kinder bleiben wir zu Hause.",
+              "answers": [["er"]],
+              "explanation": {
+                "de": "Plural im Genitiv: der Kinder.",
+                "ru": "Мн. ч. в Genitiv: der Kinder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Wegen der lang___ Wartezeit sind wir müde.",
+              "answers": [["en"]],
+              "explanation": {
+                "de": "Adjektiv nach der im Genitiv (feminin): -en: der langen Wartezeit.",
+                "ru": "Прилагательное после der в Genitiv (ж. р.): -en: der langen Wartezeit."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Wegen des Wetter___ fällt der Ausflug aus.",
+              "answers": [["s"]],
+              "explanation": {
+                "de": "das Wetter → des Wetters.",
+                "ru": "das Wetter → des Wetters."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-8",
+          "type": "transform",
+          "instruction": "Schreiben Sie Sätze mit wegen.",
+          "example": "Wir kommen später, weil es einen Stau gibt. → Wegen eines Staus kommen wir später.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Der Zug hat Verspätung, weil es eine Störung gibt.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen einer Störung hat der Zug Verspätung.",
+                "Der Zug hat wegen einer Störung Verspätung.",
+                "Wegen der Störung hat der Zug Verspätung.",
+                "Der Zug hat wegen der Störung Verspätung."
+              ],
+              "explanation": {
+                "de": "eine Störung → wegen einer Störung (Genitiv, feminin).",
+                "ru": "eine Störung → wegen einer Störung (Genitiv, ж. р.)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Wir bleiben im Hotel, weil es stark regnet.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen des starken Regens bleiben wir im Hotel.",
+                "Wir bleiben wegen des starken Regens im Hotel."
+              ],
+              "explanation": {
+                "de": "Verb → Nomen: es regnet → der Regen. wegen des starken Regens.",
+                "ru": "Глагол → существительное: es regnet → der Regen. wegen des starken Regens."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Die Kinder sind müde, weil die Reise lang war.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen der langen Reise sind die Kinder müde.",
+                "Die Kinder sind wegen der langen Reise müde."
+              ],
+              "explanation": {
+                "de": "die lange Reise → wegen der langen Reise (feminin, Genitiv).",
+                "ru": "die lange Reise → wegen der langen Reise (ж. р., Genitiv)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Ich nehme einen Umweg, weil die Straße gesperrt ist.",
+              "cue": "wegen",
+              "answers": [
+                "Wegen der gesperrten Straße nehme ich einen Umweg.",
+                "Ich nehme wegen der gesperrten Straße einen Umweg."
+              ],
+              "explanation": {
+                "de": "die gesperrte Straße → wegen der gesperrten Straße.",
+                "ru": "die gesperrte Straße → wegen der gesperrten Straße."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-9",
+          "type": "build",
+          "instruction": "Bilden Sie Sätze.",
+          "items": [
+            {
+              "id": "1",
+              "chunks": ["Wegen", "des Regens", "bleiben", "wir", "im Hotel"],
+              "answers": [
+                "Wir bleiben wegen des Regens im Hotel",
+                "Im Hotel bleiben wir wegen des Regens"
+              ],
+              "explanation": {
+                "de": "wegen + Genitiv kann am Anfang oder in der Mitte stehen. Das Verb bleibt auf Position 2.",
+                "ru": "wegen + Genitiv может стоять в начале или в середине. Глагол остаётся на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "chunks": [
+                "Der Flug",
+                "hatte",
+                "wegen",
+                "eines Streiks",
+                "drei Stunden",
+                "Verspätung"
+              ],
+              "answers": [
+                "Wegen eines Streiks hatte der Flug drei Stunden Verspätung",
+                "Der Flug hatte drei Stunden Verspätung wegen eines Streiks"
+              ],
+              "explanation": {
+                "de": "wegen eines Streiks: Genitiv von der Streik.",
+                "ru": "wegen eines Streiks: Genitiv от der Streik."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "chunks": ["Wegen", "der Hitze", "gehen", "wir", "früh", "zum Strand"],
+              "answers": ["Wir gehen wegen der Hitze früh zum Strand"],
+              "explanation": {
+                "de": "Steht wegen am Anfang, folgt direkt das Verb (Position 2), dann das Subjekt.",
+                "ru": "Если wegen в начале, сразу за ним идёт глагол (2-е место), потом подлежащее."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wg-10",
+          "type": "match",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "pairs": [
+            {
+              "id": "1",
+              "prompt": "wegen + der Stau",
+              "answer": "wegen des Staus",
+              "explanation": {
+                "de": "der Stau → des Staus.",
+                "ru": "der Stau → des Staus."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "prompt": "wegen + die Krankheit",
+              "answer": "wegen der Krankheit",
+              "explanation": {
+                "de": "die Krankheit (feminin) → der Krankheit.",
+                "ru": "die Krankheit (ж. р.) → der Krankheit."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "prompt": "wegen + ein Unfall",
+              "answer": "wegen eines Unfalls",
+              "explanation": {
+                "de": "ein Unfall → eines Unfalls.",
+                "ru": "ein Unfall → eines Unfalls."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "prompt": "wegen + die Kinder",
+              "answer": "wegen der Kinder",
+              "explanation": {
+                "de": "Plural im Genitiv: der Kinder.",
+                "ru": "Мн. ч. в Genitiv: der Kinder."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "prompt": "wegen + das Gewitter",
+              "answer": "wegen des Gewitters",
+              "explanation": {
+                "de": "das Gewitter (neutral) → des Gewitters.",
+                "ru": "das Gewitter (ср. р.) → des Gewitters."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ],
+          "extra": ["wegen das Gewitter"]
+        }
+      ]
+    },
+    {
+      "id": "genitiv-praep",
+      "title": "trotz, während, statt + Genitiv",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "gp-1",
+          "type": "choice",
+          "instruction": "Kreuzen Sie an.",
+          "items": [
+            {
+              "id": "1",
+              "text": "___ des Regens machen wir einen Ausflug.",
+              "options": ["Trotz", "Wegen", "Während"],
+              "correct": 1,
+              "explanation": {
+                "de": "trotz = obwohl (Gegensatz): Trotz des Regens … = Es regnet, aber wir machen einen Ausflug.",
+                "ru": "trotz = «несмотря на»: Trotz des Regens … = идёт дождь, но мы едем на экскурсию."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "___ des Fluges habe ich einen Film gesehen.",
+              "options": ["Statt", "Während", "Trotz"],
+              "correct": 2,
+              "explanation": {
+                "de": "während = in dieser Zeit: Während des Fluges = im Flugzeug.",
+                "ru": "während = «во время»: Während des Fluges = в полёте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wir nehmen den Zug ___ des Flugzeugs.",
+              "options": ["wegen", "statt", "während"],
+              "correct": 2,
+              "explanation": {
+                "de": "statt = anstelle von: den Zug, nicht das Flugzeug.",
+                "ru": "statt = «вместо»: поезд, а не самолёт."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "___ der Prüfung darf man kein Handy benutzen.",
+              "options": ["Während", "Statt", "Trotz"],
+              "correct": 1,
+              "explanation": {
+                "de": "während + Genitiv = zeitlich: in der Prüfung.",
+                "ru": "während + Genitiv = время: во время экзамена."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "___ der hohen Preise buchen wir das Hotel.",
+              "options": ["Wegen", "Trotz", "Statt"],
+              "correct": 2,
+              "explanation": {
+                "de": "Die Preise sind hoch, aber wir buchen: trotz = Gegensatz.",
+                "ru": "Цены высокие, но мы бронируем: trotz = противопоставление."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Ich trinke Tee ___ Kaffees.",
+              "options": ["trotz", "während", "statt"],
+              "correct": 3,
+              "explanation": {
+                "de": "statt + Genitiv = anstelle von: Tee, nicht Kaffee.",
+                "ru": "statt + Genitiv = «вместо»: чай, а не кофе."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "gp-2",
+          "type": "gap_bank",
+          "instruction": "Ergänzen Sie.",
+          "bank": ["trotz", "während", "statt", "wegen", "obwohl", "weil"],
+          "items": [
+            {
+              "id": "1",
+              "text": "___ der Sommerferien fahren wir nach Italien.",
+              "answers": [["während"]],
+              "explanation": {
+                "de": "während + Genitiv = zeitlich (in den Ferien).",
+                "ru": "während + Genitiv = время (в каникулы)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "___ des Verbots rauchen viele Leute hier.",
+              "answers": [["trotz"]],
+              "explanation": {
+                "de": "trotz + Genitiv: das Rauchen ist verboten, aber sie rauchen.",
+                "ru": "trotz + Genitiv: курить запрещено, но курят."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Wir nehmen den Bus ___ des Taxis.",
+              "answers": [["statt"]],
+              "explanation": {
+                "de": "statt + Genitiv = anstelle von.",
+                "ru": "statt + Genitiv = «вместо»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "___ der Krankheit geht er zur Arbeit.",
+              "answers": [["trotz"]],
+              "explanation": {
+                "de": "trotz + Genitiv = Gegensatz.",
+                "ru": "trotz + Genitiv = противопоставление."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "___ des Films hat niemand gesprochen.",
+              "answers": [["während"]],
+              "explanation": {
+                "de": "während + Genitiv = zeitlich.",
+                "ru": "während + Genitiv = время."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "___ der Woche arbeite ich viel, am Wochenende nicht.",
+              "answers": [["während"]],
+              "explanation": {
+                "de": "während + Genitiv = zeitlich.",
+                "ru": "während + Genitiv = время."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "gp-3",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie die Endung.",
+          "example": "Trotz des Regen_s_ gehen wir spazieren.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Trotz des Lärm___ können wir gut schlafen.",
+              "answers": [["s"]],
+              "explanation": {
+                "de": "der Lärm → des Lärms.",
+                "ru": "der Lärm → des Lärms."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Während d___ Sommers ist es hier sehr voll.",
+              "answers": [["es"]],
+              "explanation": {
+                "de": "der Sommer (maskulin) → des Sommers.",
+                "ru": "der Sommer (м. р.) → des Sommers."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Statt ein___ Hotels mieten wir eine Wohnung.",
+              "answers": [["es"]],
+              "explanation": {
+                "de": "das Hotel (neutral) → eines Hotels.",
+                "ru": "das Hotel (ср. р.) → eines Hotels."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "4",
+              "text": "Trotz d___ langen Fahrt sind wir nicht müde.",
+              "answers": [["er"]],
+              "explanation": {
+                "de": "die Fahrt (feminin) → der Fahrt.",
+                "ru": "die Fahrt (ж. р.) → der Fahrt."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "5",
+              "text": "Während d___ Mittagspause sehen wir uns.",
+              "answers": [["er"]],
+              "explanation": {
+                "de": "die Mittagspause (feminin) → der Mittagspause.",
+                "ru": "die Mittagspause (ж. р.) → der Mittagspause."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "6",
+              "text": "Statt d___ Autos nehmen wir den Zug.",
+              "answers": [["es"]],
+              "explanation": {
+                "de": "das Auto (neutral) → des Autos.",
+                "ru": "das Auto (ср. р.) → des Autos."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "gp-4",
+          "type": "transform",
+          "instruction": "Schreiben Sie Sätze.",
+          "example": "Obwohl es kalt ist, gehen wir raus. → Trotz der Kälte gehen wir raus.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Obwohl es regnet, gehen wir spazieren.",
+              "cue": "trotz",
+              "answers": [
+                "Trotz des Regens gehen wir spazieren.",
+                "Wir gehen trotz des Regens spazieren.",
+                "Trotz des Regenes gehen wir spazieren.",
+                "Wir gehen trotz des Regenes spazieren."
+              ],
+              "explanation": {
+                "de": "obwohl + Satz → trotz + Genitiv: es regnet → trotz des Regens.",
+                "ru": "obwohl + предложение → trotz + Genitiv: es regnet → trotz des Regens."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "text": "Während wir im Urlaub waren, hat es geregnet.",
+              "cue": "während",
+              "answers": [
+                "Während des Urlaubs hat es geregnet.",
+                "Es hat während des Urlaubs geregnet."
+              ],
+              "explanation": {
+                "de": "während + Nebensatz → während + Genitiv: während des Urlaubs.",
+                "ru": "während + придаточное → während + Genitiv: während des Urlaubs."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "text": "Obwohl er krank ist, geht er zur Arbeit.",
+              "cue": "trotz",
+              "answers": [
+                "Trotz seiner Krankheit geht er zur Arbeit.",
+                "Er geht trotz seiner Krankheit zur Arbeit.",
+                "Trotz der Krankheit geht er zur Arbeit.",
+                "Er geht trotz der Krankheit zur Arbeit."
+              ],
+              "explanation": {
+                "de": "krank sein → die Krankheit: trotz seiner/der Krankheit (feminin, Genitiv).",
+                "ru": "krank sein → die Krankheit: trotz seiner/der Krankheit (ж. р., Genitiv)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "gp-5",
+          "type": "build",
+          "instruction": "Bilden Sie Sätze.",
+          "items": [
+            {
+              "id": "1",
+              "chunks": ["Wir", "fahren", "trotz", "des Staus", "mit dem Auto"],
+              "answers": ["Trotz des Staus fahren wir mit dem Auto"],
+              "explanation": {
+                "de": "trotz + Genitiv: trotz des Staus. Das Verb steht auf Position 2.",
+                "ru": "trotz + Genitiv: trotz des Staus. Глагол на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "2",
+              "chunks": ["Während", "der Fahrt", "schlafen", "die Kinder"],
+              "answers": ["Die Kinder schlafen während der Fahrt"],
+              "explanation": {
+                "de": "während der Fahrt = in dieser Zeit. Am Anfang: Verb auf Position 2.",
+                "ru": "während der Fahrt = «во время поездки». В начале предложения глагол на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            },
+            {
+              "id": "3",
+              "chunks": ["Wir", "nehmen", "statt", "des Autos", "den Zug"],
+              "answers": [
+                "Statt des Autos nehmen wir den Zug",
+                "Wir nehmen den Zug statt des Autos"
+              ],
+              "explanation": {
+                "de": "statt + Genitiv: statt des Autos = anstelle des Autos.",
+                "ru": "statt + Genitiv: statt des Autos = «вместо машины»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false
+            }
+          ]
         }
       ]
     },
