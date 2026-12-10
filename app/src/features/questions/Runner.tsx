@@ -7,6 +7,8 @@ import { say, sayResult } from '../../components/mascot/say';
 import type { QuestionSet } from '../../content/questions';
 import { useStore } from '../../data/store';
 import { confetti } from '../../lib/confetti';
+import { ResumePrompt } from '../lessons/ResumePrompt';
+import { clearResume, loadResume, saveResume } from '../lessons/resume';
 import { NewAchievements } from '../progress/Achievements';
 import { XP_PER_CORRECT } from '../progress/stats';
 import { useDoneAtStart } from '../progress/useAchievements';
@@ -19,10 +21,12 @@ interface Props {
   set: QuestionSet;
   /** question ids for a "repeat mistakes" round */
   only?: string[];
+  /** LSN-08: where a full run is saved so it can be continued */
+  resumeKey?: string;
   onRestart: (only?: string[]) => void;
 }
 
-export function Runner({ set, only, onRestart }: Props) {
+export function Runner({ set, only, resumeKey, onRestart }: Props) {
   const { t, i18n } = useTranslation();
   const deviceId = useStore((s) => s.deviceId);
   const doneAtStart = useDoneAtStart();
@@ -32,6 +36,11 @@ export function Runner({ set, only, onRestart }: Props) {
   const [score, setScore] = useState(0);
   const [combo, setCombo] = useState(0); // correct answers in a row
   const [wrong, setWrong] = useState<string[] | null>(null);
+  const saved = useMemo(
+    () => (resumeKey ? loadResume(resumeKey, items.length) : null),
+    [resumeKey, items.length],
+  );
+  const [offer, setOffer] = useState(saved !== null);
   const done = idx >= items.length;
   const item = items[idx];
 
@@ -51,6 +60,8 @@ export function Runner({ set, only, onRestart }: Props) {
     const j = judge(item, pos);
     setPicked(pos);
     if (j.correct) setScore((s) => s + 1);
+    if (resumeKey)
+      saveResume(resumeKey, { idx: idx + 1, score: score + (j.correct ? 1 : 0), n: items.length });
     setCombo((c) => (j.correct ? c + 1 : 0));
     void recordAttempt(
       { setId: set.id, setVersion: set.version, questionId: item.question.id, ...j },
@@ -65,6 +76,25 @@ export function Runner({ set, only, onRestart }: Props) {
       </Link>
     </p>
   );
+
+  if (offer && saved)
+    return (
+      <main className="mx-auto max-w-2xl p-6">
+        {head}
+        <ResumePrompt
+          point={saved}
+          onContinue={() => {
+            setIdx(saved.idx);
+            setScore(saved.score);
+            setOffer(false);
+          }}
+          onRestart={() => {
+            if (resumeKey) clearResume(resumeKey);
+            setOffer(false);
+          }}
+        />
+      </main>
+    );
 
   if (done || !item) {
     const mistakes = wrong ?? [];

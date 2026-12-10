@@ -114,7 +114,7 @@ test('LSN-02/03: B1.1 lesson 1 — topics, six exercise types, typing with umlau
   await page.goto('./#/uben');
   await page.getByTestId('level-b1-1').click();
   await page.getByTestId('lesson-card').getByRole('link').first().click();
-  await expect(page.getByTestId('lesson-topic')).toHaveCount(4);
+  await expect(page.getByTestId('lesson-topic')).toHaveCount(5);
   await expect(page.getByTestId('lesson-topic').first()).toContainText('Adjektive im Dativ');
 
   // LSN-04 through the UI: gap_free "wegen" topic, ending typed by hand
@@ -177,4 +177,41 @@ test('LSN-02.7: Arabic UI — lesson sentences and typed answers stay left-to-ri
     'dir',
     'ltr',
   );
+});
+
+test('LSN-08/09: leave a set at question 11, continue there; work on mistakes from the set card', async ({
+  page,
+}) => {
+  await lang('de')(page);
+  await page.goto('./#/uben');
+  await page.getByTestId('set-card').getByRole('link').first().click();
+  const url = page.url();
+  for (let i = 0; i < 10; i++) {
+    await page.getByTestId('opt-0').click();
+    await page.getByTestId('next').click();
+  }
+  // leave and come back: the prompt offers question 11, earlier answers stay logged
+  await page.goto('./#/uben');
+  await page.goto(url);
+  await expect(page.getByTestId('resume')).toContainText('Frage 11 von');
+  await page.getByTestId('resume-continue').click();
+  await expect(page.getByText(/Frage 11 von/)).toBeVisible();
+  await page.getByTestId('opt-0').click();
+  await page.getByTestId('next').click();
+  // start over discards the point
+  await page.goto('./#/uben');
+  await page.goto(url);
+  await page.getByTestId('resume-restart').click();
+  await expect(page.getByText(/Frage 1 von/)).toBeVisible();
+  await page.goto('./#/uben');
+  await page.goto(url);
+  await expect(page.getByTestId('resume')).toHaveCount(0);
+
+  // 10+ answers, some wrong: the set card offers "Fehler üben" with only the wrong ones
+  await page.goto('./#/uben');
+  const btn = page.getByTestId('set-mistakes').first();
+  const n = Number(/\((\d+)\)/.exec((await btn.textContent()) ?? '')?.[1] ?? 0);
+  expect(n).toBeGreaterThan(0);
+  await btn.click();
+  await expect(page.getByText(new RegExp(`Frage 1 von ${n}$`))).toBeVisible();
 });
