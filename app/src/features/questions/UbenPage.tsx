@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import type { QuestionSet } from '../../content/questions';
 import { fileNameFor, getVocab, sectionFor, toBuffelCsv } from '../../content/vocab';
 import { useSyncTick } from '../../data/sync/useSyncTick';
@@ -8,10 +8,11 @@ import type { Attempt } from '../../data/types';
 import { DEFAULT_LEVEL, getLevel, type LevelId, levels, type Topic } from '../../levels';
 import { prefs } from '../../lib/prefs';
 import { LessonCard } from '../lessons/LessonPage';
+import { setRunKey } from '../lessons/resume';
 import { DataPanel } from './DataPanel';
 import { db } from './db';
 import { latest, topicsFor } from './hub';
-import { summarize } from './log';
+import { attemptsFor, summarize, wrongQuestionIds } from './log';
 import { Runner } from './Runner';
 import { SyncPanel } from './SyncPanel';
 
@@ -67,6 +68,7 @@ function VocabButton({ level, topic }: { level: LevelId; topic: Topic }) {
 function SetLink({ s, attempts }: { s: QuestionSet; attempts: Attempt[] }) {
   const { t } = useTranslation();
   const sum = summarize(s, attempts);
+  const nWrong = wrongQuestionIds(s, attempts).length;
   return (
     <li data-testid="set-card">
       <Link
@@ -87,6 +89,15 @@ function SetLink({ s, attempts }: { s: QuestionSet; attempts: Attempt[] }) {
             : t('uben.notStarted')}
         </p>
       </Link>
+      {nWrong > 0 && (
+        <Link
+          to={`/uben/${s.id}?mistakes=1`}
+          data-testid="set-mistakes"
+          className="press-soft mt-2 block rounded-2xl border-2 border-accent px-4 py-2 text-center font-bold text-accent"
+        >
+          {t('uben.mistakes', { n: nWrong })}
+        </Link>
+      )}
     </li>
   );
 }
@@ -190,14 +201,24 @@ export function UbenHub() {
 export function UbenSet() {
   const { setId } = useParams();
   const set = latest().find((s) => s.id === setId);
+  const mistakes = useSearchParams()[0].get('mistakes') === '1';
   const [round, setRound] = useState<{ n: number; only?: string[] }>({ n: 0 });
+  const [wrong, setWrong] = useState<string[] | null>(null);
+  // LSN-09: questions whose latest answer is wrong, read from the log
+  useEffect(() => {
+    if (set && mistakes) void attemptsFor(set).then((a) => setWrong(wrongQuestionIds(set, a)));
+  }, [set, mistakes]);
   if (!set) return <Navigate to="/uben" replace />;
+  if (mistakes && wrong === null) return null;
+  if (mistakes && wrong?.length === 0 && round.n === 0) return <Navigate to="/uben" replace />;
+  const only = round.n > 0 ? round.only : mistakes ? (wrong ?? undefined) : undefined;
   return (
     <Runner
       key={round.n}
       set={set}
-      only={round.only}
-      onRestart={(only) => setRound((r) => ({ n: r.n + 1, only }))}
+      only={only}
+      resumeKey={only || mistakes ? undefined : setRunKey(set.id, set.version)}
+      onRestart={(o) => setRound((r) => ({ n: r.n + 1, only: o }))}
     />
   );
 }
