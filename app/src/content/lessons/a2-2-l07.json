@@ -30,6 +30,124 @@
               "a2-07-28"
             ]
           }
+        },
+        {
+          "id": "demonstrativ-2",
+          "instruction": "Ergänzen Sie der, die oder das.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„Herr Weber“ ist maskulin, Subjekt: Demonstrativpronomen „der“.",
+                "ru": "«Herr Weber» — мужской род, подлежащее: указательное местоимение «der»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kennst du Herrn Weber? – Ja, ___ arbeitet bei meiner Schwester.",
+              "hint": "(der/die/das)",
+              "answers": [["der"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„Mantel“ ist maskulin; als Subjekt des zweiten Satzes steht „der“ (Nominativ).",
+                "ru": "«Mantel» — мужской род; подлежащее второго предложения — «der» (Nominativ)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wie findest du den Mantel? – ___ ist mir zu teuer.",
+              "hint": "(der/die/das)",
+              "answers": [["der"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„Tasche“ ist feminin, Subjekt: „die“.",
+                "ru": "«Tasche» — женский род, подлежащее: «die»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich suche eine Tasche. ___ da gefällt mir.",
+              "hint": "(der/die/das)",
+              "answers": [["die"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„Film“ ist maskulin und hier Akkusativ-Objekt: „den“.",
+                "ru": "«Film» — мужской род, здесь прямое дополнение (Akkusativ): «den»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hast du den Film gesehen? – Nein, ___ kenne ich nicht.",
+              "hint": "(der/die/das)",
+              "answers": [["den"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„Kollegin“ ist feminin; Nominativ und Akkusativ sind gleich: „die“.",
+                "ru": "«Kollegin» — женский род; Nominativ и Akkusativ совпадают: «die»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kennst du die neue Kollegin? – Ja, ___ habe ich gestern getroffen.",
+              "hint": "(der/die/das)",
+              "answers": [["die"]]
+            }
+          ]
+        },
+        {
+          "id": "demonstrativ-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Frage mit „den Rock“ (Akkusativ) – Antwort mit „Den“.",
+                "ru": "Вопрос с «den Rock» (Akkusativ) — ответ с «Den»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wie findest du den Rock?",
+              "answer": "Den finde ich zu kurz."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„die Verkäuferin“ → „Die kenne ich nicht.“",
+                "ru": "«die Verkäuferin» → «Die kenne ich nicht.»"
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Kennst du die Verkäuferin?",
+              "answer": "Die kenne ich nicht."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„das Hemd“ (Neutrum) → „Das“.",
+                "ru": "«das Hemd» (средний род) → «Das»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wie gefällt dir das Hemd?",
+              "answer": "Das gefällt mir sehr."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Plural „die Schuhe“ → „Die“; „nicht mehr“ passt zu „noch“.",
+                "ru": "Множественное число «die Schuhe» → «Die»; «nicht mehr» соответствует «noch»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Brauchst du die Schuhe noch?",
+              "answer": "Die brauche ich nicht mehr."
+            }
+          ]
         }
       ]
     },
@@ -57,6 +175,122 @@
               "a2-07-29"
             ]
           }
+        },
+        {
+          "id": "adj-bestimmt-2",
+          "instruction": "Ergänzen Sie die Endung.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nach „den“ (Akkusativ maskulin) steht -en.",
+                "ru": "После «den» (Akkusativ, муж. род) — окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich nehme den blau___ Pullover.",
+              "answers": [["en"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Nach „die“ (Nominativ feminin) steht -e.",
+                "ru": "После «die» (Nominativ, жен. род) — окончание -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die rot___ Jacke gefällt mir.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Nach „das“ (Nominativ neutral) steht -e.",
+                "ru": "После «das» (Nominativ, ср. род) — окончание -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das klein___ Café liegt neben dem Bahnhof.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Plural nach „die“: immer -en.",
+                "ru": "Множественное число после «die»: всегда -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir kaufen die günstig___ Schuhe.",
+              "answers": [["en"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Nach „den“ (Akkusativ maskulin) steht -en.",
+                "ru": "После «den» (Akkusativ, муж. род) — окончание -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kennst du den nett___ Verkäufer?",
+              "answers": [["en"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Nach „das“ (Nominativ neutral) steht -e.",
+                "ru": "После «das» (Nominativ, ср. род) — окончание -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das neu___ Kleid ist sehr elegant.",
+              "answers": [["e"]]
+            }
+          ]
+        },
+        {
+          "id": "adj-bestimmt-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Akkusativ maskulin: „den schwarzen Mantel“.",
+                "ru": "Akkusativ, муж. род: «den schwarzen Mantel»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "kaufe", "den", "schwarzen", "Mantel"],
+              "answers": ["Ich kaufe den schwarzen Mantel", "Den schwarzen Mantel kaufe ich"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Nominativ feminin: „die weiße Bluse“.",
+                "ru": "Nominativ, жен. род: «die weiße Bluse»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Die", "weiße", "Bluse", "passt", "mir", "sehr gut"],
+              "answers": [
+                "Die weiße Bluse passt mir sehr gut",
+                "Mir passt die weiße Bluse sehr gut"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Frage ohne Fragewort: Das Verb steht an erster Stelle.",
+                "ru": "Вопрос без вопросительного слова: глагол на первом месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Gefällt", "dir", "das", "grüne", "Hemd"],
+              "answers": ["Gefällt dir das grüne Hemd"]
+            }
+          ]
         }
       ]
     },
@@ -84,6 +318,142 @@
               "a2-07-30"
             ]
           }
+        },
+        {
+          "id": "adj-unbestimmt-2",
+          "instruction": "Ergänzen Sie die Endung.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nominativ maskulin nach „ein“: -er.",
+                "ru": "Nominativ, муж. род после «ein»: -er."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist ein neu___ Laptop.",
+              "answers": [["er"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „einen“: -en.",
+                "ru": "Akkusativ, муж. род после «einen»: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich suche einen günstig___ Rucksack.",
+              "answers": [["en"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Akkusativ feminin nach „eine“: -e.",
+                "ru": "Akkusativ, жен. род после «eine»: -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie hat eine schön___ Tasche gekauft.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nominativ neutral nach „ein“: -es.",
+                "ru": "Nominativ, ср. род после «ein»: -es."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist ein klein___ Geschäft.",
+              "answers": [["es"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Akkusativ neutral nach „ein“: -es.",
+                "ru": "Akkusativ, ср. род после «ein»: -es."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er trägt ein grau___ Hemd.",
+              "answers": [["es"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „einen“: -en.",
+                "ru": "Akkusativ, муж. род после «einen»: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir brauchen einen groß___ Tisch.",
+              "answers": [["en"]]
+            }
+          ]
+        },
+        {
+          "id": "adj-unbestimmt-3",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["neuer", "neues", "neue", "neuen", "alter"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nominativ neutral nach „ein“: -es.",
+                "ru": "Nominativ, ср. род после «ein»: -es."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist ein ___ Fahrrad.",
+              "answers": [["neues"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Akkusativ feminin nach „eine“: -e.",
+                "ru": "Akkusativ, жен. род после «eine»: -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich brauche eine ___ Jacke.",
+              "answers": [["neue"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „einen“: -en.",
+                "ru": "Akkusativ, муж. род после «einen»: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er kauft einen ___ Computer.",
+              "answers": [["neuen"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nominativ maskulin nach „ein“: -er.",
+                "ru": "Nominativ, муж. род после «ein»: -er."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist ein ___ Pullover.",
+              "answers": [["neuer"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „einen“: -en.",
+                "ru": "Akkusativ, муж. род после «einen»: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hast du einen ___ Mantel gekauft?",
+              "answers": [["neuen"]]
+            }
+          ]
         }
       ]
     },
@@ -116,6 +486,112 @@
               "a2-01-15"
             ]
           }
+        },
+        {
+          "id": "adj-nom-akk-2",
+          "instruction": "Ergänzen Sie die Endung.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Akkusativ neutral nach „das“: -e.",
+                "ru": "Akkusativ, ср. род после «das»: -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich möchte das gelb___ Kleid anprobieren.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Akkusativ feminin nach „eine“: -e.",
+                "ru": "Akkusativ, жен. род после «eine»: -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er sucht eine billig___ Wohnung.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „einen“: -en.",
+                "ru": "Akkusativ, муж. род после «einen»: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir sehen einen interessant___ Film.",
+              "answers": [["en"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nominativ maskulin nach „der“: -e.",
+                "ru": "Nominativ, муж. род после «der»: -e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der freundlich___ Mann hilft mir.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Akkusativ neutral nach „ein“: -es.",
+                "ru": "Akkusativ, ср. род после «ein»: -es."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie trägt ein weiß___ T-Shirt.",
+              "answers": [["es"]]
+            }
+          ]
+        },
+        {
+          "id": "adj-nom-akk-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Der Pullover ist neu. Ich kaufe ihn. → Ich kaufe den neuen Pullover.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Akkusativ feminin nach „die“: „die warme Jacke“.",
+                "ru": "Akkusativ, жен. род после «die»: «die warme Jacke»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Jacke ist warm. Ich kaufe sie.",
+              "cue": "Adjektiv vor dem Nomen",
+              "answers": ["Ich kaufe die warme Jacke", "Die warme Jacke kaufe ich"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Akkusativ maskulin nach „den“: „den teuren Mantel“ („teuer“ verliert das -e-).",
+                "ru": "Akkusativ, муж. род после «den»: «den teuren Mantel» (у «teuer» выпадает -e-)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Mantel ist teuer. Ich nehme ihn nicht.",
+              "cue": "Adjektiv vor dem Nomen",
+              "answers": ["Ich nehme den teuren Mantel nicht", "Den teuren Mantel nehme ich nicht"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Akkusativ neutral nach „das“: „das günstige Hemd“.",
+                "ru": "Akkusativ, ср. род после «das»: «das günstige Hemd»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Hemd ist günstig. Er kauft es.",
+              "cue": "Adjektiv vor dem Nomen",
+              "answers": ["Er kauft das günstige Hemd", "Das günstige Hemd kauft er"]
+            }
+          ]
         }
       ]
     }
