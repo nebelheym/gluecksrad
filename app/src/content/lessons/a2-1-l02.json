@@ -27,6 +27,123 @@
               "a2-03-27"
             ]
           }
+        },
+        {
+          "id": "praep-dat-akk-2",
+          "instruction": "Ergänzen Sie.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„zu“ + Dativ; „zu dem“ wird zu „zum“.",
+                "ru": "«zu» + Dativ; «zu dem» → «zum»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich fahre ___ Bahnhof.",
+              "hint": "(zu + dem)",
+              "answers": [["zum"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„aus“ + Dativ feminin: der.",
+                "ru": "«aus» + Dativ, жен. род: der."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er kommt aus ___ Schule.",
+              "answers": [["der"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„durch“ + Akkusativ.",
+                "ru": "«durch» + Akkusativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir gehen ___ den Park.",
+              "hint": "(Präposition)",
+              "answers": [["durch"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„bei“ + Dativ: bei jemandem wohnen.",
+                "ru": "«bei» + Dativ: bei jemandem wohnen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie wohnt ___ ihrer Tante.",
+              "hint": "(Präposition)",
+              "answers": [["bei"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Städte ohne Artikel: nach.",
+                "ru": "Города без артикля: nach."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich fahre ___ Berlin.",
+              "hint": "(Präposition)",
+              "answers": [["nach"]]
+            }
+          ]
+        },
+        {
+          "id": "praep-dat-akk-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„woher“ → „aus“ + Dativ.",
+                "ru": "«woher» → «aus» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Woher kommst du?",
+              "answer": "Aus der Türkei."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Länder ohne Artikel: „nach“.",
+                "ru": "Страны без артикля: «nach»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wohin fährst du im Urlaub?",
+              "answer": "Nach Spanien."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„wo“ + Wohnen bei Personen → „bei“.",
+                "ru": "«wo» + проживание у людей → «bei»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wo wohnst du?",
+              "answer": "Bei meinen Eltern."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Verkehrsmittel: „mit“ + Dativ.",
+                "ru": "Транспорт: «mit» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wie kommst du zur Arbeit?",
+              "answer": "Mit dem Bus."
+            }
+          ]
         }
       ]
     }

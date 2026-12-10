@@ -19,6 +19,120 @@
             "set": "a2-04",
             "ids": ["a2-04-04", "a2-04-10", "a2-04-17", "a2-04-23", "a2-04-30"]
           }
+        },
+        {
+          "id": "indefinit-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["alles", "etwas", "nichts", "jemand", "niemand", "viel"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Eine unbekannte Person: „jemand“.",
+                "ru": "Неизвестный человек: «jemand»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Es ist ___ an der Tür. Hörst du das Klingeln?",
+              "answers": [["jemand"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Eine unbestimmte Sache: „etwas“.",
+                "ru": "Неопределённая вещь: «etwas»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Hunger. Hast du ___ zu essen?",
+              "answers": [["etwas"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Leer = „nichts“.",
+                "ru": "Пусто = «nichts»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Im Kühlschrank ist ___. Er ist ganz leer.",
+              "answers": [["nichts"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Keine Person: „niemand“.",
+                "ru": "Ни одного человека: «niemand»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich rufe an, aber ___ geht ans Telefon.",
+              "answers": [["niemand"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Alles ohne Ausnahme: „alles“.",
+                "ru": "Всё без исключения: «alles»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast ___ richtig gemacht. Bravo!",
+              "answers": [["alles"]]
+            }
+          ]
+        },
+        {
+          "id": "indefinit-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„jemand“ ↔ „niemand“.",
+                "ru": "«jemand» ↔ «niemand»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Ist jemand da?",
+              "answer": "Nein, niemand."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„etwas“ ↔ „nichts“.",
+                "ru": "«etwas» ↔ «nichts»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Möchtest du etwas essen?",
+              "answer": "Nein danke, ich möchte nichts."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„alles“ = die ganze Sache.",
+                "ru": "«alles» = всё целиком."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Hast du alles verstanden?",
+              "answer": "Ja, alles ist klar."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„jemand“ = eine unbekannte Person.",
+                "ru": "«jemand» = неизвестный человек."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Wer hat angerufen?",
+              "answer": "Jemand von der Bank."
+            }
+          ]
         }
       ]
     },
@@ -35,6 +149,123 @@
             "set": "a2-02",
             "ids": ["a2-02-15", "a2-02-17", "a2-02-21"]
           }
+        },
+        {
+          "id": "wenn-2",
+          "instruction": "Schreiben Sie Sätze mit wenn.",
+          "example": "Ich bin müde. Ich gehe ins Bett. → Wenn ich müde bin, gehe ich ins Bett.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nach „wenn“ steht das Verb am Ende.",
+                "ru": "После «wenn» глагол стоит в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Es regnet. Ich nehme einen Regenschirm.",
+              "cue": "wenn",
+              "answers": [
+                "Wenn es regnet, nehme ich einen Regenschirm",
+                "Ich nehme einen Regenschirm, wenn es regnet"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Steht der „wenn“-Satz vorn, folgt das Verb des Hauptsatzes direkt.",
+                "ru": "Если «wenn»-предложение стоит первым, сразу за ним — глагол главного."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du brauchst Hilfe. Du rufst mich an.",
+              "cue": "wenn",
+              "answers": [
+                "Wenn du Hilfe brauchst, rufst du mich an",
+                "Du rufst mich an, wenn du Hilfe brauchst"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Nebensatz: „habe“ am Ende.",
+                "ru": "Придаточное: «habe» в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Zeit. Ich besuche dich.",
+              "cue": "wenn",
+              "answers": [
+                "Wenn ich Zeit habe, besuche ich dich",
+                "Ich besuche dich, wenn ich Zeit habe"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Zwei Satzstellungen sind möglich.",
+                "ru": "Возможны два порядка частей."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Zug hat Verspätung. Wir warten.",
+              "cue": "wenn",
+              "answers": [
+                "Wenn der Zug Verspätung hat, warten wir",
+                "Wir warten, wenn der Zug Verspätung hat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wenn-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„wenn“-Satz: Verb am Ende.",
+                "ru": "«wenn»-предложение: глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Wenn", "ich", "müde bin,", "gehe", "ich", "früh", "ins Bett"],
+              "answers": [
+                "Wenn ich müde bin, gehe ich früh ins Bett",
+                "Ich gehe früh ins Bett, wenn ich müde bin"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Perfekt im Nebensatz: „angekommen bin“ am Ende.",
+                "ru": "Perfekt в придаточном: «angekommen bin» в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "rufe", "dich", "an,", "wenn", "ich", "angekommen bin"],
+              "answers": [
+                "Ich rufe dich an, wenn ich angekommen bin",
+                "Wenn ich angekommen bin, rufe ich dich an"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Hauptsatz nach dem Nebensatz: Verb zuerst.",
+                "ru": "Главное после придаточного: глагол сразу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Wenn", "das Wetter", "schön ist,", "machen", "wir", "einen Ausflug"],
+              "answers": [
+                "Wenn das Wetter schön ist, machen wir einen Ausflug",
+                "Wir machen einen Ausflug, wenn das Wetter schön ist"
+              ]
+            }
+          ]
         }
       ]
     }

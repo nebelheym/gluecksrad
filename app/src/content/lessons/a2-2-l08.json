@@ -30,6 +30,135 @@
               "a2-08-28"
             ]
           }
+        },
+        {
+          "id": "duerfen-2",
+          "instruction": "Ergänzen Sie dürfen in der richtigen Form.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„man“ → 3. Person Singular: darf.",
+                "ru": "«man» → 3-е лицо ед. числа: darf."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hier ___ man nicht rauchen.",
+              "hint": "(dürfen)",
+              "answers": [["darf"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„du“ → darfst.",
+                "ru": "«du» → darfst."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Im Krankenhaus ___ du dein Handy nicht benutzen.",
+              "hint": "(dürfen)",
+              "answers": [["darfst"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Plural → dürfen.",
+                "ru": "Множественное число → dürfen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kinder unter 12 Jahren ___ nicht allein ins Schwimmbad.",
+              "hint": "(dürfen)",
+              "answers": [["dürfen"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„ihr“ → dürft.",
+                "ru": "«ihr» → dürft."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr ___ hier nicht laut sein.",
+              "hint": "(dürfen)",
+              "answers": [["dürft"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Frage: Das Verb steht am Anfang, „ich“ → darf.",
+                "ru": "Вопрос: глагол в начале, «ich» → darf."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ ich hier parken?",
+              "hint": "(dürfen)",
+              "answers": [["Darf"]]
+            }
+          ]
+        },
+        {
+          "id": "duerfen-3",
+          "instruction": "Was bedeutet das Schild? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„verboten“ = „nicht dürfen“.",
+                "ru": "«verboten» = «nicht dürfen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Rauchen verboten",
+              "answer": "Man darf hier nicht rauchen."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„Betreten“ = hineingehen.",
+                "ru": "«Betreten» = hineingehen (входить)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Betreten verboten",
+              "answer": "Man darf hier nicht hineingehen."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„Fotografieren“ = Fotos machen.",
+                "ru": "«Fotografieren» = Fotos machen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Fotografieren verboten",
+              "answer": "Man darf hier keine Fotos machen."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„nicht erlaubt“ = „nicht dürfen“.",
+                "ru": "«nicht erlaubt» = «nicht dürfen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Hunde nicht erlaubt",
+              "answer": "Man darf keinen Hund mitbringen."
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„Parken“ = das Auto abstellen.",
+                "ru": "«Parken» = das Auto abstellen (ставить машину)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Parken verboten",
+              "answer": "Man darf hier sein Auto nicht abstellen."
+            }
+          ]
         }
       ]
     },
@@ -57,6 +186,129 @@
               "a2-06-29"
             ]
           }
+        },
+        {
+          "id": "imperativ-2",
+          "instruction": "Ergänzen Sie den Imperativ.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Höflichkeitsform: Infinitiv + Sie.",
+                "ru": "Вежливая форма: инфинитив + Sie."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ Sie bitte pünktlich!",
+              "hint": "(kommen)",
+              "answers": [["Kommen"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„ihr“-Form von „sein“: Seid.",
+                "ru": "Форма «ihr» от «sein»: Seid."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ doch bitte leise, Kinder!",
+              "hint": "(sein)",
+              "answers": [["Seid"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„du“-Form: Vokalwechsel e → i, ohne -st: Gib.",
+                "ru": "Форма «du»: смена гласной e → i, без -st: Gib."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ mir bitte das Salz, Anna!",
+              "hint": "(geben)",
+              "answers": [["Gib"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„du“-Form ohne -st: Fahr (kein Umlaut).",
+                "ru": "Форма «du» без -st: Fahr (без умлаута)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ nicht so schnell, Paul!",
+              "hint": "(fahren)",
+              "answers": [["Fahr"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„ihr“-Form: Macht.",
+                "ru": "Форма «ihr»: Macht."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ bitte die Tür zu, Leute!",
+              "hint": "(machen)",
+              "answers": [["Macht"]]
+            }
+          ]
+        },
+        {
+          "id": "imperativ-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Du musst das Fenster öffnen. → Öffne das Fenster!",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„du“-Imperativ: Verbstamm, ohne „du“.",
+                "ru": "Императив «du»: основа глагола, без «du»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du musst deine Hausaufgaben machen.",
+              "cue": "Imperativ",
+              "answers": ["Mach deine Hausaufgaben", "Mache deine Hausaufgaben"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Höflichkeitsform: Verb + Sie.",
+                "ru": "Вежливая форма: глагол + Sie."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie müssen bitte Ihren Ausweis zeigen.",
+              "cue": "Imperativ",
+              "answers": ["Zeigen Sie bitte Ihren Ausweis"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„ihr“-Imperativ von „sein“: Seid.",
+                "ru": "Императив «ihr» от «sein»: Seid."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr sollt leise sein.",
+              "cue": "Imperativ",
+              "answers": ["Seid leise"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Trennbares Verb: Das Präfix „an“ steht am Ende.",
+                "ru": "Отделяемая приставка «an» уходит в конец."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du musst den Arzt anrufen.",
+              "cue": "Imperativ",
+              "answers": ["Ruf den Arzt an", "Rufe den Arzt an"]
+            }
+          ]
         }
       ]
     },
@@ -83,6 +335,112 @@
               "a2-01-24"
             ]
           }
+        },
+        {
+          "id": "possessiv-dativ-2",
+          "instruction": "Ergänzen Sie die Endung.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„helfen“ + Dativ; feminin Singular: -er.",
+                "ru": "«helfen» + Dativ; жен. род ед. ч.: -er."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich helfe mein___ Mutter.",
+              "answers": [["er"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Dativ neutral: -em.",
+                "ru": "Dativ, ср. род: -em."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er gibt sein___ Kind einen Apfel.",
+              "answers": [["em"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Dativ feminin: -er.",
+                "ru": "Dativ, жен. род: -er."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir danken unser___ Lehrerin.",
+              "answers": [["er"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Dativ Plural: -en.",
+                "ru": "Dativ, мн. число: -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie wohnt bei ihr___ Eltern.",
+              "answers": [["en"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Dativ maskulin nach „mit“: -em.",
+                "ru": "Dativ, муж. род после «mit»: -em."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kommst du mit dein___ Bruder?",
+              "answers": [["em"]]
+            }
+          ]
+        },
+        {
+          "id": "possessiv-dativ-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Dativ feminin: „meiner Kollegin“.",
+                "ru": "Dativ, жен. род: «meiner Kollegin»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "gebe", "meiner", "Kollegin", "das Buch"],
+              "answers": ["Ich gebe meiner Kollegin das Buch", "Meiner Kollegin gebe ich das Buch"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„bei“ + Dativ Plural: „seinen Eltern“.",
+                "ru": "«bei» + Dativ, мн. ч.: «seinen Eltern»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Er", "wohnt", "bei", "seinen", "Eltern"],
+              "answers": ["Er wohnt bei seinen Eltern", "Bei seinen Eltern wohnt er"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„mit“ + Dativ maskulin: „ihrem Chef“.",
+                "ru": "«mit» + Dativ, муж. род: «ihrem Chef»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Sie", "fährt", "mit", "ihrem", "Chef", "nach Berlin"],
+              "answers": [
+                "Sie fährt mit ihrem Chef nach Berlin",
+                "Mit ihrem Chef fährt sie nach Berlin",
+                "Nach Berlin fährt sie mit ihrem Chef"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -110,6 +468,136 @@
               "a2-08-30"
             ]
           }
+        },
+        {
+          "id": "verben-dativ-2",
+          "instruction": "Ergänzen Sie das Pronomen im Dativ.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„gehören“ + Dativ: ich → mir.",
+                "ru": "«gehören» + Dativ: ich → mir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Buch gehört ___.",
+              "hint": "(ich)",
+              "answers": [["mir"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„Wie geht es …?“ + Dativ: Sie → Ihnen.",
+                "ru": "«Wie geht es …?» + Dativ: Sie → Ihnen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wie geht es ___?",
+              "hint": "(Sie)",
+              "answers": [["Ihnen"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„gefallen“ + Dativ: er → ihm.",
+                "ru": "«gefallen» + Dativ: er → ihm."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Jacke gefällt ___.",
+              "hint": "(er)",
+              "answers": [["ihm"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„helfen“ + Dativ: wir → uns.",
+                "ru": "«helfen» + Dativ: wir → uns."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kannst du ___ helfen?",
+              "hint": "(wir)",
+              "answers": [["uns"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„danken“ + Dativ: ihr → euch.",
+                "ru": "«danken» + Dativ: ihr → euch."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich danke ___ für die Einladung.",
+              "hint": "(ihr)",
+              "answers": [["euch"]]
+            }
+          ]
+        },
+        {
+          "id": "verben-dativ-3",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["hilft", "gehört", "antwortet", "gratulieren", "danken", "schmeckt"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„gehören“ + Dativ.",
+                "ru": "«gehören» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Handy ___ meinem Bruder.",
+              "answers": [["gehört"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„helfen“ + Dativ: er hilft.",
+                "ru": "«helfen» + Dativ: er hilft."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mein Nachbar ___ mir oft beim Umzug.",
+              "answers": [["hilft"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„antworten“ + Dativ: er antwortet.",
+                "ru": "«antworten» + Dativ: er antwortet."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Chef ___ dem Kunden sofort per E-Mail.",
+              "answers": [["antwortet"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„gratulieren“ + Dativ: wir gratulieren.",
+                "ru": "«gratulieren» + Dativ: wir gratulieren."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir ___ unserer Tante zum Geburtstag.",
+              "answers": [["gratulieren"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„danken“ + Dativ: sie danken.",
+                "ru": "«danken» + Dativ: sie danken."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder ___ ihrer Oma für das Geschenk.",
+              "answers": [["danken"]]
+            }
+          ]
         }
       ]
     },
@@ -137,6 +625,116 @@
               "a2-08-29"
             ]
           }
+        },
+        {
+          "id": "konjunktiv-2",
+          "instruction": "Ergänzen Sie den Konjunktiv II.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Höflicher Wunsch: ich hätte.",
+                "ru": "Вежливое пожелание: ich hätte."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich ___ gern ein Eis.",
+              "hint": "(haben)",
+              "answers": [["hätte"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Höfliche Bitte: könntest du.",
+                "ru": "Вежливая просьба: könntest du."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ du mir bitte helfen?",
+              "hint": "(können)",
+              "answers": [["Könntest"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Irreale Bedingung: wenn ich … hätte.",
+                "ru": "Нереальное условие: wenn ich … hätte."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wenn ich Zeit ___, würde ich dich besuchen.",
+              "hint": "(haben)",
+              "answers": [["hätte"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Ratschlag: wenn ich du wäre.",
+                "ru": "Совет: wenn ich du wäre."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wenn ich du ___, würde ich den Job nehmen.",
+              "hint": "(sein)",
+              "answers": [["wäre"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Ratschlag: du solltest.",
+                "ru": "Совет: du solltest."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ mehr schlafen.",
+              "hint": "(sollen)",
+              "answers": [["solltest"]]
+            }
+          ]
+        },
+        {
+          "id": "konjunktiv-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Höfliche Bitte mit „könnten“ am Satzanfang.",
+                "ru": "Вежливая просьба: «könnten» в начале."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Könnten", "Sie", "mir", "bitte", "helfen"],
+              "answers": ["Könnten Sie mir bitte helfen"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Ratschlag mit „würde“ + Infinitiv am Ende.",
+                "ru": "Совет: «würde» + инфинитив в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["An deiner Stelle", "würde", "ich", "zum Arzt", "gehen"],
+              "answers": [
+                "An deiner Stelle würde ich zum Arzt gehen",
+                "Ich würde an deiner Stelle zum Arzt gehen"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Höflicher Wunsch mit „hätte gern“.",
+                "ru": "Вежливое пожелание с «hätte gern»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "hätte", "gern", "einen", "Termin"],
+              "answers": ["Ich hätte gern einen Termin", "Einen Termin hätte ich gern"]
+            }
+          ]
         }
       ]
     }

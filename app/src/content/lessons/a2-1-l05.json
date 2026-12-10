@@ -27,6 +27,123 @@
               "a2-03-28"
             ]
           }
+        },
+        {
+          "id": "zeitpraep-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["seit", "vor", "bis", "ab", "für", "in"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Etwas dauert bis jetzt: „seit“ + Dativ.",
+                "ru": "Действие длится до сих пор: «seit» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich wohne ___ drei Jahren in Berlin.",
+              "answers": [["seit"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Abgeschlossener Zeitpunkt in der Vergangenheit: „vor“.",
+                "ru": "Завершённый момент в прошлом: «vor»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin ___ drei Jahren nach Deutschland gekommen.",
+              "answers": [["vor"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Endpunkt: „bis“.",
+                "ru": "Конечная точка: «bis»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Kurs dauert ___ Dezember.",
+              "answers": [["bis"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Anfangspunkt in der Zukunft: „ab“ + Dativ.",
+                "ru": "Начальная точка в будущем: «ab» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich arbeite ___ nächstem Montag in einer neuen Firma.",
+              "answers": [["ab"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Geplante Dauer: „für“ + Akkusativ.",
+                "ru": "Запланированная длительность: «für» + Akkusativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bleibe ___ zwei Wochen in Wien.",
+              "answers": [["für"]]
+            }
+          ]
+        },
+        {
+          "id": "zeitpraep-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„seit“ + Dativ: „seit einem Jahr“.",
+                "ru": "«seit» + Dativ: «seit einem Jahr»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "lerne", "seit", "einem Jahr", "Deutsch"],
+              "answers": ["Ich lerne seit einem Jahr Deutsch", "Seit einem Jahr lerne ich Deutsch"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„ab“ + Dativ.",
+                "ru": "«ab» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Der Kurs", "beginnt", "ab", "nächster Woche"],
+              "answers": [
+                "Der Kurs beginnt ab nächster Woche",
+                "Ab nächster Woche beginnt der Kurs"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„bis“ nennt das Ende.",
+                "ru": "«bis» указывает на конец."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Wir", "bleiben", "bis", "Sonntag", "hier"],
+              "answers": ["Wir bleiben bis Sonntag hier", "Bis Sonntag bleiben wir hier"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„vor“ + Dativ, Perfekt mit Klammer.",
+                "ru": "«vor» + Dativ, Perfekt с рамкой."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Er", "ist", "vor", "zwei Tagen", "angekommen"],
+              "answers": ["Er ist vor zwei Tagen angekommen", "Vor zwei Tagen ist er angekommen"]
+            }
+          ]
         }
       ]
     }

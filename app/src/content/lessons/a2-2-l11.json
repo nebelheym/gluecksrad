@@ -29,6 +29,119 @@
               "a2-04-29"
             ]
           }
+        },
+        {
+          "id": "relativ-2",
+          "instruction": "Ergänzen Sie das Relativpronomen.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Bezug: „der Mann“, Subjekt im Nebensatz → „der“.",
+                "ru": "Относится к «der Mann», подлежащее придаточного → «der»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist der Mann, ___ mir bei der Bank geholfen hat.",
+              "answers": [["der"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Bezug: „die Karte“, Akkusativ feminin → „die“.",
+                "ru": "Относится к «die Karte», Akkusativ, жен. род → «die»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Karte, ___ ich gestern bekommen habe, ist neu.",
+              "answers": [["die"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Bezug: „das Konto“, Akkusativ neutral → „das“.",
+                "ru": "Относится к «das Konto», Akkusativ, ср. род → «das»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Konto, ___ ich eröffnet habe, ist kostenlos.",
+              "answers": [["das"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„mit“ + Dativ feminin → „der“.",
+                "ru": "«mit» + Dativ, жен. род → «der»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist die Beraterin, mit ___ ich gestern gesprochen habe.",
+              "answers": [["der"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Plural, Subjekt → „die“.",
+                "ru": "Множественное число, подлежащее → «die»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kunden, ___ am Schalter warten, sind ungeduldig.",
+              "answers": [["die"]]
+            }
+          ]
+        },
+        {
+          "id": "relativ-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„der Kunde“ → Relativpronomen „der“.",
+                "ru": "«der Kunde» → относительное местоимение «der»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Das ist der Kunde,",
+              "answer": "der ein Konto eröffnen möchte."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„die Bank“ → „die“, Verb „hat“ (Singular).",
+                "ru": "«die Bank» → «die», глагол «hat» (ед. число)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Dort ist die Bank,",
+              "answer": "die bis 18 Uhr geöffnet hat."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„das Formular“ → „das“.",
+                "ru": "«das Formular» → «das»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Hier ist das Formular,",
+              "answer": "das Sie unterschreiben müssen."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Plural „die Mitarbeiter“ → „die“, Verb „helfen“ (Plural).",
+                "ru": "Мн. число «die Mitarbeiter» → «die», глагол «helfen» (мн. ч.)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Das sind die Mitarbeiter,",
+              "answer": "die Ihnen gern helfen."
+            }
+          ]
         }
       ]
     },
@@ -45,6 +158,114 @@
             "set": "a2-02",
             "ids": ["a2-02-10", "a2-02-14", "a2-02-24", "a2-02-25"]
           }
+        },
+        {
+          "id": "ob-2",
+          "instruction": "Schreiben Sie Sätze mit ob.",
+          "example": "Er fragt: „Kommst du?“ → Er fragt, ob ich komme.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Ja/Nein-Frage → „ob“; Verb am Ende.",
+                "ru": "Вопрос «да/нет» → «ob»; глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie fragt: „Ist die Bank heute geöffnet?“",
+              "cue": "ob",
+              "answers": ["Sie fragt, ob die Bank heute geöffnet ist"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Das Verb „gibt“ rückt ans Ende.",
+                "ru": "Глагол «gibt» уходит в конец."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich möchte wissen: „Gibt es hier einen Geldautomaten?“",
+              "cue": "ob",
+              "answers": ["Ich möchte wissen, ob es hier einen Geldautomaten gibt"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„du“ wird zu „ich“ (Perspektivwechsel).",
+                "ru": "«du» становится «ich» (смена перспективы)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er fragt mich: „Hast du eine Bankkarte?“",
+              "cue": "ob",
+              "answers": ["Er fragt mich, ob ich eine Bankkarte habe"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nach „ob“: Verb am Ende.",
+                "ru": "После «ob» глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Kunde fragt: „Kostet das Konto etwas?“",
+              "cue": "ob",
+              "answers": ["Der Kunde fragt, ob das Konto etwas kostet"]
+            }
+          ]
+        },
+        {
+          "id": "ob-3",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["ob", "dass", "wenn", "weil"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Unsicherheit / Ja-Nein-Frage → „ob“.",
+                "ru": "Неуверенность / вопрос «да/нет» → «ob»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich weiß nicht, ___ die Bank schon geöffnet hat.",
+              "answers": [["ob"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Nach „glauben“ folgt „dass“.",
+                "ru": "После «glauben» следует «dass»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich glaube, ___ die Karte gesperrt ist.",
+              "answers": [["dass"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Indirekte Frage: „ob“.",
+                "ru": "Косвенный вопрос: «ob»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wissen Sie, ___ der Automat funktioniert?",
+              "answers": [["ob"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Bedingung/Zeit: „wenn“.",
+                "ru": "Условие/время: «wenn»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich rufe an, ___ ich Hilfe brauche.",
+              "answers": [["wenn"]]
+            }
+          ]
         }
       ]
     }

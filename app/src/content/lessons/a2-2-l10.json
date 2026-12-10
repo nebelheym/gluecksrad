@@ -19,6 +19,133 @@
             "set": "a2-02",
             "ids": ["a2-02-07", "a2-02-12", "a2-02-28", "a2-02-29"]
           }
+        },
+        {
+          "id": "damit-2",
+          "instruction": "Schreiben Sie Sätze mit damit.",
+          "example": "Ich schreibe die Adresse auf. Du findest das Haus. → Ich schreibe die Adresse auf, damit du das Haus findest.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„damit“ nennt ein Ziel bei verschiedenen Subjekten; Verb am Ende.",
+                "ru": "«damit» — цель при разных подлежащих; глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Arzt erklärt alles langsam. Der Patient versteht ihn.",
+              "cue": "damit",
+              "answers": [
+                "Der Arzt erklärt alles langsam, damit der Patient ihn versteht",
+                "Damit der Patient ihn versteht, erklärt der Arzt alles langsam"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Zwei Subjekte (ich / du) → „damit“.",
+                "ru": "Два подлежащих (ich / du) → «damit»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich rufe dich an. Du vergisst den Termin nicht.",
+              "cue": "damit",
+              "answers": [
+                "Ich rufe dich an, damit du den Termin nicht vergisst",
+                "Damit du den Termin nicht vergisst, rufe ich dich an"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Ziel: Das Kind soll gesund werden.",
+                "ru": "Цель: ребёнок должен выздороветь."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Mutter kocht Tee. Das Kind wird gesund.",
+              "cue": "damit",
+              "answers": [
+                "Die Mutter kocht Tee, damit das Kind gesund wird",
+                "Damit das Kind gesund wird, kocht die Mutter Tee"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nach „damit“ steht das Verb am Ende.",
+                "ru": "После «damit» глагол стоит в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir öffnen das Fenster. Die Luft wird frisch.",
+              "cue": "damit",
+              "answers": [
+                "Wir öffnen das Fenster, damit die Luft frisch wird",
+                "Damit die Luft frisch wird, öffnen wir das Fenster"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damit-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„damit“-Satz: Das Verb „geht“ steht am Ende.",
+                "ru": "Придаточное с «damit»: глагол «geht» в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": [
+                "Der Arzt",
+                "gibt",
+                "mir",
+                "Medizin,",
+                "damit",
+                "es",
+                "mir",
+                "besser geht"
+              ],
+              "answers": [
+                "Der Arzt gibt mir Medizin, damit es mir besser geht",
+                "Damit es mir besser geht, gibt mir der Arzt Medizin",
+                "Damit es mir besser geht, gibt der Arzt mir Medizin"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Verb „verstehen“ am Ende des Nebensatzes.",
+                "ru": "Глагол «verstehen» в конце придаточного."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Die Ärztin", "spricht", "langsam,", "damit", "wir", "sie", "verstehen"],
+              "answers": [
+                "Die Ärztin spricht langsam, damit wir sie verstehen",
+                "Damit wir sie verstehen, spricht die Ärztin langsam"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Modalverb „kann“ steht ganz am Ende.",
+                "ru": "Модальный глагол «kann» — в самом конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Wir", "bleiben", "leise,", "damit", "das Baby", "schlafen kann"],
+              "answers": [
+                "Wir bleiben leise, damit das Baby schlafen kann",
+                "Damit das Baby schlafen kann, bleiben wir leise"
+              ]
+            }
+          ]
         }
       ]
     }

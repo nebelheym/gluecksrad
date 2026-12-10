@@ -19,6 +19,128 @@
             "set": "a2-02",
             "ids": ["a2-02-09", "a2-02-11", "a2-02-13", "a2-02-22"]
           }
+        },
+        {
+          "id": "dass-2",
+          "instruction": "Schreiben Sie Sätze mit dass.",
+          "example": "Ich hoffe. Du kommst. → Ich hoffe, dass du kommst.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nach „dass“ steht das Verb am Ende.",
+                "ru": "После «dass» глагол стоит в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich glaube. Das Schulsystem ist kompliziert.",
+              "cue": "dass",
+              "answers": ["Ich glaube, dass das Schulsystem kompliziert ist"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Nebensatz mit „dass“: Verb am Ende.",
+                "ru": "Придаточное с «dass»: глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Lehrer sagt. Die Prüfung ist schwer.",
+              "cue": "dass",
+              "answers": ["Der Lehrer sagt, dass die Prüfung schwer ist"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Zwei Verben am Ende: „lesen lernen“.",
+                "ru": "В конце два глагола: «lesen lernen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Es ist wichtig. Kinder lernen lesen.",
+              "cue": "dass",
+              "answers": ["Es ist wichtig, dass Kinder lesen lernen"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Der „dass“-Satz kann auch am Anfang stehen.",
+                "ru": "Придаточное с «dass» может стоять и в начале."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich weiß. Du hast morgen Unterricht.",
+              "cue": "dass",
+              "answers": [
+                "Ich weiß, dass du morgen Unterricht hast",
+                "Dass du morgen Unterricht hast, weiß ich"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dass-3",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["dass", "weil", "obwohl", "denn"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nach „sagen“ folgt ein „dass“-Satz.",
+                "ru": "После «sagen» идёт придаточное с «dass»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Lehrer sagt, ___ wir morgen einen Test schreiben.",
+              "answers": [["dass"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Grund; Verb am Ende („bin“): weil.",
+                "ru": "Причина; глагол в конце («bin»): weil."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bleibe zu Hause, ___ ich krank bin.",
+              "answers": [["weil"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Nach „sich freuen“ steht ein „dass“-Satz.",
+                "ru": "После «sich freuen» — придаточное с «dass»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich freue mich, ___ du kommst.",
+              "answers": [["dass"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Nach „glauben“ folgt „dass“.",
+                "ru": "После «glauben» следует «dass»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich glaube, ___ der Unterricht um acht beginnt.",
+              "answers": [["dass"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Grund; Verb am Ende („wollen“): weil.",
+                "ru": "Причина; глагол в конце («wollen»): weil."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir lernen viel, ___ wir die Prüfung bestehen wollen.",
+              "answers": [["weil"]]
+            }
+          ]
         }
       ]
     },
@@ -35,6 +157,139 @@
             "set": "a2-01",
             "ids": ["a2-01-25", "a2-01-26", "a2-01-27", "a2-01-28", "a2-01-29", "a2-01-30"]
           }
+        },
+        {
+          "id": "jeder-2",
+          "instruction": "Ergänzen Sie.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Singular, maskulin: „Jeder Schüler“.",
+                "ru": "Единственное число, муж. род: «Jeder Schüler»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ Schüler hat ein Heft.",
+              "hint": "(jeder/alle)",
+              "answers": [["Jeder"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Plural: „Alle Kinder“.",
+                "ru": "Множественное число: «Alle Kinder»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "___ Kinder müssen in die Schule gehen.",
+              "hint": "(jeder/alle)",
+              "answers": [["Alle"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Akkusativ feminin: „jede Woche“.",
+                "ru": "Akkusativ, жен. род: «jede Woche»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich besuche meine Oma jed___ Woche.",
+              "answers": [["e"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„alle“ + Plural: sind.",
+                "ru": "«alle» + множественное число: sind."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Alle Schüler ___ pünktlich da.",
+              "hint": "(sein)",
+              "answers": [["sind"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„jedes Kind“ ist Singular: hat.",
+                "ru": "«jedes Kind» — единственное число: hat."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Jedes Kind ___ eine Schultasche.",
+              "hint": "(haben)",
+              "answers": [["hat"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Akkusativ maskulin: „jeden Morgen“.",
+                "ru": "Akkusativ, муж. род: «jeden Morgen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich trinke jed___ Morgen Kaffee.",
+              "answers": [["en"]]
+            }
+          ]
+        },
+        {
+          "id": "jeder-3",
+          "instruction": "Schreiben Sie Sätze mit alle.",
+          "example": "Jeder Mann arbeitet. → Alle Männer arbeiten.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Plural: „Alle Schüler haben …“.",
+                "ru": "Множественное число: «Alle Schüler haben …»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Jeder Schüler hat ein Handy.",
+              "cue": "Plural mit alle",
+              "answers": ["Alle Schüler haben ein Handy"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Plural von „Kind“: „Kinder“.",
+                "ru": "Мн. число от «Kind»: «Kinder»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Jedes Kind braucht Bücher.",
+              "cue": "Plural mit alle",
+              "answers": ["Alle Kinder brauchen Bücher"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Plural von „Lehrerin“: „Lehrerinnen“.",
+                "ru": "Мн. число от «Lehrerin»: «Lehrerinnen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Jede Lehrerin kommt pünktlich.",
+              "cue": "Plural mit alle",
+              "answers": ["Alle Lehrerinnen kommen pünktlich"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Plural von „Student“: „Studenten“.",
+                "ru": "Мн. число от «Student»: «Studenten»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Jeder Student lernt Deutsch.",
+              "cue": "Plural mit alle",
+              "answers": ["Alle Studenten lernen Deutsch"]
+            }
+          ]
         }
       ]
     }

@@ -27,6 +27,130 @@
               "a2-04-27"
             ]
           }
+        },
+        {
+          "id": "einer-welche-2",
+          "instruction": "Ergänzen Sie.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Akkusativ maskulin: einen.",
+                "ru": "Akkusativ, муж. род: einen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hast du einen Stift? – Ja, ich habe ___.",
+              "answers": [["einen"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Plural ohne Artikel: welche.",
+                "ru": "Мн. число без артикля: welche."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hast du Karten? – Ja, ich habe ___.",
+              "answers": [["welche"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Neutrum: eins (eines).",
+                "ru": "Средний род: eins (eines)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Brauchst du ein Ticket? – Nein, ich habe schon ___.",
+              "answers": [["eins", "eines"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Negation im Plural: keine.",
+                "ru": "Отрицание во мн. числе: keine."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hat sie Geschwister? – Nein, sie hat ___.",
+              "answers": [["keine"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Akkusativ maskulin: keinen.",
+                "ru": "Akkusativ, муж. род: keinen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Gibt es hier einen Park? – Nein, hier gibt es ___.",
+              "answers": [["keinen"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Akkusativ feminin: eine.",
+                "ru": "Akkusativ, жен. род: eine."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Hast du eine Karte für das Konzert? – Ja, ich habe ___.",
+              "answers": [["eine"]]
+            }
+          ]
+        },
+        {
+          "id": "einer-welche-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„einen Kuli“ → „einen“.",
+                "ru": "«einen Kuli» → «einen»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Hast du einen Kuli?",
+              "answer": "Ja, ich habe einen."
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Neutrum negativ: keins.",
+                "ru": "Средний род, отрицание: keins."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Gibt es hier ein Kino?",
+              "answer": "Nein, hier gibt es keins."
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Plural ohne Artikel: welche.",
+                "ru": "Мн. число без артикля: welche."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Hast du Kinder?",
+              "answer": "Ja, ich habe welche."
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Feminin: eine.",
+                "ru": "Женский род: eine."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "Brauchst du eine Tasche?",
+              "answer": "Nein, ich habe schon eine."
+            }
+          ]
         }
       ]
     },
@@ -52,6 +176,133 @@
               "a2-02-30"
             ]
           }
+        },
+        {
+          "id": "deshalb-trotzdem-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["Deshalb", "Trotzdem", "weil", "obwohl"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Folge: „deshalb“.",
+                "ru": "Следствие: «deshalb»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Konzert ist ausverkauft. ___ gehen wir nicht hin.",
+              "answers": [["Deshalb"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Gegensatz: „trotzdem“.",
+                "ru": "Противоречие: «trotzdem»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe wenig Geld. ___ gehe ich ins Kino.",
+              "answers": [["Trotzdem"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Folge: Kälte → Jacke.",
+                "ru": "Следствие: холодно → куртка."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Es ist kalt. ___ trage ich eine Jacke.",
+              "answers": [["Deshalb"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Gegensatz: müde, aber Fußball.",
+                "ru": "Противоречие: устал, но играет в футбол."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er ist müde. ___ spielt er noch Fußball.",
+              "answers": [["Trotzdem"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Gegensatz: teuer, aber gekauft.",
+                "ru": "Противоречие: дорого, но куплено."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Karten sind teuer. ___ kaufe ich zwei.",
+              "answers": [["Trotzdem"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Folge: schlechtes Wetter → zu Hause.",
+                "ru": "Следствие: плохая погода → дома."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Wetter ist schlecht. ___ bleiben wir zu Hause.",
+              "answers": [["Deshalb"]]
+            }
+          ]
+        },
+        {
+          "id": "deshalb-trotzdem-3",
+          "instruction": "Schreiben Sie Sätze wie im Beispiel.",
+          "example": "Ich bin krank. Ich gehe zum Arzt. [deshalb] → Ich bin krank. Deshalb gehe ich zum Arzt.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Nach „deshalb“ steht das Verb direkt danach (Position 2).",
+                "ru": "После «deshalb» сразу идёт глагол (2-я позиция)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mein Freund hat Geburtstag. Ich schenke ihm ein Buch.",
+              "cue": "deshalb",
+              "answers": [
+                "Mein Freund hat Geburtstag. Deshalb schenke ich ihm ein Buch",
+                "Mein Freund hat Geburtstag, deshalb schenke ich ihm ein Buch"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„trotzdem“ nennt einen Gegensatz; Verb auf Position 2.",
+                "ru": "«trotzdem» — противоречие; глагол на 2-м месте."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Es regnet. Wir gehen spazieren.",
+              "cue": "trotzdem",
+              "answers": [
+                "Es regnet. Trotzdem gehen wir spazieren",
+                "Es regnet, trotzdem gehen wir spazieren"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Folge: Hunger → essen.",
+                "ru": "Следствие: голод → еда."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Hunger. Ich esse eine Suppe.",
+              "cue": "deshalb",
+              "answers": [
+                "Ich habe Hunger. Deshalb esse ich eine Suppe",
+                "Ich habe Hunger, deshalb esse ich eine Suppe"
+              ]
+            }
+          ]
         }
       ]
     }
