@@ -30,6 +30,139 @@
               "a2-03-30"
             ]
           }
+        },
+        {
+          "id": "wechselpraep-2",
+          "instruction": "Ergänzen Sie den Artikel.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Wo? → Dativ; feminin: der.",
+                "ru": "Где? → Dativ; жен. род: der."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Bild hängt an ___ Wand.",
+              "hint": "(die)",
+              "answers": [["der"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Wohin? → Akkusativ; feminin: die.",
+                "ru": "Куда? → Akkusativ; жен. род: die."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich hänge das Bild an ___ Wand.",
+              "hint": "(die)",
+              "answers": [["die"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Wo? → Dativ; neutral: dem.",
+                "ru": "Где? → Dativ; ср. род: dem."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Katze liegt auf ___ Sofa.",
+              "hint": "(das)",
+              "answers": [["dem"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Wohin? → Akkusativ; maskulin: den.",
+                "ru": "Куда? → Akkusativ; муж. род: den."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich lege das Buch auf ___ Tisch.",
+              "hint": "(der)",
+              "answers": [["den"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Wo? → Dativ; neutral: dem.",
+                "ru": "Где? → Dativ; ср. род: dem."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Auto steht vor ___ Haus.",
+              "hint": "(das)",
+              "answers": [["dem"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "Wohin? → Akkusativ; feminin: die.",
+                "ru": "Куда? → Akkusativ; жен. род: die."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir gehen in ___ Küche.",
+              "hint": "(die)",
+              "answers": [["die"]]
+            }
+          ]
+        },
+        {
+          "id": "wechselpraep-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Wohin? → „stellen“ + Akkusativ.",
+                "ru": "Куда? → «stellen» + Akkusativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "stelle", "die Lampe", "neben", "das Sofa"],
+              "answers": [
+                "Ich stelle die Lampe neben das Sofa",
+                "Die Lampe stelle ich neben das Sofa"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Wo? → „stehen“ + Dativ.",
+                "ru": "Где? → «stehen» + Dativ."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Die Lampe", "steht", "neben", "dem", "Sofa"],
+              "answers": ["Die Lampe steht neben dem Sofa", "Neben dem Sofa steht die Lampe"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Wohin? → Akkusativ: „über das Bett“.",
+                "ru": "Куда? → Akkusativ: «über das Bett»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Er", "hängt", "das Bild", "über", "das Bett"],
+              "answers": ["Er hängt das Bild über das Bett", "Das Bild hängt er über das Bett"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Wo? → Dativ: „unter dem Tisch“.",
+                "ru": "Где? → Dativ: «unter dem Tisch»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Der Teppich", "liegt", "unter", "dem", "Tisch"],
+              "answers": ["Der Teppich liegt unter dem Tisch", "Unter dem Tisch liegt der Teppich"]
+            }
+          ]
         }
       ]
     }

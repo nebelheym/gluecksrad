@@ -19,6 +19,136 @@
             "set": "a2-03",
             "ids": ["a2-03-04", "a2-03-10", "a2-03-14", "a2-03-18", "a2-03-23", "a2-03-29"]
           }
+        },
+        {
+          "id": "reflexiv-2",
+          "instruction": "Ergänzen Sie die Präposition.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„sich freuen auf“ + Akkusativ (Zukunft).",
+                "ru": "«sich freuen auf» + Akkusativ (будущее)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich freue mich ___ das Wochenende.",
+              "hint": "(Präposition)",
+              "answers": [["auf"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„sich interessieren für“.",
+                "ru": "«sich interessieren für»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir interessieren uns ___ Musik.",
+              "hint": "(Präposition)",
+              "answers": [["für"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„sich ärgern über“.",
+                "ru": "«sich ärgern über»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er ärgert sich ___ den Lärm.",
+              "hint": "(Präposition)",
+              "answers": [["über"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„sich bewerben um“.",
+                "ru": "«sich bewerben um»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie bewirbt sich ___ eine Stelle.",
+              "hint": "(Präposition)",
+              "answers": [["um"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„sich erinnern an“.",
+                "ru": "«sich erinnern an»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich erinnere mich oft ___ meine Kindheit.",
+              "hint": "(Präposition)",
+              "answers": [["an"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "„sich kümmern um“.",
+                "ru": "«sich kümmern um»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich kümmere mich ___ meine Oma.",
+              "hint": "(Präposition)",
+              "answers": [["um"]]
+            }
+          ]
+        },
+        {
+          "id": "reflexiv-3",
+          "instruction": "Was passt zusammen? Ordnen Sie zu.",
+          "type": "match",
+          "pairs": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„sich bewerben um“.",
+                "ru": "«sich bewerben um»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "sich bewerben",
+              "answer": "um eine Stelle"
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„sich interessieren für“.",
+                "ru": "«sich interessieren für»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "sich interessieren",
+              "answer": "für Geschichte"
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„sich ärgern über“.",
+                "ru": "«sich ärgern über»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "sich ärgern",
+              "answer": "über die Rechnung"
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„sich erinnern an“.",
+                "ru": "«sich erinnern an»."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "prompt": "sich erinnern",
+              "answer": "an den Urlaub"
+            }
+          ]
         }
       ]
     },
@@ -43,6 +173,137 @@
               "a2-02-27"
             ]
           }
+        },
+        {
+          "id": "denn-weil-2",
+          "instruction": "Ergänzen Sie. Die Wörter stehen im Kasten.",
+          "type": "gap_bank",
+          "bank": ["denn", "weil", "dass", "obwohl"],
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Verb am Ende („habe“): weil.",
+                "ru": "Глагол в конце («habe»): weil."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin müde, ___ ich schlecht geschlafen habe.",
+              "answers": [["weil"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Verb auf Position 2 („habe“): denn.",
+                "ru": "Глагол на 2-м месте («habe»): denn."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin müde, ___ ich habe schlecht geschlafen.",
+              "answers": [["denn"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Hauptsatz mit Verb an Position 2: denn.",
+                "ru": "Главное предложение, глагол на 2-м месте: denn."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er geht zum Arzt, ___ er hat Fieber.",
+              "answers": [["denn"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "Verb am Ende („hat“): weil.",
+                "ru": "Глагол в конце («hat»): weil."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie fährt mit dem Bus, ___ sie kein Auto hat.",
+              "answers": [["weil"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "Verb auf Position 2 („haben“): denn.",
+                "ru": "Глагол на 2-м месте («haben»): denn."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir bleiben hier, ___ wir haben keine Zeit.",
+              "answers": [["denn"]]
+            }
+          ]
+        },
+        {
+          "id": "denn-weil-3",
+          "instruction": "Schreiben Sie Sätze mit weil.",
+          "example": "Ich lerne, denn ich habe morgen einen Test. → Ich lerne, weil ich morgen einen Test habe.",
+          "type": "transform",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„weil“: Verb am Ende.",
+                "ru": "«weil»: глагол в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bleibe zu Hause, denn ich bin krank.",
+              "cue": "weil",
+              "answers": [
+                "Ich bleibe zu Hause, weil ich krank bin",
+                "Weil ich krank bin, bleibe ich zu Hause"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Modalverb „will“ steht ganz am Ende.",
+                "ru": "Модальный глагол «will» — в самом конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Sie lernt Deutsch, denn sie will in Deutschland arbeiten.",
+              "cue": "weil",
+              "answers": [
+                "Sie lernt Deutsch, weil sie in Deutschland arbeiten will",
+                "Weil sie in Deutschland arbeiten will, lernt sie Deutsch"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "Nebensatz: „hat“ am Ende.",
+                "ru": "Придаточное: «hat» в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Er kommt zu spät, denn der Bus hat Verspätung.",
+              "cue": "weil",
+              "answers": [
+                "Er kommt zu spät, weil der Bus Verspätung hat",
+                "Weil der Bus Verspätung hat, kommt er zu spät"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„weil“ → Verb „haben“ am Ende.",
+                "ru": "«weil» → глагол «haben» в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir gehen nicht aus, denn wir haben kein Geld.",
+              "cue": "weil",
+              "answers": [
+                "Wir gehen nicht aus, weil wir kein Geld haben",
+                "Weil wir kein Geld haben, gehen wir nicht aus"
+              ]
+            }
+          ]
         }
       ]
     }

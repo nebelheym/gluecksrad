@@ -29,6 +29,136 @@
               "a2-04-28"
             ]
           }
+        },
+        {
+          "id": "personalpronomen-2",
+          "instruction": "Ergänzen Sie das Pronomen.",
+          "type": "gap_free",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "„besuchen“ + Akkusativ: sie.",
+                "ru": "«besuchen» + Akkusativ: sie."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich kenne Anna. Ich besuche ___ morgen.",
+              "hint": "(sie)",
+              "answers": [["sie"]]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "„anrufen“ + Akkusativ: er → ihn.",
+                "ru": "«anrufen» + Akkusativ: er → ihn."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wo ist Tom? Ich rufe ___ an.",
+              "hint": "(er)",
+              "answers": [["ihn"]]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„schreiben“ + Dativ: sie (Plural) → ihnen.",
+                "ru": "«schreiben» + Dativ: sie (мн. ч.) → ihnen."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Meine Eltern wohnen weit weg. Ich schreibe ___ eine E-Mail.",
+              "hint": "(sie, Plural)",
+              "answers": [["ihnen"]]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„helfen“ + Dativ: ich → mir.",
+                "ru": "«helfen» + Dativ: ich → mir."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Kannst du ___ helfen?",
+              "hint": "(ich)",
+              "answers": [["mir"]]
+            },
+            {
+              "id": "5",
+              "explanation": {
+                "de": "„geben“ + Dativ: sie → ihr.",
+                "ru": "«geben» + Dativ: sie → ihr."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das ist Lara. Ich gebe ___ das Buch.",
+              "hint": "(sie)",
+              "answers": [["ihr"]]
+            },
+            {
+              "id": "6",
+              "explanation": {
+                "de": "„einladen“ + Akkusativ: du → dich.",
+                "ru": "«einladen» + Akkusativ: du → dich."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir laden ___ zur Party ein.",
+              "hint": "(du)",
+              "answers": [["dich"]]
+            }
+          ]
+        },
+        {
+          "id": "personalpronomen-3",
+          "instruction": "Bilden Sie Sätze.",
+          "type": "build",
+          "items": [
+            {
+              "id": "1",
+              "explanation": {
+                "de": "Dativ „dir“ vor dem Akkusativobjekt.",
+                "ru": "Dativ «dir» стоит перед прямым дополнением."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Ich", "schicke", "dir", "eine Nachricht"],
+              "answers": ["Ich schicke dir eine Nachricht", "Dir schicke ich eine Nachricht"]
+            },
+            {
+              "id": "2",
+              "explanation": {
+                "de": "Trennbares Verb: „anrufen“ steht im Infinitiv am Ende.",
+                "ru": "Отделяемый глагол «anrufen» — в инфинитиве в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Kannst", "du", "mich", "später", "anrufen"],
+              "answers": ["Kannst du mich später anrufen"]
+            },
+            {
+              "id": "3",
+              "explanation": {
+                "de": "„zeigen“ + Dativ (uns) + Akkusativ (das Foto).",
+                "ru": "«zeigen» + Dativ (uns) + Akkusativ (das Foto)."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Er", "zeigt", "uns", "das Foto"],
+              "answers": ["Er zeigt uns das Foto", "Uns zeigt er das Foto"]
+            },
+            {
+              "id": "4",
+              "explanation": {
+                "de": "„besuchen“ + Akkusativ: euch.",
+                "ru": "«besuchen» + Akkusativ: euch."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "chunks": ["Wir", "besuchen", "euch", "am Wochenende"],
+              "answers": ["Wir besuchen euch am Wochenende", "Am Wochenende besuchen wir euch"]
+            }
+          ]
         }
       ]
     }
