@@ -1,0 +1,491 @@
+{
+  "set_id": "B1-01",
+  "level": "B1",
+  "source": "Einfach gut! B1.1 (свои задания, не Modelltest)",
+  "blooket_title": "B1 #1 Doppelkonnektoren (Gold Quest)",
+  "blooket_description": "entweder … oder, weder … noch, sowohl … als auch, nicht nur … sondern auch, zwar … aber, je … desto. Einfach gut! B1.1",
+  "recommended_mode": "Gold Quest",
+  "reviewed": false,
+  "questions": [
+    {
+      "id": "B1-01-01",
+      "question": "___ gehen wir ins Kino, oder wir bleiben zu Hause.",
+      "answers": [
+        "Weder",
+        "Sowohl",
+        "Zwar",
+        "Entweder"
+      ],
+      "correct": 4,
+      "correct_text": "Entweder",
+      "topic": "entweder…oder",
+      "explanation_ru": "Выбор из двух: entweder … oder («или … или»).",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-02",
+      "question": "Ich nehme entweder den Bus ___ die U-Bahn.",
+      "answers": [
+        "und",
+        "oder",
+        "noch",
+        "sondern"
+      ],
+      "correct": 2,
+      "correct_text": "oder",
+      "topic": "entweder…oder",
+      "explanation_ru": "entweder … oder: или то, или другое. Пара — только oder.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-03",
+      "question": "Entweder du lernst jetzt, ___ du fällst durch.",
+      "answers": [
+        "aber",
+        "noch",
+        "als auch",
+        "oder"
+      ],
+      "correct": 4,
+      "correct_text": "oder",
+      "topic": "entweder…oder",
+      "explanation_ru": "Вторая часть пары entweder — всегда oder.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-04",
+      "question": "Entweder bleibe ich hier, oder …",
+      "answers": [
+        "gehe ich nach Hause",
+        "ich nach Hause gehe",
+        "nach Hause ich gehe",
+        "ich gehe nach Hause"
+      ],
+      "correct": 4,
+      "correct_text": "ich gehe nach Hause",
+      "topic": "entweder…oder",
+      "explanation_ru": "oder — союз без влияния на порядок слов (позиция 0): подлежащее, затем глагол.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-05",
+      "question": "„Entweder … oder“ bedeutet:",
+      "answers": [
+        "beides zusammen",
+        "keines von beiden",
+        "das eine oder das andere",
+        "nicht nur das eine"
+      ],
+      "correct": 3,
+      "correct_text": "das eine oder das andere",
+      "topic": "entweder…oder",
+      "explanation_ru": "entweder … oder — выбор: одно из двух, не оба.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-06",
+      "question": "Ich habe ___ Zeit noch Geld.",
+      "answers": [
+        "weder",
+        "entweder",
+        "sowohl",
+        "nicht nur"
+      ],
+      "correct": 1,
+      "correct_text": "weder",
+      "topic": "weder…noch",
+      "explanation_ru": "weder … noch — «ни … ни». Первая часть — weder.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-07",
+      "question": "Er isst weder Fleisch ___ Fisch.",
+      "answers": [
+        "oder",
+        "und",
+        "noch",
+        "sondern"
+      ],
+      "correct": 3,
+      "correct_text": "noch",
+      "topic": "weder…noch",
+      "explanation_ru": "Вторая часть пары weder — noch.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-08",
+      "question": "Ich habe weder Hunger noch Durst. Das heißt:",
+      "answers": [
+        "kein Hunger, kein Durst",
+        "Hunger oder Durst",
+        "Hunger und Durst",
+        "kein Hunger, aber Durst"
+      ],
+      "correct": 1,
+      "correct_text": "kein Hunger, kein Durst",
+      "topic": "weder…noch",
+      "explanation_ru": "weder … noch уже содержит отрицание — «ни голода, ни жажды»; keinen/nicht добавлять не нужно.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-09",
+      "question": "Welcher Satz ist richtig?",
+      "answers": [
+        "Sie hat weder Auto oder Rad.",
+        "Sie hat weder Auto und Rad.",
+        "Sie hat weder Auto noch Rad.",
+        "Sie hat weder Auto aber Rad."
+      ],
+      "correct": 3,
+      "correct_text": "Sie hat weder Auto noch Rad.",
+      "topic": "weder…noch",
+      "explanation_ru": "weder … noch: только noch, не oder/und/aber.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-10",
+      "question": "Ich bin weder müde ___ hungrig.",
+      "answers": [
+        "oder",
+        "und",
+        "aber",
+        "noch"
+      ],
+      "correct": 4,
+      "correct_text": "noch",
+      "topic": "weder…noch",
+      "explanation_ru": "weder … noch работает и с прилагательными: ни усталый, ни голодный.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-11",
+      "question": "Sie spricht sowohl Deutsch ___ auch Englisch.",
+      "answers": [
+        "als",
+        "noch",
+        "oder",
+        "sondern"
+      ],
+      "correct": 1,
+      "correct_text": "als",
+      "topic": "sowohl…als auch",
+      "explanation_ru": "sowohl … als auch — «и … и». Вторая часть: als auch.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-12",
+      "question": "Ich mag ___ Hunde als auch Katzen.",
+      "answers": [
+        "weder",
+        "sowohl",
+        "entweder",
+        "zwar"
+      ],
+      "correct": 2,
+      "correct_text": "sowohl",
+      "topic": "sowohl…als auch",
+      "explanation_ru": "Начало пары — sowohl; в конце — als auch.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-13",
+      "question": "Sowohl Anna als auch Tom lernen Deutsch. Das heißt:",
+      "answers": [
+        "keiner lernt Deutsch",
+        "beide lernen Deutsch",
+        "nur einer lernt Deutsch",
+        "einer von beiden lernt"
+      ],
+      "correct": 2,
+      "correct_text": "beide lernen Deutsch",
+      "topic": "sowohl…als auch",
+      "explanation_ru": "sowohl … als auch объединяет обоих: и Анна, и Том.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-14",
+      "question": "Was passt zu „sowohl“?",
+      "answers": [
+        "noch",
+        "oder",
+        "aber",
+        "als auch"
+      ],
+      "correct": 4,
+      "correct_text": "als auch",
+      "topic": "sowohl…als auch",
+      "explanation_ru": "sowohl … als auch — устойчивая пара.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-15",
+      "question": "Ich lerne sowohl abends als auch morgens.",
+      "answers": [
+        "zu beiden Zeiten",
+        "nur abends",
+        "nur morgens",
+        "nie"
+      ],
+      "correct": 1,
+      "correct_text": "zu beiden Zeiten",
+      "topic": "sowohl…als auch",
+      "explanation_ru": "sowohl … als auch: и вечером, и утром.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-16",
+      "question": "Er ist nicht nur nett, ___ auch klug.",
+      "answers": [
+        "sondern",
+        "aber",
+        "noch",
+        "als"
+      ],
+      "correct": 1,
+      "correct_text": "sondern",
+      "topic": "nicht nur…sondern auch",
+      "explanation_ru": "nicht nur … sondern auch — «не только … но и». Нужен sondern, не aber.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-17",
+      "question": "Sie arbeitet nicht ___ im Büro, sondern auch zu Hause.",
+      "answers": [
+        "weder",
+        "entweder",
+        "nur",
+        "sowohl"
+      ],
+      "correct": 3,
+      "correct_text": "nur",
+      "topic": "nicht nur…sondern auch",
+      "explanation_ru": "Первая часть пары — nicht nur.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-18",
+      "question": "Ich spreche nicht nur Russisch, sondern ___ Deutsch.",
+      "answers": [
+        "auch",
+        "noch",
+        "oder",
+        "aber"
+      ],
+      "correct": 1,
+      "correct_text": "auch",
+      "topic": "nicht nur…sondern auch",
+      "explanation_ru": "Вторая часть пары: sondern auch.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-19",
+      "question": "Nicht nur Anna, sondern auch Tom kommt. Das heißt:",
+      "answers": [
+        "nur Anna kommt",
+        "Anna und Tom kommen",
+        "nur Tom kommt",
+        "keiner kommt"
+      ],
+      "correct": 2,
+      "correct_text": "Anna und Tom kommen",
+      "topic": "nicht nur…sondern auch",
+      "explanation_ru": "nicht nur … sondern auch добавляет второе к первому: придут оба.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-20",
+      "question": "Ich trinke nicht Kaffee, ___ Tee.",
+      "answers": [
+        "weder",
+        "noch",
+        "sondern",
+        "oder"
+      ],
+      "correct": 3,
+      "correct_text": "sondern",
+      "topic": "nicht nur…sondern auch",
+      "explanation_ru": "nicht … sondern — «не …, а …» (замена, без auch). Не путать с nicht nur … sondern auch.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-21",
+      "question": "Das Auto ist zwar alt, ___ es fährt gut.",
+      "answers": [
+        "aber",
+        "denn",
+        "weil",
+        "deshalb"
+      ],
+      "correct": 1,
+      "correct_text": "aber",
+      "topic": "zwar…aber",
+      "explanation_ru": "zwar … aber — уступка: «хотя … но». Вторая часть — aber.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-22",
+      "question": "Es regnet ___, aber wir gehen spazieren.",
+      "answers": [
+        "weder",
+        "zwar",
+        "sowohl",
+        "entweder"
+      ],
+      "correct": 2,
+      "correct_text": "zwar",
+      "topic": "zwar…aber",
+      "explanation_ru": "Начало пары — zwar; потом aber.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-23",
+      "question": "Zwar ist die Wohnung klein, aber …",
+      "answers": [
+        "ist sie sehr schön",
+        "sie sehr schön ist",
+        "sehr schön sie ist",
+        "sie ist sehr schön"
+      ],
+      "correct": 4,
+      "correct_text": "sie ist sehr schön",
+      "topic": "zwar…aber",
+      "explanation_ru": "aber — союз на позиции 0: после него обычный порядок «подлежащее — глагол».",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-24",
+      "question": "Ich habe zwar Zeit, aber keine Lust.",
+      "answers": [
+        "Zeit nein, Lust ja",
+        "keine Zeit, keine Lust",
+        "Zeit und Lust",
+        "Zeit ja, Lust nein"
+      ],
+      "correct": 4,
+      "correct_text": "Zeit ja, Lust nein",
+      "topic": "zwar…aber",
+      "explanation_ru": "zwar … aber: первое верно, но второе противоположно.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-25",
+      "question": "Der Kurs ist zwar teuer, ___ gut.",
+      "answers": [
+        "sondern",
+        "aber",
+        "noch",
+        "denn"
+      ],
+      "correct": 2,
+      "correct_text": "aber",
+      "topic": "zwar…aber",
+      "explanation_ru": "zwar … aber, а не sondern: sondern нужен только после nicht/kein.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-26",
+      "question": "Je mehr ich lerne, ___ besser verstehe ich.",
+      "answers": [
+        "als",
+        "noch",
+        "desto",
+        "auch"
+      ],
+      "correct": 3,
+      "correct_text": "desto",
+      "topic": "je…desto",
+      "explanation_ru": "je … desto — «чем … тем». Во второй части desto + сравнительная степень.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-27",
+      "question": "___ früher du kommst, desto mehr Zeit haben wir.",
+      "answers": [
+        "Je",
+        "Wenn",
+        "Weil",
+        "Zwar"
+      ],
+      "correct": 1,
+      "correct_text": "Je",
+      "topic": "je…desto",
+      "explanation_ru": "Начало пары — je; ему отвечает desto.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-28",
+      "question": "Je älter er wird, desto ___ wird er.",
+      "answers": [
+        "ruhig",
+        "ruhiger",
+        "am ruhigsten",
+        "ruhigste"
+      ],
+      "correct": 2,
+      "correct_text": "ruhiger",
+      "topic": "je…desto",
+      "explanation_ru": "После je и desto — Komparativ: älter, ruhiger.",
+      "time_limit_sec": 20,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-29",
+      "question": "Je länger ich warte, desto mehr …",
+      "answers": [
+        "ich ärgere mich",
+        "ich mich ärgere",
+        "ärgere ich mich",
+        "mich ärgere ich"
+      ],
+      "correct": 3,
+      "correct_text": "ärgere ich mich",
+      "topic": "je…desto",
+      "explanation_ru": "je-часть — придаточное (глагол в конце); после desto + слово глагол стоит сразу: ärgere ich.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    },
+    {
+      "id": "B1-01-30",
+      "question": "Je mehr ich übe, desto besser. Das heißt:",
+      "answers": [
+        "wenig Übung, gutes Ergebnis",
+        "mehr Übung, besseres Ergebnis",
+        "keine Übung, kein Ergebnis",
+        "immer gleich gut"
+      ],
+      "correct": 2,
+      "correct_text": "mehr Übung, besseres Ergebnis",
+      "topic": "je…desto",
+      "explanation_ru": "je mehr … desto besser: растёт одно — растёт и другое.",
+      "time_limit_sec": 30,
+      "reviewed": false
+    }
+  ]
+}
