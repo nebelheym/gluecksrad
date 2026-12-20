@@ -1,0 +1,1638 @@
+{
+  "id": "a1-2-l10",
+  "level": "a1-2",
+  "lesson": 10,
+  "version": 1,
+  "title": "Vergangenes, Urlaub und Herkunft",
+  "source": "Partizip II (A1–A2) · Flinki",
+  "topics": [
+    {
+      "id": "schwach",
+      "title": "Schwache Verben · -t oder -et?",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "schwach-t",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie das Partizip II.",
+          "items": [
+            {
+              "id": "machen",
+              "explanation": {
+                "de": "machen → gemacht. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "machen → gemacht. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe meine Hausaufgaben ___.",
+              "hint": "(machen)",
+              "answers": [
+                [
+                  "gemacht"
+                ]
+              ]
+            },
+            {
+              "id": "hören",
+              "explanation": {
+                "de": "hören → gehört. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "hören → gehört. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben Musik ___.",
+              "hint": "(hören)",
+              "answers": [
+                [
+                  "gehört"
+                ]
+              ]
+            },
+            {
+              "id": "lieben",
+              "explanation": {
+                "de": "lieben → geliebt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "lieben → geliebt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Als Kind habe ich dieses Lied ___.",
+              "hint": "(lieben)",
+              "answers": [
+                [
+                  "geliebt"
+                ]
+              ]
+            },
+            {
+              "id": "lernen",
+              "explanation": {
+                "de": "lernen → gelernt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "lernen → gelernt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast Deutsch ___.",
+              "hint": "(lernen)",
+              "answers": [
+                [
+                  "gelernt"
+                ]
+              ]
+            },
+            {
+              "id": "kaufen",
+              "explanation": {
+                "de": "kaufen → gekauft. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "kaufen → gekauft. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Brot ___.",
+              "hint": "(kaufen)",
+              "answers": [
+                [
+                  "gekauft"
+                ]
+              ]
+            },
+            {
+              "id": "wohnen",
+              "explanation": {
+                "de": "wohnen → gewohnt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "wohnen → gewohnt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Früher haben wir in Bonn ___.",
+              "hint": "(wohnen)",
+              "answers": [
+                [
+                  "gewohnt"
+                ]
+              ]
+            },
+            {
+              "id": "spielen",
+              "explanation": {
+                "de": "spielen → gespielt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "spielen → gespielt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt Fußball ___.",
+              "hint": "(spielen)",
+              "answers": [
+                [
+                  "gespielt"
+                ]
+              ]
+            },
+            {
+              "id": "fragen",
+              "explanation": {
+                "de": "fragen → gefragt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "fragen → gefragt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe den Lehrer ___.",
+              "hint": "(fragen)",
+              "answers": [
+                [
+                  "gefragt"
+                ]
+              ]
+            },
+            {
+              "id": "kochen",
+              "explanation": {
+                "de": "kochen → gekocht. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "kochen → gekocht. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben Reis ___.",
+              "hint": "(kochen)",
+              "answers": [
+                [
+                  "gekocht"
+                ]
+              ]
+            },
+            {
+              "id": "putzen",
+              "explanation": {
+                "de": "putzen → geputzt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "putzen → geputzt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Max hat die Küche ___.",
+              "hint": "(putzen)",
+              "answers": [
+                [
+                  "geputzt"
+                ]
+              ]
+            },
+            {
+              "id": "brauchen",
+              "explanation": {
+                "de": "brauchen → gebraucht. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "brauchen → gebraucht. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Hilfe ___.",
+              "hint": "(brauchen)",
+              "answers": [
+                [
+                  "gebraucht"
+                ]
+              ]
+            },
+            {
+              "id": "suchen",
+              "explanation": {
+                "de": "suchen → gesucht. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "suchen → gesucht. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben den Schlüssel ___.",
+              "hint": "(suchen)",
+              "answers": [
+                [
+                  "gesucht"
+                ]
+              ]
+            },
+            {
+              "id": "zeigen",
+              "explanation": {
+                "de": "zeigen → gezeigt. Setzen Sie ge- vor den Stamm und -t ans Ende.",
+                "ru": "zeigen → gezeigt. К основе добавляем ge- в начале и -t в конце."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mia hat mir ein Foto ___.",
+              "hint": "(zeigen)",
+              "answers": [
+                [
+                  "gezeigt"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "schwach-et",
+          "type": "choice",
+          "instruction": "Wählen Sie das richtige Partizip II.",
+          "items": [
+            {
+              "id": "arbeiten",
+              "explanation": {
+                "de": "arbeiten → gearbeitet. Hier steht ein e vor dem letzten t.",
+                "ru": "arbeiten → gearbeitet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Papa hat am Samstag ___. (arbeiten)",
+              "options": [
+                "gearbeitt",
+                "gearbeitet",
+                "arbeiten"
+              ],
+              "correct": 2
+            },
+            {
+              "id": "antworten",
+              "explanation": {
+                "de": "antworten → geantwortet. Hier steht ein e vor dem letzten t.",
+                "ru": "antworten → geantwortet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast sofort ___. (antworten)",
+              "options": [
+                "geantwort",
+                "antworten",
+                "geantwortet"
+              ],
+              "correct": 3
+            },
+            {
+              "id": "warten",
+              "explanation": {
+                "de": "warten → gewartet. Hier steht ein e vor dem letzten t.",
+                "ru": "warten → gewartet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben lange ___. (warten)",
+              "options": [
+                "gewartet",
+                "gewart",
+                "warten"
+              ],
+              "correct": 1
+            },
+            {
+              "id": "reden",
+              "explanation": {
+                "de": "reden → geredet. Hier steht ein e vor dem letzten t.",
+                "ru": "reden → geredet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt viel ___. (reden)",
+              "options": [
+                "geredet",
+                "geredt",
+                "reden"
+              ],
+              "correct": 1
+            },
+            {
+              "id": "öffnen",
+              "explanation": {
+                "de": "öffnen → geöffnet. Hier steht ein e vor dem letzten t.",
+                "ru": "öffnen → geöffnet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe die Tür ___. (öffnen)",
+              "options": [
+                "geöffnt",
+                "öffnen",
+                "geöffnet"
+              ],
+              "correct": 3
+            },
+            {
+              "id": "rechnen",
+              "explanation": {
+                "de": "rechnen → gerechnet. Hier steht ein e vor dem letzten t.",
+                "ru": "rechnen → gerechnet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder haben im Unterricht ___. (rechnen)",
+              "options": [
+                "gerechnt",
+                "gerechnet",
+                "rechnen"
+              ],
+              "correct": 2
+            },
+            {
+              "id": "regnen",
+              "explanation": {
+                "de": "regnen → geregnet. Hier steht ein e vor dem letzten t.",
+                "ru": "regnen → geregnet. Здесь для удобства произношения перед конечным t ставим e."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Gestern hat es ___. (regnen)",
+              "options": [
+                "geregnet",
+                "geregnt",
+                "regnen"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stark",
+      "title": "Starke Verben und Sonderformen",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "stark-en",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie das Partizip II.",
+          "items": [
+            {
+              "id": "schreiben",
+              "explanation": {
+                "de": "schreiben → geschrieben. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "schreiben → geschrieben. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe eine Karte ___.",
+              "hint": "(schreiben)",
+              "answers": [
+                [
+                  "geschrieben"
+                ]
+              ]
+            },
+            {
+              "id": "lesen",
+              "explanation": {
+                "de": "lesen → gelesen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "lesen → gelesen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast ein Buch ___.",
+              "hint": "(lesen)",
+              "answers": [
+                [
+                  "gelesen"
+                ]
+              ]
+            },
+            {
+              "id": "sprechen",
+              "explanation": {
+                "de": "sprechen → gesprochen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "sprechen → gesprochen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben Deutsch ___.",
+              "hint": "(sprechen)",
+              "answers": [
+                [
+                  "gesprochen"
+                ]
+              ]
+            },
+            {
+              "id": "sehen",
+              "explanation": {
+                "de": "sehen → gesehen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "sehen → gesehen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt den Film ___.",
+              "hint": "(sehen)",
+              "answers": [
+                [
+                  "gesehen"
+                ]
+              ]
+            },
+            {
+              "id": "gehen",
+              "explanation": {
+                "de": "gehen → gegangen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "gehen → gegangen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin nach Hause ___.",
+              "hint": "(gehen)",
+              "answers": [
+                [
+                  "gegangen"
+                ]
+              ]
+            },
+            {
+              "id": "laufen",
+              "explanation": {
+                "de": "laufen → gelaufen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "laufen → gelaufen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir sind zum Bus ___.",
+              "hint": "(laufen)",
+              "answers": [
+                [
+                  "gelaufen"
+                ]
+              ]
+            },
+            {
+              "id": "sitzen",
+              "explanation": {
+                "de": "sitzen → gesessen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "sitzen → gesessen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Anna hat am Fenster ___.",
+              "hint": "(sitzen)",
+              "answers": [
+                [
+                  "gesessen"
+                ]
+              ]
+            },
+            {
+              "id": "stehen",
+              "explanation": {
+                "de": "stehen → gestanden. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "stehen → gestanden. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Bus hat vor der Schule ___.",
+              "hint": "(stehen)",
+              "answers": [
+                [
+                  "gestanden"
+                ]
+              ]
+            },
+            {
+              "id": "schlafen",
+              "explanation": {
+                "de": "schlafen → geschlafen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "schlafen → geschlafen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Das Baby hat gut ___.",
+              "hint": "(schlafen)",
+              "answers": [
+                [
+                  "geschlafen"
+                ]
+              ]
+            },
+            {
+              "id": "essen",
+              "explanation": {
+                "de": "essen → gegessen. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "essen → gegessen. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben Pizza ___.",
+              "hint": "(essen)",
+              "answers": [
+                [
+                  "gegessen"
+                ]
+              ]
+            },
+            {
+              "id": "trinken",
+              "explanation": {
+                "de": "trinken → getrunken. Das Partizip endet auf -en. Achten Sie auf den Stamm.",
+                "ru": "trinken → getrunken. Окончание сильного глагола — -en. Обратите внимание на основу."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Tee ___.",
+              "hint": "(trinken)",
+              "answers": [
+                [
+                  "getrunken"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stark-stamm",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie das Partizip II.",
+          "items": [
+            {
+              "id": "nehmen",
+              "explanation": {
+                "de": "nehmen → genommen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "nehmen → genommen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast den Zug ___.",
+              "hint": "(nehmen)",
+              "answers": [
+                [
+                  "genommen"
+                ]
+              ]
+            },
+            {
+              "id": "geben",
+              "explanation": {
+                "de": "geben → gegeben. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "geben → gegeben. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Oma hat mir Geld ___.",
+              "hint": "(geben)",
+              "answers": [
+                [
+                  "gegeben"
+                ]
+              ]
+            },
+            {
+              "id": "helfen",
+              "explanation": {
+                "de": "helfen → geholfen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "helfen → geholfen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt mir sehr ___.",
+              "hint": "(helfen)",
+              "answers": [
+                [
+                  "geholfen"
+                ]
+              ]
+            },
+            {
+              "id": "finden",
+              "explanation": {
+                "de": "finden → gefunden. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "finden → gefunden. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben ein Hotel ___.",
+              "hint": "(finden)",
+              "answers": [
+                [
+                  "gefunden"
+                ]
+              ]
+            },
+            {
+              "id": "kommen",
+              "explanation": {
+                "de": "kommen → gekommen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "kommen → gekommen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ali ist zu spät ___.",
+              "hint": "(kommen)",
+              "answers": [
+                [
+                  "gekommen"
+                ]
+              ]
+            },
+            {
+              "id": "fahren",
+              "explanation": {
+                "de": "fahren → gefahren. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "fahren → gefahren. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir sind ans Meer ___.",
+              "hint": "(fahren)",
+              "answers": [
+                [
+                  "gefahren"
+                ]
+              ]
+            },
+            {
+              "id": "fliegen",
+              "explanation": {
+                "de": "fliegen → geflogen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "fliegen → geflogen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin nach Rom ___.",
+              "hint": "(fliegen)",
+              "answers": [
+                [
+                  "geflogen"
+                ]
+              ]
+            },
+            {
+              "id": "bleiben",
+              "explanation": {
+                "de": "bleiben → geblieben. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "bleiben → geblieben. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du bist im Hotel ___.",
+              "hint": "(bleiben)",
+              "answers": [
+                [
+                  "geblieben"
+                ]
+              ]
+            },
+            {
+              "id": "treffen",
+              "explanation": {
+                "de": "treffen → getroffen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "treffen → getroffen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe Lena ___.",
+              "hint": "(treffen)",
+              "answers": [
+                [
+                  "getroffen"
+                ]
+              ]
+            },
+            {
+              "id": "singen",
+              "explanation": {
+                "de": "singen → gesungen. Merken Sie sich die Stammform mit der Endung -en.",
+                "ru": "singen → gesungen. Запомните эту форму основы с окончанием -en."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder haben ein Lied ___.",
+              "hint": "(singen)",
+              "answers": [
+                [
+                  "gesungen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sonderformen",
+          "type": "choice",
+          "instruction": "Wählen Sie das richtige Partizip II.",
+          "items": [
+            {
+              "id": "denken",
+              "explanation": {
+                "de": "denken → gedacht. Der Stamm ändert sich, die Endung ist -t.",
+                "ru": "denken → gedacht. Основа меняется, в конце стоит -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe an dich ___. (denken)",
+              "options": [
+                "gedenkt",
+                "gedacht",
+                "denken"
+              ],
+              "correct": 2
+            },
+            {
+              "id": "bringen",
+              "explanation": {
+                "de": "bringen → gebracht. Der Stamm ändert sich, die Endung ist -t.",
+                "ru": "bringen → gebracht. Основа меняется, в конце стоит -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Tom hat mir Wasser ___. (bringen)",
+              "options": [
+                "gebringt",
+                "bringen",
+                "gebracht"
+              ],
+              "correct": 3
+            },
+            {
+              "id": "wissen",
+              "explanation": {
+                "de": "wissen → gewusst. Der Stamm ändert sich, die Endung ist -t.",
+                "ru": "wissen → gewusst. Основа меняется, в конце стоит -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben die Antwort ___. (wissen)",
+              "options": [
+                "gewusst",
+                "gewisst",
+                "wissen"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorsilben",
+      "title": "Wo steht ge-? Vorsilben und -ieren",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "untrennbar",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie das Partizip II.",
+          "items": [
+            {
+              "id": "verstehen",
+              "explanation": {
+                "de": "verstehen → verstanden. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "verstehen → verstanden. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe die Frage ___.",
+              "hint": "(verstehen)",
+              "answers": [
+                [
+                  "verstanden"
+                ]
+              ]
+            },
+            {
+              "id": "bekommen",
+              "explanation": {
+                "de": "bekommen → bekommen. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "bekommen → bekommen. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast Post ___.",
+              "hint": "(bekommen)",
+              "answers": [
+                [
+                  "bekommen"
+                ]
+              ]
+            },
+            {
+              "id": "vergessen",
+              "explanation": {
+                "de": "vergessen → vergessen. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "vergessen → vergessen. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe mein Handy ___.",
+              "hint": "(vergessen)",
+              "answers": [
+                [
+                  "vergessen"
+                ]
+              ]
+            },
+            {
+              "id": "bezahlen",
+              "explanation": {
+                "de": "bezahlen → bezahlt. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "bezahlen → bezahlt. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben die Rechnung ___.",
+              "hint": "(bezahlen)",
+              "answers": [
+                [
+                  "bezahlt"
+                ]
+              ]
+            },
+            {
+              "id": "besuchen",
+              "explanation": {
+                "de": "besuchen → besucht. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "besuchen → besucht. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt eure Oma ___.",
+              "hint": "(besuchen)",
+              "answers": [
+                [
+                  "besucht"
+                ]
+              ]
+            },
+            {
+              "id": "erzählen",
+              "explanation": {
+                "de": "erzählen → erzählt. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "erzählen → erzählt. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Papa hat eine Geschichte ___.",
+              "hint": "(erzählen)",
+              "answers": [
+                [
+                  "erzählt"
+                ]
+              ]
+            },
+            {
+              "id": "erklären",
+              "explanation": {
+                "de": "erklären → erklärt. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "erklären → erklärt. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Lehrerin hat die Aufgabe ___.",
+              "hint": "(erklären)",
+              "answers": [
+                [
+                  "erklärt"
+                ]
+              ]
+            },
+            {
+              "id": "verkaufen",
+              "explanation": {
+                "de": "verkaufen → verkauft. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "verkaufen → verkauft. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben das Auto ___.",
+              "hint": "(verkaufen)",
+              "answers": [
+                [
+                  "verkauft"
+                ]
+              ]
+            },
+            {
+              "id": "empfehlen",
+              "explanation": {
+                "de": "empfehlen → empfohlen. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "empfehlen → empfohlen. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Anna hat mir das Café ___.",
+              "hint": "(empfehlen)",
+              "answers": [
+                [
+                  "empfohlen"
+                ]
+              ]
+            },
+            {
+              "id": "beginnen",
+              "explanation": {
+                "de": "beginnen → begonnen. Die Vorsilbe ist untrennbar. Kein zusätzliches ge-.",
+                "ru": "beginnen → begonnen. Приставка неотделяемая, дополнительное ge- не нужно."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Der Kurs hat um neun Uhr ___.",
+              "hint": "(beginnen)",
+              "answers": [
+                [
+                  "begonnen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trennbar",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie das Partizip II.",
+          "items": [
+            {
+              "id": "aufstehen",
+              "explanation": {
+                "de": "aufstehen → aufgestanden. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "aufstehen → aufgestanden. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich bin früh ___.",
+              "hint": "(aufstehen)",
+              "answers": [
+                [
+                  "aufgestanden"
+                ]
+              ]
+            },
+            {
+              "id": "einkaufen",
+              "explanation": {
+                "de": "einkaufen → eingekauft. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "einkaufen → eingekauft. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben im Supermarkt ___.",
+              "hint": "(einkaufen)",
+              "answers": [
+                [
+                  "eingekauft"
+                ]
+              ]
+            },
+            {
+              "id": "anrufen",
+              "explanation": {
+                "de": "anrufen → angerufen. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "anrufen → angerufen. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe dich ___.",
+              "hint": "(anrufen)",
+              "answers": [
+                [
+                  "angerufen"
+                ]
+              ]
+            },
+            {
+              "id": "abholen",
+              "explanation": {
+                "de": "abholen → abgeholt. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "abholen → abgeholt. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Tom hat mich am Bahnhof ___.",
+              "hint": "(abholen)",
+              "answers": [
+                [
+                  "abgeholt"
+                ]
+              ]
+            },
+            {
+              "id": "mitkommen",
+              "explanation": {
+                "de": "mitkommen → mitgekommen. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "mitkommen → mitgekommen. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Meine Schwester ist auch ___.",
+              "hint": "(mitkommen)",
+              "answers": [
+                [
+                  "mitgekommen"
+                ]
+              ]
+            },
+            {
+              "id": "zumachen",
+              "explanation": {
+                "de": "zumachen → zugemacht. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "zumachen → zugemacht. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du hast die Tür ___.",
+              "hint": "(zumachen)",
+              "answers": [
+                [
+                  "zugemacht"
+                ]
+              ]
+            },
+            {
+              "id": "mitbringen",
+              "explanation": {
+                "de": "mitbringen → mitgebracht. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "mitbringen → mitgebracht. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt Kuchen ___.",
+              "hint": "(mitbringen)",
+              "answers": [
+                [
+                  "mitgebracht"
+                ]
+              ]
+            },
+            {
+              "id": "fernsehen",
+              "explanation": {
+                "de": "fernsehen → ferngesehen. Hier steht ge- direkt nach der trennbaren Vorsilbe.",
+                "ru": "fernsehen → ferngesehen. Здесь ge- стоит сразу после отделяемой приставки."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben am Abend ___.",
+              "hint": "(fernsehen)",
+              "answers": [
+                [
+                  "ferngesehen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ieren",
+          "type": "choice",
+          "instruction": "Wählen Sie das richtige Partizip II.",
+          "items": [
+            {
+              "id": "telefonieren",
+              "explanation": {
+                "de": "telefonieren → telefoniert. Bei der Endung -ieren steht -t ohne ge-.",
+                "ru": "telefonieren → telefoniert. Глаголы с суффиксом -ieren образуют эту форму без ge-, с окончанием -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich habe mit Oma ___. (telefonieren)",
+              "options": [
+                "getelefoniert",
+                "telefoniert",
+                "telefonieren"
+              ],
+              "correct": 2
+            },
+            {
+              "id": "reparieren",
+              "explanation": {
+                "de": "reparieren → repariert. Bei der Endung -ieren steht -t ohne ge-.",
+                "ru": "reparieren → repariert. Глаголы с суффиксом -ieren образуют эту форму без ge-, с окончанием -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Max hat mein Fahrrad ___. (reparieren)",
+              "options": [
+                "gerepariert",
+                "reparieren",
+                "repariert"
+              ],
+              "correct": 3
+            },
+            {
+              "id": "probieren",
+              "explanation": {
+                "de": "probieren → probiert. Bei der Endung -ieren steht -t ohne ge-.",
+                "ru": "probieren → probiert. Глаголы с суффиксом -ieren образуют эту форму без ge-, с окончанием -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir haben den Käse ___. (probieren)",
+              "options": [
+                "probiert",
+                "geprobiert",
+                "probieren"
+              ],
+              "correct": 1
+            },
+            {
+              "id": "studieren",
+              "explanation": {
+                "de": "studieren → studiert. Bei der Endung -ieren steht -t ohne ge-.",
+                "ru": "studieren → studiert. Глаголы с суффиксом -ieren образуют эту форму без ge-, с окончанием -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Lea hat in Köln ___. (studieren)",
+              "options": [
+                "studiert",
+                "gestudiert",
+                "studieren"
+              ],
+              "correct": 1
+            },
+            {
+              "id": "fotografieren",
+              "explanation": {
+                "de": "fotografieren → fotografiert. Bei der Endung -ieren steht -t ohne ge-.",
+                "ru": "fotografieren → fotografiert. Глаголы с суффиксом -ieren образуют эту форму без ge-, с окончанием -t."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr habt den Dom ___. (fotografieren)",
+              "options": [
+                "gefotografiert",
+                "fotografieren",
+                "fotografiert"
+              ],
+              "correct": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfekt",
+      "title": "Perfekt im Alltag · haben oder sein?",
+      "kind": "grammar",
+      "exercises": [
+        {
+          "id": "perfekt-luecken",
+          "type": "gap_free",
+          "instruction": "Ergänzen Sie haben oder sein und das Partizip II.",
+          "items": [
+            {
+              "id": "kochen",
+              "explanation": {
+                "de": "Ich → habe … gekocht. Hier steht kochen mit haben.",
+                "ru": "Ich → habe … gekocht. Здесь с kochen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich ___ gestern Suppe ___.",
+              "answers": [
+                [
+                  "habe"
+                ],
+                [
+                  "gekocht"
+                ]
+              ],
+              "hint": "(kochen)"
+            },
+            {
+              "id": "fahren",
+              "explanation": {
+                "de": "Wir → sind … gefahren. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Wir → sind … gefahren. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir ___ nach Berlin ___.",
+              "answers": [
+                [
+                  "sind"
+                ],
+                [
+                  "gefahren"
+                ]
+              ],
+              "hint": "(fahren)"
+            },
+            {
+              "id": "anrufen",
+              "explanation": {
+                "de": "Du → hast … angerufen. Hier steht anrufen mit haben.",
+                "ru": "Du → hast … angerufen. Здесь с anrufen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ mich gestern ___.",
+              "answers": [
+                [
+                  "hast"
+                ],
+                [
+                  "angerufen"
+                ]
+              ],
+              "hint": "(anrufen)"
+            },
+            {
+              "id": "aufstehen",
+              "explanation": {
+                "de": "Anna → ist … aufgestanden. Beim Aufstehen ändert sich die Körperposition. Das Verb steht mit sein.",
+                "ru": "Anna → ist … aufgestanden. Вставая, человек меняет положение тела. С aufstehen употребляем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Anna ___ um sieben Uhr ___.",
+              "answers": [
+                [
+                  "ist"
+                ],
+                [
+                  "aufgestanden"
+                ]
+              ],
+              "hint": "(aufstehen)"
+            },
+            {
+              "id": "bleiben",
+              "explanation": {
+                "de": "Ihr → seid … geblieben. bleiben steht mit sein.",
+                "ru": "Ihr → seid … geblieben. С bleiben употребляем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr ___ zu Hause ___.",
+              "answers": [
+                [
+                  "seid"
+                ],
+                [
+                  "geblieben"
+                ]
+              ],
+              "hint": "(bleiben)"
+            },
+            {
+              "id": "zumachen",
+              "explanation": {
+                "de": "Ich → habe … zugemacht. Hier steht zumachen mit haben.",
+                "ru": "Ich → habe … zugemacht. Здесь с zumachen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich ___ das Fenster ___.",
+              "answers": [
+                [
+                  "habe"
+                ],
+                [
+                  "zugemacht"
+                ]
+              ],
+              "hint": "(zumachen)"
+            },
+            {
+              "id": "arbeiten",
+              "explanation": {
+                "de": "Du → hast … gearbeitet. Hier steht arbeiten mit haben.",
+                "ru": "Du → hast … gearbeitet. Здесь с arbeiten употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ am Freitag ___.",
+              "answers": [
+                [
+                  "hast"
+                ],
+                [
+                  "gearbeitet"
+                ]
+              ],
+              "hint": "(arbeiten)"
+            },
+            {
+              "id": "kommen",
+              "explanation": {
+                "de": "Meine Eltern → sind … gekommen. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Meine Eltern → sind … gekommen. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Meine Eltern ___ gestern ___.",
+              "answers": [
+                [
+                  "sind"
+                ],
+                [
+                  "gekommen"
+                ]
+              ],
+              "hint": "(kommen)"
+            },
+            {
+              "id": "trinken",
+              "explanation": {
+                "de": "Ihr → habt … getrunken. Hier steht trinken mit haben.",
+                "ru": "Ihr → habt … getrunken. Здесь с trinken употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr ___ Kaffee ___.",
+              "answers": [
+                [
+                  "habt"
+                ],
+                [
+                  "getrunken"
+                ]
+              ],
+              "hint": "(trinken)"
+            },
+            {
+              "id": "gehen",
+              "explanation": {
+                "de": "Ich → bin … gegangen. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Ich → bin … gegangen. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich ___ zum Markt ___.",
+              "answers": [
+                [
+                  "bin"
+                ],
+                [
+                  "gegangen"
+                ]
+              ],
+              "hint": "(gehen)"
+            },
+            {
+              "id": "bezahlen",
+              "explanation": {
+                "de": "Paul → hat … bezahlt. Hier steht bezahlen mit haben.",
+                "ru": "Paul → hat … bezahlt. Здесь с bezahlen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Paul ___ das Essen ___.",
+              "answers": [
+                [
+                  "hat"
+                ],
+                [
+                  "bezahlt"
+                ]
+              ],
+              "hint": "(bezahlen)"
+            },
+            {
+              "id": "mitkommen",
+              "explanation": {
+                "de": "Du → bist … mitgekommen. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Du → bist … mitgekommen. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ nach Hamburg ___.",
+              "answers": [
+                [
+                  "bist"
+                ],
+                [
+                  "mitgekommen"
+                ]
+              ],
+              "hint": "(mitkommen)"
+            },
+            {
+              "id": "studieren",
+              "explanation": {
+                "de": "Wir → haben … studiert. Hier steht studieren mit haben.",
+                "ru": "Wir → haben … studiert. Здесь с studieren употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir ___ in Berlin ___.",
+              "answers": [
+                [
+                  "haben"
+                ],
+                [
+                  "studiert"
+                ]
+              ],
+              "hint": "(studieren)"
+            },
+            {
+              "id": "fliegen",
+              "explanation": {
+                "de": "Ihr → seid … geflogen. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Ihr → seid … geflogen. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr ___ nach Wien ___.",
+              "answers": [
+                [
+                  "seid"
+                ],
+                [
+                  "geflogen"
+                ]
+              ],
+              "hint": "(fliegen)"
+            },
+            {
+              "id": "bringen",
+              "explanation": {
+                "de": "Mia → hat … gebracht. Hier steht bringen mit haben.",
+                "ru": "Mia → hat … gebracht. Здесь с bringen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Mia ___ Blumen ___.",
+              "answers": [
+                [
+                  "hat"
+                ],
+                [
+                  "gebracht"
+                ]
+              ],
+              "hint": "(bringen)"
+            },
+            {
+              "id": "laufen",
+              "explanation": {
+                "de": "Die Kinder → sind … gelaufen. Hier geht es um einen Ortswechsel. Wir nehmen sein.",
+                "ru": "Die Kinder → sind … gelaufen. Здесь есть перемещение из одного места в другое. Выбираем sein."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Die Kinder ___ zur Schule ___.",
+              "answers": [
+                [
+                  "sind"
+                ],
+                [
+                  "gelaufen"
+                ]
+              ],
+              "hint": "(laufen)"
+            },
+            {
+              "id": "verstehen",
+              "explanation": {
+                "de": "Ich → habe … verstanden. Hier steht verstehen mit haben.",
+                "ru": "Ich → habe … verstanden. Здесь с verstehen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich ___ alles ___.",
+              "answers": [
+                [
+                  "habe"
+                ],
+                [
+                  "verstanden"
+                ]
+              ],
+              "hint": "(verstehen)"
+            },
+            {
+              "id": "einkaufen",
+              "explanation": {
+                "de": "Ihr → habt … eingekauft. Hier steht einkaufen mit haben.",
+                "ru": "Ihr → habt … eingekauft. Здесь с einkaufen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr ___ heute ___.",
+              "answers": [
+                [
+                  "habt"
+                ],
+                [
+                  "eingekauft"
+                ]
+              ],
+              "hint": "(einkaufen)"
+            },
+            {
+              "id": "fotografieren",
+              "explanation": {
+                "de": "Du → hast … fotografiert. Hier steht fotografieren mit haben.",
+                "ru": "Du → hast … fotografiert. Здесь с fotografieren употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du ___ den Hund ___.",
+              "answers": [
+                [
+                  "hast"
+                ],
+                [
+                  "fotografiert"
+                ]
+              ],
+              "hint": "(fotografieren)"
+            },
+            {
+              "id": "wissen",
+              "explanation": {
+                "de": "Ben → hat … gewusst. Hier steht wissen mit haben.",
+                "ru": "Ben → hat … gewusst. Здесь с wissen употребляем haben."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ben ___ das schon ___.",
+              "answers": [
+                [
+                  "hat"
+                ],
+                [
+                  "gewusst"
+                ]
+              ],
+              "hint": "(wissen)"
+            }
+          ]
+        },
+        {
+          "id": "perfekt-satz",
+          "type": "transform",
+          "instruction": "Schreiben Sie den Satz im Perfekt. Beginnen Sie mit dem ersten Wort.",
+          "items": [
+            {
+              "id": "satz-1",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ich lerne Deutsch.",
+              "answers": [
+                "Ich habe Deutsch gelernt."
+              ]
+            },
+            {
+              "id": "satz-2",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Wir gehen nach Hause.",
+              "answers": [
+                "Wir sind nach Hause gegangen."
+              ]
+            },
+            {
+              "id": "satz-3",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Du rufst mich an.",
+              "answers": [
+                "Du hast mich angerufen."
+              ]
+            },
+            {
+              "id": "satz-4",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Ihr bleibt hier.",
+              "answers": [
+                "Ihr seid hier geblieben."
+              ]
+            },
+            {
+              "id": "satz-5",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Lisa bezahlt die Rechnung.",
+              "answers": [
+                "Lisa hat die Rechnung bezahlt."
+              ]
+            },
+            {
+              "id": "satz-6",
+              "explanation": {
+                "de": "Das Hilfsverb steht an Position 2, das Partizip am Ende.",
+                "ru": "На втором месте стоит вспомогательный глагол, в конце — Partizip II."
+              },
+              "explanationReviewed": [],
+              "reviewed": false,
+              "text": "Max telefoniert mit Eva.",
+              "answers": [
+                "Max hat mit Eva telefoniert."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
