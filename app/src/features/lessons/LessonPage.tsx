@@ -1,7 +1,7 @@
 /** LSN-03 / LSN-06: a lesson page (topics + lesson test) and the runner. */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { Flinki, poseForAnswer, poseForScore } from '../../components/mascot/Flinki';
 import { say, sayResult } from '../../components/mascot/say';
 import { getLesson, type Lesson } from '../../content/lessons';
@@ -17,6 +17,8 @@ import { HomeScreenHint, requestPersistence } from '../questions/DataPanel';
 import { db } from '../questions/db';
 import { ExplanationBox } from '../questions/ExplanationBox';
 import { recordAttempt } from '../questions/log';
+import { ResumePrompt } from './ResumePrompt';
+import { clearResume, loadResume, saveResume, topicRunKey } from './resume';
 import { BuildStep, ChoiceStep, GapStep, MatchStep, type StepResult, TransformStep } from './Steps';
 import {
   finalSteps,
@@ -31,6 +33,8 @@ import {
 } from './session';
 
 export const FINAL = 'test';
+/** LSN-09: route part for "work on mistakes" over the whole lesson */
+export const MISTAKES = 'mistakes';
 
 function useAttempts(): Attempt[] {
   const [attempts, setAttempts] = useState<Attempt[]>([]);
@@ -94,6 +98,11 @@ export function LessonHome() {
   const attempts = useAttempts();
   const latest = useMemo(() => latestByRef(attempts), [attempts]);
   if (!lesson) return <Navigate to="/uben" replace />;
+  const nWrong = (steps: Step[]) =>
+    onlyWrong(steps, latest)
+      .map(stepSize)
+      .reduce((a, b) => a + b, 0);
+  const lessonWrong = nWrong(lesson.topics.flatMap((tp) => topicSteps(lesson, tp, questionSets)));
   return (
     <main className="mx-auto max-w-2xl p-6">
       <p className="mb-2">
@@ -116,12 +125,22 @@ export function LessonHome() {
           <span className="block">{t('lsn.finalHint')}</span>
         </span>
       </Link>
+      {lessonWrong > 0 && (
+        <Link
+          to={`/uben/l/${lesson.id}/${MISTAKES}`}
+          data-testid="lesson-mistakes"
+          className="press-soft mb-6 block rounded-2xl border-2 border-accent px-4 py-3 text-center font-black text-accent"
+        >
+          {t('uben.mistakes', { n: lessonWrong })}
+        </Link>
+      )}
       <h2 className="mb-2 text-xl font-extrabold">{t('lsn.byTopic')}</h2>
       <ul className="grid gap-3">
         {lesson.topics.map((tp) => {
           const steps = topicSteps(lesson, tp, questionSets);
           const p = progressOf(steps, latest);
           const types = [...new Set(tp.exercises.map((e) => e.type))];
+          const topicWrong = nWrong(steps);
           return (
             <li key={tp.id} data-testid="lesson-topic">
               <Link
@@ -142,6 +161,15 @@ export function LessonHome() {
                 <Bar p={p} />
                 <Stars n={starsOf(p)} label={t('lsn.stars', { n: starsOf(p) })} />
               </Link>
+              {topicWrong > 0 && (
+                <Link
+                  to={`/uben/l/${lesson.id}/${tp.id}?mistakes=1`}
+                  data-testid="topic-mistakes"
+                  className="press-soft mt-2 block rounded-2xl border-2 border-accent px-4 py-2 text-center font-bold text-accent"
+                >
+                  {t('uben.mistakes', { n: topicWrong })}
+                </Link>
+              )}
             </li>
           );
         })}
@@ -173,19 +201,44 @@ export function LessonRunRoute() {
   return <LessonRunPart key={`${lessonId}/${part}`} lessonId={lessonId} part={part} />;
 }
 
+const all = (l: Lesson) => l.topics.flatMap((tp) => topicSteps(l, tp, questionSets));
+
 function LessonRunPart({ lessonId, part }: { lessonId?: string; part?: string }) {
   const lesson = getLesson(lessonId);
+  const [params] = useSearchParams();
+  const mistakes = part === MISTAKES || params.get('mistakes') === '1';
   const [round, setRound] = useState<{ n: number; steps?: Step[] }>({ n: 0 });
+  const [wrongSteps, setWrongSteps] = useState<Step[] | null>(null);
   const topic = lesson?.topics.find((tp) => tp.id === part);
-  if (!lesson || (!topic && part !== FINAL)) return <Navigate to="/uben" replace />;
+  // LSN-09: the steps whose latest answer is wrong, read from the log
+  useEffect(() => {
+    if (!lesson || !mistakes) return;
+    const base = topic ? topicSteps(lesson, topic, questionSets) : all(lesson);
+    void db.attempts.toArray().then((a) => setWrongSteps(onlyWrong(base, latestByRef(a))));
+  }, [lesson, topic, mistakes]);
+  if (!lesson || (!topic && part !== FINAL && part !== MISTAKES))
+    return <Navigate to="/uben" replace />;
+  if (mistakes && wrongSteps === null) return null;
+  if (mistakes && wrongSteps?.length === 0 && round.n === 0)
+    return <Navigate to={`/uben/l/${lesson.id}`} replace />;
   const fresh = () =>
-    topic ? topicSteps(lesson, topic, questionSets) : finalSteps(lesson, questionSets);
+    topic
+      ? topicSteps(lesson, topic, questionSets)
+      : part === MISTAKES
+        ? all(lesson)
+        : finalSteps(lesson, questionSets);
+  const first = mistakes && round.n === 0 ? (wrongSteps ?? []) : fresh();
   return (
     <LessonRun
       key={round.n}
       lesson={lesson}
-      title={topic?.title}
-      steps={round.steps ?? fresh()}
+      title={topic?.title ?? (part === MISTAKES ? lesson.title : undefined)}
+      steps={round.steps ?? first}
+      resumeKey={
+        topic && !mistakes && !round.steps
+          ? topicRunKey(lesson.id, lesson.version, topic.id)
+          : undefined
+      }
       fresh={fresh}
       onRestart={(steps) => setRound((r) => ({ n: r.n + 1, steps }))}
     />
@@ -197,16 +250,23 @@ interface RunProps {
   /** topic title; undefined = lesson test */
   title?: string;
   steps: Step[];
+  /** LSN-08: where a full topic run is saved so it can be continued */
+  resumeKey?: string;
   fresh: () => Step[];
   onRestart: (steps?: Step[]) => void;
 }
 
-function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps) {
+function LessonRun({ lesson, title, steps: initial, resumeKey, fresh, onRestart }: RunProps) {
   const { t, i18n } = useTranslation();
   const deviceId = useStore((s) => s.deviceId);
   const doneAtStart = useDoneAtStart();
   const [steps] = useState(initial);
   const [idx, setIdx] = useState(0);
+  const saved = useMemo(
+    () => (resumeKey ? loadResume(resumeKey, initial.length) : null),
+    [resumeKey, initial.length],
+  );
+  const [offer, setOffer] = useState(saved !== null);
   const [result, setResult] = useState<StepResult | null>(null);
   const [score, setScore] = useState(0);
   const [combo, setCombo] = useState(0); // correct steps in a row
@@ -234,6 +294,7 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
     setResult(r);
     const c = r.rows.filter((x) => x.correct).length;
     setScore((s) => s + c);
+    if (resumeKey) saveResume(resumeKey, { idx: idx + 1, score: score + c, n: steps.length });
     setCombo((k) => (r.verdict === 'wrong' ? 0 : k + 1));
     setPerTopic((m) => {
       const o = m[step.topicId] ?? { c: 0, n: 0 };
@@ -266,6 +327,25 @@ function LessonRun({ lesson, title, steps: initial, fresh, onRestart }: RunProps
     </p>
   );
   const heading = title ?? t('lsn.final');
+
+  if (offer && saved)
+    return (
+      <main className="mx-auto max-w-2xl p-6">
+        {back}
+        <ResumePrompt
+          point={saved}
+          onContinue={() => {
+            setIdx(saved.idx);
+            setScore(saved.score);
+            setOffer(false);
+          }}
+          onRestart={() => {
+            if (resumeKey) clearResume(resumeKey);
+            setOffer(false);
+          }}
+        />
+      </main>
+    );
 
   if (done || !step) {
     const mistakes = wrong ?? [];
